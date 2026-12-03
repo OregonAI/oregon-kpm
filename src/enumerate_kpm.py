@@ -368,6 +368,26 @@ def load_recorded_shas(manifest_path: Path) -> dict[str, str]:
             if s.get("id") and s.get("sha256")}
 
 
+def load_recorded_entries(manifest_path: Path) -> dict[str, dict]:
+    """id -> the whole committed entry, for every source that carries a recorded baseline.
+
+    Same contract as `load_recorded_shas` (missing file -> `{}`, unparseable file raises).
+    `build()` needs the entry, not just its hash, to keep a baseline whose source
+    discovery stopped returning (oregon-kpm#89): the recorded URL is what gets re-checked.
+    """
+    if not manifest_path.is_file():
+        return {}
+    data = yaml.safe_load(manifest_path.read_text(encoding="utf-8")) or {}
+    return {s["id"]: s for s in (data.get("sources") or [])
+            if s.get("id") and s.get("sha256")}
+
+
+# The only answers that mean "the publisher took it down". Anything else from a recorded
+# URL that is not a PDF (timeout, refusal, 5xx, 403, an HTML block page) says nothing about
+# whether the document exists, and "not in a listing" never did (oregon-kpm#89, #86).
+GONE_HTTP = {404, 410}
+
+
 def build(skip_sweep: bool = False, manifest_path: Path = MANIFEST) -> dict:
     # The RSS sweep is ~30 minutes of polite crawling and its result changes once a year.
     # Cache it so re-running for a PARSING change does not re-crawl a state web server,
@@ -418,6 +438,7 @@ def build(skip_sweep: bool = False, manifest_path: Path = MANIFEST) -> dict:
     # actually get carried forward so the ones that do not can be reported by count and
     # by name, not just implied by "N will be carried forward" going quiet.
     carried_ids: set[str] = set()
+    kept_ids: list[str] = []
     skipped = sorted(u for u in urls if is_library_view(u))
     if skipped:
         print(f"==> {len(skipped)} library view(s) are pages, not documents; not verified: "
@@ -466,7 +487,38 @@ def build(skip_sweep: bool = False, manifest_path: Path = MANIFEST) -> dict:
     # oregon-kpm#43 review: report what carry-forward DROPS, not just what it keeps. A
     # recorded id with no rediscovered source this run (most likely an upstream rename,
     # per trap 1) loses its baseline with nothing printed unless this says so.
-    dropped_baselines = sorted(set(recorded) - carried_ids)
+    #
+    # oregon-kpm#89: but absence from discovery is not absence from the site. Before a
+    # baseline is dropped, ask its recorded URL. APPR_OBOP_2022-09-14 fell out of both
+    # discovery feeds while still serving its 858,003-byte PDF, and dropping it would have
+    # cost the corpus change detection on a live document. Only a definitive 404/410
+    # drops; a PDF keeps; anything else is inconclusive and also keeps (warn, never fail).
+    recorded_entries = load_recorded_entries(manifest_path)
+    dropped_baselines = []
+    for did in sorted(set(recorded) - carried_ids):
+        entry = recorded_entries.get(did) or {}
+        url = entry.get("url")
+        if not url:
+            dropped_baselines.append(did)
+            continue
+        code, ctype, _size = verify(url)
+        time.sleep(SLEEP)
+        if code in GONE_HTTP:
+            dropped_baselines.append(did)
+            continue
+        if code == 200 and "pdf" in ctype.lower():
+            why = "its recorded URL still answers with a PDF, so discovery missed it"
+        else:
+            why = (f"its recorded URL could not be confirmed either way "
+                   f"(HTTP {code}, {ctype or '-'}), which is not a withdrawal")
+        print(f"::warning title=source-manifest kept a baseline discovery missed::"
+              f"{_annotation(did)}: {_annotation(why)}; the recorded entry was kept")
+        sources.append(entry)
+        kept_ids.append(did)
+    if kept_ids:
+        print(f"==> {len(kept_ids)} recorded baseline(s) not rediscovered were kept: "
+              f"{', '.join(kept_ids)}")
+        sources.sort(key=lambda s: (str(s["reporting_year"]), str(s["agency_code"]), s["id"]))
     if dropped_baselines:
         print(f"==> {len(dropped_baselines)} recorded baseline(s) had no rediscovered "
               f"source and were dropped:")

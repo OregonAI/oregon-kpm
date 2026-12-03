@@ -141,6 +141,7 @@ class TestBuildCarriesBaselinesForward:
         assert "APPR_BOA_2016-10-07" not in out.split(
             "had no rediscovered source and were dropped:", 1)[1]
 
+
     def test_manifest_header_states_what_sha256_means(self, monkeypatch, tmp_path):
         """oregon-kpm#43 acceptance criterion: the note must name the producing function
         and say it's a different stream than frontmatter `source_sha256`, since the
@@ -155,3 +156,85 @@ class TestBuildCarriesBaselinesForward:
         assert "content_hash()" in note
         assert "source_sha256" in note
         assert "record-baseline" in note
+
+
+class TestUnrediscoveredBaselineIsCheckedBeforeItIsDropped:
+    """oregon-kpm#89: "discovery no longer returns it" is not "the publisher withdrew it".
+
+    APPR_OBOP_2022-09-14 still answered 200 application/pdf at its recorded URL while
+    both discovery feeds had stopped listing it, and the check wanted its baseline
+    removed. Before dropping, `build()` asks the recorded URL: still a PDF -> keep and
+    warn; definitive 404/410 -> drop (the check then fails as before); could not tell ->
+    keep, warn, and never fail on that evidence (the #86 rule)."""
+
+    GONE_ID = "APPR_OBOP_2022-09-14"
+    GONE_URL = "https://www.oregonlegislature.gov/lfo/APPR/APPR_OBOP_2022-09-14.pdf"
+    LIVE_URL = "https://www.oregonlegislature.gov/lfo/APPR/APPR_BOA_2016-10-07.pdf"
+
+    def _run(self, monkeypatch, tmp_path, probe):
+        """`probe(url)` answers for the recorded URL; the discovered one is a live PDF."""
+        entry = {"id": self.GONE_ID, "url": self.GONE_URL, "format": "pdf",
+                 "filename": "APPR_OBOP_2022-09-14.pdf", "agency_code": "OBOP",
+                 "reporting_year": "2022", "bytes": 858003, "sha256": "cc" * 32}
+        (tmp_path / "source-manifest.yml").write_text(_manifest_yaml([
+            {"id": "APPR_BOA_2016-10-07", "sha256": "aa" * 32}, entry]))
+        calls = []
+
+        def verify(url):
+            calls.append(url)
+            return (200, "application/pdf", 12345) if url == self.LIVE_URL else probe(url)
+
+        monkeypatch.setattr(ek, "sweep_rss", lambda: {self.LIVE_URL})
+        monkeypatch.setattr(ek, "socrata_rows", lambda: [])
+        monkeypatch.setattr(ek.time, "sleep", lambda *_a: None)
+        monkeypatch.setattr(ek, "verify", verify)
+        monkeypatch.setattr(ek, "FAILED", [])
+        data = ek.build(manifest_path=tmp_path / "source-manifest.yml")
+        return data, entry, calls
+
+    def test_a_url_that_still_answers_with_a_pdf_keeps_the_recorded_entry(
+            self, monkeypatch, tmp_path, capsys):
+        data, entry, calls = self._run(
+            monkeypatch, tmp_path, lambda u: (200, "application/pdf", 858003))
+
+        kept = [s for s in data["sources"] if s["id"] == self.GONE_ID]
+        assert kept == [entry], "the committed entry, baseline included, must survive"
+        assert self.GONE_URL in calls
+        out = capsys.readouterr().out
+        assert "::warning" in out and self.GONE_ID in out
+        assert "discovery" in out.split("::warning", 1)[1]
+        assert "were dropped" not in out
+        assert data["coverage"]["by_year"]["2022"] == 1
+
+    def test_a_definitive_404_or_410_drops_the_entry_as_before(
+            self, monkeypatch, tmp_path, capsys):
+        for code in (404, 410):
+            data, _, _ = self._run(monkeypatch, tmp_path, lambda u, c=code: (c, "", 0))
+            assert self.GONE_ID not in {s["id"] for s in data["sources"]}
+            out = capsys.readouterr().out
+            assert "1 recorded baseline(s) had no rediscovered source and were dropped" in out
+            assert self.GONE_ID in out
+
+    @pytest.mark.parametrize("answer", [
+        (0, "timed out", 0),                    # timeout / refused / reset
+        (503, "", 0),                           # publisher having a bad day
+        (403, "", 0),                           # blocked
+        (200, "text/html", 5000),               # a block page, not the PDF
+    ])
+    def test_an_answer_that_cannot_tell_keeps_the_entry_and_warns(
+            self, monkeypatch, tmp_path, capsys, answer):
+        data, entry, _ = self._run(monkeypatch, tmp_path, lambda u: answer)
+
+        assert [s for s in data["sources"] if s["id"] == self.GONE_ID] == [entry]
+        out = capsys.readouterr().out
+        assert "::warning" in out and self.GONE_ID in out
+        assert "were dropped" not in out
+
+    def test_verify_failure_is_recorded_so_check_stays_green(self, monkeypatch, tmp_path):
+        """An unreachable probe goes through the same FAILED path as every other request,
+        so main() reports inconclusive (exit 0 under --check), never a stale verdict."""
+        def probe(url):
+            ek.FAILED.append(f"verify {url}: HTTP 503")
+            return 503, "", 0
+        self._run(monkeypatch, tmp_path, probe)
+        assert ek.FAILED and self.GONE_URL in ek.FAILED[0]
