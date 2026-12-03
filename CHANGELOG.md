@@ -7,6 +7,14 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Fixed
+- 2026-12-03 — oregon-kpm#89: the weekly `source-manifest` job failed 2026-12-01 and 12-02
+  because `APPR_OBOP_2022-09-14` dropped out of both discovery feeds while its recorded URL
+  still answered 200 `application/pdf`, 858,003 bytes (exactly the recorded `bytes`), and the
+  check wanted its baseline removed. `src/enumerate_kpm.py` now asks a recorded baseline's
+  own URL before dropping it: still a PDF keeps the committed entry with a `::warning` naming
+  the id (discovery missed it); a definitive 404/410 drops it and fails as before; anything
+  that cannot tell (timeout, refusal, 5xx, 403, a block page) keeps it with a warning and
+  does not fail. A source missing from a listing is not a withdrawal.
 - 2026-11-18 — the weekly `source-manifest` job failed 2026-10-26, 11-02, 11-09 and 11-16
   with "neither current nor stale" and was never a statement about staleness. The one
   request that failed after its retries each time was `HEAD /lfo/APPR/Forms/AllItems.aspx`,
