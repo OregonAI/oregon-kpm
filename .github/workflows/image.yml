@@ -1,0 +1,24 @@
+# Build this repo's image and push it to ghcr.io/oregonai/oregon-kpm-mcp:<sha>, for the home
+# k3s cluster (Kargo watches the tags and promotes them). The build itself lives in
+# OregonAI/.github (.github/workflows/build-image.yml).
+name: image
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit to build (default the branch head)
+        required: false
+        default: ""
+permissions:
+  contents: read
+  packages: write
+concurrency:
+  group: image-${{ github.ref }}-${{ inputs.ref }}
+  cancel-in-progress: true
+jobs:
+  image:
+    uses: OregonAI/.github/.github/workflows/build-image.yml@main
+    with:
+      ref: ${{ inputs.ref }}
