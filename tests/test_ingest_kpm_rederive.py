@@ -277,3 +277,27 @@ class TestRederiveNeverTouchesTheManifest:
         assert ik.main() == 0
         assert manifest.read_bytes() == self.MANIFEST_BYTES
         assert (snaps / "a.txt").read_text("utf-8") == NEW_TEXT
+
+
+class TestOneImplementationOfTheAnchorNote:
+    """Review ST1/ST2: a fresh ingest and `--rederive` must write the same anchor note, in the
+    same place among the other notes."""
+
+    SRC = {"_id": "doc", "filename": "doc.pdf", "url": "https://example.invalid/doc.pdf"}
+
+    def build(self, missing):
+        return ik.build_document(self.SRC, NEW_TEXT, "a" * 64, "2026", "Some Agency",
+                                 "socrata", missing, "2025", "pdf-text", None)
+
+    def test_missing_anchors_agrees_with_the_anchor_list(self):
+        assert ik.missing_anchors(NEW_TEXT) == []
+        assert ik.missing_anchors("Report Year 2020 Actual Target") == \
+            ["KPM #", "Data Collection Period"]
+        assert ik.missing_anchors("KPM#Report Year ActualTargetDataCollectionPeriod") == []
+
+    def test_a_rederived_anchor_clause_lands_where_a_fresh_ingest_puts_it(self):
+        fresh = split(self.build(["Actual", "Target"]))[0]["conversion_notes"]
+        assert "missing expected anchors: Actual, Target; filename implied" in fresh
+        without = self.build([])
+        again = ik.rederive_report(without, NEW_TEXT, "a" * 64, ["Actual", "Target"])
+        assert split(again)[0]["conversion_notes"] == fresh

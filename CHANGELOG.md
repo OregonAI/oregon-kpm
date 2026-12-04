@@ -17,9 +17,8 @@ Repo-curation dates only — official effective dates live in frontmatter.
   `KPM - View Report`) are removed. Re-measured on the PDFs (each
   hash-verified against the manifest; the 84 reports added for #91 were re-fetched
   sequentially with the ingester's own `fetch_pdf`, one try each, 84 of 84 matching the
-  manifest sha256): re-run with instrumentation on the 785 older documents, the old rules
-  removed 26,665 lines from 776 of them (approximate: the six OCR documents were counted from
-  their non-OCR PDF); the new rules remove 55 lines from 3 documents (25 page numbers in
+  manifest sha256): re-run on all 869 PDFs (the six OCR documents from their `.ocr.pdf`), the
+  old rules removed 29,790 lines from 866 documents; the new rules remove 55 lines from 3 documents (25 page numbers in
   `dlcdappr2016-final`, 30 print headers in two). Re-derivation restored 29,735 lines in 865
   of the 869 documents (0 lines lost; 4 unchanged), checked per document with whitespace
   removed (old text is a subsequence of new): 22,150 bare 1-3 digit lines (854 documents; 2,369
@@ -33,7 +32,20 @@ Repo-curation dates only — official effective dates live in frontmatter.
   opened phantom runs and orphaned Targets). `_meta/series.json`: rows 54,620 -> 54,606 (14
   phantom duplicate rows gone, no actual or target changed), `rows_without_collection_period`
   6,113 -> 85, measure keys 1,831 -> 1,658 (titles no longer swallow the period and trend
-  lines).
+  lines). Review follow-ups on the same change: `--rederive` now skips an OCR report whose
+  `.ocr.pdf` is not in the PDF folder (it used to fall back to the textless original and write
+  an empty `## Full text`) and refuses, writing nothing, any re-reading under 500 characters or
+  under 90% of the committed text (over all 869 reports new/old length is 1.0 to 1.36, so
+  nothing legitimate is near it). The six OCR reports' `conversion_notes` quoted figure counts
+  and agreement rates measured on the text as ingested before this fix; they now say so,
+  state how many figures the text holds now and that the restored ones were NOT checked by a
+  second engine (the rates themselves are unchanged: Paddle was not re-run, only page images
+  are cached; amended by `ocr_corroborate.restoration_notes` through `--rederive`). Known
+  limit of the page-counter rule, not fixed: a real value that is the first or last line of
+  a page, in counter shape, and continues a count shared by most pages, cannot be told from a
+  page number by position, and no coverage condition helps (it would fail open on documents
+  with an unnumbered cover). Measured on all 873 stored PDFs it occurs nowhere; the only
+  counter removals are the 25 numbers in `dlcdappr2016-final`.
 - 2026-12-04 — oregon-kpm#97 follow-up, a correction to the record only: no source,
   baseline or manifest entry changes. #97 described the five sources `DRIFT.md` lists as
   changed since 2026-11-01 (`APPR_DPSST_2017-09-30`, `APPR_ODOE_2025-09-29`,

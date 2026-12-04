@@ -166,3 +166,48 @@ def notes(s: dict) -> str:
             f"sequence and {s['figure_agreement']:.0%} of the {s['figures']} figures, "
             f"{s['dict_ratio']:.0%} dictionary-recognizable{glued_note}; "
             f"NOT human-verified — treat every number as unchecked against the source")
+
+
+def figure_count(text: str) -> int:
+    """How many figures `score()` would count in `text` (the `figures` of its result)."""
+    return len(FIGURE.findall(text.lower()))
+
+
+_RESTORED = re.compile(
+    r"; the agreement and dictionary rates above were measured on the text as ingested "
+    r"before oregon-kpm#94 restored[^;]*(?:; the text now holds[^;]*?second engine)")
+_MEASURED_ON = re.compile(r"(?:of the|when it held) (\d+) figures")
+
+
+def restoration_notes(prior: str, text: str) -> str:
+    """`prior` (an OCR report's `conversion_notes`) amended after oregon-kpm#94 restored
+    lines to `text`, which the second engine never saw.
+
+    The agreement and dictionary rates in `notes()` are properties of the text they were
+    scored on. #94 put back lines an old filter had dropped -- 15 to 57 figures in each of
+    the six OCR documents -- so the rates now describe a different, shorter text. Paddle is
+    not re-run here (nothing but page images is cached), so the rates are LEFT AS MEASURED
+    and the note says what they were measured on and that the restored figures are
+    unchecked. Idempotent: an earlier amendment is replaced, and the figure count the rates
+    were measured on is read back from it, so re-deriving twice cannot drift.
+    """
+    m = _MEASURED_ON.search(prior)
+    measured = int(m.group(1)) if m else None
+    now = figure_count(text)
+    base = _RESTORED.sub("", prior)
+    if measured is None:
+        clause = ("; the agreement and dictionary rates, if stated above, were measured on "
+                  "the text as ingested before oregon-kpm#94 restored lines an earlier filter "
+                  f"had dropped; the text now holds {now} figures and the restored ones were "
+                  "NOT checked by a second engine")
+    else:
+        clause = ("; the agreement and dictionary rates above were measured on the text as "
+                  "ingested before oregon-kpm#94 restored lines an earlier filter had "
+                  f"dropped, when it held {measured} figures; the text now holds {now} "
+                  f"figures and the {max(now - measured, 0)} restored ones were NOT "
+                  "checked by a second engine")
+    tail = "; NOT human-verified"
+    if tail in base:
+        i = base.index(tail)
+        return base[:i] + clause + base[i:]
+    return base + clause

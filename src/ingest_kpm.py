@@ -4,6 +4,7 @@
   python3 src/ingest_kpm.py --years 2016,2017,2018     # the validated first slice
   python3 src/ingest_kpm.py --only appr-boa-2016-10-07
   python3 src/ingest_kpm.py --limit 5 --refetch
+  python3 src/ingest_kpm.py --rederive [--only DOC_ID] [--pdf-dir DIR]   # offline, no fetch
 
 THE DOCUMENT IS THE AUTHORITY ON ITS OWN REPORTING YEAR, NOT ITS FILENAME.
 
@@ -178,9 +179,9 @@ def page_furniture(pages: list[list[str]]) -> tuple[set[str], set[str]]:
 
 # oregon-kpm#94. A line is not a page number because it is 1-3 digits: in these reports
 # that shape is overwhelmingly a TABLE VALUE (`84`, `81`, `83`), a footnote marker or a
-# subscript. Measured on the 789 stored PDFs, the old shape-only rule deleted 19,727 such
-# lines in 767 documents, and 19,712 of them were not at a page boundary or did not continue
-# any count. The reports are browser prints; only a handful carry a counter at all.
+# subscript. Measured on all 869 PDFs, the old rules (this one plus the repetition rule) removed
+# 29,790 lines in 866 documents; the counter rule below removes 25 page numbers, in one
+# document. The reports are browser prints; only a handful carry a counter at all.
 _COUNTER = re.compile(r"(?:page\s+)?(\d{1,3})(?:\s*(?:of|/)\s*\d{1,3})?", re.I)
 
 
@@ -192,6 +193,15 @@ def page_counter_lines(pages: list[list[str]]) -> set[tuple[int, int]]:
     pages (and at least three). The offset is whatever the document uses -- a cover page
     that is not numbered shifts it -- and is learned from the document, never assumed.
     Anything that does not continue that count, wherever it sits, is source text.
+
+    KNOWN LIMIT (oregon-kpm#94 review N3; pinned by tests, not solved): position and the
+    shared count are all the evidence there is, so a real value that is first or last on its
+    page and continues the count is removed -- e.g. a page whose counter is missing and which
+    ends in a table value equal to its page number, or a document with no counter whose pages
+    each open with a bare number equal to the page position. A coverage condition ("on nearly
+    every page") would not separate them from a counter and would fail open on documents with
+    an unnumbered cover. Measured on all 873 stored PDFs neither occurs: the only removals are
+    the 25 numbers in dlcdappr2016-final.
     """
     found: set[tuple[int, int]] = set()
     if len(pages) < 3:
@@ -229,9 +239,9 @@ def clean_pages(pages: list[list[str]]) -> list[str]:
 
     Repetition alone is NOT enough. Each KPM is one page and every page opens with
     `Data Collection Period:` and closes with the chart legend `actual target`, so the old
-    repetition-only rule stripped 6,938 lines of the report's own section labels
-    (`Data Collection Period`, `Factors Affecting Results`, `How Are We Doing`) and the
-    notes then claimed the anchor was missing.
+    repetition-only rule stripped the report's own section labels (`Data Collection Period`
+    877 lines in 105 documents, `Factors Affecting Results` 579 in 83, `How Are We Doing`
+    210 in 31, over all 869) and the notes then claimed the anchor was missing.
     """
     head, foot = page_furniture(pages)
     chrome = {l for l in head | foot if PAGE_FURNITURE.search(l)}
@@ -438,10 +448,16 @@ def extract_text(pdf_path: Path) -> tuple[str, str]:
 MIN_CHARS = 500
 MIN_KEEP = 0.9
 
+# Openings of the conversion_notes entries that build_document writes AFTER the anchor
+# clause, in order (see build_document).
+NOTES_AFTER_ANCHORS = ("filename implied reporting year", "agency name taken from")
+
 _ANCHOR_NOTE = re.compile(r"missing expected anchors: [^;]*")
 
 
 def missing_anchors(text: str) -> list[str]:
+    """The ANCHORS absent from `text`. The ONE implementation: a fresh ingest (`main`) and
+    `--rederive` both call it, so they cannot disagree on a report's anchor note."""
     flat = loose(text)
     nospace = re.sub(r"\s+", "", text)
     return [a for a in ANCHORS
@@ -464,13 +480,16 @@ def rederive_report(md: str, text: str, sha: str, missing: list[str]) -> str:
     fm = yaml.safe_load(m.group(1))
     fm["source_sha256"] = sha
     notes = fm.get("conversion_notes") or ""
+    if fm.get("text_source") == "ocr":
+        from ocr_corroborate import restoration_notes    # lazy, as in main()
+        notes = restoration_notes(notes, text)
     clause = ("missing expected anchors: " + ", ".join(missing)) if missing else ""
     if _ANCHOR_NOTE.search(notes):
         notes = _ANCHOR_NOTE.sub(clause, notes, count=1)
         notes = "; ".join(x for x in notes.split("; ") if x.strip(" ;"))
         notes = re.sub(r";\s*;", ";", notes).strip(" ;")
     elif clause:
-        for later in ("filename implied reporting year", "agency name taken from"):
+        for later in NOTES_AFTER_ANCHORS:
             if later in notes:
                 i = notes.index(later)
                 notes = notes[:i] + clause + "; " + notes[i:]
@@ -693,11 +712,15 @@ def build_document(src: dict, text: str, sha: str, year: str, agency: str,
     notes = [ocr_provenance] if ocr_provenance else []
     if missing_anchors:
         notes.append("missing expected anchors: " + ", ".join(missing_anchors))
+    # The notes below follow the anchor clause; their openings are NOTES_AFTER_ANCHORS, in
+    # this order, and `--rederive` reads that tuple to put a recomputed anchor clause back
+    # in the same place. Change the order here and in the tuple together (a test builds a
+    # document with both and compares).
     if year_disagrees:
-        notes.append(f"filename implied reporting year {year_disagrees}; the document "
+        notes.append(f"{NOTES_AFTER_ANCHORS[0]} {year_disagrees}; the document "
                      f"states {year} and the document wins")
     if agency_source != "document":
-        notes.append(f"agency name taken from {agency_source}, not the document's own "
+        notes.append(f"{NOTES_AFTER_ANCHORS[1]} {agency_source}, not the document's own "
                      f"cover page")
 
     fm = {
@@ -927,10 +950,7 @@ def main() -> int:
                 disagreements.append(f"{src['filename']}: filename {fy} vs document {year}")
 
             agency, agency_source = find_agency(first_page, src.get("agency"))
-            flat = loose(text)
-            nospace = re.sub(r"\s+", "", text)
-            missing = [a for a in ANCHORS
-                       if a not in flat and re.sub(r"\s+", "", a) not in nospace]
+            missing = missing_anchors(text)
 
             (SNAPSHOTS / f"{rid}.txt").write_text(text, encoding="utf-8")
             # From the OCR'd copy where there was no text layer -- the original has no text
