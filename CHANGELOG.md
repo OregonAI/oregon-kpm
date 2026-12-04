@@ -11,10 +11,11 @@ Repo-curation dates only — official effective dates live in frontmatter.
   baseline or manifest entry changes. #97 described the five sources `DRIFT.md` lists as
   changed since 2026-11-01 (`APPR_DPSST_2017-09-30`, `APPR_ODOE_2025-09-29`,
   `APPR_OSP_2023-09-26`, `APPR_PDSC_2017-09-21`, `LPRO KPM Report 2021`) as "removed upstream".
-  Nothing supports that. The detector raises on a non-2xx status, so both "changed"
+  The evidence does not support that. The detector raises on a non-2xx status, so both "changed"
   observations (2026-11-01 and 2026-12-02, each with the same new hash) were 2xx responses. The
-  link checker's 404s came later: the `links` job passed all five at 06:10Z on 2026-12-04 and
-  failed them at 14:44Z. On 2026-12-04 from 15:27Z to 15:34Z, `www.oregonlegislature.gov` gave
+  link checker's 404s came later: lychee accepted all five at 06:10Z on 2026-12-04 (it
+  accepts 200/203/206/429, so that does not show a document was served) and failed them at
+  14:44Z. On 2026-12-04 from 15:27Z to 15:34Z, `www.oregonlegislature.gov` gave
   the same 101-byte 404 for every path tried, including its root, an invented filename, and
   sources the 12-02 run marked unchanged (`APPR_ODOT_2025-09-25`, `APPR_OSP_2025-09-30`,
   `APPR_PDSC_2016-09-28`, `APPR_LPRO_2020-10-05`). That outage says nothing about any one
@@ -23,7 +24,15 @@ Repo-curation dates only — official effective dates live in frontmatter.
   a withdrawal and move live sources to `unreachable:`. `APPR_DPSST_2017-09-30` and
   `APPR_PDSC_2017-09-21` have never had a document here (skipped at Stage 2, no Reporting
   Year), so unless a revised PDF now states one, a change to either can only be accepted as
-  a baseline: there is no document text to re-ingest. Re-check each one only when
+  a baseline: there is no document text to re-ingest. One cause candidate, **not verified**:
+  between the drift run started 2026-10-01 (0 changed of 789) and the one started 2026-11-01
+  (these 5 changed of 789) the runner image moved from ubuntu-24.04 to 26.04, so the
+  `pdftotext` that `content_hash` hashes went from poppler 24.02 to 26.01; the toolkit stayed
+  at 1.36.4 with no change to its hashing code. `detect-upstream-changes.yml@v1` installs an
+  unpinned `poppler-utils` on `ubuntu-latest`. Against it, the other 784 sources hashed the
+  same under 26.01. Test it once the host serves these PDFs again: hash one under both
+  versions (`APPR_PDSC_2017-09-21` should give `c75ecfde…` under 24.02 and `168694d5…` under
+  26.01 if extraction is the cause). Re-check each one only when
   a control PDF on the host answers 200 `application/pdf` again.
 - 2026-12-03 — oregon-kpm#89: the weekly `source-manifest` job failed 2026-12-01 and 12-02
   because `APPR_OBOP_2022-09-14` dropped out of both discovery feeds while its recorded URL
