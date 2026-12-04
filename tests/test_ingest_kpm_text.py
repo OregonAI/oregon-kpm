@@ -89,3 +89,37 @@ class TestRealFurnitureStillGoes:
         kept = ik.clean_pages(pgs)
         assert "41" in kept and "3" not in kept and "6" not in kept
 
+
+
+class TestCounterRuleIsEdgeOnly:
+    def test_a_value_inside_a_page_that_equals_the_page_number_is_kept(self):
+        """The counter rule looks at the first and last non-blank line of a page and nowhere
+        else (review mutant M1: the rule applied to any line survived)."""
+        pgs = [["text", "row", str(i + 1)] for i in range(6)]
+        pgs[3] = ["text", "4", "row", "4"]       # interior `4` is a table value; last is the counter
+        kept = ik.clean_pages(pgs)
+        assert kept.count("4") == 1
+        assert [l for l in kept if l in "123456"] == ["4"]
+
+    def test_the_second_line_of_a_page_is_not_an_edge(self):
+        pgs = [["text", "row", str(i + 1)] for i in range(6)]
+        pgs[2] = ["text", "3", "row", "another row", "3"]
+        assert ik.clean_pages(pgs).count("3") == 1
+
+
+class TestKnownLimitationOfTheCounterRule:
+    """DOCUMENTED, NOT SOLVED (review N3). A line that is first or last on its page, is in
+    counter shape, and continues a count shared by more than half the pages cannot be told
+    from a page number by position alone, and no extra position or coverage condition helps:
+    both cases below satisfy every condition a real counter does. They are pinned so a change
+    in this behaviour is a decision rather than an accident. Measured on all 873 stored PDFs
+    neither occurs: the only counter removals are dlcdappr2016-final's 25 page numbers."""
+
+    def test_a_value_that_continues_the_count_where_the_counter_is_missing_is_dropped(self):
+        pgs = [["text", "row", str(i + 1)] for i in range(6)]
+        pgs[3] = ["text", "row", "4"]     # imagine this `4` is a table value, not a counter
+        assert "4" not in ik.clean_pages(pgs)
+
+    def test_pages_that_each_open_with_a_bare_number_equal_to_their_position_are_dropped(self):
+        pgs = [[str(i + 1), "measure title", "row"] for i in range(5)]
+        assert ik.clean_pages(pgs) == ["measure title", "row"] * 5

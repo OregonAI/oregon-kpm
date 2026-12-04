@@ -237,3 +237,43 @@ class TestRederiveAll:
         (pdfs / "a.txt").write_text(NEW_TEXT, encoding="utf-8")
         assert split((reports / "a.md").read_text("utf-8"))[0]["source_sha256"] == \
             repo.hash_snapshot("a", "pdf", pdfs)
+
+
+class TestRederiveNeverTouchesTheManifest:
+    """Review mutant M11: `--rederive` writing the manifest survived. The manifest holds the
+    fetch-time content hashes the drift detector compares against; a re-reading of stored
+    PDFs must leave it byte-identical."""
+
+    MANIFEST_BYTES = b"sources:\n- filename: a.pdf\n  url: https://example.invalid/a.pdf\n  sha256: abc\n"
+
+    def test_rederive_all_leaves_the_manifest_byte_identical(self, tmp_path, monkeypatch):
+        snaps, reports = tmp_path / "s", tmp_path / "r"
+        snaps.mkdir(), reports.mkdir()
+        manifest = tmp_path / "source-manifest.yml"
+        manifest.write_bytes(self.MANIFEST_BYTES)
+        monkeypatch.setattr(ik, "MANIFEST", manifest)
+        monkeypatch.setattr(ik, "_write_manifest",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("manifest write")))
+        (reports / "a.md").write_text(BEFORE, encoding="utf-8")
+        (snaps / "a.pdf").write_bytes(b"%PDF")
+        ik.rederive_all(snaps, reports, extract=lambda p: (NEW_TEXT, ""),
+                        hasher=lambda rid: "e" * 64)
+        assert manifest.read_bytes() == self.MANIFEST_BYTES
+
+    def test_the_command_line_entry_point_leaves_the_manifest_byte_identical(
+            self, tmp_path, monkeypatch):
+        pytest.importorskip("corpus_toolkit.repo")   # main() imports the toolkit; unit job lacks it
+        snaps, reports = tmp_path / "s", tmp_path / "r"
+        snaps.mkdir(), reports.mkdir()
+        manifest = tmp_path / "source-manifest.yml"
+        manifest.write_bytes(self.MANIFEST_BYTES)
+        monkeypatch.setattr(ik, "MANIFEST", manifest)
+        monkeypatch.setattr(ik, "SNAPSHOTS", snaps)
+        monkeypatch.setattr(ik, "OUT_DIR", reports)
+        monkeypatch.setattr(ik, "extract_text", lambda p: (NEW_TEXT, ""))
+        (reports / "a.md").write_text(BEFORE, encoding="utf-8")
+        (snaps / "a.pdf").write_bytes(b"%PDF")
+        monkeypatch.setattr(sys, "argv", ["ingest_kpm.py", "--rederive"])
+        assert ik.main() == 0
+        assert manifest.read_bytes() == self.MANIFEST_BYTES
+        assert (snaps / "a.txt").read_text("utf-8") == NEW_TEXT
