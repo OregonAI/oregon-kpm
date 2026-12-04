@@ -30,7 +30,10 @@ content_mode: verbatim
 snapshot_policy: hash-only
 conversion_notes: no text layer in the source PDF; text recovered by OCR. Two independent engines (tesseract
   (ocrmypdf) + paddleocr PP-OCRv6) agree on 94% of the word sequence and 85% of the 312 figures, 98% dictionary-recognizable;
-  NOT human-verified — treat every number as unchecked against the source
+  the agreement and dictionary rates above were measured on the text as ingested before oregon-kpm#94
+  restored lines an earlier filter had dropped, when it held 312 figures; the text now holds 320 figures
+  and the 8 restored ones were NOT checked by a second engine; NOT human-verified — treat every number
+  as unchecked against the source
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
