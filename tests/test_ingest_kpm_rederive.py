@@ -1,0 +1,161 @@
+"""oregon-kpm#94: re-derive the mirrored text from the stored PDFs, offline.
+
+`--rederive` exists so a fix to the text rules can reach the 869 committed reports WITHOUT
+the fetch loop: it never touches the network, never rewrites the manifest, never deletes a
+report, and changes nothing in a report except the `## Full text` body, `source_sha256` and
+the anchor note in `conversion_notes` (the only fields that are a function of that body).
+
+report_before_94.md is the real committed appr-ccb-2025-09-29 report as it stood before the
+fix: its body is missing the KPM table values and every `Data Collection Period` line, and
+its conversion_notes says that anchor is missing.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+import pytest
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+import ingest_kpm as ik  # noqa: E402
+
+FIXDIR = Path(__file__).parent / "fixtures"
+BEFORE = (FIXDIR / "report_before_94.md").read_text("utf-8")
+PAGES = json.loads((FIXDIR / "real_pages.json").read_text("utf-8"))["appr-ccb-2025-09-29"]["pages"]
+NEW_TEXT = "\n".join(ik.clean_pages(PAGES))
+
+
+def split(md):
+    m = re.match(r"---\n(.*?)\n---\n(.*)\Z", md, flags=re.S)
+    return yaml.safe_load(m.group(1)), m.group(2)
+
+
+def fulltext(md):
+    return md.split("\n## Full text\n\n", 1)[1]
+
+
+class TestRederiveReport:
+    def test_the_body_becomes_the_new_text_and_the_glance_section_is_untouched(self):
+        out = ik.rederive_report(BEFORE, NEW_TEXT, "f" * 64, [])
+        assert fulltext(out) == NEW_TEXT + "\n"
+        assert split(out)[1].split("## Full text")[0] == split(BEFORE)[1].split("## Full text")[0]
+
+    def test_only_the_hash_and_the_anchor_note_change_in_the_frontmatter(self):
+        out = ik.rederive_report(BEFORE, NEW_TEXT, "f" * 64, [])
+        a, b = split(BEFORE)[0], split(out)[0]
+        changed = {k for k in a if a[k] != b[k]}
+        assert changed == {"source_sha256", "conversion_notes"}
+        assert b["source_sha256"] == "f" * 64
+        assert b["retrieved"] == "2026-07-31"          # when the PDF was fetched, not today
+        assert b["conversion_notes"] == ""             # the anchor is present again
+
+    def test_an_anchor_still_missing_is_still_reported(self):
+        out = ik.rederive_report(BEFORE, NEW_TEXT, "f" * 64, ["Report Year"])
+        assert split(out)[0]["conversion_notes"] == "missing expected anchors: Report Year"
+
+    def test_other_notes_survive_when_the_anchor_note_is_recomputed(self):
+        md = BEFORE.replace(
+            "conversion_notes: 'missing expected anchors: Data Collection Period'",
+            "conversion_notes: 'OCR note; with a semicolon; missing expected anchors: "
+            "Actual, Data Collection Period; filename implied reporting year 2020; the "
+            "document states 2021 and the document wins'")
+        out = ik.rederive_report(md, NEW_TEXT, "f" * 64, ["Actual"])
+        assert split(out)[0]["conversion_notes"] == (
+            "OCR note; with a semicolon; missing expected anchors: Actual; filename implied "
+            "reporting year 2020; the document states 2021 and the document wins")
+
+    def test_the_old_text_is_a_subsequence_of_the_new(self):
+        """Pure restoration: every old line is still there, in order."""
+        out = ik.rederive_report(BEFORE, NEW_TEXT, "f" * 64, [])
+        new_lines = iter(fulltext(out).split("\n"))
+        assert all(l in new_lines for l in fulltext(BEFORE).split("\n"))
+
+
+class TestRederiveOne:
+    @pytest.fixture
+    def tree(self, tmp_path):
+        snaps, reports = tmp_path / "snapshots", tmp_path / "reports"
+        snaps.mkdir(), reports.mkdir()
+        (reports / "doc.md").write_text(BEFORE, encoding="utf-8")
+        return snaps, reports
+
+    @pytest.fixture(autouse=True)
+    def _no_network(self, monkeypatch):
+        def boom(*a, **k):
+            raise AssertionError("re-derive must never touch the network")
+        monkeypatch.setattr(urllib.request, "urlopen", boom)
+        monkeypatch.setattr(ik, "fetch_pdf", boom)
+
+    def test_a_report_with_no_stored_pdf_is_left_exactly_as_it_was(self, tree):
+        snaps, reports = tree
+        status = ik.rederive_one("doc", snaps, reports, extract=lambda p: ("x", ""),
+                                 hasher=lambda rid: "0" * 64)
+        assert status == "no-pdf"
+        assert (reports / "doc.md").read_text("utf-8") == BEFORE
+        assert not (snaps / "doc.txt").exists()
+
+    def test_a_stored_pdf_rewrites_the_snapshot_text_and_the_report(self, tree):
+        snaps, reports = tree
+        (snaps / "doc.pdf").write_bytes(b"%PDF-fake")
+        seen = []
+        status = ik.rederive_one("doc", snaps, reports, extract=lambda p: (seen.append(p) or NEW_TEXT, ""),
+                                 hasher=lambda rid: "a" * 64)
+        assert status == "rederived"
+        assert seen == [snaps / "doc.pdf"]
+        assert (snaps / "doc.txt").read_text("utf-8") == NEW_TEXT
+        assert fulltext((reports / "doc.md").read_text("utf-8")) == NEW_TEXT + "\n"
+        assert split((reports / "doc.md").read_text("utf-8"))[0]["source_sha256"] == "a" * 64
+
+    def test_an_ocr_report_is_re_read_from_its_ocr_copy(self, tree):
+        snaps, reports = tree
+        md = BEFORE.replace("text_source: pdf-text", "text_source: ocr")
+        (reports / "doc.md").write_text(md, encoding="utf-8")
+        (snaps / "doc.pdf").write_bytes(b"%PDF-original")
+        (snaps / "doc.ocr.pdf").write_bytes(b"%PDF-ocr")
+        seen = []
+        ik.rederive_one("doc", snaps, reports, extract=lambda p: (seen.append(p) or NEW_TEXT, ""),
+                        hasher=lambda rid: "b" * 64)
+        assert seen == [snaps / "doc.ocr.pdf"]
+
+
+class TestRederiveAll:
+    def test_every_report_is_visited_and_none_is_deleted(self, tmp_path, monkeypatch):
+        snaps, reports = tmp_path / "s", tmp_path / "r"
+        snaps.mkdir(), reports.mkdir()
+        for rid in ("a", "b", "c"):
+            (reports / f"{rid}.md").write_text(BEFORE, encoding="utf-8")
+        (snaps / "a.pdf").write_bytes(b"%PDF")
+        (snaps / "b.pdf").write_bytes(b"%PDF")
+        result = ik.rederive_all(snaps, reports, extract=lambda p: (NEW_TEXT, ""),
+                                 hasher=lambda rid: "c" * 64)
+        assert result == {"rederived": ["a", "b"], "no-pdf": ["c"]}
+        assert sorted(p.name for p in reports.glob("*.md")) == ["a.md", "b.md", "c.md"]
+        assert (reports / "c.md").read_text("utf-8") == BEFORE
+
+    def test_only_restricts_the_run_to_one_report(self, tmp_path):
+        snaps, reports = tmp_path / "s", tmp_path / "r"
+        snaps.mkdir(), reports.mkdir()
+        for rid in ("a", "b"):
+            (reports / f"{rid}.md").write_text(BEFORE, encoding="utf-8")
+            (snaps / f"{rid}.pdf").write_bytes(b"%PDF")
+        result = ik.rederive_all(snaps, reports, only="b", extract=lambda p: (NEW_TEXT, ""),
+                                 hasher=lambda rid: "c" * 64)
+        assert result == {"rederived": ["b"], "no-pdf": []}
+        assert (reports / "a.md").read_text("utf-8") == BEFORE
+
+    def test_pdfs_can_live_in_another_checkout_while_text_lands_in_snapshots(self, tmp_path):
+        snaps, reports, pdfs = tmp_path / "s", tmp_path / "r", tmp_path / "elsewhere"
+        for d in (snaps, reports, pdfs):
+            d.mkdir()
+        (reports / "a.md").write_text(BEFORE, encoding="utf-8")
+        (pdfs / "a.pdf").write_bytes(b"%PDF")
+        seen = []
+        result = ik.rederive_all(snaps, reports, pdf_dir=pdfs,
+                                 extract=lambda p: (seen.append(p) or NEW_TEXT, ""),
+                                 hasher=lambda rid: "d" * 64)
+        assert result["rederived"] == ["a"] and seen == [pdfs / "a.pdf"]
+        assert (snaps / "a.txt").read_text("utf-8") == NEW_TEXT
