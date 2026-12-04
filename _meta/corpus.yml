@@ -95,8 +95,8 @@ plugins:
 #
 # Mark the matching citation schemes with register_scheme(..., corpus="<sibling id>").
 siblings:
-  # MEASURED before declaring, not assumed -- the standard oregon-audits set. Across the 785
-  # reports: ORS 202 occurrences in 77 documents over 36 distinct sections, OAR 39
+  # MEASURED before declaring, not assumed -- the standard oregon-audits set. Measured 2026-07-31
+  # over the 785 reports then in the corpus (not re-measured since; the corpus is now larger): ORS 202 occurrences in 77 documents over 36 distinct sections, OAR 39
   # occurrences in 19 documents over 11 rules. Against this sibling's published index
   # (75,250 documents), 26 of 36 ORS targets resolve (72%) and 9 of 11 OAR (82%) -- 127 of
   # 202 ORS occurrences and 37 of 39 OAR.

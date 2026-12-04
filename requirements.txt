@@ -43,6 +43,6 @@ pytest==9.1.1
 # pypdf release that changes column padding by one space does not fail loudly — it shifts
 # the geometry that decides which year a number belongs to.
 #
-# 6.14.2 is the version all 785 sidecars were generated with and the version the 1,257
+# 6.14.2 is the version all 785 sidecars existing on 2026-07-31 were generated with and the version the 1,257
 # recovered runs were verified against.
 pypdf==6.14.2

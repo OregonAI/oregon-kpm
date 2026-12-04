@@ -101,8 +101,8 @@ register_scheme(
 
 # ---------------------------------------------------------------- outbound: sibling corpora
 #
-# MEASURED BEFORE DECLARING, the discipline oregon-audits established. Re-measured over the
-# full 785-document corpus; the figures below replace the ones taken on the 229-document
+# MEASURED BEFORE DECLARING, the discipline oregon-audits established. Re-measured on 2026-07-31 over the
+# 785 documents then in the corpus (not re-measured since the corpus grew); the figures below replace the ones taken on the 229-document
 # Stage 2 slice, which understated this edge by roughly a factor of four:
 #
 #     ORS   202 occurrences,  77 documents,  36 distinct sections   (was 49 / 22)
