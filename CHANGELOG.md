@@ -69,7 +69,7 @@ Repo-curation dates only — official effective dates live in frontmatter.
   ingester removed the line, not that the source lacks it. `_meta/series.json` is parsed
   from the `.layout.txt` sidecar and was spot-checked in review (10 sampled values against the layout
   text, all matching) as unaffected by (1), but its `data_collection_period` is null for the
-  six documents above because of (2). A separate issue tracks the fix and a full re-ingest
+  six documents above because of (2). Issue #94 tracks the fix and a full re-ingest
   of all 869 documents; the ingester is deliberately not changed in this entry.
 - 2026-09-10 — `src/link_agency_registry.py` records, per agency, HOW its join to the
   ERF registry was made — `basis: exact` (mechanical name match), `alias`/`successor` (a
