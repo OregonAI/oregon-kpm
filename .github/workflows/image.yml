@@ -2,23 +2,32 @@
 # k3s cluster (Kargo watches the tags and promotes them). The build itself lives in
 # OregonAI/.github (.github/workflows/build-image.yml).
 name: image
+# Builds only after `ci` passes on a push to main, so a commit that fails CI is never built
+# (and so never promoted by Kargo). workflow_dispatch builds a given commit by hand, as before.
 on:
-  push:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
     inputs:
       ref:
-        description: Commit to build (default the branch head)
+        description: Full commit SHA to build (default the branch head)
         required: false
         default: ""
 permissions:
   contents: read
   packages: write
 concurrency:
-  group: image-${{ github.ref }}-${{ inputs.ref }}
+  group: image-${{ github.event_name }}-${{ inputs.ref }}
   cancel-in-progress: true
 jobs:
   image:
+    # Only a CI run that succeeded and came from a push (not a PR, schedule or manual run).
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     uses: OregonAI/.github/.github/workflows/build-image.yml@main
     with:
-      ref: ${{ inputs.ref }}
+      # A gated build passes the CI run's commit; promotable keeps the full-sha tag Kargo watches
+      # (a hand-dispatched rebuild of an older commit still gets rebuild-<sha>, see build-image.yml).
+      ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || inputs.ref }}
+      promotable: ${{ github.event_name == 'workflow_run' }}
