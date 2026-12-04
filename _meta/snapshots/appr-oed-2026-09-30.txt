@@ -4,30 +4,45 @@ Reporting Year 2026
 Published: 9/30/2026 2:37:58 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ENTERED EMPLOYMENT
 - Percentage of job seekers who receive service from Workforce Operations who are still employed after six months.
+2
 EMPLOYMENT RETENTION
 - Percent of job seekers who receive service from Workforce Operations who are still employed after 12 months.
+3
 COST PER PLACEMENT - Total cost of Workforce Operations (Business & Employment Services) program divided by the total number of job seekers who entered into employment after receiving services.
+4
 FIRST PAYMENT TIMELINESS - Percentage of initial Unemployment Insurance payments made within 21 days of eligibility.
+5
 NON-MONETARY DETERMINATIONS TIMELINESS
 - Percentage of claims that are adjudicated within 21 days of issue detection.
+6
 UNEMPLOYMENT INSURANCE ADMINISTRATIVE COSTS AS A PERCENT OF BENEFITS PAID - Compares dollars paid to unemployed workers against the cost of providing those benefits. Specifically, all costs associated with Unemployment
 Insurance administration, including related Department of Justice and Office of Administrative Hearings costs, less Re-Employment Eligibility Assessments and State Government Service Charges, divided by Total Unemployment Insurance Benefits
 paid.
+7
 UNEMPLOYMENT INSURANCE APPEALS TIMELINESS - Percentage of cases requesting a hearing that are heard or are otherwise resolved within 30 days of the date of request.
+8
 NON-UNEMPLOYMENT INSURANCE APPEALS TIMELINESS
 - Percentage of orders issued within the standards established by the user agencies.
+9
 Paid Leave First Eligibility Determination Timeliness - Percentage of initial Paid Leave Oregon determinations made within 21 days of a claim being filed.
+10
 AVERAGE DAYS TO ISSUE AN ORDER
 - Average number of days to issue an order following the close of record.
+11
 COST PER REFERRAL TO OAH
 - Average cost of hearing referral to the Office of Administrative Hearings.
+12
 HIGHER AUTHORITY APPEALS TIMELINESS - Percentage of cases requesting an appeal that receive a decision within 45 days of the date of request.
+13
 TIMELINESS OF NEW STATUS DETERMINATIONS
 - Percentage of new status determinations completed within 90 days of the end of the liable quarter.
+14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent," including overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+15
 FOUNDATIONAL SURVEY RESPONSE RATE - Ordinary (non-weighted) arithmetic mean of four annual response rates: (1) Occupational Employment Statistics employment; (2) Occupational Employment Statistics units; (3) Annual Refiling Survey
 employment; and (4) Annual Refiling Survey units.
 Performance Summary

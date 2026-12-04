@@ -4,11 +4,15 @@ Reporting Year 2026
 Published: 10/1/2026 6:44:38 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+2
 Council Best Practices
 - Percent of total best practices met by the Council.
+3
 Mediation Efficiency - The average number of days it takes the Office of the Public Records Advocate to complete a request to mediate a disputed public records.
+4
 Training Effectiveness - Percentage of training participants who responded yes to “did the training provide you with relevant and useful best practices for processing and responding to public records requests?"
 Performance Summary
 Green
@@ -154,6 +158,7 @@ Tracking Requests for Assistance
 Actual
 5.50
 Target
+7
 How Are We Doing
 Target
 : Public Records Advocate and Deputy Public Records Advocate.

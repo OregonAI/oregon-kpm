@@ -4,13 +4,17 @@ Reporting Year 2026
 Published: 11/5/2026 3:44:43 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY COMPLAINT RESOLUTION
 - Percent of complaints upon which the Board makes a decision within six months of when the complaint is received in the Board office.
+2
 CE AUDITS
 - Percent of license renewal Continuing Education audits that meet the requirement for accredited coursework.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability
 of information.
+5
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
 Proposal
@@ -192,120 +196,177 @@ Target
 100%
 How Are We Doing
 Responses from 5 Board members present during 2026 reporting period:
+1
 .
 Executive Director’s performance expectations are current. Yes: 2,  No: 0,  Other: 3
+1
 .
 “Other” responses:
+1
 .
 “These are determined by the Governor’s office.”
+2
 .
 “I have never been shown them. Last board meeting HR reviewed new ED job description.”
+3
 .
 “I don’t know”
+2
 .
 Executive Director receives annual performance feedback. Yes 4, No: 0, Other: 1
+1
 .
 “Other” responses:
+1
 .
 “During the previous Executive Director evaluation cycle, I was still a relatively new member of the Board and did not yet have sufficient organizational context or tenure to provide
 meaningful evaluative feedback.”
+3
 .
 The agency’s mission and high-level goals are current and applicable. Yes 4, No, 0, Other: 1
+1
 .
 “Other” responses:
 actual target
+1
 .
 “What are the high level goals?”
+4
 .
 The board reviews the Annual Performance Progress Report. Yes: 1, No: 2, Other: 2
+1
 .
 “Other” responses:
+1
 .
 “Unknown”
+2
 .
 “I don’t know what the performance metrics are.”
+5
 .
 The board is appropriately involved in review of agency’s key communications. Yes: 3, No: 1, Other: 1
+1
 .
 “Other” responses:
+1
 .
 “Unknown”
+6
 .
 The board is appropriately involved in policy-making activities. Yes: 4, No: 0, Other: 1
+1
 .
 “Other” responses:
+1
 .
 “Since I joined the board, we have not engaged in any policy-making activities that I am aware of. Therefore, I am unable to fully evaluate the board's role in this area.”
+7
 .
 The agency’s policy option packages are aligned with their mission and goals. Yes: 1, No: 0, Other: 4
+1
 .
 “Other” responses:
+1
 .
 “Unknown”
+2
 .
 "Have not seen budget recently”
+3
 .
 “Have not been provided with or reviewed the agency's budget; therefore, I am unable to evaluate its alignment with the mission and goals.”
+4
 .
 “Maybe - I haven’t seen the budget”
+8
 .
 The board reviews all proposed budgets (likely occurs every other year). Yes: 0, No: 2, Other: 4 (One Board member answered No and Other)
+1
 .
 “Other” responses:
+1
 .
 “Unknown”
+2
 .
 “Since joining the board, I have not been involved in or observed any budget review activities and therefore cannot evaluate this statement.”
+3
 .
 “I have not seen a budget”
+9
 .
 The board periodically reviews key financial information and audit findings. Yes: 1, No: 3, Other: 2 (One Board member answered No and Other)
+1
 .
 “Other” responses:
+1
 .
 “Unknown”
+2
 .
 “I’ve never been a part of this if it has happened”
+10
 .
 The board is appropriately accounting for resources. Yes: 2, No: 1, Other: 3 (One Board member answered No and Other)
+1
 .
 “Other” responses:
+1
 .
 “Yes in terms of staffing and workload.”
+2
 .
 “I have not been part of this process since I have started.”
+3
 .
 “What does this mean?”
+11
 .
 The agency adheres to accounting rules and other relevant financial controls. Yes: 2, No: 0: Other: 3
+1
 .
 “Other” responses:
+1
 .
 “Don’t know how we would know this.”
+2
 .
 “Unknown”
+3
 .
 “I don’t know”
+12
 .
 Board members act in accordance with their roles as public representatives. Yes: 5, No: 0, Other: 0
+13
 .
 The board coordinates with others where responsibilities and interests overlap. Yes: 4, No: 0, Other: 2 (One Board member answered Yes and Other)
+1
 .
 “Other” responses:
+1
 .
 “Needs improvement.”
+2
 .
 “Who is “others” being referenced here?”
+14
 .
 The board members identify and attend appropriate training sessions. Yes: 4, No: 0, Other: 1
+1
 .
 “Other” responses:
+1
 .
 “Yes ASWB training, no State Board governance training.”
+15
 .
 The board reviews its management practices to ensure best practices are utilized. Yes: 3, No: 1, Other 1
+1
 .
 “Other” responses:
+1
 .
 “I don’t know”
 Factors Affecting Results

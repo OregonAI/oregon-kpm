@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LUBA_2026-10
 source_filename: APPRProposed_LUBA_2026-10-05.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 37fc3329a521d0964701e8ef052626fdcce0ee65d7686a7d1d122ca2efef65bd
+source_sha256: 209ef706cb340dcc15afe35d8fa7dd9f2906ee7d3d90b295b6cb60afad790f52
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,16 @@ Reporting Year 2026
 Published: 10/5/2026 10:55:45 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLVE APPEALS
 - Percentage of appeals of land use decisions that are resolved within statutory deadlines or, if all parties agree, with no more than a 21-day extension of the statutory deadline.
+2
 TIMELY SETTLE RECORD
 - Percentage of record objections that are resolved within 60 days after the record objection is received by LUBA.
+3
 SUSTAINED ON APPEAL
 - Percentage of final opinions that are sustained on appeal.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
@@ -122,6 +126,7 @@ is a small agency and board members do not have a large team of experienced supp
 LUBA is generally timely resolving appeals and does not currently have an appeal processing backlog, in part, because of the experience and expertise of the current board members and staff and, in
 part, because the number of appeals filed in recent years have trended downward compared to historical appeal rates. LUBA being fully staffed with reliable and experienced team members helps the
 board to timely resolve appeals.
+actual target
 KPM #2
 TIMELY SETTLE RECORD
 - Percentage of record objections that are resolved within 60 days after the record objection is received by LUBA.
@@ -150,6 +155,7 @@ only twice.
 Factors Affecting Results
 Two staff attorney positions help LUBA achieve timely resolution of record objections, and obtaining timely transmission of the local record, which is not captured in this performance measure, but is
 also important to moving appeals to timely resolution.
+actual target
 KPM #3
 SUSTAINED ON APPEAL
 - Percentage of final opinions that are sustained on appeal.
@@ -179,6 +185,7 @@ to the appellate courts, and most of the decisions that are appealed are affirme
 Factors Affecting Results
 Appeals that present novel and/or complex issues can lead to final opinions that are not sustained on appeal. New legislation or rulemaking that unsettles the existing legal framework often stimulates
 appeals. When deciding appeals that concern novel areas of law, the chances of the Court of Appeals reaching a different conclusion than LUBA increases.
+actual target
 KPM #4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -252,6 +259,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 LUBA is not meeting this target. LUBA’s customers include land use attorneys and other land use professionals, cities, counties, property owners, developers, public interest organizations,
 neighborhood associations, other state agencies, and other individuals and organizations interested in particular land use decisions and land use law. LUBA’s customers include a wide range of
 individuals with varying levels of knowledge regarding LUBA, the land use system, and legal proceedings. LUBA is committed to providing quality information, quality decisions, and equitable access

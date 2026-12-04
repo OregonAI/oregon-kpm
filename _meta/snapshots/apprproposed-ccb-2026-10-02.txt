@@ -4,14 +4,23 @@ Reporting Year 2026
 Published: 10/2/2026 7:55:10 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Homeowner Awareness - Percent of homeowners who are aware of their rights and responsibilities and the services of CCB.
+2
 Unlicensed Recidivism Rate - Percent of offenders who perform work without a CCB license within three years of first offense.
+3
 Contractors Who Fail to Pay Damages - Percent of licensed contractors operating in Oregon that fail to pay in full final dispute resolution complaints for damages.
+4
 Enforcement Investigations - Average days to close an enforcement investigation.
+5
 Dispute Resolution Final Orders - Average days to issue a dispute resolution (claims) final order.
+7
 Fair and Impartial Dispute Resolution Process - Percent of parties to claims who perceive claims process to be fair and impartial.
+7
 License and Renewal Processing - Percent of contractors satisfied with the agency's processing of license and renewal information.
+8
 Customer Service - Percent of customers rating the agency's customer service as "good" or "excellent". Ratings cover timeliness, accuracy, helpfulness, expertise, availability of information and overall performance.
+9
 Best Practices - Percent of best practices met by the Board.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -43,6 +52,7 @@ green
 yellow
 KPM #1
 Homeowner Awareness - Percent of homeowners who are aware of their rights and responsibilities and the services of CCB.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -74,8 +84,10 @@ the year. The agency also has been actively seeking new avenues to reach homeown
 contractors themselves. In previous years, the agency's primary outreach focus included home shows and in-person outreach. The agency now attends some home shows in the spring, but home
 show attendance has declined somewhat in recent years. CCB will continue to perform the majority of its outreach activities through virtual platforms, partnerships with stakeholders and media, as this
 allows the agency to reach wider audiences.
+actual target
 KPM #2
 Unlicensed Recidivism Rate - Percent of offenders who perform work without a CCB license within three years of first offense.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -107,8 +119,10 @@ for the past three years is an average of approximately 30% lower than the prior
 checks performed each year. Several factors may have resulted in this increase. The agency's focus on using site visits to educate and promote compliance as part of a comprehensive approach
 focused on compliance may contribute to this trend. Additional factors that may affect this data include a shift in focus providing greater coverage in the more populated areas. This shift has increased
 checks in densely populated areas and may have increased success in identifying individuals continuing to operate outside adopted standards.
+actual target
 KPM #3
 Contractors Who Fail to Pay Damages - Percent of licensed contractors operating in Oregon that fail to pay in full final dispute resolution complaints for damages.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -135,8 +149,10 @@ The agency’s mediation service offers parties alternative ways to resolve disp
 opportunity to take care of the dispute in a way that preserves their license. Because of the 2011 changes to the Dispute Resolution Services, process complainants are more likely to settle disputes
 through mediation without going to court.  Because a high percentage of the claimants that do go to court use the Small Claims Courts, the contractor’s bond is able to act as a backup when the
 contractor can’t pay a judgement award.
+actual target
 KPM #4
 Enforcement Investigations - Average days to close an enforcement investigation.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -147,14 +163,24 @@ Report Year
 2028
 Enforcement Program - Average Days to Closure
 Actual
+49
+38
+40
 Target
+40
+40
+40
+40
+40
 How Are We Doing
 In FY 2026 (7/1/25-6/30/26) CCB was right at target, even allowing that the data collection discrepancy noted above.
 Factors Affecting Results
 Agency performance remained at target level this period even with the data discrepancy noted above. See next tab for additional notes on agency performance under the more accurate data collection
 method.
+actual target
 KPM #5
 Dispute Resolution Final Orders - Average days to issue a dispute resolution (claims) final order.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -165,7 +191,15 @@ Report Year
 2028
 DRS Complaints - Average Days to Final Order
 Actual
+158
+168
+156
 Target
+155
+155
+155
+155
+155
 How Are We Doing
 The agency improved significantly during this reporting period and is just one day off target and within 5% of target.
 Factors Affecting Results
@@ -175,8 +209,10 @@ for a court or arbitration to issue a ruling for parties that chose to file acti
 additional staff investments in the DRS program that have lead to improving numbers in this area. Also, some of the improvement over 2025 related to a bond audit process triggered by the
 identification of some invalid bonds. This problem added time to the processing as each bond had to be confirmed by the licensing unit and the third-party bonding company prior to approving a
 complaint to move forward, both of which were out of the dispute unit's control. As expected, the measure returned to prior years performance at the completion of the bond audit process.
+actual target
 KPM #7
 Fair and Impartial Dispute Resolution Process - Percent of parties to claims who perceive claims process to be fair and impartial.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -202,8 +238,10 @@ Factors Affecting Results
 The agency is pleased with exceeding the target on this measure even though the bar is set very high. On an ongoing basis the agency evaluates ways to improve the survey results.  It is worth noting
 that the agency's rating in this regard is high even though not all mediations are successfully resolved. The agency strives to maintain a positive and neutral position on each mediation regardless of
 the outcome of the mediation. This effort is reflected in the data.
+actual target
 KPM #7
 License and Renewal Processing - Percent of contractors satisfied with the agency's processing of license and renewal information.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -227,9 +265,11 @@ How Are We Doing
 Approved for deletion.
 Factors Affecting Results
 Approved for deletion.
+actual target
 KPM #8
 Customer Service - Percent of customers rating the agency's customer service as "good" or "excellent". Ratings cover timeliness, accuracy, helpfulness, expertise, availability of information
 and overall performance.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2024
@@ -304,6 +344,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The Licensing section consistently strives for high level of customer satisfaction and has established a very high target to reflect this goal. The agency’s performance slipped slightly from a very high
 level achieved in 2025 but remains above prior years. Several categories scored above 90%. Timliness is the lowest scoring category, which is a reflection of understaffing. This is a deliberate
 decision on the agency's part to focus on modernization prior to adding new staff. The agency believes modernization is a more efficient method of improving performance and will reevaluate staffing
@@ -314,6 +355,7 @@ agency continues to perform well. Some long-tenured retirements, training replac
 call back feature, which reduces active wait times and using "soft phone" technology, which reduces dropped calls associated with cell phones.
 KPM #9
 Best Practices - Percent of best practices met by the Board.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -338,3 +380,4 @@ The agency met its target for FY2025 (7/1/24-6/30/25).
 Factors Affecting Results
 The partnership between the agency’s Administrator and the Board helps the agency achieve 100 percent compliance. Other factors include training of Board members on their roles and
 responsibilities and identifying opportunities to improve performance and increase transparency.
+actual target

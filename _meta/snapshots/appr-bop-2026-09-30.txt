@@ -4,10 +4,14 @@ Reporting Year 2026
 Published: 9/30/2026 4:11:56 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": Overall, Timeliness, Accuracy, Helpfulness, Expertise, Availability of Information.
+2
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
+3
 Timely Investigations - Percent of complaints presented to the Board within 180 days of receipt.
+4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Performance Summary
 Green
@@ -231,7 +235,17 @@ Report Year
 2026
 Efficient Application Processing
 Actual
+7
+2
+2
+1
+4
 Target
+15
+7
+7
+7
+5
 How Are We Doing
 The Board has surpassed its goal to take an average of no more than seven calendar days to approve a completed licensure application.  The 2026 report, which reflects applications processed
 during the 2025 calendar year, shows an average of four days.  This represents a three-day increase from the prior year.

@@ -4,14 +4,22 @@ Reporting Year 2026
 Published: 10/15/2026 10:22:49 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Effective Governance - Percent of total best practices by the agency.
 Performance Summary
 Green
@@ -58,6 +66,7 @@ three days of receipt.  The Board has found that with the increase of applicants
 within the three-day timeframe, but the board still maintained 99.5% which is above our target number. The calculation for this is (4965-25/4965) = 99.50
 Factors Affecting Results
 More than 80% of applications are currently processed online and completed the same day.
+actual target
 KPM #2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01
@@ -88,6 +97,7 @@ Board only was unable to process 10 of those within three days of receipt. The c
 Factors Affecting Results
 The Board continues to strive to meet its 3-day goal to process all applications but with the influx in both license and exam applications and being a staff of only two FTE, we have found it challenging
 to continually maintain this goal, but we are still maintaining our target of 99%
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -117,6 +127,7 @@ The Board audited 50 licenses in 2025 to verify compliance with continuing educa
 (50-0/50) = 100
 Factors Affecting Results
 The Board did pull a smaller Audit in 2025 due to another influx in applications and transitioning between licensing specialist but our Goal moving forward is to pull more licensees for audit.
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -147,6 +158,7 @@ The Board received 56 complaints in 2025.  The Board has updated their e-mail to
 includes e-mailed complaints.  All complaints are responded to initially within three days of receipt. The calculation is (56-0/56) = 100
 Factors Affecting Results
 While resolution can take more time the Board strives to maintain a response to all complainants letting them know their complaint was received, if more information is required or next step
+actual target
 KPM #5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01
@@ -176,6 +188,7 @@ There were 334 Individuals who completed the Board-approved basic tax course in 
 this is (334-1/334) = 99.70
 Factors Affecting Results
 The Board has seen a decrease in complaints regarding the 80-hour course in 2025 because many of the courses have gone back to an in-person model.
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Oct 01
@@ -205,6 +218,7 @@ The Board had 369 individuals attempt the tax preparer licensing exam. Of those,
 Factors Affecting Results
 The Board continues to work with the Board and PSI to work on the exam questions to hopefully improve the pass rate annually. Exam pass rates are collected from October 1, 2025, through
 September 30,2026.
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -295,6 +309,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The board has been unable to send out a new survey this year due to changes in staffing including a new licensing specialist, budget analyst and DOJ. The Board has received e-mails indicating that
 most applicants are pleased with the Boards response time and accuracy.  Out of the several e-mails received which were about (75) only four said that they were not satisfied. The calculation is (75-
 4/75) = 95
@@ -330,3 +345,4 @@ How Are We Doing
 The Board follows best practices for agency leadership and management.
 Factors Affecting Results
 The Board administered the best practices survey on January 15th and 6 board members responded.
+actual target

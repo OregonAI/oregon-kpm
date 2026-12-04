@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODE_2026-09-
 source_filename: APPRProposed_ODE_2026-09-28.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 8207908e1951c1252c4638f37ced98cbfdef064525cb7be73b50bfa7d5a2d911
+source_sha256: 36d366b7f6084dfce04d4803febebb88079da8d58f1919ca98cc0d955fbb6261
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,17 @@ Reporting Year 2026
 Published: 9/28/2026 3:51:35 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+2
 K-12 REGULAR ATTENDANCE - Percentage of students in grades K-12 who are present for 90% or more of their enrolled days in the school year.
+3
 3RD GRADE ENGLISH LANGUAGE ARTS - Percentage of students in 3rd grade meeting or exceeding statewide academic achievement standards in 3rd grade language arts.
+5
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+5
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+6
 4-YEAR GRADUATION - Percentage of students who graduate high school within four years.
+8
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -166,6 +172,7 @@ well-being, school climate, family dynamics, neighborhood conditions, and socio-
 wicked problem (s) of chronic absenteeism.
 Educational Policy
 ,
+35
 (2), 213-234). Additionally, students’ age, social context, and personal experiences with school can intersect with root causes.
 Identifying patterns of absences, including absences that are acute or persistent, and the reasons for the absences helps ensure students and families can access the support they need (Lenhoff, S.
 W., & Singer, J. (2025).

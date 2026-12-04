@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DAS_2026-10-
 source_filename: APPRProposed_DAS_2026-10-01.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: fced81b43935f263784fd7cffcb66b28b509c36caf00ff212a7d47e02afb10a6
+source_sha256: c3c4faf5222387825a5ad98fe96061969012b95e23398add3ec41233027f48ba
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,24 +63,35 @@ Reporting Year 2026
 Published: 10/1/2026 9:54:06 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+6
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+7
 INFORMATION SECURITY
 - Overall implementation of the Center for Internet Security’s (CIS) Implementation Group 1 controls and a select set of Implementation Group 2 controls, for which there are Enterprise services offerings. This rating is an
 aggregate score and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+8
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+9
 RISK MANAGEMENT - CFR - Annual statewide number of workers' compensation claims filed per 200,000 hours worked (aka, Claims Frequency Rate (CFR)).
+10
 DATA CENTER
 - Percentage of time systems are available.
+11
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -493,6 +504,7 @@ Values
 Percentage
 change
 (July 1,
+20
 through
 June 30,
 21)
@@ -554,6 +566,12 @@ Class B Grossed-up Leases,
 used in Salem Market analysis
 Quantity of Leases
 (negotiated in Salem)
+13
+12
+9
+10
+6
+4
 -33%
 Volume (Square footage in Salem)
 166,576
@@ -567,6 +585,12 @@ Grossed-up Leases, Statewide Private
 Office Portfolio
 Quantity of Leases
 (negotiated in office portfolio)
+77
+66
+90
+85
+78
+93
 1.19%
 Volume (Square footage of office portfolio)
 487,831
@@ -581,12 +605,16 @@ RES is consistently working to improve its methodology to determine the market a
 comprehensive, in-depth study of market conditions. RES utilized the Marion County Ratio study analysis performed annually by the Marion County Tax Assessor’s office. In evaluating the results,
 RES considered arms-length market transactions and full service, grossed-up figures, which include an amount for additional expenses to make the rate all-inclusive (including janitorial, insurance,
 utilities, taxes, etc.) to compare with leases negotiated at a full-service, grossed-up rent structure. In conclusion, RES considered the following primary areas:
+1
 .
 Market Analysis of Salem Office Rates
+2
 .
 Review of State of Oregon Leases recently negotiated or entered into in the Salem market
+3
 .
 Reference to the Uniform Rent Rate
+4
 .
 Comparison to the Marion County Ratio study analysis performed annually for the Oregon Department of Revenue by the Marion County Tax Assessor’s office
 RES conducted a comprehensive market analysis of the Salem office market. This analysis provided insight into current market costs and conditions, supporting more economically advantageous

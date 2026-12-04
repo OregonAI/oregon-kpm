@@ -4,30 +4,43 @@ Reporting Year 2026
 Published: 9/30/2026 2:52:19 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ESCAPES
 - Number of escapes per fiscal year.
+2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
+3
 YOUTH TO YOUTH INJURIES
 - Number of injuries to youth by other youth per fiscal year.
+4
 STAFF TO YOUTH INJURIES
 - Number of injuries to youth by staff per fiscal year.
+5
 SUICIDAL BEHAVIOR
 - Number of youth with serious suicidal behavior, including attempts, during the fiscal year.
+6
 INTAKE ASSESSMENTS
 - Percent of youth who received an OYA Risk/Needs Assessment (OYA/RNA) within 30 days of commitment or admission.
+7
 CASE MANAGEMENT - Percent of close-custody and community youth with active case plans that are up-to-date
+8
 EDUCATIONAL SERVICES
 - Percent of youth committed to OYA for more than 60 days whose records indicate that they received the education programming prescribed by their OYA case plan.
+9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains) identified in OYA case plan.
+10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both within 30 days of placement.
+11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
+12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s)
 at 36 months.
+13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s) at 36
 months.
@@ -67,7 +80,17 @@ Report Year
 2026
 Completed Escapes
 Actual
+3
+4
+6
+2
+3
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 The agency met the target for 2026. Three escape incidents fall below the identified target of five.
 Factors Affecting Results
@@ -77,6 +100,7 @@ looking for him. To mitigate risk, participation in transitional programs are li
 and treatment expectations.
 Action:
 All three youth escapes occurred in 2026. A Critical Incident Review is in progress and resulting recommendations will be monitored for implementation.
+actual target
 KPM #2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
@@ -91,7 +115,17 @@ Report Year
 2026
 Runaways
 Actual
+131
+105
+118
+103
+106
 Target
+255
+255
+255
+255
+150
 How Are We Doing
 The agency met the target for youth runaways. 106 runaway episodes during FY 2026, is well below the target of 255.
 Factors Affecting Results
@@ -102,6 +136,7 @@ The Community Services team has also been looking at data that has given informa
 Actions:
 The Community Services team will continue to analyze data, identify barriers and gaps in services and will focus on creating resources for the populations that appear to be impacted the
 greatest.
+actual target
 KPM #3
 YOUTH TO YOUTH INJURIES
 - Number of injuries to youth by other youth per fiscal year.
@@ -115,10 +150,30 @@ Report Year
 2026
 a. Facility
 Actual
+31
+29
+18
+9
+16
 Target
+25
+25
+25
+25
+25
 b. Field
 Actual
+0
+0
+0
+1
+0
 Target
+2
+2
+2
+2
+0
 How Are We Doing
 3a
 -This measure tracks incidents where one OYA youth, in close custody, causes an injury to another youth requiring treatment beyond first aid. The agency met its 2026 target, with 16 reported
@@ -137,6 +192,7 @@ strengthen the use of OYA’s Fundamental Practices guidelines which are based o
 knowledge on running a safe and stable living unit, positive youth engagement, and building community within the living unit.
 Actions:
 Incident data is being reviewed at monthly IMPACT meetings. Our largest facility, which accounts for half of the identified incidents, is engaged in unit-based trainings that are intended to
+actual target
 reinforce practices that facilitate safe living unit environments.
 3b
 - Our Community Resource Unit has focused on supporting programs to provide services that meet the needs of our youth and our Juvenile Parole and Probation Officers are responding regularly
@@ -157,10 +213,30 @@ Report Year
 2026
 a. Facilities
 Actual
+0
+1
+0
+2
+2
 Target
+3
+3
+3
+3
+3
 b. Field
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 4a
 - This measure tracks injuries to OYA youth in close custody, by staff or a contracted provider requiring treatment beyond first aid. The agency met the target for 2026. There were two staff-to-youth
@@ -178,6 +254,7 @@ No action items are identified because this goal has been met.
 4b
 - In the 2021 legislative session, SB 710 was passed, prohibiting the use of many types of physical restraints in most residential programs, including those serving youth with severe mental health
 challenges. As a result, few OYA residential programs allow staff to use physical interventions to manage youth behavior, which may explain the absence of staff-to-youth injuries. Programs
+actual target
 emphasize verbal de-escalation, with physical intervention used only as a last resort. Additionally, providers offer their staff training and guidance, supported by policies and procedures, to safely
 manage youth behavior.
 Actions:
@@ -195,10 +272,30 @@ Report Year
 2026
 a. Facility
 Actual
+25
+13
+17
+10
+16
 Target
+10
+10
+10
+10
+10
 b. Field
 Actual
+4
+2
+3
+2
+1
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 5a
 - The agency did not meet the target for 2026. There were sixteen incidents of suicidal behavior in OYA facilities, this is a significant increase from FY 2025.
@@ -215,6 +312,7 @@ Actions:
 All incidents of self-harm/suicidal behavior are reviewed by Facility Services Administration, the Treatment Services Supervisor, and Supervising Clinical Psychologist for the need to
 complete a Critical Incident Review (CIR). Recommendations resulting from a CIR are monitored for implementation. Several related policies are being reviewed and revised with updated standards.
 Each policy rollout will be accompanied by staff communication/training.
+actual target
 5b
 - Policy outlines requirements for assessing suicidality throughout a youth’s commitment to OYA. These requirements include determining when a mental health evaluation and suicide risk
 assessment should occur, consulting with mental health staff to identify appropriate safety interventions and accessing crisis services when there is an immediate risk of lethal self-harm/suicidal
@@ -266,6 +364,7 @@ with a focus on ensuring assessments are completed within the required 60-day ti
 completing the Risk/Needs Assessment from 30 to 60 days. The additional time allows case managers to gather and consider the information needed to complete a thorough assessment. Because
 the current KPM continues to measure completion within 30 days, results against this measure are expected to decline further as the new process is implemented. OYA also plans to redefine this KPM
 during the next KPM review cycle to align the measure with current case management requirements.
+actual target
 KPM #7
 CASE MANAGEMENT - Percent of close-custody and community youth with active case plans that are up-to-date
 Data Collection Period: Jul 01
@@ -319,6 +418,7 @@ Actions:
 OYA trained case managers on the updated case management policy and process and simplified case plan design prior to implementation. The combination of a simpler case plan process,
 clear expectations, and staff training is expected to support more consistent and timely case plan completion. OYA is also implementing a formalized quality assurance process to closely monitor case
 plan quality and timely completion, support consistent implementation, and identify areas where additional guidance or support may be needed. OYA plans to update the KPM definition and case plan
+actual target
 audit tool to align with the new case management process.
 7b
 - The previous community case planning process was cumbersome and required multiple reviews and ratings, creating challenges for staff in consistently maintaining up-to-date case plans.
@@ -367,6 +467,7 @@ specific release of information to streamline the process and has run into repea
 Actions:
 OYA wants to continue exploring the ability to develop a standard FERPA-compliant release of information form and pursue policy changes that would make this document a routine part of
 the intake process when a youth enters OYA custody. Our hopes are to possibly engage our colleagues at the Department of Education to support our efforts.
+actual target
 KPM #9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains)
@@ -401,6 +502,7 @@ required services and supports. The implementation took some time to fully get s
 Actions:
 Ongoing, monthly quality management checks provide opportunities for coaching, and process adjustments to support compliance and overall quality improvement.  In addition, efforts are
 underway to refine how this goal is measured so it more accurately reflects the work being done.
+actual target
 KPM #10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both
@@ -435,6 +537,7 @@ guardian often delaying the youth’s entry into school.  Timeliness of availabl
 numbers.
 Actions:
 Work with our Education Coordinator to break down the barriers of enrolling our youth in school in a timely fashion.
+actual target
 KPM #11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
@@ -471,6 +574,7 @@ health service requirements.
 Actions:
 Administrative staff in field offices track restitution payments through the Odyssey system, and restitution goals are monitored during case audits to support accurate records.  OYA will
 continue discussions with OJD on a potential data interface between the modernized JJIS and their system.
+actual target
 KPM #12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal
@@ -511,6 +615,7 @@ OYA can continue improving individualized case planning, behavioral health and r
 priorities include strengthening family engagement, beginning transition planning early, improving continuity of services between close custody and the community, and ensuring youth are rapidly
 connected to treatment, education, employment, housing, and other supports following release. OYA can also examine recidivism outcomes by risk level, facility, county, placement history, and
 service participation to better identify where targeted improvements may have the greatest impact.
+actual target
 KPM #13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal
@@ -551,6 +656,7 @@ interventions that address factors most strongly associated with continued offen
 the youth’s home community, and expanding access to evidence-based treatment and positive community supports. Additional opportunities include strengthening family engagement, improving
 educational and employment connections, responding earlier when youth begin to struggle, and examining outcome differences across populations, counties, placements, and supervision practices to
 identify where improvements are needed.
+actual target
 KPM #14a
 CUSTOMER SERVICE - Percent of OYA's youth and families (customers) who report positive service experiences with OYA as assessed through the lens of Positive Human
 Development: Community Youth - Independent or Living at Home.
@@ -641,6 +747,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 This target was not met. Youth living independently or at home reported declining satisfaction across all six areas from last year.
 Factors Affecting Results
 This measure is based on responses from 14 youth living at home or independently.
@@ -741,6 +848,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 The agency did not meet its 2025 target. In FY 2026, youth in residential placements reported satisfaction levels below the 80% target in all areas.
 Factors Affecting Results
 Despite ongoing partnerships with residential programs aimed at being responsive to the needs of youth, managing caseloads with youth located across that state can be challenging and is an area
@@ -840,6 +948,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 The agency did not meet the target for 2026. A noticeable increase in youth who feared for their safety is identified in safety and security, jumping up from 74.3% to 82.1%.
 Factors Affecting Results
 This measure is based on responses from 379 youth in close custody.
@@ -944,6 +1053,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 The agency did not meet the 2025 target; satisfaction levels increased on all six components.
 Factors Affecting Results
 This measure reflects responses from 72 family members of youth served by OYA.

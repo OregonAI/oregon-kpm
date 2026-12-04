@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOC_2026-09-
 source_filename: APPRProposed_DOC_2026-09-30.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 1657f8e1e378cafc2bcde40dc1fac2f794ad705071a12136555448cb4ab6ec35
+source_sha256: 5c8c9d44faa57842d51ba0008ca687f2b53eaeeee58aec3abd9bb385cdcf7e74
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,23 +63,38 @@ Reporting Year 2026
 Published: 9/30/2026 12:17:31 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Measure 17 compliance - Percentage of Adults in Custody (AIC) in compliance with 40-hour work/education requirements of the constitution (M17)
+3
 Recidivism - Percent of offenders: 1. Arrested for a new crime within 3 years of release from a facility to parole/post-prison supervision;
 2. Convicted of a new misdemeanor or felony within 3 years of release from a facility to parole/post-prison
 supervision; AND 3. Incarcerated for a new felony within 3 years of release from a facility to parole/post-prison supervision
+4
 Staff Assaults - The number of Class 1 assaults on individual staff per year.
+5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
+6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
+7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
+8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
+9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
+10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
+11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 Offsite Medical Healthcare - Percent of total Adult in Custody (AIC) healthcare encounters that occur offsite.
+13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
+14
 Criminal Assaults - Number of employees charged with or convicted of assault under ORS Chapter 163
+15
 Use of Force - Number of incidents of excessive use of force
+16
 Adult in Custody (AIC) and Adult on Supervision (AOS) case plans - Percentage of AICs and AOS meeting the needs identifed within their case plans
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -171,6 +186,7 @@ time work or education assignments due to custody level, behavioral consideratio
 programs may overlap with available work assignments, resulting in situations where individuals are engaged in meaningful activities but do not meet the full 40-hour requirement. Institutional
 operations, including transfers, intake processes, and orientation periods can reduce consistent access to structured schedules. Finally, the availability of staff, supervisors, and external partners
 influences how many qualifying assignments can be offered at any given time, with resource limitations occasionally reducing capacity across facilities.
+actual target
 KPM #3
 Recidivism - Percent of offenders: 1. Arrested for a new crime within 3 years of release from a facility to parole/post-prison supervision;
 2. Convicted of a new misdemeanor or felony within 3
@@ -222,6 +238,7 @@ crisis, which has contributed to delays in case processing and resolution. While
 incarceration are influenced by numerous factors, making it difficult to attribute the changes to any single factor.​
 Factors Affecting Results
 ​​The Department and county community corrections agencies continue to put considerable effort into assessing AICs and developing comprehensive correctional plans that address identified risks and
+actual target
 needs. This includes the use of validated assessment tools, including the Level of Service/Case Management Inventory (LS/CMI) and the Women’s Risk Needs Assessment (WRNA), along with case
 management practices designed to target interventions and resources to individuals with the greatest needs and risks. Ongoing system improvements have also focused on strengthening in-prison
 interventions, release planning, and the transition of AICs from prison to the community. These efforts reflect a continued commitment to implementing and enhancing evidence-based practices
@@ -242,7 +259,14 @@ Report Year
 2028
 Staff Assaults
 Actual
+125
+141
+121
 Target
+80
+80
+80
+80
 How Are We Doing
 During this reporting period, the department did not meet its target for Class 1 staff assaults. 121 Class 1 staff assaults were recorded, exceeding the target of 80. However, this year’s total represents
 a decrease from last year’s assaults, showing improvement even though the measure remains above target. This decline suggest that some mitigation efforts may be gaining tracking, though further
@@ -252,6 +276,7 @@ Several factors influenced this year’s total of 121 Class 1 staff assaults, ev
 adults in custody who present the highest risk for violent behavior, including individuals responsible for multiple assaults within the same reporting cycle. The adult in custody population continues to
 shift toward individuals with more acute mental health needs. Reactive use of force events can result in multiple staff members being assaulted during a single incident. These operational and
 population pressures contributed to this year’s numbers, although the reduction from last year demonstrates that some interventions may be helping stabilize assault trends.
+actual target
 KPM #5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
 Data Collection Period: Jul 01
@@ -265,7 +290,14 @@ Report Year
 2028
 Walk-a-Ways
 Actual
+1
+3
+0
 Target
+0
+0
+0
+0
 How Are We Doing
 DOC has requested that this measure be combined with the other “escape” measures, combining the three: Walkaways, Unarmed Perimeter Escapes, and Secure Custody Esapes.
 The department maintained zero escapes across all categories during the reporting period, including walkaways, unarmed perimeter escapes, and secure custody escapes. This outcome reflects
@@ -275,6 +307,7 @@ Factors Affecting Results
 Several key factors contributed to the zero-escape outcome this reporting period. Effective classification and placement ensured adults in custody were appropriately assigned to facilities and work
 crews, reducing opportunities for walkaways or perimeter breaches. Staff consistently followed security protocols, conducted required checks, and maintained strong situational awareness, all of which
 supported secure daily operations. Preventative measures, such as regular perimeter inspections, coordinated communication between security and operations teams, and ongoing
+actual target
 KPM #6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
@@ -299,6 +332,7 @@ Target
 How Are We Doing
 DOC has requested to remove this measure.
 Factors Affecting Results
+actual target
 KPM #7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
 Data Collection Period: Jul 01
@@ -312,6 +346,7 @@ Report Year
 2028
 Adult in Custody (AIC) Misconducts
 Actual
+963
 1,081
 1,167
 Target
@@ -331,6 +366,7 @@ Factors Affecting Results
 Adults in custody in medium custody institutions typically present higher criminogenic and behavioral risk profiles. These facilities house individuals serving longer sentences and those requiring more
 intensive supervision, which contributes to a higher concentration of Level 1 misconducts. Intake also experiences elevated misconducts numbers due to initial adjustment challenges, unfamiliarly with
 institutional expectations, and the higher variability in population behavior during the initial classification period.
+actual target
 Ongoing agency efforts, such as targeted evidence-based programming, activity team engagement resource team support, and behavior-management strategies in special housing units, continue to
 help mitigate serious misconducts. These interventions build on last year’s emphasis on structured support for high-risk adults in custody, as documented in previous KPM 7 reporting.
 KPM #8
@@ -346,7 +382,14 @@ Report Year
 2028
 Annual escapes from secure-custody facilities
 Actual
+0
+0
+0
 Target
+0
+0
+0
+0
 How Are We Doing
 DOC has requested that this measure be combined with the other “escape” measures, combining the three: Walkaways, Unarmed Perimeter Escapes, and Secure Custody Esapes.
 The department maintained zero escapes across all categories during the reporting period, including walkaways, unarmed perimeter escapes, and secure custody escapes. This outcome reflects
@@ -357,6 +400,7 @@ Several key factors contributed to the zero-escape outcome this reporting period
 crews, reducing opportunities for walkaways or perimeter breaches. Staff consistently followed security protocols, conducted required checks, and maintained strong situational awareness, all of which
 supported secure daily operations. Preventative measures, such as regular perimeter inspections, coordinated communication between security and operations teams, and ongoing attention to
 potential vulnerabilities, further strengthened the ability to prevent escapes throughout the reporting cycle.
+actual target
 KPM #9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
 Data Collection Period: Jul 01
@@ -370,7 +414,14 @@ Report Year
 2028
 The number of escapes from DOC unarmed perimeter facilities
 Actual
+0
+0
+0
 Target
+0
+0
+0
+0
 How Are We Doing
 DOC has requested that this measure be combined with the other “escape” measures, combining the three: Walkaways, Unarmed Perimeter Escapes, and Secure Custody Esapes.
 The department maintained zero escapes across all categories during the reporting period, including walkaways, unarmed perimeter escapes, and secure custody escapes. This outcome reflects
@@ -380,6 +431,7 @@ Factors Affecting Results
 Several key factors contributed to the zero-escape outcome this reporting period. Effective classification and placement ensured adults in custody were appropriately assigned to facilities and work
 crews, reducing opportunities for walkaways or perimeter breaches. Staff consistently followed security protocols, conducted required checks, and maintained strong situational awareness, all of which
 supported secure daily operations. Preventative measures, such as regular perimeter inspections, coordinated communication between security and operations teams, and ongoing
+actual target
 KPM #10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
 Data Collection Period: Jan 01
@@ -413,6 +465,7 @@ Regardless of whether participants are in Non-Prison Leave or STTL, they are clo
 indicate greater program success.
 For the 2025–2026 reporting period, the STTL completion rate remained consistent at 83%, compared with 82% during the 2024–2025 reporting period. The AIP Non-Prison Leave completion rate
 remained at 90.5%, consistent with the 2024–2025 reporting period.
+actual target
 STTL participation remained consistent during the 2025–2026 reporting period, averaging 93.9 individuals per month, a slight increase from 93.2 in 2024–2025.
 Factors Affecting Results
 Participation and successful completion rates remained stable during the 2025–2026 reporting period compared with 2024-2025. The modest changes cannot be attributed to any single identifiable
@@ -471,6 +524,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 The 2026 Visiting Survey indicates that DOC visiting staff continue to deliver services with solid professionalism and accuracy, maintaining a 77% rating for job performance and expertise, and
 showing a notable improvement in willingness to help (up to 73% from 61% in 2024). However, there are signs of strain: timeliness (69%) and overall customer service (60%) have declined compared
 to previous years, and timely information availability remains a challenge at 55%. These results suggest that while core staff competencies are steady, visitor experiences are increasingly affected by
@@ -507,6 +561,7 @@ How Are We Doing
 DOC has requested to remove this measure.  With the implementation of Electronic Health Records, this information may be able to be collected in the future, but at this point it is not
 able to be calculated.
 Factors Affecting Results
+actual target
 KPM #13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
 Data Collection Period: Jan 01
@@ -532,6 +587,7 @@ Recordable Rate Formula, No. of Recordables (135) x 200,000 /No. of employees (4
 Top 3 claims:  Blood-borne Pathogen Exposure, Sprains/Strains, Cuts and Contusions
 Factors Affecting Results
 Injuries to hands and knees caused by slips, trips, falls, or interactions with adults in custody, resulting in strains, sprains, cuts, bruises, or bloodborne pathogen exposures
+actual target
 KPM #14
 Criminal Assaults - Number of employees charged with or convicted of assault under ORS Chapter 163
 Data Collection Period: Jul 01
@@ -545,7 +601,9 @@ Report Year
 2028
 Criminal Assaults
 Actual
+2
 Target
+0
 How Are We Doing
 2026: Do not delete
 Current ODOC records systems make it challenging to retrieve information about criminal prosecution of staff.  Despite this, a manual review of records indicated two employees were charged with or
@@ -554,6 +612,7 @@ involve adults in custody.
 Factors Affecting Results
 While ODOC records systems do not capture this information in a consistent manner, ODOC is committed to documenting these issues thoroughly.  Additionally, ODOC is committed to maintaining
 high standards of professionalism, protecting staff and adults in custody and will hold employees convicted of violent crimes accountable pursuant to policy and law.
+actual target
 KPM #15
 Use of Force - Number of incidents of excessive use of force
 Data Collection Period: Jul 01
@@ -567,7 +626,13 @@ Report Year
 2028
 Use of Force
 Actual
+4
+2
+4
 Target
+0
+0
+0
 How Are We Doing
 2026: Do not delete
 Proposed Description Change:
@@ -578,6 +643,7 @@ Narrative Comments:
 Every Use of Force is thoroughly reviewed and graded.  Only those Use of Force incidents which are outside of the Use of Force Rule (OAR 291-013) or where an injury has occurred require a Full
 Use of Force review by the Office of Inspector General (OIG).  The OIG puts together a multidisciplinary team to conduct the full reviews.  There were 12 Use of Force incidents in 2025 that required
 an OIG Full review.  Of the 12 full Use of Force OIG reviews, 4 were deemed excessive Use of Force incidents.
+actual target
 Factors Affecting Results
 The automated Unusual Incident Report (UIR) system has been up and running now for about 2 years.   The number of full Use of Force Reviews showed a dip in 2024, most likely due to this new
 automated system.  We are seeing the numbers come back to normal in 2026. (Full Use of Force reviews by OIG: 2023 = 11, 2024 = 6, 2025 = 12).
@@ -598,3 +664,4 @@ Target
 How Are We Doing
 DOC has requested to remove this measure.  There is not a reliable method to calculate at this time.
 Factors Affecting Results
+actual target

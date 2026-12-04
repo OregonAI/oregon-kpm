@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBNM_2026-10
 source_filename: APPRProposed_OBNM_2026-10-15.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 878ccf891de57ebb65159035c162990d52939664dfea2bfdce299674628f1360
+source_sha256: a3e6547032c7cd9afe53d4564dc2b078b319a3f9da2f0a1940697c470b716638
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,8 +63,11 @@ Reporting Year 2026
 Published: 10/15/2026 10:45:26 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Investigations - Average number of months from receipt of a new complaint to completion of the investigation.
+2
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as good or excellent for overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 Best Practices - Percent of total best practices met by the Board.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -101,7 +104,12 @@ RECEIPT OF COMPLAINT TO COMPLETION OF INVESTIGATION
 Actual
 8.70
 9.60
+10
 Target
+6
+6
+6
+6
 How Are We Doing
 The Board of Naturopathic Medicine has three full time staff; Executive Director, Investigator 2, and one Administrative Specialist 2.  The Board investigates every complaint received. The Board
 received 40 complaints and opened 40 investigations in 2025.

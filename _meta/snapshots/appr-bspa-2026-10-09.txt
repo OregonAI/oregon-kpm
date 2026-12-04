@@ -4,12 +4,17 @@ Reporting Year 2026
 Published: 10/9/2026 12:18:58 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good"; or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Percentage of individual speech-language pathology assistants (SLPAs) and their supervising speech-language pathologists (SLPs) that passed the SLPA audit.
 -
+3
 Percentage of School District and Education Service Districts that passed the speech-language pathology assistant (SLPA) audit. -
+4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
+5
 Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -105,6 +110,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Consistent over the years.
 Factors Affecting Results
 KPM #2
@@ -130,6 +136,7 @@ will be visiting certain school districts in the Spring of 2027 to work with the
 Factors Affecting Results
 There are still issues with some SLPs not seeing each student/patient at least every 60 days, particularly if they are providing services via telepractice. We are opening several investigations based on
 these results.
+actual target
 KPM #3
 Percentage of School District and Education Service Districts that passed the speech-language pathology assistant (SLPA) audit. -
 Data Collection Period: Jan 01
@@ -151,6 +158,7 @@ More improvement is needed.
 Factors Affecting Results
 Since more improvement is needed, we have created a simpler checklist to ensure they send all of the materials that the Board has requested. We are visiting several districts next spring to answer
 their questions about board rules. Cases will be opened for non compliance.
+actual target
 KPM #4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
 Data Collection Period: Jan 01
@@ -179,6 +187,7 @@ How Are We Doing
 We have improved and will be at full compliance in 2027.
 Factors Affecting Results
 Staff turnover but have hired and trained new investigator so we got back on track in 2026 and will be complaint in 2027. Executive Director also was ill.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Board.
@@ -208,3 +217,4 @@ How Are We Doing
 Well
 Factors Affecting Results
 These are reviewed at least annually by the board. We also train board members individually when they are onboarded as new members.
+actual target

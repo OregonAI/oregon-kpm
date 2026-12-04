@@ -4,10 +4,15 @@ Reporting Year 2026
 Published: 7/22/2026 5:12:58 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Timely Licensure - Percent of initial and renewal license and limited permit applications from qualified applicants that are processed within 3 business days.
+2
 Timely Resolution of Complaints - Average number of days from the date an investigation is opened to completion of investigation report for Board action
+3
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Discipline Resolution - Percentage and number of complaints resolved by means other than from formal administrative hearings within a year.
+5
 Best Practices - Percent of total best practices met by the Board.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -61,6 +66,7 @@ cases. During a Governor's declaration of emergency, we accommodated the hospita
 getting OSP background results, using a declaration from the applicant that attests to a clean background. In that way, OBMI can confidently license applicants that are needed in a hospital crisis.
 Background results are delivered electronically through a web-based program. For initial licenses, the Board's
 application process effectively begins not when we receive the application, but when we receive the background check from the OSP.
+actual target
 KPM #2
 Timely Resolution of Complaints - Average number of days from the date an investigation is opened to completion of investigation report for Board action
 Data Collection Period: Jul 01
@@ -74,13 +80,21 @@ Report Year
 2028
 TIMELY RESOLUTION OF COMPLAINTS
 Actual
+45
+45
+44
 Target
+60
+60
+50
+50
 How Are We Doing
 Although this is a new KPM, our investigative reports are completed with accuracy and efficiency. There were a few cases that were held over due to incarceration.
 Factors Affecting Results
 There were 90 cases for this reporting year. Of those 24 cases were classified as Unprofessional Conduct, these types of cases are time consuming and require considerable time to do a full
 investigation that includes subpoenas and video or in person interviews. The remaining 66 cases were licensure related or similar civil penalty outcomes. Licensure cases are more straight forward
 and take less time, which reflects the average time showing the target is well within our capabilities.
+actual target
 KPM #3
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -153,6 +167,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 As of January 1, 2021, OBMI instituted a new and completely online Self-Service Portal. We have detailed information on our website on how to navigate the Portal and all renewal applicants are sent
 multiple automated renewal email reminders.
 Factors Affecting Results
@@ -183,6 +198,7 @@ Target
 How Are We Doing
 100% of all complaint/disciplinary cases have been resolved through negotiation.
 Factors Affecting Results
+actual target
 KPM #5
 Best Practices - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -210,3 +226,4 @@ Factors Affecting Results
 Board members are involved in all of the Best Practices subjects. All members are provided with documents for approval relating to performance, policy, rulemaking, training and financial information.
 The survey is completed by at least 4-5 of the 12 members including the Chair, Vice-Chair and public member(s). The goal for next reporting year is to have a more comprehensive participation in the
 survey that reflects the real-life dedication of the members to the Best Practices subjects.
+actual target

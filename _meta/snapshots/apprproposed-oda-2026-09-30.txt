@@ -4,30 +4,43 @@ Reporting Year 2026
 Published: 9/30/2026 2:42:57 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
@@ -104,6 +117,7 @@ changes increase the technical demands placed on inspectors and require ongoing 
 from employee handwashing and the cleaning and sanitizing of food-contact surfaces to the proper cold and hot handling of foods, ensuring safe temperatures are maintained throughout every stage
 of production and retail. While food processing and retailing complexity continues to rise, the program remains committed to providing clear, practical regulatory support to operators and maintaining
 high compliance levels that protect public health and reinforce confidence in Oregon’s food safety system.
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -135,6 +149,7 @@ The ODA Weights and Measures Program continues to see steady compliance across O
 historical baseline of 90% to 92%. ODA’s Weights and Measures field staff have completed about 33,500 device examinations as of September 1, 2026, and remain on track toward an annual target
 of 50,000 device tests, maintaining reliable oversight and equity across the state.
 Results are as of 09/01/2026; complete year-end data will be uploaded when available.
+actual target
 KPM #3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
@@ -162,6 +177,7 @@ This list is no longer maintained. ODA is proposing a replacement KPM during the
 Factors Affecting Results
 The OISC discontinued maintaining a 100 Worst List to track progress on preventing the introduction of invasive species. The list was last updated in 2016. Information is now tracked through the
 Information Hub through the updating of species profiles.
+actual target
 KPM #4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
@@ -195,6 +211,7 @@ landscapes, while warmer temperatures and land disturbances from wildfire, flood
 contaminated import materials, making prevention difficult. As climate shifts, weeds once limited to warmer regions are now able to survive in Oregon’s valleys and high deserts. These evolving
 conditions shape the landscape in which early detection and rapid response must operate.
 2026 data are estimated and will be added once full calendar-year results are compiled.
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -229,6 +246,7 @@ can, shaping population trends even where dedicated conservation work is underwa
 There are 76 state-listed species in Oregon. The limited FTE and capacity in our program, and across our partner network, prevents us from implementing conservation actions on every single species
 in a given calendar year. Thus, a subset of species is prioritized annually in consultation with our Director appointed Technical Advisory Committee.
 Current KPM progress is estimated and will be updated following 2026 field data analysis.
+actual target
 KPM #6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
@@ -262,6 +280,7 @@ Pesticide use across Oregon’s agricultural, structural, and landscape sectors 
 Advancements in products and application technology require ongoing technical training, while an increasingly diverse regulated community depends on clear outreach and accessible compliance
 assistance. Weather events can influence complaint volume, and resource limitations affect how quickly inspections and investigations can be completed. Despite those variables, strong education,
 licensing, and compliance support consistently improve outcomes, resulting in higher voluntary compliance and fewer enforcement actions.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -295,6 +314,7 @@ managers, who must review all documentation, resolve discrepancies with auditors
 processing times can vary widely, sometimes taking weeks or months. In 84% of cases, ODA delivered audit reports to USDA within the target timeframe set in the cooperative agreement, meaning
 delays in customers receiving their final certificates generally reflect USDA’s review timelines rather than ODA’s performance.
 This KPM is tracked on a calendar year and will be updated after the full performance period.
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -326,6 +346,7 @@ producers’ ability to expand into new markets. Volatile domestic and internati
 sectors have limited the capacity of businesses to invest in promotions, trade opportunities, or new institutional partnerships. These broader economic pressures shape how quickly producers can
 response to new market openings, pursue certifications, or participate in trade development events, all of which influence year-end performance data for this KPM.
 2026 data are not available at the time of this report and will be updated after the full performance period.
+actual target
 KPM #9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based
@@ -341,7 +362,13 @@ Report Year
 2028
 Ag Employment
 Actual
+267
+234
 Target
+160
+160
+160
+160
 How Are We Doing
 The method of calculating this measure is driven directly by the results of KPM #8.  ODA does not conduct specific business recruitment initiatives and the number of jobs in the food manufacturing
 and agricultural sector is trending toward greater automation while providing existing employees with the opportunities to take on different types of work.
@@ -350,6 +377,7 @@ Food and agriculture producers are modifying operations to protect bottom line p
 shortages, leading to efficiency gains but slower net job growth. At the same time, market uncertainty and tight margins are limiting expansion or hiring, further shaping the overall employment trends
 measured in this KPM. Because this KPM is calculated based on sales information from KPM #8, it may not reflect true agricultural employment trends.
 2026 data are not available at the time of this report and will be updated at the end of the performance period.
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -383,6 +411,7 @@ In addition, renewals under the Oregon CAFO NPDES General Permit #01-2026, which
 review and coordination with permitees ahead of public notice. While these responsibilities advance ODA’s mission to protect natural resources and provide reliable, customer-centered service, they
 contribute to higher overall workload during this implementation period. In early 2026, ODA onboarded a permit coordinator to help facilitate and monitor NPDES permit renewals.
 2026 data unavailable and will be updated at the end of the calendar year.
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -397,7 +426,14 @@ Report Year
 2028
 Metric Value
 Actual
+1
+4
+3
 Target
+5
+5
+5
+5
 How Are We Doing
 Field burning is an essential practice for producers of certain grass seed kinds and other seed and cereal grain crops on steep terrain that require thermal sanitation to stimulate plant growth and
 reduce disease, weeds, and pests. The Smoke Management Program administers a Willamette Valley field burning program where registered growers can burn up to 15,000 acres in the Silverton
@@ -411,6 +447,7 @@ locations, priority areas, and public needs each day to determine if, when, and 
 changes in wind direction or speed or field microclimates that are inconsistent with forecasts or pilot balloon readings can lead to smoke plumes that do not behave as predicted, leading to intrusions.
 Another consideration is the location of the nephelometers. Three nephelometers are located contiguously within the North Santiam Canyon – in Lyons, Mill City, and Detroit. Because of their
 relationship to each other, sampler locations may register smoke impacts redundantly, impacting the overall number of intrusions recorded for the same event.
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -460,6 +497,7 @@ Across Oregon, producers and local partners are working every day to protect str
 farmers install erosion-control measures, install and repair exclusion fencing, and improve livestock watering systems. Producers upgrade irrigation equipment to reduce runoff and adopt new
 practices that keep soil and nutrients where they belong. ODA field staff work with Soil and Water Conservation Districts and landowners to evaluate properties, review practices, and connect them
 with technical and financial resources. These collaborations, supported by basin-specific plans and rules, continue to improve conditions on the ground, even as environmental pressures become
+actual target
 more challenging. The collective effort remains strong, practical, and rooted in shared commitment to protecting Oregon’s waterways while keeping family farms in business.
 2026 data are unavailable and will be updated once available.
 KPM #13
@@ -529,6 +567,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Every two years, ODA surveys customers on timeliness, accuracy, helpfulness, staff knowledge and expertise, information availability, and overall service. The 2024 and 2026 results are not directly
 comparable — respondent counts, completion rates, and survey timing differed significantly between cycles — but scores held steady or improved across most categories. This consistency reflects
 the agency's ongoing commitment to its core values as AGGIES: approachable, genuine, growth-oriented, inclusive, expert, and sustainable. It also supports the goals laid out in ODA's 2024–2027

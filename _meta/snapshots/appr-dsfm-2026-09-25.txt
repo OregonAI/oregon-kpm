@@ -4,8 +4,11 @@ Reporting Year 2026
 Published: 9/25/2026 9:36:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 AVERAGE PERCENTAGE OF STRUCTURES SAVED AFTER DECLARED CONFLAGRATION - based on the number of residential and commercial properties “at risk” or “threatened” during wildland fires as compared to those lost to fire.
+2
 OREGON RESIDENTIAL FIRE DEATH RATE - Per 1 million population, with a target to position Oregon among the twelve lowest fire death rates in the nation.
+3
 CUSTOMER SERVICE SATISFACTION SURVEY - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Performance Summary
 Green
