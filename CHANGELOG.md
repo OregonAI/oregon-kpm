@@ -7,6 +7,24 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Fixed
+- 2026-12-04 — oregon-kpm#97 follow-up, a correction to the record only: no source,
+  baseline or manifest entry changes. #97 described the five sources `DRIFT.md` lists as
+  changed since 2026-11-01 (`APPR_DPSST_2017-09-30`, `APPR_ODOE_2025-09-29`,
+  `APPR_OSP_2023-09-26`, `APPR_PDSC_2017-09-21`, `LPRO KPM Report 2021`) as "removed upstream".
+  Nothing supports that. The detector raises on a non-2xx status, so both "changed"
+  observations (2026-11-01 and 2026-12-02, each with the same new hash) were 2xx responses. The
+  link checker's 404s came later: the `links` job passed all five at 06:10Z on 2026-12-04 and
+  failed them at 14:44Z. On 2026-12-04 from 15:27Z to 15:34Z, `www.oregonlegislature.gov` gave
+  the same 101-byte 404 for every path tried, including its root, an invented filename, and
+  sources the 12-02 run marked unchanged (`APPR_ODOT_2025-09-25`, `APPR_OSP_2025-09-30`,
+  `APPR_PDSC_2016-09-28`, `APPR_LPRO_2020-10-05`). That outage says nothing about any one
+  document. All five stay listed as changed. No `--record-baseline=refresh`, no re-ingest, and
+  no `src/enumerate_kpm.py` run: during the outage its #89 rule would read the host-wide 404 as
+  a withdrawal and move live sources to `unreachable:`. `APPR_DPSST_2017-09-30` and
+  `APPR_PDSC_2017-09-21` have never had a document here (skipped at Stage 2, no Reporting
+  Year), so unless a revised PDF now states one, a change to either can only be accepted as
+  a baseline: there is no document text to re-ingest. Re-check each one only when
+  a control PDF on the host answers 200 `application/pdf` again.
 - 2026-12-03 — oregon-kpm#89: the weekly `source-manifest` job failed 2026-12-01 and 12-02
   because `APPR_OBOP_2022-09-14` dropped out of both discovery feeds while its recorded URL
   still answered 200 `application/pdf`, 858,003 bytes (exactly the recorded `bytes`), and the
