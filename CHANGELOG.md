@@ -7,6 +7,33 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Fixed
+- 2026-12-04 — oregon-kpm#94: the ingester no longer deletes source text from `## Full text`.
+  Cause: two filters in `src/ingest_kpm.py`. `is_page_number` dropped every line that was only
+  1-3 digits, wherever it sat (these reports are browser prints with no page numbers, so the
+  lines are table values, footnote markers and subscripts), and `page_furniture` dropped any
+  top/bottom line repeated on more than half the pages, which in a one-KPM-per-page report is
+  the report's own labels. Now only (1) a line that continues a page counter learned from the
+  document and (2) a repeated top/bottom line that is also print chrome (URL, printed date,
+  `KPM - View Report`) are removed. Re-measured on the stored PDFs (each hash-verified against
+  the manifest): the old rules removed 26,665 lines from 776 of 785 documents when re-run
+  with instrumentation (the six OCR documents are counted from their non-OCR PDF there, so
+  that figure is approximate); the new rules remove 55 lines from 3 documents (25 page
+  numbers in `dlcdappr2016-final`, 30 print headers in two). Re-derivation then restored
+  26,767 lines in 781 documents: 19,781 bare 1-3 digit lines (772 documents), 5,266
+  chart-legend lines (573), 822 `Data Collection Period` labels (98), 561 `Factors Affecting
+  Results` (81), 210 `How Are We Doing` (31) and 127 other repeated content lines (14). The issue's estimate was about 758
+  of 869 documents; measured, it is 781 of the 785 re-derivable ones (0 lines lost,
+  checked per document with whitespace removed: old text is a subsequence of new). Added
+  `python3 src/ingest_kpm.py --rederive [--pdf-dir DIR]`, an offline re-read of stored PDFs
+  that rewrites only each report's `## Full text`, `source_sha256` and the anchor clause of
+  `conversion_notes`, and never fetches, writes the manifest or deletes a report.
+  `build_series.py` now skips the restored legend line (it opened phantom runs and orphaned
+  Targets). `_meta/series.json`: rows 54,620 -> 54,606 (14 phantom duplicate rows gone, no
+  actual or target changed), `rows_without_collection_period` 6,113 -> 424, measure keys
+  1,831 -> 1,701 (titles no longer swallow the period and trend lines). **Not done:** the 84
+  reports added for #91 have no stored PDF here, so they still carry the old text (339 of the
+  424 rows without a period are theirs); fetch their PDFs, check each against the manifest
+  sha256, then run `--rederive --pdf-dir`.
 - 2026-12-04 — oregon-kpm#97 follow-up, a correction to the record only: no source,
   baseline or manifest entry changes. #97 described the five sources `DRIFT.md` lists as
   changed since 2026-11-01 (`APPR_DPSST_2017-09-30`, `APPR_ODOE_2025-09-29`,
