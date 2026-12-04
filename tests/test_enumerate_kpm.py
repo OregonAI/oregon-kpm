@@ -238,3 +238,21 @@ class TestUnrediscoveredBaselineIsCheckedBeforeItIsDropped:
             return 503, "", 0
         self._run(monkeypatch, tmp_path, probe)
         assert ek.FAILED and self.GONE_URL in ek.FAILED[0]
+
+
+class TestSweepCoversTheCurrentReportingYear:
+    """oregon-kpm#91: the publisher added 2026 reports, and the year-partitioned search
+    sweep (what keeps a saturating query from hiding results) stopped at 2025."""
+
+    def test_the_search_sweep_partitions_by_2026(self, monkeypatch):
+        queried: list[str] = []
+
+        def fake_get(url, timeout=45):
+            queried.append(url)
+            return b"<rss></rss>"          # no rows: each query ends at its first page
+        monkeypatch.setattr(ek, "get", fake_get)
+        monkeypatch.setattr(ek.time, "sleep", lambda *_a: None)
+
+        ek.sweep_rss()
+
+        assert any("APPR%202026" in u for u in queried)

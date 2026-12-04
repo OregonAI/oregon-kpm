@@ -96,10 +96,11 @@ SOCRATA_ARCHIVE_SOURCE = ("https://web.archive.org/web/20250829023009/"
 LIBRARY = "/lfo/APPR/"
 INDEX_PAGE = "https://www.oregonlegislature.gov/lfo/Pages/KPM.aspx"
 
-# The reporting years the corpus attempts. 2013 is included because the KPM page lists it;
+# The reporting years the corpus attempts (2026 added by oregon-kpm#91: the publisher began
+# posting 2026 reports in September 2026). 2013 is included because the KPM page lists it;
 # 2014 and 2015 are NOT listed there and are expected to come back empty. An empty year is
 # recorded as a gap with a reason, never dropped.
-YEARS = [2013] + list(range(2016, 2026))
+YEARS = [2013] + list(range(2016, 2027))
 
 QUERY_TERMS = ["APPR", "Annual Performance Progress Report", "Key Performance Measure"]
 
