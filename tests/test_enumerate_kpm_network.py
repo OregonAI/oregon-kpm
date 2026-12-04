@@ -103,7 +103,7 @@ class TestVerify:
 
 def test_a_search_page_that_never_answers_is_recorded(urlopen, monkeypatch):
     monkeypatch.setattr(ek, "QUERY_TERMS", ["APPR"])
-    monkeypatch.setattr(ek, "YEARS", [])
+    monkeypatch.setattr(ek, "sweep_years", lambda: [])
     urlopen(*[http.client.RemoteDisconnected("x")] * 4)
     ek.sweep_rss()
     assert len(ek.FAILED) == 1 and "start=1" in ek.FAILED[0]
