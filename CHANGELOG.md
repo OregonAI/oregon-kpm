@@ -51,6 +51,26 @@ Repo-curation dates only — official effective dates live in frontmatter.
   2025 83 -> 84 and a new 2026 group of 83. Derived files regenerated (`_meta/graph.json`,
   `_meta/series.json`, `STATUS.md`). The issue expected 84 for 2026; the live sweep lists 83.
   `src/enumerate_kpm.py` now also partitions its search sweep by 2026 (`YEARS` stopped at 2025).
+  The partition years are now derived from the clock (`sweep_years()`: 2013, 2016 through the
+  current year plus one), `YEAR_TOKEN` accepts 2013-2099, and the manifest's `years_attempted`
+  and `gaps` run to the latest year a report was found, so nothing needs editing each January.
+  **Known defects the 84 new documents share with the existing 785.** They were ingested with
+  the same `src/ingest_kpm.py`, whose cleaning of `## Full text` is not a verbatim mirror. (1)
+  It deletes every line that is only a 1-3 digit number (`is_page_number`), wherever it sits
+  on a page, not just page numbers: bare numeric lines, including table values, are lost
+  (measured by re-running the ingester's own rules on the 84 local PDFs: 2,369 lines in 82 of
+  the 84; across the corpus, 758 of 869 documents have five or more 1-3 digit tokens in their
+  `.layout.txt` snapshot that are absent from the `.txt`). (2) Its page-furniture rule strips
+  some repeated content lines, e.g. the `Data Collection Period:` line (present in the
+  `.layout.txt`, absent from the `.txt` in 81 documents corpus-wide) and some `Factors
+  Affecting Results` headings. The `missing expected anchors: Data Collection Period`
+  `conversion_notes` on `appr-cjfd-2026-10-01`, `appr-lc-2026-09-29`, `appr-ltco-2026`,
+  `appr-omb-2026-07-23`, `appr-pers-2026-09-29` and `apprproposed-ccb-2026-10-02` mean the
+  ingester removed the line, not that the source lacks it. `_meta/series.json` is parsed
+  from the `.layout.txt` sidecar and was spot-checked in review (10 sampled values against the layout
+  text, all matching) as unaffected by (1), but its `data_collection_period` is null for the
+  six documents above because of (2). A separate issue tracks the fix and a full re-ingest
+  of all 869 documents; the ingester is deliberately not changed in this entry.
 - 2026-09-10 — `src/link_agency_registry.py` records, per agency, HOW its join to the
   ERF registry was made — `basis: exact` (mechanical name match), `alias`/`successor` (a
   human asserted two names denote one body, sometimes with `reviewed_by`/`reviewed_on`) —
