@@ -256,3 +256,12 @@ class TestSweepCoversTheCurrentReportingYear:
         ek.sweep_rss()
 
         assert any("APPR%202026" in u for u in queried)
+
+
+class TestTestsNeverTouchTheRealSweepCache:
+    """oregon-kpm#91: the unit tests call build() with a fake sweep, which wrote a one-URL
+    `_meta/.cache/swept-urls.txt` over the real 40-minute sweep, so a later `--skip-sweep`
+    (including `--check --skip-sweep`) silently ran against one URL."""
+
+    def test_the_sweep_cache_path_is_not_the_repo_one_during_tests(self):
+        assert ek.SWEEP_CACHE != ek.ROOT / "_meta" / ".cache" / "swept-urls.txt"
