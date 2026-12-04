@@ -4,24 +4,40 @@ Reporting Year 2020
 Published: 9/30/2020 3:47:07 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon High School Graduates Attending College
 - Percentage of Oregon students enrolled in college within 16 months of their 4-year high school cohort graduation date.
+2
 Racial/Ethnic Differences Among Oregon High School Graduates Attending College - Percentage of Oregon students enrolled in college within 16 months of their 4-year high school cohort graduation date, disaggregated by race/ethnicity
+3
 College Credits Earned by K-12 Students
 - Amount of postsecondary credit per graduate awarded to K-12 students.
+4
 Oregon Educational Attainment - Percent of young Oregon adults with post secondary degree or certificate
+5
 Community College Completion and Transfer Rate - Percentage of community college students who complete an associate degree or certificate or who transfer to the university system within three years.
+6
 Racial/Ethnic Differences for Community College Completion and Transfer Rate - Percentage of community college students who complete an associate degree or certificate or who transfer to university system within three years by race/ethnicity.
+7
 Public University Graduation Rate - Percentage of public university college students who complete a bachelor’s degree within 6 years.
+8
 Racial/Ethnic Differences for Public University Graduation Rate - Percentage of public university students who complete a bachelor’s degree within 6 years, by race/ethnicity.
+9
 Percentage of resident enrolled students who are incurring unaffordable costs - Percentage of resident enrolled students who are incurring unaffordable costs adjusted with institutional aid.
+10
 Racial/Ethnic Differences in Percentage of Resident Students incurring Unaffordable Costs - Percentage of resident enrolled students who are incurring unaffordable costs adjusted with institutional aid, by race/ethnicity.
+11
 Earnings of Community College Completers - Median earnings of community college completers five years after completion.
+12
 Racial/Ethnic Differences in Earnings of Community College Completers
 - Median earnings of community college completers, five years after completion, by race/ethnicity.
+13
 Earnings of bachelor's degree completers - Median earnings of graduates with bachelor's degrees five years after completion
+14
 Racial/Ethnic Differences in Earnings of Bachelor's Degree Completers - Median earnings of graduates with bachelor's degrees, five years after completion, by race/ethnicity.
+15
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+16
 Commission Best Practices - Percent of total best practices met by the Commission.
 Performance Summary
 Green
@@ -249,6 +265,8 @@ Target
 9.70
 10.50
 10.50
+11
+11
 How Are We Doing
 This measure identifies the college credit earned by students in kindergarten through twelfth grade.  It is an indicator of the “leg up” that students have entering postsecondary education.  Students
 who have completed six to nine credits have an advantage in completing postsecondary education and training.

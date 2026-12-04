@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PUC_2018.pdf
 source_filename: APPR_PUC_2018.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d9d7bf621c559683154bd7919508b41ebcb55d80b2fa79c77c4f35aab26171eb
+source_sha256: 0ef15019d568b47448c048f935d6e912c6c2699a4479bd785107c31ec9140f2b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,38 +63,57 @@ Reporting Year 2018
 Published: 10/1/2018 8:39:32 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Water Utilities
 - Percentage of rate regulated water companies with rate designs promoting efficient use of water resources.
+2
 Price of Electricity - Average price of electricity for residential users from Oregon Investor Owned Utilities as a percent of the national average price.
+3
 Electric Energy
 - Percentage of business customers’ electric energy usage supplied by alternative suppliers.
+4
 Electric Utility Operations
 - Effectiveness of staff audits in preventing injuries caused by electric utility operations per 100,000 utility customers.
+5
 Unsafe Acts
 - Effectiveness of Utility and PUC promoted education in preventing injuries from unsafe acts per 100,000 utility customers.
+6
 Natural Gas Operations
 - Personal injuries related to Natural Gas Operations per 100,000 utility customers.
+7
 Switched Access Lines
 - Percent of total switched access lines provided by competitive local exchange carriers, statewide.
+8
 Evidentiary Record
 - Percent of Consumer Complaint Orders issued within 30 days of close of evidentiary record.
+9
 Oregon Telephone Assistance Program
 - Percentage of Supplemental Nutrition Assistance Program (SNAP) recipients participating in the Oregon Telephone Assistance Program.
+10
 Access to Telephone Services
 - Percentage of disabled senior citizens (65 years and older) with access to the Telecommunications Devices Access Program.
+11
 Complaint Investigation
 - Percent of complaint investigation cases open 50 days or less.
+12
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent in overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+13
 Best Practices
 - Percent of total best practices met by the Board of Maritime Pilots.
+14
 Vessel Incidents
 - The number and severity of incidents involving vessels under the direction of licensees, and as a percentage of total vessels piloted annually.
+15
 a. Met performance measures in OPUC's annual grant agreement. - Met 12 of 13 established internal performance measures
+15
 b. Obtained an unmodified financial audit annually - Obtaining an annual unqualified financial audit.
+15
 c. Keep administrative costs below 8% of annual revenue. - Keep administrative and programs support costs below 9 percent of annual revenue.
+15
 d.
 Annually report the total resource ccost of conservation programs and maintain a score above 1 for each program. - Reporting the benefit/cost ratio for conservation programs based on utility system societal perspective.
+15
 e. Report quareterly expenditures and variances by program, and total quarterly progress to annual goals for energy efficiency savings and renewable generation in the Q1, Q2, Q3 and Q4 reports. - Reporting significant mid-year changes to
 benefit/cost performance as necessary in quarterly reports.
 Performance Summary
@@ -146,6 +165,7 @@ The timing of general rate filings by non-metered water systems is typically out
 a metered system. Other factors affecting the results are new companies becoming rate regulated or rate regulation being removed from existing companies. Rate regulation was removed
 from two water companies in calendar year 2017. The number of companies without meters remains at two, and the overall percentage of companies with rate designs promoting efficient
 use of water resources was 94% in 2017.
+actual target
 KPM #2
 Price of Electricity - Average price of electricity for residential users from Oregon Investor Owned Utilities as a percent of the national average price.
 Data Collection Period: Jan 01
@@ -180,6 +200,7 @@ On a national level, wholesale market prices for electricity have remained stabl
 As new generating resources are added to meet load growth and Oregon Renewable Portfolio Standards (RPS – 50% by 2040), hydroelectric resources will comprise a smaller percentage of
 the Investor-Owned Utilities (IOUs) resource mix. This effect would normally tend to progressively move Oregon’s residential electricity rates toward the national average. However, the continuing
 decreasing prices of renewables, decreased market prices, and low natural gas prices in combination with system benefits of federal hydropower is contributing to the lower Oregon prices.
+actual target
 KPM #3
 Electric Energy
 - Percentage of business customers’ electric energy usage supplied by alternative suppliers.
@@ -211,6 +232,7 @@ Oregon is functioning.
 Factors Affecting Results
 PacifiCorp’s long-term direct access program participation continued to grow, albeit at a slower pace than in the previous year.The overall increase continues to be supported by the robust
 economy.
+actual target
 KPM #4
 Electric Utility Operations
 - Effectiveness of staff audits in preventing injuries caused by electric utility operations per 100,000 utility customers.
@@ -245,6 +267,7 @@ the past few years. In response, staff has elevated this conversation to the Com
 Factors Affecting Results
 The Public Utility Commission’s Electric Safety Unit conducts ongoing audit safety inspections and investigations, as well as safety training statewide to ensure compliance with Oregon safety
 regulations. Unfortunately, compliance with NESC is not reflected in this metric. This metric is dominated most years by unsafe acts.
+actual target
 KPM #5
 Unsafe Acts
 - Effectiveness of Utility and PUC promoted education in preventing injuries from unsafe acts per 100,000 utility customers.
@@ -283,6 +306,7 @@ utility with the greatest number of unsafe acts will be providing updates to the
 Factors Affecting Results
 Staff works with the operators on their safety education programs, encourage TV and Radio advertisements, shares incident information at the OUSC meetings. Staff investigates all incidents to
 ascertain the root cause and address future prevention measures with utilities.
+actual target
 KPM #6
 Natural Gas Operations
 - Personal injuries related to Natural Gas Operations per 100,000 utility customers.
@@ -299,11 +323,15 @@ Personal Injuries Related to Nat. Gas Oper. per 100,000 Utility Cust.
 Actual
 No Data
 No Data
+0
+1
+0
 Target
 0.15
 0.15
 0.10
 0.10
+0
 How Are We Doing
 Gas utilities continue to operate in ways that do not result in injuries or fatalities. The explosion in Portland in 2016 was a tragic anomaly. The target should always be zero.
 Staff has been meeting quarterly with the electric utility with the most incidents to drive improvement. There has been little progress over the past years so that utility is being asked to meet with
@@ -313,6 +341,7 @@ The Oregon Public Utility Commission’s Gas Safety Unit conducts ongoing safety
 safety regulations. Unfortunately, the audit investigations may not always detect anomalies before an incident may happen. There are too many variables that could affect the network without
 knowledge of the operator, and staff’s annual audit inspections. However, undesirable incidents do occur. Staff will continue to inspect natural gas operator’s facilities, operations and
 procedures for compliance with Federal safety code, which is the standard to help ensure the safety of employees and the public.
+actual target
 KPM #7
 Switched Access Lines
 - Percent of total switched access lines provided by competitive local exchange carriers, statewide.
@@ -346,6 +375,7 @@ actuals are being used to provide a more accurate picture of the changes that ar
 Factors Affecting Results
 A combination of factors driven by fundamental shifts in the telecommunications industry is affecting the results. The large gaps between the actuals and the targets before 2021 are the result of
 only partially including companies that use Voice-over Internet Protocol (VoIP) to provide service. Target year 2021 is the first year that completely includes VoIP counts.
+actual target
 KPM #8
 Evidentiary Record
 - Percent of Consumer Complaint Orders issued within 30 days of close of evidentiary record.
@@ -380,6 +410,7 @@ In creating this KPM, we recognized that some factors beyond the reasonable cont
 of the factual and legal issues presented, the overall workload of the Commission, and the availability of other Commission employees required for decision-making, etc.
 Although fewer consumer complaints were filed in 2017 than in past years, the subject matters of these complaints included novel and complex issues - one of which is currently under review by the
 Court of Appeals. That fact, combined with a significant increase in Commission dockets, contributed to delays in processing and the resolution of two consumer complaint cases.
+actual target
 KPM #9
 Oregon Telephone Assistance Program
 - Percentage of Supplemental Nutrition Assistance Program (SNAP) recipients participating in the Oregon Telephone Assistance Program.
@@ -420,6 +451,7 @@ Outreach efforts of companies,
 Major companies (e.g., Comcast, Verizon Wireless, etc.) do not participate,
 The subsidized service offering does not meet customer’s needs,
 The subsidy amount is not sufficient compared to the cost of the service offering,
+actual target
 Some Federal Communications Commission (FCC) regulations (e.g. minimum service standards, etc.) limit consumer choice, and
 The FCC is reducing and phasing out low-income support for voice service and transitioning it to broadband internet access service over the next three (3) years. No federal support will be
 available as of December 2021. At this time, OTAP support, by statute, can only be applied to voice telephony service.
@@ -454,6 +486,7 @@ designed to provide phone access to senior citizens (and other individuals with 
 Factors Affecting Results
 The upward trend is likely attributed to the aging baby boom population with acquired disabilities, ongoing outreach efforts, and the array of specialized telephone equipment designed to meet
 the various needs of senior citizens.
+actual target
 KPM #11
 Complaint Investigation
 - Percent of complaint investigation cases open 50 days or less.
@@ -487,6 +520,7 @@ percentage of cases closed in 50 days or less, the likelihood increases that con
 Factors Affecting Results
 Case cycle time directly effects the achievement of this goal. For 2017, case cycle time decreased to an average of 22 days, down from 26.5 days in 2016. This was mainly due to two factors, two
 new employees gained more experience and competence, and the implementation of a new weekly report that alerts investigators as to upcoming deadlines for closing cases.
+actual target
 KPM #12
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent in overall customer service, timeliness, accuracy, helpfulness,
@@ -578,6 +612,7 @@ Target
 86%
 85%
 How Are We Doing
+actual target
 The base year report was conducted in 2006. Starting in 2008, results showed a steady year-to-year increase in customer satisfaction, until 2012.  From 2013 through 2016, results were very
 stable hitting the targets most years.  For 2016, results were disappointing showing declines across all measures. However, 2017 showed a marked improvement in nearly all measures, nearing the
 targets. The 2017 results are very close to our ten-year average for all measures.
@@ -623,6 +658,7 @@ reporting to ensure ongoing Board oversight; update the investigation resource m
 have been generally satisfied with the results of their efforts to meet or exceed best practices despite limited resources.
 Factors Affecting Results
 The Board members are volunteers, and their time is limited to be able to address new and emerging issues.
+actual target
 KPM #14
 Vessel Incidents
 - The number and severity of incidents involving vessels under the direction of licensees, and as a percentage of total vessels piloted annually.
@@ -637,8 +673,17 @@ Report Year
 2018
 Incidents Since 1980
 Actual
+7
 No Data
+6
+8
+4
 Target
+4
+4
+4
+4
+4
 How Are We Doing
 There were four incidents investigated in 2017, three of which were directly attributable to mechanical failure of the vessels.  While all incidents resulted in groundings, only one involved damage to
 the vessel.  There were no injuries or damage to the environment.
@@ -646,6 +691,7 @@ The Board has been relying completely on independent investigators to conduct th
 transparency into the root causes of more serious incidents.
 Factors Affecting Results
 There have not been any incidents involving mechanical issues with vessel propulsion systems due to required low-sulfur fuel switching since 2015.
+actual target
 KPM #15
 a. Met performance measures in OPUC's annual grant agreement. - Met 12 of 13 established internal performance measures
 Data Collection Period: Jan 01
@@ -683,6 +729,7 @@ technology, like LED’s, and by Oregon’s very robust new construction market.
 participation.  In the future, energy efficiency savings will eventually be impacted by LEDs transforming Oregon’s lighting market and by any more reductions in natural gas prices.  For
 renewables, recent changes to tax credits, the continued low-cost of natural gas, rapid declines in renewable costs, and low avoided-cost rates are all factors that impact performance.  For both
 energy efficiency and renewable generation market conditions play a strong role in affecting results and need to be monitored along with Energy Trust’s performance.
+actual target
 KPM #15
 b. Obtained an unmodified financial audit annually - Obtaining an annual unqualified financial audit.
 Data Collection Period: Jan 01
@@ -696,8 +743,17 @@ Report Year
 2018
 Annual Unqualified Financial Audit
 Actual
+1
 No Data
+1
+1
+1
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 Energy Trust has completed an unqualified financial audit every years since this requirement has been put in place. The purpose of Energy Trust performance measures is to clearly define the
 Commission's minimum expectations. The company is required to obtain an unqualified financial audit.
@@ -705,6 +761,7 @@ Factors Affecting Results
 The key factor affecting results is whether or not Energy Trust has an audit performed. In the audit, there may be recommendations for areas of improvement. PUC staff will review the
 recommendations and follow up on them in subsequent years. Accordingly, once the annual audit is obtained, another factor affecting results is PUC staff’s follow-through on areas identified in
 the audit.
+actual target
 KPM #15
 c. Keep administrative costs below 8% of annual revenue. - Keep administrative and programs support costs below 9 percent of annual revenue.
 Data Collection Period: Jan 01
@@ -735,6 +792,7 @@ percent target. Staff will continue to monitor performance against this measure 
 Factors Affecting Results
 Factors affecting administrative and program support costs include things like turnover of key employees, implementation of new computer systems that require additional staff time to get up
 and running, complexity of efficiency programs, and the amount of management and administration time required to achieve savings.
+actual target
 KPM #15
 d.
 Annually report the total resource ccost of conservation programs and maintain a score above 1 for each program. - Reporting the benefit/cost ratio for conservation programs based
@@ -750,12 +808,22 @@ Report Year
 2018
 Benefit/cost ratio for conservation programs
 Actual
+1
 No Data
+1
+1
+1
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 Energy Trust has consistently provided this reporting to the Commission staff. Continue to track benefit/cost ratios.
 Factors Affecting Results
 Factors affecting results are whether or not Energy Trust reports the utility and societal benefit/cost ratios.
+actual target
 KPM #15
 e. Report quareterly expenditures and variances by program, and total quarterly progress to annual goals for energy efficiency savings and renewable generation in the Q1, Q2, Q3 and
 Q4 reports. - Reporting significant mid-year changes to benefit/cost performance as necessary in quarterly reports.
@@ -770,11 +838,21 @@ Report Year
 2018
 Reporting changes in quarterly reports
 Actual
+1
 No Data
+1
+1
+1
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 Energy Trust is doing well on this performance measure and it regularly provides very detailed and timely quarterly reports to the Commission.
 Staff should continue to monitor quarterly reports and annual reports to make sure that no surprises show up in annual reports and that all significant mid-year changes are reported in quarterly
 reports.
 Factors Affecting Results
 Factors affecting results are whether or not Energy Trust provides appropriate information to the Commission and Commission staff in its quarterly reports.
+actual target

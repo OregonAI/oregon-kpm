@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LUBA_2024-09
 source_filename: APPRProposed_LUBA_2024-09-20.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8d43884d7bfdee4bc82abff6fc3c934720389c93f7960a5e902ede26ba8f973e
+source_sha256: 6ffab231f8b22a73d32a7b8ad654d4a1e2b0b428c9541695b4f0f221876f40ce
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2024
 Published: 9/20/2024 1:01:14 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLVE APPEALS
 - Percentage of appeals of land use decisions that are resolved within statutory deadlines or, if all parties agree, with no more than a 7 day extension of the statutory deadline.
+2
 TIMELY SETTLE RECORD
 - Percentage of record objections that are resolved within 60 days after the record objection is received by LUBA.
+3
 RESOLVE ALL ISSUES
 - Percentage of decisions where all issues are resolved when reversing or remanding a land use decision.
+4
 SUSTAINED ON APPEAL
 - Percentage of final opinions that are sustained on appeal.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
@@ -131,6 +136,7 @@ In 2018 and 2019, two Board Members who had served on LUBA for 28 and 20 years, 
 and 2020, and again in 2021, LUBA experienced a full turnover of administrative support staff. The retirements of two Board Members and the ensuing transition as new Board Members on-boarded,
 and the delays caused by hiring processes and training for support staff has contributed to a delay in issuing final opinions within the target. In addition, between 2020 to 2022, LUBA faced operational
 changes, turnover, prolonged absences due to the COVID-19 pandemic and other protected leave, and difficulty filling vacant positions.
+actual target
 KPM #2
 TIMELY SETTLE RECORD
 - Percentage of record objections that are resolved within 60 days after the record objection is received by LUBA.
@@ -157,6 +163,7 @@ How Are We Doing
 LUBA is exceeding the target.
 Factors Affecting Results
 The addition of a second staff attorney during 2022 has helped the agency achieve the target by closely monitoring record objections and resolving them within the 60 day deadline.
+actual target
 KPM #3
 RESOLVE ALL ISSUES
 - Percentage of decisions where all issues are resolved when reversing or remanding a land use decision.
@@ -181,6 +188,7 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #4
 SUSTAINED ON APPEAL
 - Percentage of final opinions that are sustained on appeal.
@@ -209,6 +217,7 @@ ending on 2021, 80% during the fiscal year ending on 2022, 89% during the fiscal
 Factors Affecting Results
 The last fiscal year presented several appeals with issues of first impression relating to complex issues involving the intersection of the land use system,  housing development and resource lands and
 short term rental regulation.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -282,4 +291,5 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Factors Affecting Results

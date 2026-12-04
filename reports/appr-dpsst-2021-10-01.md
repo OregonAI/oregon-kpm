@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DPSST_2021-10-01.pdf
 source_filename: APPR_DPSST_2021-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d9e55a574b23c4a0a6c2be88039442c19d7d2b9ff07e728295679d9be924e19c
+source_sha256: 2d5f7a508063aecf17a7d03846ce3a01f678cc20b7e20f29dff610f84942fc71
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,13 +64,21 @@ Reporting Year 2021
 Published: 10/1/2021 1:13:23 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average increase in Police Officer Trainee test scores based on assessments at entry and completion of Police Basic Training. -
+2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
+5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
+6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to successfully complete the required annual training
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
+9
 Average increase in the Center for Policing Excellence test scores based on assessments at entry and completion of Supervisory Leadership Academy and Organizational Leadership Management Academy
 -
 Performance Summary
@@ -124,6 +132,7 @@ Factor #2: The fires in September and October 2020 disrupted academy schedules f
 canceled, and the learning environment operated under hazardous air conditions. (BP402 - 403)
 Factor #3: Over at least the last three years, the average pre-test scores have continued to increase (54% in 2018 to 62% in 2021), while the average final test score remains constant (90%). Factors
 outside the academy, such as changing recruitment standards at individual agencies, are the most likely contributors to the jump in pre-test scores.
+actual target
 Factor #4: The ongoing BP curriculum revision continues to affect classes over multiple fiscal years. The first class to have all three phases of the curriculum was BP410, which will be in the 2022
 report.
 Factor #5: Due to a change in data collection software, the data reported in 2021 is slightly different from previous years. Moving forward, the number reported is the difference between the average
@@ -161,6 +170,7 @@ the events of 2020/2021.  Despite this, Regional training continues its upward t
 DPSST offered 114 regional criminal justice classes to 2,166 students.
 Continued communication with constituents revealed that many Oregon agencies are dealing with staffing shortages and as a result, are opting to forgo training in order to maintain minimum staffing
 levels in their communities. The regional team remains committed to offering the best training available and working with our constituent agencies to identify the types of training most needed.
+actual target
 KPM #3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
 Data Collection Period: Jul 01
@@ -196,6 +206,7 @@ communication with constituents.
 Additionally, the ongoing pandemic continues to impact the regional fire training program’s ability to deliver training. However, Regional Training Coordinators and Trainers continue to work diligently
 to provide training to their highest capacity and quality.  The program is continually evaluating and implementing innovative training procedures that follow COVID-19 safety guidelines to ensure the
 safety of our staff and the fire service.
+actual target
 KPM #4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
 Data Collection Period: Jul 01
@@ -231,6 +242,7 @@ great care. Staff ensure any denial/suspension/revocation cases have a well-deve
 measured.
 For cases in which the denial, revocation, or suspension action is discretionary, a process has been developed to allow any affected public or private safety professional to provide mitigation for
 consideration. This further ensures a fair and thorough process and relevant decision-making within the framework of laws and administrative rules.
+actual target
 KPM #5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
 Data Collection Period: Jul 01
@@ -267,6 +279,7 @@ month academy shutdown from March to May 2020 impacted BCL041.
 Factor #2: The fires in September and October 2020 disrupted BCL041 and BCL042 schedules for three weeks. While the academy sent no classes home, schedules were significantly modified,
 classes were canceled, and the learning environment operated under hazardous air conditions.
 Factor #3: Due to a change in data collection software, the data reported in 2021 is slightly different from previous years. Moving forward, the number reported is the difference between the average
+actual target
 pre-test score and average final score for all BCL classes in that fiscal year.
 KPM #6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to
@@ -298,6 +311,7 @@ Current standards require armed providers to complete the firearms marksmanship 
 firearm. The due date for qualification and training is determined by the last successfully completed course per OAR 259-060-0120 and 0135.
 This qualification and training requirement must be successfully completed, submitted to, and accepted by DPSST by the due date. Individuals who do not submit proof of successful completion of
 training are emergency suspended and may no longer provide armed private security services.
+actual target
 The high rate highlights the effectiveness of the Board’s established training standards for Oregon armed private security providers and the DPSST’s ability to enforce these established standards.
 Both of which contribute to the professionalism, public trust, public safety, and confidence in Oregon’s private security providers
 KPM #8
@@ -377,6 +391,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 DPSST uses a bi-annual survey – administered during even-numbered years - to collect these data. As such, there is no 2021 report for this measure.
 Factors Affecting Results
 KPM #9
@@ -418,5 +433,6 @@ Due to an error in communication, DPSST has been incorrectly reporting KPM #9. I
 change. For example, in 2020, DPSST reported the 0.91 point increase in assessment scores as a 91% increase. However, the 0.91 points are actually a 36% increase.
 2019: 35% increase between pre and post-class assessments
 2018: 34% increase between pre and post-class assessments
+actual target
 2017: 41% increase between pre and post-class assessments
 All of these increases are above the more appropriate target of 30% set in 2016 and 2017.

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2016-12-29.pdf
 source_filename: APPR_OVMEB_2016-12-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 63097d5db5797f59ab0914849442346396f4edfc0851f98b412bec9549353903
+source_sha256: 3e8ca5ac81655c4ae21e92947319492a04d6eed9f7da396b05b47f90a32aedeb
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,16 @@ Reporting Year 2016
 Published: 12/29/2016 3:40:38 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
 Performance Summary
@@ -98,10 +102,22 @@ Report Year
 2016
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+176
+161
+164
+217
+196
 Target
+125
+125
+125
+125
+125
 How Are We Doing
 Not meeting target
+Factors Affecting Results
 Data includes one case that has been on appeal since 2008.
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -128,7 +144,9 @@ Target
 95%
 How Are We Doing
 The Board found disciplinary action necessary in 17 cases thus far in the biennium.  One licensee has requested a contested case hearing.
+Factors Affecting Results
 The Board generally resolves disciplinary matters through settlement.  The licensee in this matter has declined to settle at this point.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -219,7 +237,9 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Not meeting targets.
+Factors Affecting Results
 Staff turnover, migration to new database and phone systems.
 KPM #4
 BEST PRACTICES
@@ -248,4 +268,6 @@ TBD
 How Are We Doing
 The most important elements of this target involve Board involvment with administrative and budget issues.  The Executive Director and chair and/or vice-chair have almost daily communication on
 matters relevant to operation of the agency.
+Factors Affecting Results
 Having a board chair and/or vice-chair available and responsive on short notice is essential to meeting this target.
+actual target

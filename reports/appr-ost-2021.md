@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OST_2021.pdf
 source_filename: APPR_OST_2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 463e01ad6e940a1373269824794d1de5ef22ff39321fec99bdf5ccaa330201e6
+source_sha256: db76e4123e51163106d8a30df8c24ee767bd4cfc574e08f4bc14daef8b9025e8
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,25 @@ Reporting Year 2021
 Published: 12/21/2021 1:54:42 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon Public Employees Retirement Fund Net Performance - Historical 20-year Net Performance compared to target returns.
 2A
 Oregon Short-Term Fund Expenses - Biennial asset management fee charged against Oregon Short-Term Fund assets for Treasury operations compared to peer group.
 2B
 Oregon Short-Term Fund Performance - Annual performance of the Oregon Short-Term Fund compared to benchmark rates.
+3
 Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
+4
 Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
+5
 Percentage of eligible Oregonians with a College Savings Account - The total number of 529 college savings accounts as a percentage of the total eligible population in Oregon compared to the national average.
 6A
 Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
 6B
 Unclaimed Property Claim Response Time - Average number of days to respond to Unclaimed Property claims as compared to statutory maximum.
+7
 Adherence to Board Best Practices - Percent of total best practices met by the Oregon 529 Savings Board and Oregon Retirement Savings Board.
+8
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -347,7 +353,9 @@ Report Year
 2021
 Unclaimed Property Claims
 Actual
+360
 Target
+120
 How Are We Doing
 2021 APPR Treasury-Wide Note for All KPMs
 : All but one KPM is new for Treasury in the 2021-23 biennium, and this is the first APPR containing this KPM.  Accordingly, there are no historical
@@ -403,49 +411,59 @@ The results for 2021 broken down by Board and Best Practice were as follows:
  #
 Best Practice
 ORSB
+529
 Average
 Meets
+1
 The Board is updated on a regular basis
 4.4
 4.5
 4.5
 Yes
+2
 The Board's mission and high-level goals are current and applicable
 4.6
 4.5
 4.6
 Yes
+3
 The Board reviews the Quarterly Data Performance Report
 4.8
 4.8
 4.8
 Yes
 actual target
+4
 The Board is informed of rule and policy-making activities
 4.6
 4.3
 4.5
 Yes
+5
 The Board is presented the plans' annual audit
 4.8
 5.0
 4.9
 Yes
+6
 The Board reviews key investment information
 4.8
 4.8
 4.8
 Yes
+7
 The Board members attend appropriate training sessions
 4.0
 3.8
 3.9
 No
+8
 The Board reviews best practices
 4.2
 4.0
 4.1
 Yes
+9
 Board meeting materials are available one week prior to the meeting
 4.2
 4.5

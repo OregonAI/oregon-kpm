@@ -4,8 +4,11 @@ Reporting Year 2018
 Published: 10/9/2018 12:38:38 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average time from receipt of a new complaint to completion of the investigation (months). -
+3
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 Percent of total best practices met by the Board. -
 Performance Summary
 Green
@@ -35,8 +38,16 @@ Report Year
 RECEIPT OF COMPLAINT TO COMPLETION OF INVESTIGATION
 Actual
 6.50
+6
+12
 No Data
+9
 Target
+6
+7
+6
+9
+9
 How Are We Doing
 Factors Affecting Results
 actual target
@@ -145,8 +156,17 @@ Report Year
 2018
 Best Practices
 Actual
+99
+99
+100
 No Data
+95
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 Factors Affecting Results
 actual target

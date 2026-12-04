@@ -4,19 +4,30 @@ Reporting Year 2018
 Published: 7/12/2018 1:19:38 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Timely Processing of Civil Rights Complaints
 - Percentage of target met for timely: intake, completion of perfected charge, initial interview and investigation (composite measure).
+3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
+5
 WHD - Percentage of PWR investigations completed within 90 days.
+6
 ATD - Number of apprentices receiving journey level certificates.
+7
 ATD - Number of newly registered apprentices.
+8
 Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+11
 Prevailing Wage Rate Pre-determinations
 - Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
 Performance Summary
@@ -47,33 +58,84 @@ Report Year
 2018
 Overall
 Actual
+95
+89
+91
+93
+92
 Target
+100
+100
+100
+100
+100
 Accuracy
 Actual
 No Data
 No Data
+95
+94
+91
 Target
+100
+100
+100
+100
+100
 Availability of Information
 Actual
 No Data
 No Data
+89
+89
+91
 Target
+100
+100
+100
+100
+100
 Expertise
 Actual
 No Data
 No Data
+94
+96
+94
 Target
+100
+100
+100
+100
+100
 Helpfulness
 Actual
 No Data
 No Data
+90
+93
+96
 Target
+100
+100
+100
+100
+100
 Timeliness
 Actual
 No Data
 No Data
+94
+95
+97
 Target
+100
+100
+100
+100
+100
 How Are We Doing
+actual target
 BOLI's Technical Assistance for Employers Program (TA) educates and advises employers on civil rights, wage and hour and other employment laws. The unit provides employers with free
 telephone and email access to technical assistance; maintains and updates website information such as fact sheets and "FAQs"; provides public and customized seminars throughout the state on a
 variety of topics to help employers ensure they are in compliance with employment laws; designs and sells composite employment law posters; and conducts research for, writes and publishes
@@ -125,6 +187,7 @@ Factors Affecting Results
 Stable funding and staffing levels are critical to the division's ability to meet its key performance measures. Despite the challenge of losing an Intake Officer position due to legislative cuts made to
 the agency's budget, which required the division to redistribute some of the duties performed by this position to higher-level investigative staff and resulted in a slight reduction in performance in FY
 2018, the division still managed to exceed its target goal for this KPM by almost 18%.
+actual target
 KPM #3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
 Data Collection Period: Jul 01
@@ -156,6 +219,7 @@ days.
 Factors Affecting Results
 Stable funding and staffing levels are critical to the division's ability to meet its key performance measures. In order to resolve wage claims efficiently and expediently, the division requires adequate
 compliance and support resources to maintain service levels.
+actual target
 KPM #4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
@@ -172,8 +236,15 @@ WHD: Percentage of Wage Security Fund Claims Processed within 30 Days
 Actual
 86.70
 89.70
+87
 96.40
+99
 Target
+75
+75
+80
+80
+80
 How Are We Doing
 WHD receives and investigates approximately 1,400 wage claims annually, including Wage Security Fund claims (claims for unpaid wages where the employee’s employer has gone out of business
 and is without sufficient assets to pay final wages due).
@@ -186,6 +257,7 @@ The Wage and Hour Division succeeded in processing more than 99% of Wage Securit
 Factors Affecting Results
 Stable funding and staffing levels are the factors most critical to the division's ability to meet its key performance measures. In order to resolve all wage claims, including Wage Security Fund
 claims efficiently and expediently, the division requires adequate compliance and support resources to maintain service levels.
+actual target
 KPM #5
 WHD - Percentage of PWR investigations completed within 90 days.
 Data Collection Period: Jul 01
@@ -201,8 +273,15 @@ Wage and Hour Division: Percentage of PWR Investigations Completed within 90 Day
 Actual
 57.50
 47.20
+54
 66.40
+45
 Target
+64
+64
+65
+65
+65
 How Are We Doing
 The Wage and Hour Division met its performance target of completing Prevailing Wage Rate (PWR) investigations within 90 days in FY 2018 in 45% of its investigations. Although the division did
 not meet its goal of completing 65% of investigations within 90 days, the division collected over $1.5 million in unpaid PWR wages for workers; more than two and one-half times the amount
@@ -212,6 +291,7 @@ As with all types of investigations conducted by the division, the primary facto
 investigations typically involve the time-consuming examination of extensive payroll records of multiple contractors for work performed on public works projects, often covering a lengthy period of
 time, and sometimes requiring litigation to resolve. The level of cooperation by contractors and subcontractors in an investigation, as well as the time required to obtain and analyze relevant
 documents and resolve issues discovered during the investigation also affect the division's ability to conduct timely investigations.
+actual target
 KPM #6
 ATD - Number of apprentices receiving journey level certificates.
 Data Collection Period: Jul 01
@@ -225,6 +305,9 @@ Report Year
 2018
 Apprenticeship and Training Division: Number of Apprentices Receiving Journey Level Certificates
 Actual
+860
+805
+973
 1,250
 1,429
 Target
@@ -244,6 +327,7 @@ In 2015, apprentice completions reached their lowest point in 16 years, with 860
 Completions increased to 973 in FY 2016 and 1,250 in FY 2017, reflecting a gradual increase as anticipated, resulting from the gradual increase in the number of new registrations starting in 2013
 as the economy recovered, spurring more employment.
 The increase in completions in FY 2018 continues to reflect this trend which is anticipated to continue as the number of new apprentices also increases.
+actual target
 KPM #7
 ATD - Number of newly registered apprentices.
 Data Collection Period: Jul 01
@@ -274,6 +358,7 @@ over the previous year and 185% of the division's goal.
 Factors Affecting Results
 The economic acceleration that began in 2013 has gradually continued to build and shows no sign of deterioration in the short term. Statewide job growth is currently at its strongest since 2006 and
 in turn, employers are hiring more apprentices to address new work and replace its aging workforce.
+actual target
 KPM #8
 Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
 Data Collection Period: Jul 01
@@ -304,6 +389,7 @@ The Apprenticeship and Training Division (ATD) exceeded its goal of 15% of all n
 Factors Affecting Results
 Success in attaining minority participation goals are primarily the result of the efforts of ATD staff in providing technical assistance to apprenticeship programs on strategies for recruiting and
 retaining minorities.
+actual target
 KPM #9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
 Data Collection Period: Jul 01
@@ -318,8 +404,16 @@ Report Year
 Percentage of cases scheduled for hearing within 30 days of assignment to APU.
 Actual
 No Data
+85
+98
+97
+100
 Target
 TBD
+75
+75
+75
+75
 How Are We Doing
 Even with a 58% increase in cases referred to the Administrative Prosecution Unit (APU) in FY 2018, the unit continued to exceed its performance goal of scheduling a date for an administrative
 (contested case) hearing within 30 days of receipt of the case by the unit. All 114 cases referred to the APU in FY 2018 were scheduled for hearing within 30 days of receipt.
@@ -327,6 +421,7 @@ Factors Affecting Results
 The primary factors affecting results for this KPM are maintaining stable and experienced staffing and the overall caseload of the unit.
 Despite a 50% turnover in the four-person unit during FY 2018, including the appointment of a new Chief Prosecutor and administrative prosecutor, the experienced new staff, both of whom were
 promoted from within the agency, ensured the high timeliness standard of quickly scheduling cases for hearing once assigned to the unit was maintained.
+actual target
 KPM #10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
 Data Collection Period: Jul 01
@@ -367,6 +462,7 @@ responds to most employer telephone calls immediately as they are received and m
 "excellent" in a customer survey.
 TA has eight positions, including one Limited Duration position to provide technical assistance and training on predictive scheduling law requirements during the 2017-19 biennium. Only two of the
 unit's permanent positions are funded with General Funds - one Training and Development Specialist and one support (Administrative Specialist) position. The unit's other five positions are funded
+actual target
 by fees received for conducting seminars and workshops and from selling handbooks and posters.
 TA provides free telephone hotline and email advice to employers (including many state and local government agencies). This valuable and high-demand service is difficult for the agency to
 maintain at the current staffing level because it does not generate fees; likewise, the program is only able to provide limited seminars in some parts of the state because the revenue generated
@@ -389,12 +485,21 @@ Report Year
 2018
 Wage and Hour Division: Percentage of PWR Predeterminations Processed within 15 days
 Actual
+100
+100
 97.10
 97.40
+100
 Target
+92
+92
+92
+92
+92
 How Are We Doing
 The Wage and Hour Division has prioritized its processing of prevailing wage rate (PWR) determination requests. As a result, the division has consistently exceeded its target of issuing
 determinations within 15 days, issuing determinations 100% of the time within this period in FY 2018.
 Factors Affecting Results
 Maintaining a sufficient number of experienced staff persons with knowledge of the prevailing wage rate laws and administrative rules is critical in enabling the division to efficiently and expeditiously
 issue project determinations.
+actual target

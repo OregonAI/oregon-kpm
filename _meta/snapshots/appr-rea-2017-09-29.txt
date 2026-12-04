@@ -4,11 +4,16 @@ Reporting Year 2017
 Published: 9/29/2017 11:15:47 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -57,6 +62,7 @@ Factors Affecting Results
 Since clarifying the compliance review process in the initial invitation, beginning in 2015, participation has doubled on average.  Participants are now forewarned that they won't complete the review
 until a follow-up survey is submitted.  With that information participants are no longer inadvertently abandoning the process.
 As participation has increased the sample size has become less vulnerable to skewing based on the outcome of a single review.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -89,6 +95,7 @@ is imperative to the Agency's ability to continue to meet this key performance m
 Since FY 2014 the Agency has mostly had a fully staffed Regulations division with minimal turnover. The most junior investigators have gained experience in the field and most investigative staff
 have had advanced training, aiding in the Agency's ability to exceed our targets.
 Some factors  that may affect the outcome of the length of a case will be outside of the Agency's control, such as, unavailable witnesses or information that contribute to lengthier investigations.
+actual target
 KPM #3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the
 Office of Administrative Hearings.
@@ -123,6 +130,7 @@ after each investigation is complete to go through the settlement process. This 
 administrative hearing. A higher number of cases that are taken to the formal hearing process would require training additional staff in the preparation and administrative functions necessary to
 represent the Agency. This would also increase costs to the Agency significantly for each hearing as well as increased workload for the Office of Administrative Hearings. However, it is not
 uncommon for respondents to decline a settlement agreement because they want the opportunity to present their position in a formal administrative hearing.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -159,6 +167,7 @@ By collecting information from licensee earlier, the Agency is able to gather a 
 measure is aiming to assess.
 The Agency continues to monitor pre-license education course content. The Agency meets periodically with the examination vendor and Board to improve examinations by reviewing the test items
 for both accuracy and relevance.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -250,6 +259,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 The Agency continues to exceed all targets related to customer service.
 Factors Affecting Results
 The Agency has prioritized customer service for applicants and licensees through the efficiency and ease of use of the online licensing system as well as by striving to provide "live-answer" support

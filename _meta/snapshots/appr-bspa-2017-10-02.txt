@@ -4,11 +4,15 @@ Reporting Year 2017
 Published: 10/2/2017 10:16:55 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of School District Compliance with SLPA supervision requirements outlined in OAR 335-095-0050. -
+2
 Compliant Professional Development Reported
 - Percentage of licensees audited during the renewal cycle, which occurs every even-numbered year, who are in compliance with continuing professional development requirements.
+3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -60,6 +64,7 @@ Contracted telepractice supervision from remote locations is an emerging issue w
 the roles and responsibilities of SLPs and SLPAs.
 Some school districts facing budgetary choices have tried to move towards a heavier reliance on SLPAs to provide clinical services, sometimes without proper safeguards to ensure they are in
 compliance with Board's rules.
+actual target
 KPM #2
 Compliant Professional Development Reported
 - Percentage of licensees audited during the renewal cycle, which occurs every even-numbered year, who are in compliance with continuing
@@ -89,6 +94,7 @@ TBD
 How Are We Doing
 N/A - Licensee renew every two years
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise,
@@ -180,6 +186,7 @@ Target
 94%
 94%
 How Are We Doing
+actual target
 Factors Affecting Results
 KPM #4
 Best Practices
@@ -214,3 +221,4 @@ agency continues to find administrative efficiencies by working with other healt
 responsiveness and accountability.
 Factors Affecting Results
 All new Board members now take the State's orientation course.
+actual target

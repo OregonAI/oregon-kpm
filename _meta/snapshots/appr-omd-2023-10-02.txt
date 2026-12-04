@@ -4,18 +4,25 @@ Reporting Year 2023
 Published: 10/2/2023 10:43:22 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECRUITING
 - Percent of soldiers and airmen recruited vs. recruiting goal.
+2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
+3
 REVENUE GENERATION
 - Percent of available armory time rented.
+4
 EQUIPMENT AVAILABILITY
 - Percent of equipment on hand in Oregon vs. equipment authorized.
+5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
+6
 REINTEGRATION
 - Percent of members successfully referred for reintegration services.
+9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -70,6 +77,7 @@ parental powers by parents serving in active military service, an increase in th
 two years, and ongoing support of the Oregon National Guard Student Tuition Assistance Program managed by the Higher Education Coordination Commission.  These services combined with
 federally funded recruitment and retention bonuses and programs to reward Guard members who sponsor new enlistees, hiring additional recruiters and new marketing initiatives have all contributed
 to recruiting efforts.
+actual target
 KPM #2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
@@ -111,6 +119,7 @@ million fourteen years ago to approximately $161 million at State fiscal year en
 reductions during the 2009-11, 2011-13 and 2013-15 biennia resulted in the loss of operational funding and maintenance staff positions. The loss of funding coupled with loss of maintenance staff
 positions and increases in utility costs have resulted in a significant increase in the deferred maintenance backlog. State funding match becomes particularly critical when viewed through the lens of
 political and economic turbulence at the state and federal level. This turbulence manifests itself in government shutdowns, continuing resolutions, and budgetary sequestration. The Oregon Military
+actual target
 Department’s ability to generate Other Funds revenue through community and government use of armories was reduced significantly due to the COVID-19 pandemic. The loss of revenue for the
 duration and recovery from the pandemic severely impacts and contributes to a continual increase in deferred maintenance and the further decline of our facilities.
 KPM #3
@@ -150,6 +159,7 @@ have increased and are mimicking what we saw prior to COVID which is an encourag
 maintenance backlog, maintain, and repair armories at levels that will entice potential rental customers. History has shown armory improvements enhance our ability to market armories for rental
 activity.  We did see an increase last biennium in funding which has slowed rentals over the past year due to work being completed, but that comes with the positive that with better facilities we should
 see an increase in future year’s rentals.
+actual target
 KPM #4
 EQUIPMENT AVAILABILITY
 - Percent of equipment on hand in Oregon vs. equipment authorized.
@@ -187,6 +197,7 @@ The major factors affecting availability of equipment on hand include disaster r
 National Guard soldiers and equipment. Also, changes in unit force structure directly affect the availability of equipment. For example, the acquisition of a Stryker Brigade brought in multi-wheeled
 armored combat vehicles that do not serve a state emergency function. Another factor affecting equipment availability levels are deployments of Oregon National Guard units and equipment although
 the tempo of deployment has trended downward in recent years.
+actual target
 KPM #5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
@@ -228,6 +239,7 @@ disparities by engaging our under-served and under-resourced communities through
 regardless of race, ethnicity, culture, color, disability, gender, religion, economic status and national origin. OYCP offers high school dropouts and students failing at traditional high schools the
 opportunity to get their education back on track and build a future. OYCP is Oregon’s only statewide public alternative high school. OYCP accepts students from all 36 counties in Oregon making the
 program available to all dropouts and school districts with students who are failing academically. 100% of the students who graduated earned either an accredited high school diploma, a General
+actual target
 Education Diploma (GED), or Oregon certified high school credits to take back to their communities to re
 ‑
 enroll in high school. OYCP is certified by the Oregon Department of Education and is
@@ -274,6 +286,7 @@ their Families, Oregon relies upon local resources. The closest active duty inst
 miles east of the Willamette Valley population centers, and Travis Air Force Base located 500 miles south of Willamette Valley population centers. The lack of active duty military installations in
 Oregon limits resources available to Service Members and their Families who then seek assistance from SMFS to avoid the expense and long travel to active duty installations in neighboring states.
 Federal fund reductions will reduce support available to Service Members and their Families in Oregon. The large geographic dispersion of Service Members and their Families in Oregon creates
+actual target
 challenges in providing support to individuals living in rural areas.  The most critical factor affecting the Service Member and Family Support TSS/EEC is the projected federal budget reduction.  The
 program's approximate federal fiscal budget of $1.6 million is funded over 99% by National Guard Bureau.  SMFS receives $0 dollars from the State of Oregon.  The reliance upon federal funding
 from, Beyond the Yellow Ribbon Program (BTYR) is not guaranteed, does not provide stability and continuity of services, and has decreased each year.  An investment in State funding would provide
@@ -369,6 +382,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 2023 APPR Customer Satisfaction survey results indicated Accuracy was the highest rated category with 91% of respondents rating it as good or excellent. Overall, Customer Service survey results
 trended upward from the prior year's report. The 2023 Survey data problems are twofold: First, an acute data population disparity from very few respondents to the Oregon Military Department
 segment (7 responses) and Oregon National Guard segment (4 responses). Oregon Youth Challenge Program (OYCP) accounted for 62% of all survey responses (26 responses). Second, the 2023

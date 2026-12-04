@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_GOVERNOR_2019-10-01.
 source_filename: APPR_GOVERNOR_2019-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8f2d9af5d3f0fe3ed4be423b72c406f15a1e57224447bd7fddea28ed72a671d3
+source_sha256: eb67aac2ff906f2aa703d5b3d7071db69d94b94e1c462020924170b21bb2bfab
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,8 +63,11 @@ Reporting Year 2019
 Published: 10/1/2019 3:12:34 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green
@@ -259,42 +262,62 @@ COBID
 2010
 $ 1,644,255,266.00
 $   9,396,071.00
+37
+20
 0.6%
 2011
 $ 3,929,150,253.00
 $ 39,425,072.00
+35
+26
 1.0%
 2012
 $ 1,770,200,609.00
 $ 21,446,766.00
+36
+20
 1.2%
 2013
 $ 2,099,222,928.00
 $ 36,147,065.00
+34
+22
 1.7%
 2014
 $ 1,758,035,190.00
 $ 12,762,419.00
+32
+19
 0.7%
 2015
 $ 2,855,051,377.20
 $ 94,423,195.00
+33
+23
 3.3%
 2016
 $ 4,178,055,231.08
 $ 29,408,719.00
+34
+22
 0.7%
 2017
 $ 2,347,725,162.58
 $ 30,721,868.00
+35
+24
 1.3%
 2018
 $ 2,598,852,600.00
 $ 43,521,287.00
+33
+18
 1.6%
 2019
 $1,729,404,795.00
 $ 11,832,925.00
+33
+16
 0.7%
 Table 2. Results from analysis performed 9/26/19 for FY2019
 FY
@@ -312,6 +335,8 @@ to COBID
 2019
 $1,729,404,795.00
 $ 11,832,925.00
+33
+16
 0.7%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2019.
 PA
@@ -359,10 +384,52 @@ Ethnicity/Gender
 to
 9/9/2019
 African American (Male)
+87
+105
+135
+142
+157
+180
+194
+200
+201
+196
 African American (Female)
+26
+37
+50
+57
+64
+81
+93
+104
+114
+118
 Asian Pacific (Male)
+58
+70
+86
+87
+85
+92
+92
+102
+95
+99
 Asian Pacific (Female)
+42
+53
+69
+74
+79
+89
+92
+110
+111
+113
 Caucasian (Male)
+690
+844
 1085
 1170
 1150
@@ -370,7 +437,10 @@ Caucasian (Male)
 1187
 1146
 1076
+894
 Caucasian (Female)
+799
+942
 1158
 1227
 1233
@@ -380,15 +450,115 @@ Caucasian (Female)
 1430
 1397
 Hispanic (Male)
+124
+155
+201
+217
+203
+208
+210
+225
+237
+230
 Hispanic (Female)
+43
+57
+67
+77
+78
+93
+103
+111
+117
+114
 Native American (Male)
+48
+59
+80
+79
+76
+79
+73
+78
+66
+57
 Native American (Female)
+20
+27
+33
+36
+33
+33
+31
+35
+29
+32
 Subcontinent Asian (Male)
+30
+35
+42
+46
+48
+49
+51
+57
+60
+57
 Subcontinent Asian (Female)
+12
+12
+14
+17
+19
+21
+23
+26
+26
+26
 Other (Male)
+5
+6
+6
+5
+2
+1
+3
+4
+5
+6
 Other (Female)
+0
+0
+0
+0
+0
+0
+1
+2
+2
+3
 Unknown (Male)
+22
+23
+31
+26
+7
+4
+1
+5
+3
+6
 Unknown (Female)
+0
+1
+1
+1
+1
+0
+0
+0
+1
+2
 Total Number of Certified Firms
 2006
 2426
@@ -415,13 +585,58 @@ New Applications Received
 1/1/2019 to
 9/9/2019
 ACDBE
+34
+40
+27
+38
+4
+5
 DBE
+95
+119
+115
+94
+59
+61
+73
 MBE
+140
+149
+135
+146
+163
+174
+122
 WBE
+267
+223
+249
+273
+272
+271
+218
 SDV
+2
+29
+26
+26
+27
 ESB
+392
+455
+440
+419
+434
+471
+371
 Totals
+894
+980
+981
+988
+753
 1007
+816
 Graduating Firms
 2010
 2011
@@ -435,13 +650,58 @@ Graduating Firms
 1/1/2019 to
 9/9/2019
 M/WBE
+2
+1
+1
+6
 MBE
+3
+8
+5
+3
+4
+0
 WBE
+2
+1
+3
+5
+4
+1
 ESB (Minority)
+1
+2
+1
+3
+79
+9
 ESB (Caucasian Female)
+7
+7
+4
+10
+135
+15
 ESB (Caucasian Male)
+5
+16
+18
+11
+13
+116
+15
 Unknown
+1
+1
+0
 Totals
+6
+33
+34
+25
+35
+339
+40
 Factors Affecting Results
 Data from subcontracting is not reported in the COBID contract values but are significant. Adding this data into future reporting will better reflect the contracting dollars going to COBID
 certified contractors.
@@ -534,9 +794,14 @@ Female
 1246
 Male
 2335
+992
+867
 Race/Ethnicity
 People of
 Color
+998
+482
+431
 Caucasian
 3549
 1901
@@ -544,6 +809,9 @@ Caucasian
 Disability
 Status
 Disabled
+82
+71
+63
 NotDisabled
 4879
 2330
@@ -573,19 +841,27 @@ MANAGEMENT COMMENTS
 The Governor’s Office of Diversity, Equity, and Inclusion exists to ensure State compliance with Title VI and VII of the 1964 Civil Rights Act, covering nondiscrimination in public funds and affirmative
 action, Oregon Revised Statutes 200 and 659, as well as implementing the Governor’s Executive Order No. 17-11 relating to Affirmative Action, Equal Employment Opportunity, Diversity, Equity and
 Inclusion. The DEI Office has prioritized the following actions in 2019-2020:
+1
 .
 Identify state agencies’ goals and review their 2019 – 2021 Affirmative Action Plans to measure the employment and retention of employees
+2
 .
 Develop the Governor’s 2019 – 2021 Affirmative Action Report and implement the Governor’s Executive Order 17-11.
+3
 .
 Review and approve state agency 2019 - 2021 biennium Affirmative Action Reports
+4
 .
 Engage with state agencies, boards and commissions and assess their recruitment, hiring, retention, promotion and succession plans
+5
 .
 Assess and develop enterprise implementation of affirmative action monitoring tool
+6
 .
 Developing guidelines for 2021-23 Affirmative Action Reports
+7
 .
 Assist agencies with compliance that mandates on equal employment opportunities, diversity, and internal and external public relations strategies
+8
 .
 Provide oversight leadership to state agencies, boards and commissions on how to reach their target goals

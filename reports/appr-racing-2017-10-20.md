@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_RACING_2017-10-20.pd
 source_filename: APPR_RACING_2017-10-20.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8622775e26244bbb22b472bbd38914cbd0f72dc9d8f598232d5348520bfaaa32
+source_sha256: 0f7323cd71608aa2daeb67fee3b79f1fdaf23c13fdecedfc188712b2852963db
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,9 +63,13 @@ Reporting Year 2017
 Published: 10/20/2017 12:00:16 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of horses euthanized by the Oregon Racing Commission veterinarian due to catastrophic injury occuring during racing per every 1,000 starters.
+2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
+3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -133,7 +137,17 @@ Report Year
 2017
 ORC KPM #2
 Actual
+100
+100
+100
+50
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The ORC Licensing Office is meeting its target turnaround time for processing a license.
 Factors Affecting Results

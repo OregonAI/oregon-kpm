@@ -4,14 +4,22 @@ Reporting Year 2024
 Published: 7/26/2024 12:13:22 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Effective Governance - Percent of total best practices by the agency.
 Performance Summary
 Green
@@ -37,7 +45,9 @@ Target 99% 99% 99% 99% 99%
 How Are We Doing
 The Board processed 4,396 applications in 2023.  This is 300+ more applications than the Board received last year.  Yet the Board only did not process 15 of those within three days of receipt.   The
 calculation is (4396-15/4396) = 99.66
+Factors Affecting Results
 More than 90% of applications are currently processed online and completed the same day.
+actual target
 KPM #2 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01 - Jan 01
 * Upward Trend = positive result
@@ -48,8 +58,10 @@ Target 99% 99% 99% 99% 99%
 How Are We Doing
 The Board processed 612 exam applications in 2023. This is 158 more applications than the Board received last year.  Yet the Board only did not process 10 of those within three days of receipt.   The
 calculation is (612-10/612) = 98.37
+Factors Affecting Results
 The Board continues to strive to meet its 3-day goal to process all applications but with the influx in both license and exam applications and being a staff of only two we have found it to be a
 challenge to continually maintain this goal.
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -77,7 +89,9 @@ Target
 How Are We Doing
 The Board audited 100 licenses in 2023 to verify compliance with continuing education requirements.  All of the licenses audited completed the required continuing education for licensure.  The
 calculation is (100-0/100) = 100
+Factors Affecting Results
 The Board did pull a smaller Audit in 2023 due to the influx in applications but our Goal moving forward is to pull more licensees for audit.
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -106,7 +120,9 @@ Target
 How Are We Doing
 The Board received 34 complaints in 2023.  Of those, only one was not responded to within three days because the complaint was forwarded from the DOJ enforcement division.  The calculation is
 (34-1/34) = 97.06
+Factors Affecting Results
 When complaints get forwarded, they take a little longer to respond to since the receiving entity usually does not make contact with the complaint.
+actual target
 KPM #5 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01 - Jan 01
 * Upward Trend = positive result
@@ -117,8 +133,10 @@ Target 90% 90% 90% 90% 90%
 How Are We Doing
 There were 312 Individuals who completed the Board-approved basic tax course in 2023.  Of those, only 7 said they were dissatisfied with the course materials, availability or type.  The calculation for
 this is (312-10/312) = 97.80
+Factors Affecting Results
 When Covid hit a lot of the 80-Hour Course providers went to an online learn at your own pace model. A lot of complaints were regarding the 80-hour course are due to the number of in-person
 courses lacking.
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Sep 01
@@ -145,7 +163,9 @@ Target
 75%
 How Are We Doing
 The Board had 312 individuals attempt the tax preparer licensing exam in 2023.  Of those, 238 passed the exam and 176 did not pass.  The calculation is (312-238/312) = 76.30
+Factors Affecting Results
 The Board continues to work with the Board and PSI to work on the exam questions and improve the pass rate annually.
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -236,8 +256,10 @@ Target
 95%
 100%
 How Are We Doing
+actual target
 We polled 318 people and out of those only 6 people said that they were not satisfied with the Boards website, availability of information or timeliness.  While only three individuals indicated that they
 were not satisfied with the Boards Staff in the helpful category.
+Factors Affecting Results
 The Board is working to make our renewal processes and website as user friendly as possible and we are doing our best as a team of two FTEs to process everything in a timely manner but with
 the increase in applications we have found that response time has gone down slightly.
 KPM #8
@@ -266,3 +288,5 @@ Target
 90%
 How Are We Doing
 The Board routinely follows best practices for agency leadership and management.
+Factors Affecting Results
+actual target

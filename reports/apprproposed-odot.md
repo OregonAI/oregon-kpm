@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODOT.pdf
 source_filename: APPRProposed_ODOT.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: e75b5dde78a712350fccf5c46f0abb0f5c10a91522c63d68221cfcc97c1e011d
+source_sha256: 3c57454c663300a5720a0407146d329568845644ac9f6a6b89392c495270dd26
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,26 +63,46 @@ Reporting Year 2016
 Published: 12/6/2016 12:28:33 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities - Traffic fatalities per 100 million vehicles miles traveled (VMT).
+3
 Large Truck At-Fault Crashes - Number of large truck at-fault crashes per million vehicle miles traveled (VMT).
+4
 Rail Crossing Incidents - Number of highway-railroad at-grade incidents.
+5
 Derailment Incidents - Number of train derailments caused by human error, track, or equipment.
+5
 Travelers Feel Safe - Percent of public satisfied with transportation safety.
+6
 Pavement Condition - Percent of pavement lane miles rated “fair” or better out of total lane miles in state highway system.
+7
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+9
 Special Transit Rides - Average number of special transit rides per each elderly and disabled Oregonian annually.
+10
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+11
 Incident Response - Percent of lane blocking crashes cleared within 90 minutes.
+12
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+14
 Jobs from Construction Spending - Number of jobs sustained as a result of annual construction expenditures.
+14
 Timeliness of Projects Going to Construction Phase - Percent of projects going to construction phase within 90 days of target date.
+15
 Construction Project Completion Timeliness - Percent of projects with the construction phase completed within 90 days of original contract completion date.
+15
 Certified Businesses (DMWESB*) - Percent of ODOT contract dollars awarded to disadvantaged, minority, women, and emerging small businesses.
+16
 Construction Projects On Budget - Percent of original construction authorization spent.
+17
 Fish Passage at State Culverts - Number of high priority ODOT culverts remaining to be retrofitted or replaced to improve fish passage.
+18
 Travel Delay - Hours of travel delay per capita per year in urban areas.
+18
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+19
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -135,6 +155,8 @@ Actual
 0.93
 1.03
 1.24
+0
+0
 Target
 0.90
 0.88
@@ -152,6 +174,7 @@ the response times of emergency medical services. Another factor is that it is h
 not wearing a safety belt are the most common causes of a fatality on Oregon roadways. Over the last 15 years, Oregon experienced the lowest fatality count since the late 1940s. ODOT and its
 safety partners must continue efforts to reduce fatalities by reviewing the causes of fatalities, targeting safety activities accordingly, and allocating safety resources to the programs most effective at
 reducing fatal crashes.
+actual target
 KPM #3
 Large Truck At-Fault Crashes - Number of large truck at-fault crashes per million vehicle miles traveled (VMT).
 Data Collection Period: Jan 01
@@ -167,6 +190,7 @@ Actual
 0.42
 0.44
 0.39
+0
 No Data
 Target
 0.31
@@ -189,6 +213,7 @@ and other traffic violations along major freight routes where most truck-at-faul
 truck drivers continues to be the most effective way to reduce crashes. In response to an increase in truck crashes in recent years, we produced a Safety Action Plan to raise awareness about truck
 safety. We continue to conduct frequent multi-day inspection exercises focusing on truck driver inspections and partner with police in exercises to stop unsafe car and truck drivers. We will continue
 our aggressive safety inspection efforts.
+actual target
 KPM #4
 Rail Crossing Incidents - Number of highway-railroad at-grade incidents.
 Data Collection Period: Jan 01
@@ -201,7 +226,17 @@ Report Year
 2018
 Rail Crossing Incidents
 Actual
+9
+14
+15
+0
+0
 Target
+12
+11
+10
+10
+10
 How Are We Doing
 In 2015, 15 rail crossing incidents occurred, which underperformed our goal. The data shows that in 2015, eight incidents involved motor vehicles and six incidents involved pedestrians. There were
 six fatalities and two injuries. The Federal Railroad Administration reports that, during recent years, Oregon has been in or near the top twenty states for least number of motor vehicle incidents at
@@ -213,6 +248,7 @@ involved vehicles that did not stop for STOP signs. Two incidents involved vehic
 reported fatalities in 2015, three involved pedestrians, with one being a confirmed suicide. The other three fatalities occurred during a single incident where a SUV failed to stop for a STOP sign at
 the crossing. Options to continue the decline in incidents include maintaining inspection efforts, increasing funding for crossing investments and increasing education outreach on crossing safety to
 the driving public and pedestrians.
+actual target
 KPM #5
 Derailment Incidents - Number of train derailments caused by human error, track, or equipment.
 Data Collection Period: Jan 01
@@ -225,8 +261,17 @@ Report Year
 2018
 Derailment Incidents
 Actual
+20
+23
+15
+0
 No Data
 Target
+42
+25
+25
+25
+25
 How Are We Doing
 In 2015, there were 15 derailment incidents, a decrease from the 23 derailments in 2014. From 2006 to 2015, derailments have decreased 69 percent from 49 to 15. According to FRA’s 2014 –
 2015 data for Oregon and its neighboring states, derailments increased in Idaho and California and decreased in Oregon, Washington and Nevada. The rail systems differ among the states in
@@ -242,6 +287,7 @@ staff federally certified, we expect the previously demonstrated decline in dera
 the 2010, 2013 and 2014 spikes, the decline has steadily continued since 2006, with the hiring, training and certification of new inspectors to replace the turnover in staff. This supports the need for
 certified inspectors performing regular inspections. Recruitment and retention of qualified compliance (inspector) personnel is vital. Analysis of data from previous inspections (track conditions,
 operating issues, etc.) helps us identify areas on which to focus resources and inspections.
+actual target
 KPM #5
 Travelers Feel Safe - Percent of public satisfied with transportation safety.
 Data Collection Period: Jan 01
@@ -276,6 +322,7 @@ Oregonians about department activities to improve safety, and encourage safe beh
 activities and perception of safety. For instance, a less visible presence of police, due to funding resources, can affect perception of safety. Safety remains as ODOT’s highest priority. We will
 continue to fund information campaigns to increase public awareness of safe choices and behaviors and we will also continue to offer grant money to police agencies for focused enforcement
 campaigns. Transportation Safety Division will continue to explore new internal and external partnership efforts such as with the Public Transit/Rail Division.
+actual target
 KPM #6
 Pavement Condition - Percent of pavement lane miles rated “fair” or better out of total lane miles in state highway system.
 Data Collection Period: Jan 01
@@ -316,6 +363,7 @@ Factors Affecting Results
 Lower than anticipated federal revenues resulted in major funding reductions to the Preservation program, which is the primary program for resurfacing work. With the passage of the FAST Act,
 Preservation program funding was increased through 2018 which will stabilize pavement conditions over the short term.  After 2018, Preservation funding drops about 30 percent from current levels.
 Additional pavement funding is needed to keep pavement conditions stable over the long run.
+actual target
 Other factors impacting the program are standards, mobility, and access management requirements. Often, paving work is conducted in conjunction with other enhancements which can impact
 project costs and timelines. The funding shortfall is most acute in urban areas. Where possible, we have implemented more low-cost chip seal treatments, and a 1R paving (pave only) program
 which focuses preservation investments in the pavement surface when only minor deterioration exists to help offset declining pavement conditions.
@@ -357,6 +405,7 @@ and special federal funding over the past decade,  fewer distressed bridges are 
 an increasing rate. Reductions in Bridge Program funding will hinder the effort to keep pace with the rate of deterioration of Oregon’s bridges, especially the large group of bridges that are one
 point away, on a ten point scale, from becoming structurally deficient.  A sustainable bridge program includes bridges in various conditions with planned maintenance, preservation, and
 replacements for bridges that have reached the end of their service life.
+actual target
 KPM #9
 Special Transit Rides - Average number of special transit rides per each elderly and disabled Oregonian annually.
 Data Collection Period: Jul 01
@@ -369,10 +418,17 @@ Report Year
 2018
 Special Transit Rides
 Actual
+19
 20.14
 19.15
+0
 No Data
 Target
+24
+24
+24
+24
+24
 How Are We Doing
 Since 1998, average annual rides per older adult and person with disability steadily increased until 2007. In 2007, the average number of rides declined due to population and fuel cost increases
 with no commensurate resource increase. Legislative and federal American Recovery and Response Act investment provided a boost in 2009. Population growth and stagnant revenue continued to
@@ -383,6 +439,7 @@ Oregon population increases are outpacing fund availability; rapidly increasing 
 by local, state and federal public funds. Fares contribute up to 25 percent of costs but smaller systems generally recover much less fare to offset their costs. Legislative support has begun to help
 smaller providers recover lost ground in meeting the goal although the larger systems have just started to add back fixed route services to pre-recession levels. We will continue to emphasize
 improved access to transportation services for seniors and people with disabilities.
+actual target
 KPM #10
 Passenger Rail Ridership - Number of state-supported rail service passengers.
 Data Collection Period: Jan 01
@@ -398,6 +455,7 @@ Actual
 215,096
 210,864
 193,743
+0
 No Data
 Target
 214,616
@@ -418,6 +476,7 @@ Reinvestment Act funds and $7.6 million in state funds to maintain current level
 Cascades corridor to seven. Oregon continues to update its schedules to offer better connections for Willamette Valley passenger rail users. This is but one step in supporting the continued growth
 in passenger rail ridership.  ODOT Rail is seeking additional, dedicated funding to continue with current service levels and, more importantly, increase ridership by improving train speed, frequency,
 range of service and reliability.  Dedicated funding will also provide for passenger rail marketing which will increase future ridership.
+actual target
 KPM #11
 Incident Response - Percent of lane blocking crashes cleared within 90 minutes.
 Data Collection Period: Jan 01
@@ -457,6 +516,7 @@ reestablish traffic flow can result in opening the lanes more quickly. Oregon is
 has grown to 86, representing every discipline involved in TIM and more than 35 different response agencies across the state. As a whole, over the last year Oregon has one of the most active
 groups of trainers in the nation. Together they’ve delivered the training to more than 3,000 of Oregon’s responders in just two short years, facilitating a common vision for safe and quick clearance
 of traffic incidents.
+actual target
 KPM #12
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
 Data Collection Period: Jul 01
@@ -494,6 +554,7 @@ occasional declines due to jurisdictional transfers, where a local government as
 improvements to the highway, including adding walkways and bikeways, because it is less burdensome for a local government to take responsibility for a road if it is already complete and in good
 repair. So ODOT may build walkways and bikeways on a highway one year, increasing our progress toward our goals, only to transfer the road into local ownership the next year, causing our
 percent completed to drop.
+actual target
 KPM #14
 Jobs from Construction Spending - Number of jobs sustained as a result of annual construction expenditures.
 Data Collection Period: Jul 01
@@ -509,6 +570,7 @@ Actual
 11,700
 10,138
 10,116
+0
 No Data
 Target
 10,470
@@ -532,6 +594,7 @@ expressed in combined full-time and part-time jobs supported. We convert full-ti
 work statewide by employment sector provided by the Oregon Employment Department. ODOT Highway Budget Office and Highway Division provide actual (and for targets - projected) construction-
 related spending data. The current jobs impact factor is about 9.15 jobs per $1 million of construction-related spending. Annual construction-related spending (actual or projected) is multiplied by
 the jobs impact factor to project the total number of short-term jobs sustained. Adjustments are made for inflation in projected jobs numbers.
+actual target
 KPM #14
 Timeliness of Projects Going to Construction Phase - Percent of projects going to construction phase within 90 days of target date.
 Data Collection Period: Jul 01
@@ -569,6 +632,7 @@ exceeded 57 days.  Two of those projects were local agency funding issues.  The 
 incorrectly reported to OPO that the low bidder was not TERO certified.  OPO rejected the low bid based on this information, and subsequently had to rescind the rejection.  OPO has reached out to
 the Office of Civil Rights to address concerns regarding TERO certification information from the Umatilla and Grand Ronde TEROs.
 In 2015, out of 91 awarded projects, no projects exceeded 57 days—100% were on time.
+actual target
 KPM #15
 Construction Project Completion Timeliness - Percent of projects with the construction phase completed within 90 days of original contract completion date.
 Data Collection Period: Jul 01
@@ -606,6 +670,7 @@ Data entry and processing times can delay reporting by a month in some cases. In
 needed. Justified reasons for moving the contract completion date also affect the results. Justified reasons include: added work from local agencies; unanticipated site conditions; efficiencies in
 project delivery by combining work being done by the same contractor on adjacent projects; weather delays that can push a project into the next construction season; and, delays in obtaining
 additional right-of-way.
+actual target
 KPM #15
 Certified Businesses (DMWESB*) - Percent of ODOT contract dollars awarded to disadvantaged, minority, women, and emerging small businesses.
 Data Collection Period: Jan 01
@@ -646,6 +711,7 @@ Factors Affecting Results
 While the overall goal was not achieved, prime contractors subcontracted out over 16 percent, or $25.7 million, of subcontract dollars to DBEs. Three primary factors influenced the overall goal: an
 over-estimation of “potential” DBE availability, few awards were made to DBEs as prime contractors, and actual use of architectural and engineering DBE sub-consultants was not reported in the
 overall utilization calculation because this data is still being collected. Currently, we don’t have one unified tracking database which contains all ODOT contracting information. ODOT Information
+actual target
 Systems completed a project recently to integrate all data systems to provide comprehensive information. This system will provide an enterprise approach to data collection and reporting.
 KPM #16
 Construction Projects On Budget - Percent of original construction authorization spent.
@@ -681,6 +747,7 @@ Factors Affecting Results
 All factors are examined when project budgets are established, but world trends such as higher than expected inflation and rises in steel, oil, and asphalt prices contribute to cost increases.
 Unanticipated geological features, archeological finds, or environmental impacts may also contribute to cost increases. We must continually monitor to ensure ODOT’s construction expenses remain
 under the authorized amount.
+actual target
 KPM #17
 Fish Passage at State Culverts - Number of high priority ODOT culverts remaining to be retrofitted or replaced to improve fish passage.
 Data Collection Period: Jan 01
@@ -693,11 +760,17 @@ Report Year
 2018
 Fish Passage at State Culverts
 Actual
+190
 No Data
 No Data
 No Data
 No Data
 Target
+187
+185
+183
+181
+179
 How Are We Doing
 During fiscal year 2013-2014, the planned fish passage project was slipped to 2015. From 1997-2014 this program repaired or replaced a total of 142 fish passage-impaired culverts and opened or
 improved access to 461 miles of stream. For fiscal year 2011- 2015, Salmon Program funds are being divided between fish passage and storm water projects, in partnership with the Northwest
@@ -709,6 +782,7 @@ Factors Affecting Results
 The rate of project delivery has diminished since the start of the program. Factors contributing to this include: increased construction; increased right of way and project development costs; and
 reduced funding. More funding is necessary to continue improving fish passage at ODOTowned culverts. We are exploring programmatic processes to streamline project permits and plan review
 timelines. We are also evaluating fish passage ‘banking’ that would provide mitigation options while targeting high value streams.
+actual target
 KPM #18
 Travel Delay - Hours of travel delay per capita per year in urban areas.
 Data Collection Period: Jan 01
@@ -727,6 +801,11 @@ No Data
 No Data
 No Data
 Target
+20
+20
+20
+20
+20
 How Are We Doing
 Traffic congestion rose steadily until 2008. The Oregon economy and population grew faster than road capacity. With greater economic activity comes more travel and freight movement on the
 highway system. When the economy slowed in 2008 and fuel prices rose, the level of delay dropped about 14 percent. The average hours of travel delay per capita per year remained steady at
@@ -742,6 +821,7 @@ collected for each metropolitan area using GPS-enabled vehicles by the Inrix Cor
 change is that the estimates published after the 2010 report cannot be compared with numbers published in previous reports; however, the 2012 report includes estimates of previous year values
 using the new methodology to produce a data series that is comparable over time. Due to a problem with a new input data format, TTI has not released the Urban Mobility Report since 2012. They
 expect to publish a 2015 report and will provide estimates for years 2012 and 2013. There is no substitute for this data source.
+actual target
 KPM #18
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
@@ -777,6 +857,7 @@ of approved positions, and the ability to keep positions filled and employees tr
 improving (vehicle sales) and Oregon’s population began growing (driver licensing). Additional online services via the Service Transformation Program (STP) will reduce the need for in-person
 visits. Installing lobby management systems and self-service kiosks would improve the efficiency of offices, and continued exploration of business process improvements and staffing strategies
 should increase the throughput of existing offices.
+actual target
 KPM #19
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise, and availability of information.
@@ -867,6 +948,7 @@ TBD
 0%
 90%
 How Are We Doing
+actual target
 We continue to achieve high overall customer service ratings. On the whole, we continue to provide customers with good to excellent service. Variations in results between 2006 and 2014 are not
 statistically significant and have been near the target of 90 percent. Data to compare with other state departments of transportation is not available. Specific to motor carrier regulation, Oregon is
 one of just a handful of states asking the trucking industry about satisfaction with motor carrier enforcement.

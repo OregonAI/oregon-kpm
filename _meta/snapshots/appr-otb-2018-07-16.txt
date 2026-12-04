@@ -4,15 +4,23 @@ Reporting Year 2018
 Published: 7/16/2018 2:03:53 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 EFFECTIVE GOVERNANCE
 - Percent of total best practices by the agency.
 Performance Summary
@@ -59,6 +67,7 @@ days are those that were submitted with incorrect or incomplete information. Tho
 Factors Affecting Results
 The Board's online license renewal system processes applications and payments within seconds of submission. The vast majority of paper applications are processed within one business day of
 receipt.
+actual target
 KPM #2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01
@@ -93,6 +102,7 @@ However, a small percentage, roughly 5 to 7 percent, require additional informat
 The second variable is the time of year in which the application is submitted. The vast majority of exam applications are received during a three-month period: October through December. It's
 possible that a large number of applications may be received on, say, a Monday when the exam coordinator is out of the office. Although other staff are cross trained in processing exam
 applications, some applications may not be processed within one or two days of receipt.
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -123,6 +133,7 @@ found to be out of compliance.
 Factors Affecting Results
 The Board has gone to great lengths in recent years to ensure licensees are aware of the Board's annual continuing education requirements. As a result, the compliance rate has increased
 significantly since 2015.
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -155,6 +166,7 @@ The Board strives to respond to every complaint within one business day of recei
 prevents timely communication. The Board initiates an investigation of each complaint as it is received. There is no backlog of complaints waiting to be investigated, nor is there a waiting list of any
 kind. Some complaints can be resolved fairly quickly, e.g. within two to three business days. Others, which are more complex, may take several weeks or a couple of months, depending on how
 quickly the licensee responds and how much information is required. It is rare for a complaint not to be completely resolved within four months of receipt.
+actual target
 KPM #5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01
@@ -183,6 +195,7 @@ How Are We Doing
 This is a new performance measure and the Board was not able to collect data for 2017.
 Factors Affecting Results
 This information will be collected and reported by the Board's contracted exam administrator beginning September 1, 2018.
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Sep 01
@@ -213,6 +226,7 @@ Factors Affecting Results
 Although last year's pass rate on the tax preparer exam is below target, the pass rate has steadily increased since 2015.
 As of September 1, 2018, the Board's licensing exams will be developed and administered by PSI, a professional testing company that administers licensing exams for hundreds of state and federal
 agencies across the country. The Board anticipates that improvements planned by PSI, including a Spanish-language version of the exam, will improve pass rates in the coming years.
+actual target
 KPM #7
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
@@ -304,6 +318,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The results reported are estimates based on feedback received from customers and external stakeholders. The Board did not receive any responses during calendar year 2017 to the customer
 satisfaction survey located on its website.
 Factors Affecting Results
@@ -342,3 +357,4 @@ Target
 How Are We Doing
 The Board strives to be a model organization. To that end, it consistently implements best practices from the public and private sector.
 Factors Affecting Results
+actual target

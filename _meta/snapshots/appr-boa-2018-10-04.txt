@@ -4,10 +4,15 @@ Reporting Year 2018
 Published: 10/4/2018 3:14:09 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION - Percent of customers rating satisfaction with agency services as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 Number of days from date of Complaints Committee recommendation to date of preliminary Board determination -
+3
 Number of days from date of letter advising parties that an investigation has begun to completion of investigative report -
+5
 Percentage of complaints wherein letters advising the parties of whether or not an investigation will be initiated are mailed within five business days of the receipt of the complaint -
+7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -114,6 +119,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The agency assessment of customer service performance for FY18 continues to exceed the targets in all categories.  Even though the Board’s overall performance dropped 1%, the Board saw a
 5% jump in availability of information and a 4% in accuracy.  The Board will continue to improve timeliness of services by looking for operational improvements and efficiency.
 Factors Affecting Results
@@ -136,15 +142,24 @@ Report Year
 2018
 Number of days from Complaints Committee recommendation to determination by Board
 Actual
+28
+31
 20.30
+24
 21.60
 Target
+30
+30
+30
+25
+25
 How Are We Doing
 The Board continues to realize the benefit of a more streamline and efficient process for investigations.  The efficiencies achieved pertain to process improvements and do not compromise the
 Board’s core values of fairness and integrity. More expedient case resolution is consistent with the Board’s mission to protect Oregon citizens.  This measure is part of the Board’s key strategic plan
 adopted in 2017.
 Factors Affecting Results
 The continued improvement in this measure can be attributed to the Board's efforts to find more efficent and streamlined processes.
+actual target
 KPM #3
 Number of days from date of letter advising parties that an investigation has begun to completion of investigative report -
 Data Collection Period: Jul 01
@@ -158,13 +173,23 @@ Report Year
 2018
 Number of days taken to complete investigative report
 Actual
+350
+367
 440.40
+590
+363
 Target
+155
+155
+155
+155
+155
 How Are We Doing
 This key performance measure continues to improve through the efficiency improvements, however the Board continues to work on the backlog of complaints.  The Board has made the backlog a
 top operational priority which is also reflected in the Board’s strategic plan adopted in 2017.
 Factors Affecting Results
 The downward trend in this measure reflects the Board staff focusing on resolving its oldest cases, and streamlining processes to gain further efficiency.
+actual target
 KPM #5
 Percentage of complaints wherein letters advising the parties of whether or not an investigation will be initiated are mailed within five business days of the receipt of the complaint -
 Data Collection Period: Jul 01
@@ -196,6 +221,7 @@ notification.
 Factors Affecting Results
 The upward trend in this measure is a reflection of the efforts put forth in initiating an inquiry process, wherein information is reviewed and understood before formal notification is sent out. This
 allows the Board and investigators to target the information necessary to either initiate an investigation or resolve the matter.
+actual target
 KPM #7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -210,8 +236,19 @@ Report Year
 2018
 Metric Value
 Actual
+100
+100
+100
+100
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Board is committed to maintaining full compliance with this KPM.
 Factors Affecting Results
 The Board is committed to best practices and the Executive Director monitors this measure for full compliance.
+actual target

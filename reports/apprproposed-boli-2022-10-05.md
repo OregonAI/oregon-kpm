@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BOLI_2022-10
 source_filename: APPRProposed_BOLI_2022-10-05.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: fefb57e2010edfa0bbae2b932b95c61fd72e99777d9a21392a7d560653d1fcc8
+source_sha256: c5eb37c0a0bdb4fe814d21f836e7e17c7ff33c868fa9cfab32c8ebf6e50de46a
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,30 @@ Reporting Year 2022
 Published: 10/5/2022 10:55:15 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Timely Processing of Civil Rights Complaints
 - Percentage of target met for timely: intake, completion of perfected charge, initial interview and investigation (composite measure).
+3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
+5
 WHD - Percentage of PWR investigations completed within 90 days.
+6
 ATD - Number of apprentices receiving journey level certificates.
+7
 ATD - Number of newly registered apprentices.
+8
 Minority Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+11
 Prevailing Wage Rate Pre-determinations
 - Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
 Proposal
@@ -113,32 +124,65 @@ a. Overall
 Actual
 86.37
 90.99
+94
 Target
+100
+100
+100
+100
 b. Accuracy
 Actual
 86.36
 89.28
+94
 Target
+100
+100
+100
+100
 c. Availability of Information
 Actual
 79.54
 87.50
+92
 Target
+100
+100
+100
+100
 d. Expertise
 Actual
 84.09
 90.20
+98
 Target
+100
+100
+100
+100
 e. Helpfulness
 Actual
 81.82
 87.50
+94
 Target
+100
+100
+100
+100
 f. Timeliness
 Actual
 86.36
 91.07
+100
 Target
+100
+100
+100
+100
+How Are We Doing
+actual target
+Factors Affecting Results
 These results only reflect the work of the Employer Assitance Program.  BOLI is working to implement standard customer satisfaction data across the agency.
 KPM #2
 Timely Processing of Civil Rights Complaints
@@ -162,10 +206,13 @@ Target
 80%
 85%
 85%
+How Are We Doing
 Investigative times are recovering with emergence from pandemic and with additional staff.
+Factors Affecting Results
 Case volume is always growing.
 Of note, BOLI believes this KPM is outdated and not useful or accurate for measuring performance.  While a "composite", the four measures that make up the composite add up to a composite goal of
 75%, while the target here is 85%.
+actual target
 KPM #3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
 Data Collection Period: Jul 01
@@ -187,10 +234,13 @@ Target
 80%
 85%
 85%
+How Are We Doing
 We've seen a substantial increase in wage and hour complaints and claims
+Factors Affecting Results
 We've seen a substantial increase in wage and hour complainsts and claims. Wage claims for
 FY 2020-2021 = 1835.
 FY 21-22 = 3180
+actual target
 KPM #4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
@@ -205,7 +255,17 @@ Report Year
 2024
 WHD: Percentage of Wage Security Fund Claims Processed within 30 Days
 Actual
+91
+100
+98
 Target
+85
+85
+85
+85
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 WHD - Percentage of PWR investigations completed within 90 days.
 Data Collection Period: Jul 01
@@ -219,7 +279,17 @@ Report Year
 2024
 Wage and Hour Division: Percentage of PWR Investigations Completed within 90 Days
 Actual
+44
+40
+47
 Target
+65
+65
+65
+65
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #6
 ATD - Number of apprentices receiving journey level certificates.
 Data Collection Period: Jul 01
@@ -241,7 +311,10 @@ Target
 1,200
 1,200
 1,200
+How Are We Doing
+Factors Affecting Results
 Extremly high demand for trained from both job seekers and industry
+actual target
 KPM #7
 ATD - Number of newly registered apprentices.
 Data Collection Period: Jul 01
@@ -263,6 +336,9 @@ Target
 2,700
 3,200
 3,200
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #8
 Minority Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
 Data Collection Period: Jul 01
@@ -284,6 +360,9 @@ Target
 18.50%
 25%
 25%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
 Data Collection Period: Jul 01
@@ -297,7 +376,17 @@ Report Year
 2024
 Percentage of cases scheduled for hearing within 30 days of assignment to APU.
 Actual
+100
+100
+100
 Target
+88
+88
+88
+88
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
 Data Collection Period: Jul 01
@@ -319,6 +408,9 @@ Target
 95%
 95%
 95%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #11
 Prevailing Wage Rate Pre-determinations
 - Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
@@ -333,6 +425,14 @@ Report Year
 2024
 Wage and Hour Division: Percentage of PWR Predeterminations Processed within 15 days
 Actual
+100
 96.60
 89.30
 Target
+95
+95
+95
+95
+How Are We Doing
+Factors Affecting Results
+actual target

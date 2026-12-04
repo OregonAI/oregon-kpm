@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBOP_2018-09
 source_filename: APPRProposed_OBOP_2018-09-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 26afaf0e58fac275d2b30b159c5cef5be8d98648e219e10a34ddfe11e58dc2ad
+source_sha256: 67914e8e3e40ca304dbda024e724a4bb9b5bccfd57dce71f9e01493fd595f186
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,19 @@ Reporting Year 2018
 Published: 9/27/2018 12:41:27 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": Overall, Timeliness, Accuracy, Helpfulness, Expertise, Availability of Information.
+2
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
+3
 COMPLAINT INVESTIGATIONS - Percent of uncontested case consumer complaint investigations completed within six months.
+4
 CONTINUING EDUCATION - Percent of continuing education reports that meet requirements at first review.
+5
 EXAMINATION
 - Percent of examiners and examinees who rate the board-administered exam as “good” or “excellent” as an effective screen for competent and ethical professionals.
+6
 RESIDENCY SUPERVISION
 - Percent of supervisors and residents who rate supervision process as "good" or "excellent" as effective preparation for competent and ethical professionals.
 Proposal
@@ -192,6 +198,7 @@ Target
 75%
 TBD
 How Are We Doing
+actual target
 The Board met or exceeded its targets in all areas of customer service.
 Overall Customer Satisfaction
 increased by one point from 2017, and is right on the five-year average of 79%.  From
@@ -245,6 +252,7 @@ Board management continues to look for opportunities for improved performance an
 with this survey to help clarify the survey questions and explain how they directly relate to agency operations; however, members report on their perceptions of best practices which could reflect
 aspirational rather than actual performance levels.  The survey will fall below 100% if just one of the nine Board members indicates that any one of the 15 best practice measures are not being met.
 NOTE: This survey was not administered in 2014; therefore, there is no data for the agency to report for this year.
+actual target
 KPM #3
 COMPLAINT INVESTIGATIONS - Percent of uncontested case consumer complaint investigations completed within six months.
 Data Collection Period: Jan 01
@@ -281,6 +289,7 @@ time needed to complete the recruitment process through DAS CHRO. Over the past 
 Consistent with feedback from the Joint Committee on Ways and Means Subcommittee on Education, the Legislative Fiscal Office, and the Chief Financial Office, the Agency has assessed the
 adequacy of this performance measure and has requested to delete it for 2019-21.  The Agency is requesting this to be replaced by a more meaningful and achievable measure of investigation
 timeliness, one that will align this Board with its sister board, the Board of Licensed Professional Counselors and Therapists.
+actual target
 KPM #4
 CONTINUING EDUCATION - Percent of continuing education reports that meet requirements at first review.
 Data Collection Period: Jan 01
@@ -316,6 +325,7 @@ with clear forms, extensive explanatory materials, and helpful FAQs.  With incre
 improve licensees' understanding of the requirements. Additionally, the results will vary with the thoroughness of the reviewer.
 Consistent with feedback from the Joint Committee on Ways and Means Subcommittee on Education, the Legislative Fiscal Office, and the Chief Financial Office, the Agency has assessed the
 adequacy of this performance measure and has requested to delete it for 2019-21, since it has not been found to be a meaningful or achievable measure of agency performance.
+actual target
 KPM #5
 EXAMINATION
 - Percent of examiners and examinees who rate the board-administered exam as “good” or “excellent” as an effective screen for competent and ethical professionals.
@@ -350,6 +360,7 @@ attempt. The Board has continuously looked for ways to improve the quality of th
 administered in 2014; therefore, there is no data for the agency to report for this year.
 Consistent with feedback from the Joint Committee on Ways and Means Subcommittee on Education, the Legislative Fiscal Office, and the Chief Financial Office, the Agency has assessed the
 adequacy of this performance measure and has requested to delete it for 2019-21, since it has not been found to be a meaningful or achievable measure of agency performance.
+actual target
 KPM #6
 RESIDENCY SUPERVISION
 - Percent of supervisors and residents who rate supervision process as "good" or "excellent" as effective preparation for competent and ethical professionals.
@@ -388,3 +399,4 @@ year.
 Consistent with feedback from the Joint Committee on Ways and Means Subcommittee on Education, the Legislative Fiscal Office, and the Chief Financial Office, the Agency has assessed the
 adequacy of this performance measure and has requested to delete it for 2019-21.  The Agency is requesting this to be replaced by a more meaningful and achievable measure of efficient
 application processing, one that will align this Board with its sister board, the Board of Licensed Professional Counselors and Therapists.
+actual target

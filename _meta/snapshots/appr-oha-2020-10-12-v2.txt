@@ -4,70 +4,104 @@ Reporting Year 2020
 Published: 10/12/2020 5:03:00 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 INITIATION OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received initiation of AOD treatment within 14 days of diagnosis.
+2
 ENGAGEMENT OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received two or more services within 30 days of initiation visit.
+3
 FOLLOW-UP AFTER HOSPITALIZATION FOR MENTAL ILLNESS
 - Percentage of enrollees 6 years of age and older who were hospitalized for treatment of mental health disorders and who were seen on an outpatient basis or were in intermediate
 treatment within seven days of discharge.
+4
 MENTAL, PHYSICAL, AND DENTAL HEALTH ASSESSMENTS FOR CHILDREN IN DHS CUSTODY
 - Percentage of children in DHS custody who receive a mental, physical, and dental health assessment within 60 days of the state notifying CCOs
 that the children were placed into custody with DHS (foster care).
+5
 FOLLOW-UP CARE FOR CHILDREN PRESCRIBED WITH ADHD MEDICATION (INITIATION)
 - Percentage of children newly prescribed attention-deficit/hyperactivity disorder (ADHD) medication who had at least three follow-up care visits within a 10-
 month period, one of which was within 30 days of when the first ADHD medication was dispensed
+6
 FOLLOW-UP CARE FOR CHILDREN PRESCRIBED WITH ADHD MEDICATION (CONTINUATION AND MAINTENANCE)
 - Percentage of children newly prescribed attention-deficit/hyperactivity disorder (ADHD) medication who had at least three
 follow-up care visits within a 10-month period, one of which was within 30 days of when the first ADHD medication was dispensed
+7
 30 DAY ILLICIT DRUG USE AMONG 6TH GRADERS
 - Percentage of 6th graders who have used illicit drugs in the past 30 days.
+8
 30 DAY ALCOHOL USE AMONG 6TH GRADERS
 - Percentage of 6th graders who have used alcohol in the past 30 days.
+9
 30 DAY ILLICIT DRUG USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used illicit drugs in the past 30 days.
+10
 30 DAY ALCOHOL USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used alcohol in the past 30 days.
+11
 30 DAY ILLICIT DRUG USE AMONG 11TH GRADERS
 - Percentage of 11th graders who have used illicit drugs in the past 30 days.
+12
 30 DAY ALCOHOL USE AMONG 11TH GRADERS
 - Percentage of 11th graders who have used alcohol in the past 30 days.
+13
 PRENATAL CARE (POPULATION)
 - Percentage of women who initiated prenatal care in the first 3 months of pregnancy.
+14
 PRENATAL CARE (MEDICAID)
 - Percentage of women who initiated prenatal care within 42 days of enrollment.
+15
 PATIENT CENTERED PRIMARY CARE HOME (PCPCH) ENROLLMENT
 - Number of members enrolled in patient-centered primary care homes by tier.
+16
 PQI 01: Diabetes Short-Term Complication Admission Rate -
+17
 PQI 05: COPD or Asthma in Older Adults Admission Rate -
+18
 PQI 08: Congestive Heart Failure Admission Rate -
+19
 PQI 15: Asthma in Younger Adults Admission Rate -
+20
 ACCESS TO CARE
 - Percentage of members who responded "always" or "usually" too getting care quickly.
+21
 MEMBER EXPERIENCE OF CARE
 - Composite measurement: how well doctors communicate; health plan information and customer service (Medicaid population).
+22
 MEMBER HEALTH STATUS
 - Percentage of CAHPS survey respondents with a positive self-reported rating of overall health (excellent, very good, or good).
+23
 RATE OF TOBACCO USE (POPULATION)
 - Rate of tobacco use among adults.
+24
 RATE OF TOBACCO USE (MEDICAID)
 - Percentage of CCO enrollees who currently smoke cigarettes or use tobacco every day or some days.
+25
 RATE OF OBESITY (POPULATION)
 - Percentage of adults who are obese among Oregonians.
+26
 EFFECTIVE CONTRACEPTIVE USE (POPULATION)
 - Percentage of reproductive age women who are at risk of unintended pregnancy using an effective method of contraception.
+27
 EFFECTIVE CONTRACEPTIVE USE (MEDICAID)
 - Percentage of reproductive age women who are at risk of unintended pregnancy using an effective method of contraception.
+28
 FLU SHOTS (POPULATION)
 - Percentage of adults ages 50-64 who receive a flu vaccine.
+29
 CHILD IMMUNIZATION RATES (POPULATION)
 - Percentage of children who are adequately immunized (immunization series 4:3:1:3:3:1:4).
+30
 CHILD IMMUNIZATION RATES (MEDICAID)
 - Percentage of children who are adequately immunized (immunization series 4:3:1:3:3:1:4).
+31
 PLAN ALL CAUSE READMISSIONS
 - Percentage of acute inpatient stays that were followed by an acute readmission for any diagnosis within 30 days and the predicted probability of an acute readmission for members 18 years and older.
+32
 ELIGIBILITY PROCESSING TIME - Median number of days processing time from date of request to eligibility determination.
+33
 OHP MEMBERS IN CCOs - Percent of Oregon Health Plan members enrolled in Coordinated Care Organizations.
+34
 CUSTOMER SERVICE - Percentage of OHA customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -122,6 +156,7 @@ Factors Affecting Results
 It is possible that the increased statewide emphasis on alcohol and drug use screening (SBIRT) due to the CCO incentive measure resulted in an increase in initiation of alcohol and drug treatment, as
 more individuals with risky or problematic substance use are identified and referred to treatment services. We may see improvement from 2020 on, as this was selected to be an incentive measure
 beginning in 2020, which will bring additional focus to this work.
+actual target
 KPM #2
 ENGAGEMENT OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received two or
@@ -155,6 +190,7 @@ is not directly comparable to previous years.
 Factors Affecting Results
 Nationally, performance on this measure is low, with a 2018 national Medicaid median of only 12.4%. We may see improvement from 2020 on in Oregon, as this was selected to be an incentive
 measure beginning in 2020, which will bring additional focus to this work.
+actual target
 KPM #3
 FOLLOW-UP AFTER HOSPITALIZATION FOR MENTAL ILLNESS
 - Percentage of enrollees 6 years of age and older who were hospitalized for treatment of mental health disorders and
@@ -187,6 +223,7 @@ of 4.4 percentage points from 2018, when the rate was 79.5%, and the second year
 Factors Affecting Results
 This measure used to be in the CCO Quality Incentive Program, for which CCOs earned incentive payments based on performance; however, in 2018 the public Metrics & Scoring Committee retired it
 from the incentive program. This measure should be monitored to determine if this two year decline reflects a real decline in care, or if other factors account for this change.
+actual target
 KPM #4
 MENTAL, PHYSICAL, AND DENTAL HEALTH ASSESSMENTS FOR CHILDREN IN DHS CUSTODY
 - Percentage of children in DHS custody who receive a mental, physical, and dental
@@ -219,6 +256,7 @@ the measure was first included in the CCO Quality Incentive Program, increasing 
 Factors Affecting Results
 Because this is a CCO incentive measure, CCOs across the state are making concerted efforts to improve performance. One factor driving improvement has been increased coordination between
 CCOs and local DHS branch offices. NOTE: 2013 not comparable to later years due to methodology change. In addition, dental assessments added in 2014.
+actual target
 KPM #5
 FOLLOW-UP CARE FOR CHILDREN PRESCRIBED WITH ADHD MEDICATION (INITIATION)
 - Percentage of children newly prescribed attention-deficit/hyperactivity disorder (ADHD)
@@ -253,6 +291,7 @@ NOTE: This measure was included in the CCO Quality Incentive Program, for which 
 Factors Affecting Results
 We have heard from providers that limiting the follow up visit to within the first 30 days is not well aligned with some of the current ADHD medications, which may require a 45 day initial prescription.
 Children with these longer initial prescriptions would fall outside of the 30 day window for this measure.
+actual target
 KPM #6
 FOLLOW-UP CARE FOR CHILDREN PRESCRIBED WITH ADHD MEDICATION (CONTINUATION AND MAINTENANCE)
 - Percentage of children newly prescribed attention-
@@ -288,6 +327,7 @@ Factors Affecting Results
 A number of CCO incentive measures as well as initiatives including the patient-centered primary care home model put greater emphasis on preventive care and well child visits. These efforts may
 result in children being more likely to engage with their primary care providers, leading to greater follow-up care for children prescribed medications for their ADHD. This measure is also notable for
 small denominators across the CCOs (with some having fewer than 30 children that meet these criteria); data shifts are more likely given these small numbers.
+actual target
 KPM #7
 30 DAY ILLICIT DRUG USE AMONG 6TH GRADERS
 - Percentage of 6th graders who have used illicit drugs in the past 30 days.
@@ -317,6 +357,7 @@ How Are We Doing
 Proposed deletion: The data source for this measure no longer exists. It has changed to the Student Health Survey (SHS) and this question is not on the 6
 grade version
 Factors Affecting Results
+actual target
 th
 KPM #8
 30 DAY ALCOHOL USE AMONG 6TH GRADERS
@@ -347,6 +388,7 @@ How Are We Doing
 Starting in 2020, the new Student Health Survey (SHS) was planning to collect data in even years. Due to COVID19, the SHS dataset will be available at the end of spring 2021 and results available in
 summer of 2021.
 Factors Affecting Results
+actual target
 KPM #9
 30 DAY ILLICIT DRUG USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used illicit drugs in the past 30 days.
@@ -377,6 +419,7 @@ Starting in 2020, the new Student Health Survey (SHS) was planning to collect da
 summer of 2021.
 Factors Affecting Results
 The data source is the new SHS - Student Health Survey, this question on the survey no longer includes marijuana use.
+actual target
 KPM #10
 30 DAY ALCOHOL USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used alcohol in the past 30 days.
@@ -406,6 +449,7 @@ How Are We Doing
 Starting in 2020, the new Student Health Survey (SHS) was planning to collect data in even years. Due to COVID19, the SHS dataset will be available at the end of spring 2021 and results available in
 summer of 2021.
 Factors Affecting Results
+actual target
 KPM #11
 30 DAY ILLICIT DRUG USE AMONG 11TH GRADERS
 - Percentage of 11th graders who have used illicit drugs in the past 30 days.
@@ -436,6 +480,7 @@ Starting in 2020, the new Student Health Survey (SHS) was planning to collect da
 summer of 2021.
 Factors Affecting Results
 The data source is the new SHS - Student Health Survey, this question on the survey no longer includes marijuana use.
+actual target
 KPM #12
 30 DAY ALCOHOL USE AMONG 11TH GRADERS
 - Percentage of 11th graders who have used alcohol in the past 30 days.
@@ -465,6 +510,7 @@ How Are We Doing
 Starting in 2020, the new Student Health Survey (SHS) was planning to collect data in even years. Due to COVID19, the SHS dataset will be available at the end of spring 2021 and results available in
 summer of 2021.
 Factors Affecting Results
+actual target
 KPM #13
 PRENATAL CARE (POPULATION)
 - Percentage of women who initiated prenatal care in the first 3 months of pregnancy.
@@ -505,6 +551,7 @@ Center for Health Statistics in their Annual Vital Statistic Report. These repor
 https://www.oregon.gov/oha/PH/BIRTHDEATHCERTIFICATES/VITALSTATISTICS/ANNUALREPORTS/VOLUME1/Pages/index.aspx.
 Data entered is preliminary for 2019, finalized data for 2019 will be available in December 2020.
 Factors Affecting Results
+actual target
 Women give a variety of reasons for not accessing early prenatal care. Women may not feel that early care is important, may not know they are pregnant, or may be experiencing barriers such as lack
 of insurance coverage, inability to get an appointment or unreliable transportation.
 KPM #14
@@ -537,6 +584,7 @@ Performance on timeliness of prenatal care declined from 92.6% in 2018 to 80.6% 
 Factors Affecting Results
 While this measure was an incentive measure for CY2018, in CY2019 it is no longer pay-for-performance. However, it is a state quality measure which OHA will continue to monitor and report.
 NOTE: Results prior to 2014 are not directly comparable to later years due to change in methodology.
+actual target
 KPM #15
 PATIENT CENTERED PRIMARY CARE HOME (PCPCH) ENROLLMENT
 - Number of members enrolled in patient-centered primary care homes by tier.
@@ -572,6 +620,7 @@ not
 Factors Affecting Results
 Coordinated care organizations are driving improvement on this measure through two main efforts: (1) working with contracted providers to go through the PCPCH recognition process, and (2)
 preferentially assigning members to certified PCPCHs.
+actual target
 KPM #16
 PQI 01: Diabetes Short-Term Complication Admission Rate -
 Data Collection Period: Jan 01
@@ -591,11 +640,17 @@ Actual
 No Data
 No Data
 Target
+139
+138
+138
+138
+138
 How Are We Doing
 The rate of adult members with diabetes who had a hospital stay because of a short-term problem from their disease declined from 222.4 in 2018 to 212.9 in 2019. Lower is better on this measure.
 Factors Affecting Results
 This measure is calculated using proprietary software from AHRQ, which was updated in 2018. Because of the changes that AHRQ made to the way this measure is calculated, data prior to 2018 are
 not directly comparable to later years.
+actual target
 KPM #17
 PQI 05: COPD or Asthma in Older Adults Admission Rate -
 Data Collection Period: Jan 01
@@ -615,11 +670,17 @@ Actual
 No Data
 No Data
 Target
+408
+404
+404
+404
+404
 How Are We Doing
 The rate of adult members (ages 40 and older) who had a hospital stay because of chronic obstructive respiratory disease or asthma decreased from 440.9 in 2018 to 439.3 in 2019.
 Factors Affecting Results
 This measure is calculated using proprietary software from AHRQ, which was updated in 2018. Because of the changes that AHRQ made to the way this measure is calculated, data prior to 2018 are
 not directly comparable to later years.
+actual target
 KPM #18
 PQI 08: Congestive Heart Failure Admission Rate -
 Data Collection Period: Jan 01
@@ -639,11 +700,17 @@ Actual
 No Data
 No Data
 Target
+232
+230
+230
+230
+230
 How Are We Doing
 The rate of adult members who had a hospital stay because of congestive heart failure increased from 362.7 in 2018 to 395.9 in 2019. Lower is better on this measure.
 Factors Affecting Results
 This measure is calculated using proprietary software from AHRQ, which was updated in 2018. Because of the changes that AHRQ made to the way this measure is calculated, data prior to 2018 are
 not directly comparable to later years.
+actual target
 KPM #19
 PQI 15: Asthma in Younger Adults Admission Rate -
 Data Collection Period: Jan 01
@@ -657,11 +724,13 @@ Report Year
 2022
 PQI 15: Asthma in Younger Adults Admission Rate
 Actual
+43
 37.90
 42.40
 No Data
 No Data
 Target
+48
 47.50
 47.50
 47.50
@@ -671,6 +740,7 @@ The rate of younger adult members (ages 18-39) who had a hospital stay because o
 Factors Affecting Results
 This measure is calculated using proprietary software from AHRQ, which was updated in 2018. Because of the changes that AHRQ made to the way this measure is calculated, data prior to 2018 are
 not directly comparable to later years.
+actual target
 KPM #20
 ACCESS TO CARE
 - Percentage of members who responded "always" or "usually" too getting care quickly.
@@ -718,6 +788,7 @@ can be monitored appropriately and is based upon a decision from the Metrics and
 Factors Affecting Results
 The number of Oregonians enrolled in Medicaid increased by more than 60 percent in 2014, predictably increasing demand for care. Access also declined slightly at the national level from 2013 to
 2014 (the 75-percentile declined from 88.0% in 2013 to 87.2%). This measure is included in the state's Medicaid demonstration agreement with CMS.
+actual target
 KPM #21
 MEMBER EXPERIENCE OF CARE
 - Composite measurement: how well doctors communicate; health plan information and customer service (Medicaid population).
@@ -761,6 +832,7 @@ that performance across the different age groups can be monitored appropriately 
 compared to that from 2018 forward.
 Factors Affecting Results
 NOTE: This was retired from the incentive measure set in 2017.
+actual target
 KPM #22
 MEMBER HEALTH STATUS
 - Percentage of CAHPS survey respondents with a positive self-reported rating of overall health (excellent, very good, or good).
@@ -808,6 +880,7 @@ groups can be monitored appropriately and is based upon a decision from the Metr
 Factors Affecting Results
 Prior to 2014, a higher percentage of adult members were eligible for Medicaid due to disability. With the influx of new, previously ineligible members in 2014, the proportion of members who feel
 healthier may have increased. However, there has been a decrease among adults since 2016.
+actual target
 KPM #23
 RATE OF TOBACCO USE (POPULATION)
 - Rate of tobacco use among adults.
@@ -837,6 +910,7 @@ How Are We Doing
 Due to COVID-19, the Behavioral Risk Factors Surveillance System dataset will be available at the end of October 2020 and results available in early November of 2020.
 Factors Affecting Results
 This measure reflects cigarette smoking or chewing tobacco.
+actual target
 KPM #24
 RATE OF TOBACCO USE (MEDICAID)
 - Percentage of CCO enrollees who currently smoke cigarettes or use tobacco every day or some days.
@@ -867,6 +941,7 @@ The percentage of members who self-reported smoking cigarettes or using tobacco 
 Factors Affecting Results
 This self-reported, survey-based measure was included in our previous CMS waiver, but was not included as a metric in the current 2017-2022 waiver; instead the current Medicaid waiver includes a
 different measure focused specifically on cigarette smoking prevalence, and sourced from electronic health records.
+actual target
 KPM #25
 RATE OF OBESITY (POPULATION)
 - Percentage of adults who are obese among Oregonians.
@@ -895,6 +970,7 @@ Target
 How Are We Doing
 Due to COVID-19, the Behavioral Risk Factors Surveillance System dataset will be available at the end of October 2020 and results available in early November of 2020.
 Factors Affecting Results
+actual target
 KPM #26
 EFFECTIVE CONTRACEPTIVE USE (POPULATION)
 - Percentage of reproductive age women who are at risk of unintended pregnancy using an effective method of contraception.
@@ -923,6 +999,7 @@ Target
 How Are We Doing
 Data not yet available. The 2019 Behavioral Risk Factor Surveillance System data set is expected to be released in October 2020 and this measure will be updated at that time.
 Factors Affecting Results
+actual target
 KPM #27
 EFFECTIVE CONTRACEPTIVE USE (MEDICAID)
 - Percentage of reproductive age women who are at risk of unintended pregnancy using an effective method of contraception.
@@ -955,6 +1032,7 @@ NOTE: data represents women ages 18-50
 Factors Affecting Results
 This was a CCO incentive measure from 2015 - 2019  (the incentive measure also included young women ages 15-17 in 2018 & 2019). The Metrics & Scoring Committee retired this measure from the
 incentive program in 2020.
+actual target
 KPM #28
 FLU SHOTS (POPULATION)
 - Percentage of adults ages 50-64 who receive a flu vaccine.
@@ -987,6 +1065,7 @@ Factors Affecting Results
 Oregon regions have marked differences in seasonal influenza immunization rates each season. In general, Southern Oregon counties and rural communities have lower adult influenza immunization
 rates than the Portland area, communities in the Willamette Valley, and Deschutes County. Among adults, non-senior women have higher influenza immunization rates than do non-senior men.
 Disparities in influenza immunization also exist based on race and ethnicity, with Latino adults having substantially lower immunization rates than other groups.
+actual target
 KPM #29
 CHILD IMMUNIZATION RATES (POPULATION)
 - Percentage of children who are adequately immunized (immunization series 4:3:1:3:3:1:4).
@@ -1016,6 +1095,7 @@ How Are We Doing
 Immunization rates among two year olds in Oregon were increasing in 2019, prior to the COVID pandemic in 2020. This increase in early immunization receipt shows the value of CCO incentive
 measures in leveraging immunization rate increases across the population.
 Factors Affecting Results
+actual target
 KPM #30
 CHILD IMMUNIZATION RATES (MEDICAID)
 - Percentage of children who are adequately immunized (immunization series 4:3:1:3:3:1:4).
@@ -1048,6 +1128,7 @@ Factors Affecting Results
 Beginning 2016, childhood immunization status was added to the Quality Incentive Program, which means CCOs could earn incentives for improving performance, and which likely drove improved
 outreach and workflows. This measure is limited to children who turn two during the measurement year and who have been continuously enrolled in an Oregon Health Plan CCO for at least the 12
 months preceding their second birthday, and may not be comparable to immunization rates for the general population.
+actual target
 KPM #31
 PLAN ALL CAUSE READMISSIONS
 - Percentage of acute inpatient stays that were followed by an acute readmission for any diagnosis within 30 days and the predicted probability of an
@@ -1081,6 +1162,7 @@ Factors Affecting Results
 As CCOs continue to focus on ensuring their members receive the appropriate care at the appropriate time in the appropriate place, many performance indicators are affected. As enrollment in
 patient-centered primary care homes continue to increase (see KPM #15), and CCOs and providers continue to emphasize the importance of coordinated, preventive care, post-discharge care is likely
 to be more appropriately addressed, resulting in a reduction in this readmission rate.
+actual target
 KPM #32
 ELIGIBILITY PROCESSING TIME - Median number of days processing time from date of request to eligibility determination.
 Data Collection Period: Jan 01
@@ -1094,12 +1176,21 @@ Report Year
 2022
 ELIGIBILITY PROCESSING TIME
 Actual
+1
+0
+2
 No Data
 No Data
 Target
+35
+31
+31
+31
+31
 How Are We Doing
 The processing time is low because Oregon uses an automated eligibility process.
 Factors Affecting Results
+actual target
 KPM #33
 OHP MEMBERS IN CCOs - Percent of Oregon Health Plan members enrolled in Coordinated Care Organizations.
 Data Collection Period: Jan 01
@@ -1132,6 +1223,7 @@ Factors Affecting Results
 For the enrollment period for the 2020 plan year, the OHA's first priority in assigning members shall be maintaining, to the greatest extent practical, ongoing primary care and behavioral health
 relationships. After assignment, the agency shall ensure members retain the right to choose a different CCO, if more than one is available in their area. The agency reported their transition plans to
 interim health care committees the end of 2019.
+actual target
 KPM #34
 CUSTOMER SERVICE - Percentage of OHA customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness,
 expertise, availability of information.
@@ -1222,6 +1314,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Results declined slightly from 2018, but are about the same as 2017 and up from 2015-16.
 Factors Affecting Results
 The number of respondents has significantly increased (tripled) the last year or two, which could have an impact on results

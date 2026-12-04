@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBLPCT_2017-09-27.pd
 source_filename: APPR_OBLPCT_2017-09-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5c04c96c16fe327103a5ab642ac7feedc79e2e784561f77ef4767238fa5b1ac0
+source_sha256: cc9373d3c3bfa3f5a68d92032bd7a93ae33028ec5741e0776fe43eb2b232e043
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,10 +64,13 @@ Reporting Year 2017
 Published: 9/27/2017 11:13:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of complaints presented to the Board within 90 days of receipt of complaint. -
+2
 CUSTOMER SERVICE
 -
 Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+3
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary

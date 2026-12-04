@@ -4,17 +4,26 @@ Reporting Year 2022
 Published: 9/28/2022 1:43:50 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Patron Service Transactions - Number of reference queries, document delivery and interlibrary loan requests, and outreach/instruction sessions to state agency employees.
+2
 State Agency Employee Use of Electronic Resources - Total yearly use of Government Information and Library Services electronic resources.
+3
 Talking Book and Braille Library Average Use by User - Total number of circulations per year divided by the number of registered users at the end of the fiscal year.
+4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
+5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
+7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Value of Talking Book and Braille Library
 - Percent of Talking Book users that strongly agree or agree that the Talking Book and Braille Library has added value to their life.
+9
 Ready to Read Participation - Total number of youth 0 – 14 years of age participating in a Ready to Read grant funded activity per year divided by Ready to Read grant funding per year.
+10
 Value of Library Support Programs and Services - Percent of Oregon library staff that strongly agree or agree that the services and programs offered by Library Support help them provide better library service to their community.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -76,6 +85,7 @@ our new patron verification system, leading to greater assistance in creating an
 most classes were well attended.
 Note: Reference transactions are reference questions put to our embedded librarians and “research assistance” includes all services associated with any of our staff working with
 patrons.
+actual target
 2019
 2020
 2021
@@ -86,8 +96,11 @@ Reference Transactions
 1727
 1944
 Time spent on reference transactions
+831
 hours
+757
 hours
+931
 hours
 758 hours
 Outreach Statistics
@@ -96,6 +109,10 @@ Outreach Statistics
 2021
 2022
 Outreach Presentations (classes)
+75
+120
+89
+112
 Outreach Participants
 1207
 1637
@@ -156,6 +173,7 @@ The most accurate measure of use is to look at each type of interaction separate
 A
 Search
 is when a user enters a search in an electronic resource.
+actual target
 An
 Action
 is when a user performs an action to access information related to a source.
@@ -186,6 +204,9 @@ Actual
 110.57
 106.30
 Target
+70
+70
+90
 How Are We Doing
 Talking Books patrons are borrowing far beyond the target for average books borrowed per user. This figure demonstrates the overall satisfaction that the patrons are finding the
 collection and service from the library. The average books borrowed per user is down by four books per patron this year.
@@ -194,6 +215,7 @@ In 2020, the Talking Books Library transitioned to a new circulation system that
 average number of books borrowed is likely a settling into more normal patterns as patrons become accustomed to this new service. In other words, at the beginning of FY21, all patrons
 were borrowing all at once, whereas it’s more common for patron usage to be more spread out, and this is what our FY22 data shows. There are high volume borrowers who return and
 borrow weekly or bi-weekly, and occasional borrowers who may only return and borrow items every few months.
+actual target
 KPM #4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
 Data Collection Period: Jul 01
@@ -224,6 +246,7 @@ users receive three cartridges at a time. Instead of two circulation technicians
 cartridge, requiring the work of only one circulation technician. This factor is what dropped the cost per circulation between 2020 and 2021. In FY22 the cost per circulation rose slightly
 due to two main factors: a small decrease in overall circulation (from 549,875 to 527,244) and increases to staff salaries and contracted services provided by the Department of
 Administrative Services.
+actual target
 KPM #5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
@@ -258,6 +281,7 @@ research projects canceled. In addition, some school library staff, the biggest 
 effects, combined with a continued decline in the number of certified school librarians in Oregon’s schools, are likely the biggest contributors to the steep decline in 2020 and 2021. The
 2021-22 school year shows a slight uptick in OSLIS usage, however, as school staff adapted to the pandemic. We also saw a significant increase in video views during the pandemic,
 which are not reflected here as the videos are hosted on third-party platforms. Time-strapped teachers needed high-quality, pre-packaged content for students.
+actual target
 KPM #7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
@@ -337,6 +361,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The customer satisfaction results are the averaging of the outward facing divisions of the State Library: Government Information and Library Services, Library Support and Development
 Services, and Talking Book and Braille Library. Averaged together, the State Library is above the target in all areas and a 2.4% increase over last year in the Overall customer satisfaction
 score.
@@ -371,6 +396,7 @@ Factors Affecting Results
 The results have dipped 1.6% points from the previous year. When the last survey was completed, the new system that allows many titles per cartridge was still relatively new and the
 users were likely still very excited about the opportunity to receive lots of books with no loan period restrictions. Now that the “new” has worn off, fluctuations of a single percentage
 point are noticeable but still not overly significant.
+actual target
 KPM #9
 Ready to Read Participation - Total number of youth 0 – 14 years of age participating in a Ready to Read grant funded activity per year divided by Ready to Read grant funding per year.
 Data Collection Period: Jul 01
@@ -402,6 +428,7 @@ Library programs such as storytimes and summer reading have been deeply affected
 2020, including their popular summer reading activities, and online programs on average were not as well-attended as in-person ones. However, in 2021, libraries had a chance to adapt
 their program safely, especially focusing on outdoor programming. With a public eager to go back to their libraries, involvement in Ready to Read grant-funded activities increased
 significantly, although still not to pre-pandemic levels. Both the grant reports and news coverage of library programming showed the many families happily participating in library events.
+actual target
 KPM #10
 Value of Library Support Programs and Services - Percent of Oregon library staff that strongly agree or agree that the services and programs offered by Library Support help them provide
 better library service to their community.
@@ -432,3 +459,4 @@ Factors Affecting Results
 Library Support was much more present in the minds of local libraires during the COVID-19 pandemic. They relied on us for information about how to safely respond to the pandemic,
 where to get resources and funding, and generally to be sympathetic ears about their challenges. The division also recently engaged in an evaluation and planning process that put our
 work front-and-center in the Oregon library community. Our staff’s heightened presence and involvement in both instances likely resulted in the uptick of support.
+actual target

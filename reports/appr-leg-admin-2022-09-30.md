@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2022-09-
 source_filename: APPR_LEG ADMIN_2022-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 003f90c93746575bc5f80934560576df2f7159abcafeb12dd68932c0b2cb69f6
+source_sha256: 98982bd5e742b21aaae17173be8595ae3615f193e59ef641e9788dbeaacb8ce2
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2022
 Published: 9/30/2022 9:26:35 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEBSITE - The percentage approval rating of website users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Performance Summary
@@ -181,6 +187,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Excellent and good ratings remain at our targets with 2022 yielding at or near highs since 2018.
 Factors Affecting Results
 The pandemic, Capitol closures and the CAMS construction project continue to be disruptors to the overall Legislative Administration operations.
@@ -215,6 +222,7 @@ How Are We Doing
 Satisfaction continues to be high and stable with maintaining our target goal.
 Factors Affecting Results
 Information Services focused heavily on continual improvements due to the pandemic. We are also preparing to return to supporting the unique requirements of an in-person Legislative process.
+actual target
 KPM #3
 WEBSITE - The percentage approval rating of website users.
 Data Collection Period: Jan 01
@@ -244,6 +252,7 @@ The approval rating is just below the target goal. There are often fewer respond
 Factors Affecting Results
 Results fluctuate noticeably between long session years and short session years. During Long Session years, there are more respondents. Comments typically related more to Legislative Process
 satisfaction and less to the rating of the web itself.
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -274,6 +283,7 @@ Continues to remain above the target rate.
 Factors Affecting Results
 Employees are not required to provide a response and may not fully represent the agency's rate.
 The size of the agency is relatively small resulting in percentages being significantly impacted by one employee in either direction.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -305,6 +315,7 @@ remain under the target.
 Factors Affecting Results
 Voluntary turnover has been steadily increasing over time, however in 2020 there was a complete void of separation dues to the uncertainty of the pandemic. 2022 is expected to be a market
 correction for 2021.
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -319,9 +330,20 @@ Report Year
 2022
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+4
+4
+4
+4
+4
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 Reached the goal for the current reporting year and are now appropriately staffed to be successful in the following year. It will take another threeyears to be able to reach target.
 Factors Affecting Results
 With a key position turning over just prior to the 2021 reporting period the office was not able to meet the deadlines defined by the Department of Administrative Services. Meeting the Gold Star
 requirements requires a steep learning curve and was earned for 2022.
+actual target

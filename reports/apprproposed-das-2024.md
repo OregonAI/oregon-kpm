@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DAS_2024.pdf
 source_filename: APPRProposed_DAS_2024.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5986fba4c287d7a62b9599a49cab49229e2bfc1f07eb18c02be676a49111629f
+source_sha256: 9f461a3c81f95f72a68be5b1e1343ea2ecc937c73e3a5720f5f54c3208a482b5
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,24 +63,35 @@ Reporting Year 2024
 Published: 11/6/2025 9:47:45 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+6
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+7
 INFORMATION SECURITY
 - Overall implementation of the Center for Internet Security’s (CIS) Implementation Group 1 controls and a select set of Implementation Group 2 controls, for which there are Enterprise services offerings. This rating is an
 aggregate score and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+8
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+9
 RISK MANAGEMENT - CFR - Annual statewide number of workers' compensation claims filed per 200,000 hours worked (aka, Claims Frequency Rate (CFR)).
+10
 DATA CENTER
 - Percentage of time systems are available.
+11
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -513,6 +524,11 @@ $2.63
 28.14%
 Quantity of Leases
 (negotiated in Salem)
+16
+13
+12
+9
+10
 10.00%
 Volume (Square footage in Salem)
 378,206
@@ -523,6 +539,11 @@ Volume (Square footage in Salem)
 48.33%
 Quantity of Leases
 (negotiated in *office portfolio)
+111
+77
+66
+90
+85
 -5.88%
 Volume (Square footage of *office portfolio)
 870,787
@@ -652,18 +673,24 @@ A recent industry study collected a metric that showed that, addressable spend t
 (1)
 . Since sourced spend is what is captured in
 OregonBuys, along with other factors identified in this document, we would recommend a different targets and measurements for future reporting to include:
+1
 .
 Adjust target for the first year of data collection, analysis, and reporting (2025) to be at 45%.
+1
 .
 Increase percentages to 60% to match industry “best-in-class” each year after
+2
 .
 Change the captured data being reported to show both small and intermediate procurement spend in a single measurement. This will still provide the aggregate value but will remove the
 challenge of classifying purchases as small or intermediate.
+1
 .
 This data could be delineated further into “DAS” and “DAS on behalf” of, to show what areas are seeing increases or decreases. This is the first data break that is available in
 OregonBuys.
+3
 .
 Measure the change Y-o-Y in number of requisitions entered into OregonBuys along with payments against invoices, broken down by agency.
+1
 .
 This will show the activity increase within the OregonBuys system.
 Factors Affecting Results
@@ -674,6 +701,7 @@ With the main impact of these limitations, that each system’s data is almost 1
 linking systems together with fields of data will allow interconnectivity with the other systems. We recognize however the need to further collaborate with other DAS offices to create additional
 interoperability between our current systems. We look forward to that endeavor.
 Citations:
+1
 .
 Bartolini, A. (2024).
 Procurement Metrics that Matter in 2024

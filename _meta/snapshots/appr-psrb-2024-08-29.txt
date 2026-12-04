@@ -4,14 +4,19 @@ Reporting Year 2024
 Published: 8/29/2024 4:32:04 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECIDIVISM RATE
 - Percentage of clients on conditional release per year convicted of a new felony or misdemeanor.
+2
 TIMELINESS OF HEARINGS
 - Percentage of hearings scheduled within statutory timeframes.
+3
 MAINTENANCE OF RELEASED CLIENTS
 - Percentage of conditional releases maintained in community per month.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary

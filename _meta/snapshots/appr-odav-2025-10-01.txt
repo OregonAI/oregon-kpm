@@ -4,13 +4,20 @@ Reporting Year 2025
 Published: 10/1/2025 11:25:03 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of runways in good or better condition. -
+2
 State-Owned Airports Visual Approach Surface Standards - Percent of state-owned airport approaches meeting or in the process of meeting visual approach surface standards excluding those with permanent terrain obstructions (such as hills or
 mountains).
+3
 Number of public use airport inspections conducted. -
+4
 Percentage of total Federal Funds obligated or spent. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 Percent of aircraft registered -
+7
 Percent of total best practices met by the board. -
 Performance Summary
 Green
@@ -63,6 +70,7 @@ Factors Affecting Results
 Several key factors can impact runway pavement conditions and program outcomes:
 Weather and Fire Conditions
 : Harsh or unpredictable weather or fire events can affect construction schedules and long-term pavement performance.
+actual target
 Availability of Matching Funds
 : Securing of matching funds from either ODAV or the airport sponsor, which can delay or influence the scope of projects.
 Construction Scheduling:
@@ -97,6 +105,7 @@ Factors Affecting Results
 The 28 state-owned airports each have 2 approaches and 8 of these have permanent obstructions.  Therefore, 48 airport approaches were measured.  Of these 46 have met the standard or have
 obstruction clearing planned and are in the process of meeting the standard.  The two approaches that are not in the process of meeting the standard have trees that are not located on airport
 property.
+actual target
 KPM #3
 Number of public use airport inspections conducted. -
 Data Collection Period: Jan 01
@@ -110,7 +119,17 @@ Report Year
 2025
 Airport Inspections
 Actual
+128
+131
+134
+135
+141
 Target
+144
+144
+143
+144
+141
 How Are We Doing
 ODAV completed 141 out of 141 inspections or 100%.  This is the first time that ODAV has reached 100% on this standard. This KPM measures the number of airports that have received inspections
 the past year in comparison with the total possible inspections. ODAV conducts 97 FAA sponsored inspections (5010s) over a three-year period. One third of the inspections are conducted annually
@@ -119,6 +138,7 @@ Factors Affecting Results
 In previous years the Owyhee Reservoir State Airport had several missed inspections due to it being inaccessible by land.  Recently ODAV has coordinated with the local sheriff's office to receive boat
 rides to the airport to conduct the quarterly inspections.  ODAV airports are spread throughout the state and often in very remote areas.  Conducting airport inspections takes a great deal of planning
 and coordination by ODAV's 4 airport operations staff.
+actual target
 KPM #4
 Percentage of total Federal Funds obligated or spent. -
 Data Collection Period: Jan 01
@@ -152,6 +172,7 @@ Factors Affecting Results
 ODAV owns and operates 28 public-use airports, with 12 of these being part of the National Plan of Integrated Airport Systems (NPIAS). Each non-primary NPIAS airport is eligible to receive up
 to $150,000 annually in Airport Improvement Program (AIP) grant funds for qualifying projects. Additionally, BIL funds, which were enacted in 2021, must be obligated by 2026, influencing project
 timelines and planning.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
@@ -242,6 +263,7 @@ Target
 91%
 91%
 How Are We Doing
+actual target
 ODAV strives to provide excellent customer service to all that are served by the agency. The agency's customer service ratings have been improving but have not reached the target of 91%.
 Additional questions were added to the survey this year to better understand the customers we serve. ODAV is improving communication and engagement including a new strategic plan, recent
 website update, a monthly newsletter and an increase in social media presence.
@@ -280,6 +302,7 @@ State-Owned Airports throughout the state as well as airport maintenance costs.
 Factors Affecting Results
 ODAV works in collaboration with the Department of Revenue to collect delinquent aircraft registration revenue. The agency is continually reviewing its collection process to see if any improvements
 can be made to increase efficiency.
+actual target
 KPM #7
 Percent of total best practices met by the board. -
 Data Collection Period: Sep 25
@@ -313,3 +336,4 @@ Factors Affecting Results
 Board members were asked to participate in an anonymous survey that asked fifteen yes or no questions addressing the Director and the Aviation Board Best Practices. These questions were based
 on LFO and DAS best board practice recommendations that cover the board's involvement with the agency including key communications, agency goals, policy making, board training, finances,
 budget as well as annual performance and review of the director. The Aviation Board is a 7-member board, and 5 members took the survey.
+actual target

@@ -4,14 +4,21 @@ Reporting Year 2023
 Published: 9/28/2023 1:42:06 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 ZERO EMISSION VEHICLE ADOPTION IN OREGON
 - Total ZEV registrations in the light-duty vehicle sector
+3
 APPLICATION PROCESSING - Percent of Energy Facility Siting applications reviewed and approved within administrative or statutory deadlines.
+4
 ENERGY USE BY STATE BUILDINGS - Electrical and fossil fuel energy use in state owned buildings by use type and building area.
+5
 GREENHOUSE GAS CONTENT OF OREGON'S ELECTRICITY AND STATIONARY FUEL - Carbon intensity of emissions in Oregon's electricity and stationary fuels.
+6
 TRANSPORTATION FUELS USED IN OREGON - Percentage of petroleum vs non-petroleum fuels used for on road transportation in Oregon
+7
 HOME ENERGY SCORING
 - Percent of Oregon population receiving a state authorized home energy score.
 Performance Summary
@@ -318,6 +325,11 @@ Actual
 41.200
 49.600
 Target
+51
+51
+51
+51
+51
 How Are We Doing
 HOW WE ARE DOING
 Results.

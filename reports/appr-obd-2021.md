@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBD_2021%20.pdf
 source_filename: APPR_OBD_2021 .pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: ce1c6317d2d614f3acdfaaa48f70e6a1e403fa5fefe119173d18bda094a6e4d2
+source_sha256: 4ac0ef26d1b235b6df9f6aa2abdc32717b522dc4bc66dde330020e1bacfe9c64
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2021
 Published: 9/30/2021 7:59:24 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -117,6 +122,7 @@ issues. One way to do this is to take continuing education courses during their 
 approximately 15% of all licensees per renewal cycle. Staff follows up with licensees to ensure all requirements are met.
 Factors Affecting Results
 Experienced staff work with our Licensees to communicate the requirements to be in compliance.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -131,6 +137,11 @@ Report Year
 2021
 Average time to Investigate Complaints
 Actual
+8
+7
+9
+8
+7
 Target
 3.50
 7.50
@@ -144,6 +155,7 @@ reasons: the number of treatment providers involved in the case, the complexity 
 Factors Affecting Results
 The total number of investigations opened in FY 2021 was 195, compared to 216 in FY 2020. The number of cases closed in FY 2021 was 205, compared to 286 in FY 2020. The case backlog has
 effectively ended and all new cases are opened and investigated in a timely manner.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -158,7 +170,17 @@ Report Year
 2021
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2021 we accomplished this goal. Altthough there were delays due to the pandemic and other agenices and entities working remotely. OBD Staff never did switch to remote work. OBD Staff
 continued to work in the downtown Portland office and were all designated "essential personnel" back in March 2020 and remain so at the time of this report. Once all requried documentation and
@@ -166,6 +188,7 @@ paperwork is completed, then licenses were issued with minimal delay due to OBD 
 Factors Affecting Results
 It is one of our priorities that applications and renewals be processed accurately and efficently. The delay in processing (not issuing) was due to a number of factors beyond OBD Staff control: US
 Postal Service delays, schools delaying classes and transmitting transcripts, testing agencies modifying tests and other issues due to the pandemic.
+actual target
 KPM #4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy,
 helpfulness, expertise, availability of information.
@@ -256,6 +279,7 @@ Target
 90%
 85%
 How Are We Doing
+actual target
 For FY 2021 we had better results overall than last year. In compliance with the Oregon Legislatures directive, the Board conducts a Customer Service Survey as one tool to determine the customer
 satisfaction with the accuracy of carrying out the statutory requirements and Mission of the Board.
 Factors Affecting Results
@@ -292,6 +316,7 @@ compliance with Best Practices Performance Measurements for Governing Boards and
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board reviewed the Board Best Practices at its August 20, 2021
 Board Meeting.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses

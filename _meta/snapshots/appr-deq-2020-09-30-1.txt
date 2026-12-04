@@ -4,26 +4,41 @@ Reporting Year 2020
 Published: 9/30/2020 12:12:40 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions (in tons).
+2
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+3
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+4
 Permit Timeliness - Issuance of new permits
 - Percentage of new air quality permits that are issued within timeliness targets.
+5
 Permit Timeliness - Issuance of Permit Modifications
 - Percentage of air quality permit modifications issued within the target timeliness period.
+6
 Permit Timeliness - Current Permits
 - Percent of air quality permits that are current (not on administration extension)
+7
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+8
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+9
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+10
 CLEANUP - Properties with known contamination cleaned up
+11
 MATERIALS MANAGEMENT - Waste generation
+12
 MATERIALS MANAGEMENT - Waste recovery
+13
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+15
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Performance Summary
 Green
@@ -52,19 +67,25 @@ Report Year
 2020
 Quantity of diesel particulate emissions (in tons)
 Actual
+0
+0
 2,486
 No Data
 2,394
 Target
 1,175
+250
+250
 2,069
 1,837
 How Are We Doing
 Diesel particulate matter is a known human carcinogen. Although there is a particular health risk for those exposed to diesel particulate in the workplace, about 92 percent of Oregon's population face
 an exposure health risk of some kind, based on the 2011 U.S. Environmental Protection Agency National Air Toxics Assessment, the most recent data available.
 The measure reflects the anticipated decline in diesel engine emissions over time attributable to following factors:
+1
 .
 The natural turnover of older, higher emitting trucks and equipment
+2
 .
 The early replacement and retrofitting of older diesel trucks and equipment that occur because of grants the agency distributes
 Diesel engine emissions in Oregon remain slightly above the target.  DEQ derives the data for this measure from an assessment of all air pollutants from all sources in the state that EPA
@@ -89,10 +110,30 @@ Report Year
 2020
 a. National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+144
+6
+191
+154
+37
 Target
+20
+20
+20
+20
+20
 b. National Standards Number of days when air is unhealthy for all groups
 Actual
+60
+1
+177
+166
+9
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 NOTE: The 2020 report is based on data from calendar year 2019
 DEQ strives to fully protect public health for sensitive populations from outdoor air pollution. The measure was developed in 2006 to reflect the annual trend in actual air quality for the general
@@ -131,10 +172,30 @@ Report Year
 2020
 a. Air Toxics Trends in Large Communities
 Actual
+14
+0
+11
+11
+10
 Target
+10
+9
+9
+9
+7
 b. Air Toxics Trends in Smaller Communities
 Actual
+10
+9
+10
+8
+10
 Target
+7
+7
+7
+7
+5
 How Are We Doing
 NOTE: 2020 report year is based on data from calendar year 2019.
 Air toxics are chemicals in the air we breathe that are known or suspected to cause cancer or other detrimental health effects in people. Using current medical studies, DEQ has established threshold
@@ -806,25 +867,35 @@ Prior to Covid-19 pandemic, DEQ staff were co-located with the Governor's Coordi
 Oregon colleges or nearby communities. We focused on coordination of agencies on regional projects, identification of financial and project support to communities, removal of obstacles, and
 issuance of permits. Beginning in March 2020, the RST met virtually with communities and switched our focus to health measures and economic recovery.
 There were several comments related to DEQ's performance as a RST member. Below is summary of some of the survey feedback.
+1
 .
 Responsive and creative
+2
 .
 Cooperative mindset and problem solvers
+3
 .
 Highly qualified and focus on good service
+4
 .
 Provided ok service
+5
 .
 Interactions go smoother
 actual target
+6
 .
 Assists with navigating DEQ's resources
+7
 .
 Not very good to work with
+8
 .
 Thorough with information provided
+9
 .
 Helped moved permits along
+10
 .
 Little quicker and more clearer with information or services
 Factors Affecting Results

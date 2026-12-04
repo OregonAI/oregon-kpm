@@ -4,14 +4,20 @@ Reporting Year 2021
 Published: 9/28/2021 10:27:36 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 HAZARD AND RISK ASSESSMENT COMPLETION - Percent of population residing in Oregon Urban Growth Boundary Areas (UGBs) that have completed geologic hazard and risk assessments that are suitable to initiate Department of Land
 Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding hazards.
+2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
+3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
+4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
 Performance Summary
@@ -57,7 +63,9 @@ KPM # 1 was legislatively approved during the 2017 Legislative Session and track
 hazard and risk assessments that are suitable to initiate Department of Land Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding
 hazards.
 The agency has completed 100% of the target for 2021.
+Factors Affecting Results
 The completion of hazard and risk assessments are dependent on funding from local, state, and federal resources.
+actual target
 KPM #2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
@@ -84,7 +92,9 @@ Target
 How Are We Doing
 KPM # 2 was legislatively approved during the 2017 Legislative Session and tracks the completion of high resolution geologic maps in Oregon's nominal inhabited area.
 The agency has completed 96% of the target for 2021.
+Factors Affecting Results
 Creating high resolution geologic maps in nominal inhabited areas are dependent on funding from local, state, and federal resources.
+actual target
 KPM #3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01
@@ -110,7 +120,9 @@ Target
 How Are We Doing
 KPM # 3 was legislatively approved during the 2017 Legislative Session and tracks the percentage of Oregon with lidar data at USGS quality level 2 or better.
 The agency has completed 104% of the target for 2021.
+Factors Affecting Results
 Obtaining lidar data is dependent on funding through local, state, and federal resources.
+actual target
 KPM #4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
 Data Collection Period: Jul 01
@@ -139,7 +151,9 @@ mine sites inspected during the first half of the biennium is 50% of the total n
 half and second half of the biennium) is 100% of the total number of permitted mine sites. The 2021 data represents the percentage of the total number of permitted mine sites inspected during the
 entire biennium.
 The agency has completed 15% of the "100%" biennial target.
+Factors Affecting Results
 Completing sites inspections is dependent on funding and staffing resources.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -231,6 +245,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 For each category, the agency has obtained:
 90% of the "Helpfulness" target in 2021;
 93% of the "Overall" target in 2021;
@@ -238,6 +253,7 @@ For each category, the agency has obtained:
 91% of the "Expertise" target in 2021;
 89% of the "Availability" target in 2021; and
 88% of the "Timeliness" target in 2021.
+Factors Affecting Results
 Customer survey responses were gathered in response to an online survey program from the agency's stakeholders. Multiple factors can influence response rates. Opportunities to improve customer
 survey engagement is a continuing focus moving forward. In total, the agency received 151 customer survey responses in 2021.
 KPM #6
@@ -273,4 +289,6 @@ periodically reviews key financial information and audit findings; 10) The Board
 controls; 12) The Board members act in accordance with their roles as public representatives; 13) The Board coordinates with others where responsibilities and interests overlap; 14) The Board
 members identify and attend appropriate training sessions; 15) The Board reviews its management practices to ensure best practices are utilized.
 The agency has completed 100% of the 2021 target.
+Factors Affecting Results
 The Board may elect to provide factors affecting results during the 9/17/21 Board meeting.
+actual target

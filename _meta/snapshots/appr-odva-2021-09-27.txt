@@ -13,11 +13,16 @@ Loan Program - Loan Origination. Increase the loan origination volume to $45 mil
 Oregon Veterans Homes - Maintain an occupancy rate of at least 80% for licensed beds in both Veteran Homes.
 2b
 Oregon Veterans Homes - Maintain below-market veteran private pay rates.
+3
 Veteran Services - Disability Compensation and Pension Benefits - Amount of average U.S. Department of Veterans Affairs (federal VA) disability and pension compensation received per Oregon Veteran who receives these benefits.
+4
 Veteran Services - Power of Attorney (POA)
 - Number of powers of attorney granted by veterans to veteran service officers and the Department.
+5
 Customer Satisfaction - Percentage of customers rating their satisfaction with the Oregon Department of Veterans' Affairs customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and availability of information.
+6
 Best Practices - Percent of total applicable best practices met by the Board.
+7
 Reducing Veteran Homelessness - Percentage of veteran homeless households who exited into permanent housing and retained that housing for six months or longer.
 Performance Summary
 Green
@@ -65,6 +70,7 @@ Factors Affecting Results
 The Department has historically had a lower percentage of loan accounts that were 90 or more days delinquent or in foreclosure as compared to other lenders. This lower percentage of serious
 delinquent accounts is a factor of prudent loan underwriting and timely contact with borrowers experiencing payment difficulties. The reason for the slight increase from the previous year was directly
 related to the reduction in the number of loans in the servicing portfolio.
+actual target
 KPM #1b
 Loan Program - Loan Origination. Increase the loan origination volume to $45 million or more in new loans per year.
 Data Collection Period: Jul 01
@@ -96,6 +102,7 @@ origination volume for 2021
 Factors Affecting Results
 The open market interest rates remained at historic lows during 2021. Generally, ODVA has higher loan origination production when there is greater differential between the rates ODVA is able to
 provide and rates in the conventional market. Additionally, the volume of houses available for sale was very low - limiting the opportunities for buyers to purchase a home.
+actual target
 KPM #2a
 Oregon Veterans Homes - Maintain an occupancy rate of at least 80% for licensed beds in both Veteran Homes.
 Data Collection Period: Jul 01
@@ -132,6 +139,7 @@ suspension of admissions of new residents at the Veterans' Homes during the past
 The Veterans' Homes are limited to admitting only eligible veterans, spouses and parents that medically require skilled-nursing care. Due to federal regulation, 75% of the occupancy in each
 Veterans' Home must be veterans. Both Veterans' Homes provide high-quality care that honors veteran service and is sensitive to military culture and aging issues. Both Veterans' Homes also have
 endorsed memory care communities, which is very rare for nursing homes in Oregon.
+actual target
 KPM #2b
 Oregon Veterans Homes - Maintain below-market veteran private pay rates.
 Data Collection Period: Oct 01
@@ -163,6 +171,7 @@ Factors Affecting Results
 The factors influencing the veteran private pay rates generally include traditional cost drivers in the long-term industry including the needs of the veteran requiring care and reimbursement from the
 Federal VA/Medicare/Medicaid sources. Inherent in these factors are the critical costs of recruiting, training and maintaining a qualified nursing workforce who provide care to residents in the
 Veterans’ Homes. Due to the COVID-19 Pandemic, private pay rates in the future may continue to increase to cover the additional costs of care during these unprecedented times.
+actual target
 KPM #3
 Veteran Services - Disability Compensation and Pension Benefits - Amount of average U.S. Department of Veterans Affairs (federal VA) disability and pension compensation received per
 Oregon Veteran who receives these benefits.
@@ -200,6 +209,7 @@ The factors influencing the dollar amount of a disability compensation and pensi
 Officer and board hearings officer) and the type of claim (disability compensation or pension) presented to the USDVA.  Other factors include the age and overall health of veterans.  For instance,
 older veterans may receive a pension benefit, which is designed to support them by augmenting fixed incomes burdened by exceptionally high out of pocket medical costs such as assisted living
 facilities, or to prevent homelessness for those veterans with an extremely low income.
+actual target
 KPM #4
 Veteran Services - Power of Attorney (POA)
 - Number of powers of attorney granted by veterans to veteran service officers and the Department.
@@ -239,6 +249,7 @@ Factors Affecting Results
 The primary factor affecting recent results was a 2015 directive from the USDVA mandating that all historical POA’s older than five years old be renewed. These POA renewals resulted in substantial
 increases to the total number of POAs filed between 2015-2016 as established clients had to be refreshed. Starting in 2017 and continuing into 2020, the number of new POA filings began to average
 to totals typically seen prior to 2015. Due to the leveling off of POA’s, after the required refresh from USDVA, the Oregon state legislature has adopted new targets for this KPM beginning in FY22. In
+actual target
 FY22 the new target goal will be 7,100 POAs, and in FY23 the new target goal will be 7,650.
 Despite the reduction in total POA’s and decrease in overall population of veterans as Oregon’s veteran population age, outreach efforts to underserved veteran’s population has improved. For
 example, over 1,200 new claims submitted in FY21 for houseless, elderly, and extremely low income veterans as well as surviving spouses. Additionally, there were over 3,300 new appeals and
@@ -336,6 +347,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 96% of those surveyed indicated their overall satisfaction with the Department to be excellent or good.
 Factors Affecting Results
 Some customers mistake the Oregon Department of Veterans' Affairs for the U.S. Department of Veterans' Affairs (Federal VA). The Department advocates for veterans to help them obtain their
@@ -371,6 +383,7 @@ Factors Affecting Results
 Not all the Boards and Commissions Best Practice Key Performance Measures apply to the Veterans' Affairs Advisory Committee because it is not a board or a commission with authority over the
 Department. The Advisory Committee acts in an advisory role and therefore five Best Practice Criteria are not applicable and will not be used to calculate the Department's outcome on this
 performance measure. The Advisory Committee does meet 100 percent of the 10 Best Practice Criteria that are applicable.
+actual target
 KPM #7
 Reducing Veteran Homelessness - Percentage of veteran homeless households who exited into permanent housing and retained that housing for six months or longer.
 Data Collection Period: Jul 01
@@ -408,6 +421,7 @@ these issues over time.
 As with all programs this last year, COVID-19 impacted program delivery. While traditional Homeless Services Programs at OHCS have continued, there have been multiple new COVID related
 emergency rental assistance programs. These programs have been larger in scale than other previous rental assistance programs. Due to the emergency nature of these programs a more limited set
 of data is collected—and in particular the six month follow up is not required. Therefore, these programs do not factor into the KPM, but it is important to note the history investments in rental
+actual target
 assistance over the last year.
 Obstacles to continue meeting the 80 percent goal include: difficult economic circumstances, high unemployment rates, a shortage of affordable housing units, low rental vacancy rates, impacts from
 COVID -19, and poor data quality and collection over the past several years. Many of these challenges are systemic and OHCS and partners will continue to increase the rates of housed Veterans.

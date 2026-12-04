@@ -4,13 +4,18 @@ Reporting Year 2023
 Published: 9/29/2023 4:14:17 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLUTION OF COMPLAINTS
 - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 TIMELY LICENSING - Percent of licensing applications processed within target.
+5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -60,6 +65,7 @@ while new cases were opened and worked in the new database.  During FY 23, the I
 investigators complete investigations and present reports to the Board in as timely a manner as possible.  This includes gathering all information necessary (including consultant reviews and
 witness interviews) to enable the Board to make informed and appropriate actions for violations of the Nurse Practice Act.  At this time, department leadership is stable and staff work is less
 divided between the two databases.  We expect to see a better result on this measure next fiscal year.
+actual target
 KPM #2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
@@ -92,6 +98,7 @@ Factors Affecting Results
 In its investigative and disciplinary process, the Board works to determine what factors lead to the violation of the Nurse Practice Act.  Disciplinary action is based on addressing those factors to the
 greatest extent possible.  Many situations can be resolved through additional education or monitored practice.  In other situations that are not suitable to remediation, the Board action is more
 punitive in nature as a deterrent to any such future violations.
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
@@ -183,6 +190,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The stresses affecting Oregon’s nurses and nursing assistants in the wake of the COVID public health emergency had a definite effect on the agency’s customer service scores. The agency fell
 short of all FY 2023 customer service targets.  We set our customer service expectations high, however the reality of the public health emergency and the need for more nurses to be able to work
 in Oregon made it more difficult to meet them.  As our customer base is very large, at more than 100,000 people, 100 percent satisfaction may not be attainable.
@@ -228,6 +236,7 @@ Factors Affecting Results
 The agency underwent a database transition in October 2022, which greatly affected license processing.  In addition, the agency was still coping with the unprecedented number of endorsement
 applications received in our office following the Covid emergency, which further challenged staff.  At this point, processing has returned to normal, so we expect our 2024 score to reflect our usual high
 standard.
+actual target
 KPM #5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -259,3 +268,4 @@ Factors Affecting Results
 Due to the executive director's retirement, the ED evaluation measure was not counted in the overall total.  All other criteria were met.  The criteria being evaluated includes executive director
 performance expectations and feedback, strategic management and policy development, and fiscal oversight and board management. Board members discuss fiscal, oversight, and governance
 issues at Board meetings on a regular basis. The Board president frequently communicates with the agency executive director on various issues.
+actual target

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BOPPPS_2022.pdf
 source_filename: APPR_BOPPPS_2022.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 2647201cca552f370f480cc7d9edbc30a036de970895002b42b04aeba0fefade
+source_sha256: a021acaacc7541c32534de3a361a04eeea28b6746a01282ad3331b9738f53d3d
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,17 @@ Reporting Year 2022
 Published: 12/22/2023 4:15:02 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of inspected pharmacies that are in compliance annually. -
+2
 Percentage of individual and facility licenses that are issued within 30 days. -
+3
 Percent of pharmacies inspected every two years. -
+4
 Average number of days to complete an investigation from complaint to board presentation. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness, Expertise, and Availability of Information.
+6
 Board Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -119,6 +125,7 @@ Virtual inspections take more time than in person inspections due to the time to
 increased COVID-19 services.
 Compliance staff' focus was on responding to COVID-19 questions and the many rule or guidance changes that impacted licensees/registrants throughout the year.  COVID-19 had a significant
 impact on pharmacies due to staff shortages and changing rules due to the public health emergency.
+actual target
 KPM #2
 Percentage of individual and facility licenses that are issued within 30 days. -
 Data Collection Period: Jan 01
@@ -147,6 +154,7 @@ Applications that required compliance department and board review were also impa
 go before the board for review. This delayed the review and approval of applications when required.  Additionally, the compliance staff is seeing that case complexity is changing, which causes
 increased time for investigations and board review, which has contributed to the increase in days to issuance/ or denial depending on the board decision.
 Board staff is focusing on improving communication with applicants and updating processes within the agency to streamline the licensure process to meet the key performance measure targets.
+actual target
 KPM #3
 Percent of pharmacies inspected every two years. -
 Data Collection Period: Feb 01
@@ -175,6 +183,7 @@ changes that impacted licensees/registrants throughout the year.  COVID-19 had a
 health emergency.
 Compliance Officers have resumed in person inspections in 2022 and anticipate successfully achieving a 100% of in-state retail and institutional pharmacy inspections by the end of the inspection
 year 1/30/2022.
+actual target
 KPM #4
 Average number of days to complete an investigation from complaint to board presentation. -
 Data Collection Period: Jan 01
@@ -188,7 +197,17 @@ Report Year
 2022
 Number of days to process complete investigation from complaint to Board presentation.
 Actual
+106
+103
+102
+141
+123
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The total number of investigatory cases from January 1, 2021 - December 31, 2021 was 841, which is a increase of 145 from 2020. This number is inclusive of all cases, which include those initiated
 from inspection results, licensee and registrant application cases, drug diversion and theft cases, impairment cases, unprofessional conduct cases and all consumer complaints. Cases are triaged to
@@ -197,6 +216,7 @@ a decrease of 18 days from 2020 and 3 days from the statutory requirement of 120
 Factors Affecting Results
 Continuous quality process improvements and redirected resources allowed for greater focus on investigations during 2021, which helped see improvement for this measure.  An additional
 Compliance Officer position is being requested in the 2023-25 Agency Request Budget to address increased case workload.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness,
 Expertise, and Availability of Information.
@@ -287,6 +307,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 We emailed a link to the SurveyMonkey Customer Service Survey to board customers that obtained a new license between the dates of January 1, 2021 and December 31, 2021.  We utilized
 the tools in Survey Monkey to directly email the survey link to 3060 new licensees.  329 individuals either fully completed or partially completed the survey.  This represents an overall response
 rate of 10.8%.  This is a .3% decrease from the 2020 overall response rate of 11.1%.
@@ -332,3 +353,4 @@ The Board regularly works to follow best practices.  The Executive Director prov
 Factors Affecting Results
 This year, six out of nine members participated in providing feedback for this measure, two positions were vacant at the time of the survey. There was a dissenting response on two questions making it
 impossible to achieve the 100% target.  The opportunity to regularly orient the Board to best practices and answer questions is very useful.
+actual target

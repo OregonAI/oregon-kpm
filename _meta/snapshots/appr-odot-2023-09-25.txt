@@ -4,19 +4,32 @@ Reporting Year 2023
 Published: 9/25/2023 4:34:41 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities and Serious Injuries Rate - Traffic Fatalities and Serious Injuries per 100 million vehicles miles traveled (VMT).
+2
 Pavement Condition - Percent of pavement centerline miles rated “fair” or better out of total centerline miles in the state highway system
+3
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+4
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+5
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+6
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+7
 Transit Rides - Average number of transit rides each year per Oregonian
+8
 Pedestrian and Bicycle Facilities Index - Percent of miles of ODOT priority pedestrian and bicycle corridors in fair or better condition and percent of miles of ODOT priority pedestrian and bicycle corridors that meet target crossing spacing.
+9
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+10
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+11
 Disadvantaged Business Enterprise Utilization - Percent of ODOT Awarded Contracts to Oregon Disadvantaged Business Enterprises (DBEs)
+12
 DMV Service Index - The number of DMV service performance measures trending positive by meeting their goal
+13
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -259,7 +272,17 @@ Report Year
 2023
 Mobility
 Actual
+500
+520
+210
+322
+362
 Target
+525
+540
+550
+570
+580
 How Are We Doing
 There are two types of delay caused by traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion due to events
 such as traffic incidents, weather, and construction work zones. Much of the demand for transportation is influenced by economic activity, which is beyond public-sector control. However, there are
@@ -361,6 +384,11 @@ Actual
 11.70
 14.40
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 While outperforming the national average on rides per capita, Oregon has seen a substantial decline in public transit use because of COVID-19. Complete 2023 data is not yet available, but ridership
 was at its lowest in the spring and summer of 2021 and started rebounding during 2022. Increasing ridership is an ODOT priority, but it may take several years before it returns to pre-COVID levels.
@@ -614,6 +642,7 @@ DMV Service Index
 Actual
 2.85
 Target
+4
 How Are We Doing
 (This KPM was recently approved during the most recent Legislative Session, however we are able to provide data on performance for Jan-Dec 2022) We continue to achieve high overall customer
 service ratings. On the whole, we continue to provide customers with good to excellent service. The average index overall for 2022 is 2.85. Our goal is to meet or exceed is 4. There are no other states

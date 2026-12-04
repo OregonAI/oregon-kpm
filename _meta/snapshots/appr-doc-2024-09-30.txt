@@ -4,25 +4,41 @@ Reporting Year 2024
 Published: 9/30/2024 10:41:21 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Measure 17 compliance - Percentage of Adults in Custody (AIC) in compliance with 40-hour work/education requirements of the constitution (M17)
+2
 Successful Completion of Treatment, Education, and/or Cognitive Programming - Percentage of moderate/high-risk released Adults in Custody (AIC) with an identified education, cognitive, or treatment need who successfully completed at least one of
 the identified need programs before release.
+3
 Recidivism - Percent of offenders: 1. Arrested for a new crime within 3 years of release from a facility to parole/post-prison supervision;
 2. Convicted of a new misdemeanor or felony within 3 years of release from a facility to parole/post-prison
 supervision; AND 3. Incarcerated for a new felony within 3 years of release from a facility to parole/post-prison supervision
+4
 Staff Assaults - The number of Class 1 assaults on individual staff per year.
+5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
+6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
+7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
+8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
+9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
+10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
+11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 Offsite Medical Healthcare - Percent of total Adult in Custody (AIC) healthcare encounters that occur offsite.
+13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
+14
 Criminal Assaults - Number of employees charged with or convicted of assault under ORS Chapter 163
+15
 Use of Force - Number of incidents of excessive use of force
+16
 Adult in Custody (AIC) and Adult on Supervision (AOS) case plans - Percentage of AICs and AOS meeting the needs identifed within their case plans
 Performance Summary
 Green
@@ -77,6 +93,7 @@ available to finance those activities, coupled with continued restrictions barri
 the expansion of relevant work opportunities offered through public and private partnerships. Similar to the previous reporting period, over 2,200 AICs completed more than 120 hours of OCE training,
 with approximately 1,350 AICs participating in OCE programs at any given time. While the Department and OCE add positions every year, fluctuation in the AIC population across institutions inhibits
 the Department’s ability to increase the percentage assigned to qualifying assignments.
+actual target
 KPM #2
 Successful Completion of Treatment, Education, and/or Cognitive Programming - Percentage of moderate/high-risk released Adults in Custody (AIC) with an identified education, cognitive,
 or treatment need who successfully completed at least one of the identified need programs before release.
@@ -99,6 +116,7 @@ How Are We Doing
 This KPM is being replaced by KPM number 16, as approved in 2022.  However, DOC currently does not have a method of calculating either measure, although work is being done to establish the
 necessary data sources for KPM 16.
 Factors Affecting Results
+actual target
 KPM #3
 Recidivism - Percent of offenders: 1. Arrested for a new crime within 3 years of release from a facility to parole/post-prison supervision;
 2. Convicted of a new misdemeanor or felony within 3
@@ -160,6 +178,7 @@ and county community corrections agencies utilize the Women’s Risk Need Assess
 system improvements have been made to better target in-prison interventions and to conduct more careful and coordinated release planning. In addition, community corrections agencies statewide
 continue to work collaboratively with the department to enhance the effective and efficient transition of AICs from prison to our communities. Such efforts are centered on a commitment to implement
 and enhance evidence-based practices throughout Oregon’s criminal justice system.
+actual target
 KPM #4
 Staff Assaults - The number of Class 1 assaults on individual staff per year.
 Data Collection Period: Jul 01
@@ -173,13 +192,24 @@ Report Year
 2024
 Staff Assaults
 Actual
+121
+114
+61
+115
+125
 Target
+80
+80
+80
+80
+80
 How Are We Doing
 We are over our target by 45 incidents.  This number may be subject to correction, as our database transitioned during the last two months of the data-collection period, and we're still catching up with
 making the statistical information available and accurate in the new system.
 Factors Affecting Results
 It appears that approximately 85 percent of the incidents were at CCCF or OSP.  This relates directly to AICs with a Severe Mental Health diagnosis at both locations, specifically in the Special
 Housing Units, Behavioral Health Units, and the Mental Health Units.
+actual target
 KPM #5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
 Data Collection Period: Jul 01
@@ -193,12 +223,23 @@ Report Year
 2024
 Walk-a-Ways
 Actual
+2
+2
+5
+4
+1
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 We had a single walk-a-way from our Central Distribution Center.  The AIC was out of our custody for approximately 13 minutes.
 Factors Affecting Results
 Screening and classification reviews continue to be done. There were no indicators in this walk-a-way that would have caused staff to anticipate the incident. The department continues to refine our
 classification tool to ensure adults in custody are correctly classified and are appropriate for minimum custody facilities.
+actual target
 KPM #6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
@@ -229,6 +270,7 @@ The agency is heading in the right direction in terms of Energy Use Intensity (E
 Factors Affecting Results
 The primary factors affecting the agency’s EUI are AIC population, system upgrades, and energy conservation efforts. Energy conservation efforts are ongoing and have been effective, but aging
 building envelopes are not conducive for standard energy efficiencies. Therefore, aging facilities will continue to hinder the agency’s progress on reducing energy usage.
+actual target
 KPM #7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
 Data Collection Period: Jul 01
@@ -242,6 +284,11 @@ Report Year
 2024
 Adult in Custody (AIC) Misconducts
 Actual
+928
+803
+699
+799
+963
 Target
 1,300
 1,300
@@ -253,6 +300,7 @@ We are under our target by 337.
 Factors Affecting Results
 The use of the Oregon Way and a focus on managing AIC behavior through de-escalating skills, lower levels of accountability including the use of short-term cell-ins, education, and better modeling.
 In addition, institutions utilize resource teams to work with our most difficult-to-manage mental health AICs.
+actual target
 KPM #8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
 Data Collection Period: Jul 01
@@ -266,11 +314,22 @@ Report Year
 2024
 Annual escapes from secure-custody facilities
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 We had zero secure-custody escapes.
 Factors Affecting Results
 Security practices, secure perimeters, frequent self-audits, and equipment maintenance work together to maintain the in-custody status of AICs across the state.
+actual target
 KPM #9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
 Data Collection Period: Jul 01
@@ -284,13 +343,24 @@ Report Year
 2024
 The number of escapes from DOC unarmed perimeter facilities
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 We met the target Number of zero. Our performance measure will indicate how well our institutions are functioning. The department continues to refine our classification tools to ensure adults in
 custody are correctly classified and are appropriate for minimum custody housing.
 Factors Affecting Results
 Annual Security Audits are conducted to test and review our security practices to guard against breaches in security. We also continue to refine classification tools to ensure adults in custody are
 correctly classified and are appropriate for minimum custody housing.
+actual target
 KPM #10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
 Data Collection Period: Jan 01
@@ -328,6 +398,7 @@ policy requirements to be approved for Short-Term Transitional Leave.
 Regardless of whether Non-Prison Leave or Short-Term Transitional Leave, participants are closely monitored for compliance with their transition plans while in the community. The higher the
 percentage of successful completions, the greater the success.
 For the 2023-2024 reporting period, the transitional leave completion rate for STTL decreased slightly (82.54%) when compared with the 2022-2023 reporting period (83.9%). The completion rate for
+actual target
 AIP Non-Prison Leave during 2023-2024 decreased (89%) when compared with the completion rate during the 2022-2023 reporting period (92.2%).
 Short-Term Transitional Leave participation rates for this reporting period increased from an average of 91.6 per month in 2022-2023, to an average of 103.6 per month, representing approximately
 one fifth of the monthly releasing population. A significant reason for the increase in participation back to pre-covid levels was the impact of COVID ending and housing becoming more available. A
@@ -412,6 +483,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 In the previous reporting period (2022), we received 809 responses. In this reporting period (2024), we received a total of 719 responses. The visitors that responded to our survey rated the agency as
 “good” or “excellent” in the following visiting customer-service categories.
 2024
@@ -485,6 +557,7 @@ Access to Onsite patient care continues to increase as we fill vacancies, expand
 Factors Affecting Results
 Although Offsite Authorizations increased by 28.4% Onsite encounters increased by 49.75%.  Health Services continues to review the processes for coordination of offsite care and expects to see an
 increase in those services as systems are refined.
+actual target
 KPM #13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
 Data Collection Period: Jan 01
@@ -515,6 +588,7 @@ are at all-time highs. This is part due to the presumption passed on PTSD/mental
 Factors Affecting Results
 The Safety and Wellness Unit will continue to work on educating staff, safety awareness and the safety program. As the agency continues to make improvements and reduce the staff shortages at
 many of the worksites, we are confident we will see additional reductions in the number of worker injury claims.
+actual target
 KPM #14
 Criminal Assaults - Number of employees charged with or convicted of assault under ORS Chapter 163
 Data Collection Period: Jul 01
@@ -533,6 +607,7 @@ How Are We Doing
 DOC has not yet established a method for gathering this data.  Preliminary research indicates that the data may be more readily obtained from DPSST.  DOC will explore this and be ready to report for
 the 2025 session.
 Factors Affecting Results
+actual target
 KPM #15
 Use of Force - Number of incidents of excessive use of force
 Data Collection Period: Jul 01
@@ -546,7 +621,9 @@ Report Year
 2024
 Use of Force
 Actual
+4
 Target
+0
 How Are We Doing
 For this reporting period, the Office of Inspector General conducted eleven full Use of Force Reviews.  Of those, four were deemed to include excessive use of force.
 Factors Affecting Results
@@ -556,6 +633,7 @@ determination, the review
 may
 then proceed to the Office of Inspector General for a full review.  These many layers, including some that are independent of the facility itself, help ensure that
 deficiencies are noticed and remedied quickly.
+actual target
 KPM #16
 Adult in Custody (AIC) and Adult on Supervision (AOS) case plans - Percentage of AICs and AOS meeting the needs identifed within their case plans
 Data Collection Period: Jul 01
@@ -574,3 +652,4 @@ How Are We Doing
 This KPM is still in development.  DOC does not yet have a method to accurately calculate this, although it is being worked on.
 This KPM, once developed fully, will replace KPM number 2.
 Factors Affecting Results
+actual target

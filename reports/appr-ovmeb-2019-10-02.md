@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2019-10-02.pdf
 source_filename: APPR_OVMEB_2019-10-02.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 060094a73e3a4699acd99bebe2fbed20f3b3a032a064b143649fa76dc1784176
+source_sha256: 4d56e885cf90fa03678abc7c6d290aaf79a931c87528cbb2a983cfe8be0f38dd
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2019
 Published: 10/2/2019 1:22:09 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
+5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Performance Summary
 Green
@@ -100,11 +105,20 @@ Report Year
 2019
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+217
+196
 No Data
 126.66
 82.15
 Target
+125
+125
+125
+150
+180
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -131,6 +145,8 @@ Target
 95%
 95%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -221,7 +237,9 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Not meeting targets.
+Factors Affecting Results
 Migration from old to new database has been prolonged and problematic, affecting all aspects of online services, especially faciity registration and license renewals.
 KPM #4
 BEST PRACTICES
@@ -249,6 +267,8 @@ TBD
 100%
 100%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Data Collection Period: Jan 01
@@ -275,4 +295,6 @@ TBD
 100%
 How Are We Doing
 Not meeting target.
+Factors Affecting Results
 Resignation of inspector and recruitment and hiring of replacement resulted in approximately two months' inspection stoppage.
+actual target

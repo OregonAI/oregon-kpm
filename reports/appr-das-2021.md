@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DAS-2021.pdf
 source_filename: APPR_DAS-2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: aeb63039e77e10f5cf4aa93f12a96b450c089da2e6da05c0bdc9b1a32968bcbe
+source_sha256: 33682863648a18438a0e050747aab8a5d77f8dc648c4aef8064824dad995e2d8
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,25 +63,36 @@ Reporting Year 2021
 Published: 9/29/2021 11:21:00 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+8
 INFORMATION SECURITY
 - Overall maturity rating for implementation of the Center for Internet Security’s (CIS) Basic Six critical security controls. This rating is an aggregate score based on the Carnegie Mellon Capability Maturity Model Integration
 (CMMI), and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+9
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
+11
 DATA CENTER
 - Percentage of time systems are available.
+12
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Performance Summary
 Green
@@ -180,6 +191,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 No data for 2021 only even numbered years.
 While DAS has no new data to report for 2021 focus continues on areas of needed improvement identified in the 2019 survey. Meeting customer needs in a remote environment has been a major
 focus, the use of electronic platforms such as Teams and Zoom have allowed staff to interact with customers on a personal level.  DAS has developed a “Reopening Advisory Team” comprised of both
@@ -225,6 +237,7 @@ revenue sense over the entire business cycle, such variances are more challengin
 Revenues in each of the past two biennia – 2017-19 and 2019-21 – have come in considerably higher than forecast and stronger than the underlying economy alone would suggest. In 2017-19 this
 was in part due to taxpayer’s response to the large, federal tax reforms. In 2019-21 the combination of large federal aid during the pandemic, and record-setting asset markets resulted in strong tax
 receipts. Our office is continuing to research the reasons why taxes paid continue to outstrip underlying economic gains.
+actual target
 KPM #3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in
@@ -259,6 +272,7 @@ The extent and complexity of new accounting and financial reporting standards is
 Implementation of new standards on a statewide basis requires focused resources to plan, modify systems as needed, update policies, and provide training to state agencies. Another important
 factor affecting results include fiscal staffing levels at state agencies, level of staff expertise, turnover, and the ability of each agency to provide accurate and timely information for the fiscal year-end
 closing.
+actual target
 KPM #4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
@@ -304,6 +318,7 @@ Factors Affecting Results
 From FY 20 to FY 21, the State of Oregon’s annual turnover rate remained stable, only increasing by 0.50%. Even though it is an employee’s job market with a low unemployment rate and a
 historically high number of job openings, the State of Oregon’s workforce demonstrates relative stability. The following table lists reasons for employees leaving the state workforce in both FY 20
 and FY 21. One interesting finding is that private sector opportunities and advancement emerged in FY 21 as top reasons for leaving state employment.
+actual target
 Table 1- Primary Reason for Leaving (Top 5)
 FY21
 Personal / Not Disclosed / Other - 64.86%
@@ -361,6 +376,7 @@ result of that training, we took the opportunity to review position descriptions
 conscious/unconscious bias language that kept women, people of color, people with disabilities, and LGBTQ+ from applying for jobs. In the case of policies and procedures we eliminated language
 that inadvertently or negatively impacted these same groups of people, therefore, impacting the retention of state employees. Additionally, our new HRIS, Workday, allows us to accurately track
 demographic data across the enterprise than the previous system, providing more reliable data.
+actual target
 KPM #7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
 Data Collection Period: Jul 01
@@ -395,6 +411,7 @@ Real Estate Services (RES) has seen an increase in Agency requests to reduce cos
 Inventory in the market remains low and demand for construction and materials are high, continuing to push market costs higher than in previous years. However, through many factors (such as
 external resources, leveraging the buying power of the state as a creditworthy tenant, and negotiating longer-term leases at more favorable prices), RES has been able to continue to lease under the
 market rate.
+actual target
 2018 Values
 (July 1, 17 – June
 30, 18)
@@ -424,6 +441,10 @@ $1.97
 $2.01
 + 02.00 %
 Quantity of Leases (negotiated in Salem)
+18
+20
+16
+13
 - 18.75 %
 Volume   (in Salem)
 135,000
@@ -433,6 +454,10 @@ Volume   (in Salem)
 - 55.96 %
 Quantity of Leases (negotiated in entire
 portfolio)
+158
+133
+111
+77
 - 30.63 %
 Volume  (of entire portfolio)
 795,000
@@ -479,6 +504,7 @@ calendar year.
 In order to assess and score the maturity of a given control, Assessors evaluate a set of criteria relative to each control, based on the Carnegie Mellon Capability Maturity Model Integration (CMMI).
 Specifically, Assessors consider whether or not written, well-documented procedures exist to support the control, whether or not and to what degree the control is automatically or technically enforced,
 whether or not the control is reported to relevant stakeholders if applicable, and the overall control coverage or implementation of the control, in order to determine the control effectiveness.
+actual target
 During this reporting period, the Enterprise averaged a maturity score of 0.9 (on a CMMI scale of 0 – 5) for all CIS v7.1 Basic Six controls, across all 24 Executive Branch agencies, boards, and
 commissions. On the CMMI, this equates to a maturity score of “1 – Initial / Ad-Hoc.” At Maturity Level 1 processes are ad-hoc and generally not documented, are reactive, and rely on institutional
 knowledge as opposed to formally documented policies, procedures, and standards. Success at Maturity Level 1 is generally the result of the individual heroics of the people within the organization, as
@@ -525,6 +551,7 @@ of the “pay” aspects of the procure-to-pay OregonBuys system will not be ful
 results to report in 2022, a full first reporting will not be possible until the report on the period July 1, 2023 – June 30, 2024.
 Factors Affecting Results
 n/a
+actual target
 KPM #10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
@@ -545,6 +572,7 @@ Actual
 1.47
 1.56
 Target
+0
 1.50
 1.50
 1.50
@@ -560,6 +588,7 @@ There are 9 claims with reserves of over $200,000. One claim is reserved for ove
 Corporation and looking for transitional work for the employee. We also saw one claim associated with the wildland fire exposure where the employee was struck by a tree. This employee is still not
 working. There is also one claim filed and denied related to COVID pandemic exposure, the employee is back at work, the claim has gone to hearing and SAIF Corporation won. SAIF Corporation is
 anticipating that the claimant’s attorney will appeal the decision.
+actual target
 Finally, we are also seeing an increase in PTSD “presumptive claims” with the passage of the workers’ compensation law. Presumptive claims assume that the exposure was work related. The
 employer/insurance carrier needs to prove that this was not true. We have seen this increase with the following agencies: Oregon State Police and Oregon Department of Corrections. Out of the 9
 claims 6 are related to the PTSD presumptive law. Not all 6 have been accepted, however SAIF Corporation is anticipating that a hearing will be requested.
@@ -593,6 +622,7 @@ The availability of 99.93% for FY 2021 is above target.
 Factors Affecting Results
 Data Center Services (DCS) continues to meet and exceed it’s performance target.  Close management of technology lifecycle, investment in the upgrade of the power and infrastructure of the data
 center, increased automation in its service lines and upgrade to a high speed network on the data center floor have all contributed to improved performance of DCS.
+actual target
 KPM #12
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Data Collection Period: Jan 01
@@ -622,6 +652,7 @@ the established 1990 baseline for the 2022 KPM report.
 Note that for both buildings and fleets, there are data reporting lags, with data for a prior year generally available by the middle of the following year. As a result, future reporting years will include data
 from the prior calendar year. This is due to the effort to collect, verify and process data across the fleet and building portfolio, and to calculate greenhouse gas emission factors for both fleet fuels
 consumed and building energy provided by utilities.  Data for both fleets and buildings are collected and reported by calendar year in accordance with fleet greenhouse gas data reporting
+actual target
 requirements, as well as the Oregon Department of Energy’s SEED reporting for state building energy use. Building energy use is reported for all DAS-owned buildings over 5,000 square feet in
 accordance with SEED reporting requirements.
 In calendar year 2020, energy use in DAS buildings generated a calculated 16,718 metric tons of carbon dioxide equivalent greenhouse gas emissions (MTCO2e), or 0.006118 MTCO2e per square

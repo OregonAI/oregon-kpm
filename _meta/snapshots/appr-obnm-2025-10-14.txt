@@ -4,8 +4,11 @@ Reporting Year 2025
 Published: 10/14/2025 12:18:26 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Investigations - Average number of months from receipt of a new complaint to completion of the investigation.
+2
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as good or excellent for overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -34,11 +37,17 @@ Report Year
 2025
 RECEIPT OF COMPLAINT TO COMPLETION OF INVESTIGATION
 Actual
+8
 4.60
 6.10
 8.70
 9.60
 Target
+6
+6
+6
+6
+6
 How Are We Doing
 The Board of Naturopathic Medicine has three full time staff - the Executive Director, an Investigator 2, and an Administrative Specialist 2.  The Board investigates every complaint received -
 approximately 40 investigations per year.  The Board investigator is responsible for all aspects of the investigation - administrative tasks such as complaint intake, sending acknowledgement letters,
@@ -151,16 +160,22 @@ The Board improved across the customer service categories this KPM reporting per
 reporting period.  However, a statistically significant number of respondents are responding with the “Don't Know” option. Meaning, the “actual” percentages that fall below the target does not equate to
 the remainder of respondents rating our performance as fair or poor. In reality, very few respondents rate our performance as fair or poor across all categories.  A more accurate measure of our
 performance can be gleaned from reviewing a side by side comparison of respondents rating our performance as “Excellent and Good” and those who “Don't Know.”
+1
 .
 Availability of Information: Excellent / Good: 77% - Don't Know - 14%   (91%)
+2
 .
 Accuracy: Excellent / Good 77% - Don't Know 14%   (91%)
+3
 .
 Expertise: Excellent / Good 75% - Don't Know 21%   (96%)
+4
 .
 Helpfulness: Excellent/Good 73% - Don't Know 16% (89%)
+5
 .
 Timeliness: Excellent/Good 82% - Don't Know 11%   (93%)
+6
 .
 Overall: Excellent/Good 79% - Don't Know 13%         (92%)
 Factors Affecting Results

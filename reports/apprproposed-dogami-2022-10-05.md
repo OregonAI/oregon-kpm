@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOGAMI_2022-
 source_filename: APPRProposed_DOGAMI_2022-10-05.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b293c87bb4fe3be51b14fb24e83c250e8791c977d222288ec923f09ac4c151f2
+source_sha256: e255b371e0f47568157d2faa3cd7cd3e161c03318d9acf408a3947bc7ebf468b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,20 @@ Reporting Year 2022
 Published: 10/5/2022 1:59:17 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 HAZARD AND RISK ASSESSMENT COMPLETION - Percent of population residing in Oregon Urban Growth Boundary Areas (UGBs) that have completed geologic hazard and risk assessments that are suitable to initiate Department of Land
 Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding hazards.
+2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
+3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
+4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
 Proposal
@@ -117,6 +123,9 @@ Target
 57%
 62%
 67%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
@@ -139,6 +148,9 @@ Target
 65%
 66%
 67%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01
@@ -160,6 +172,9 @@ Target
 54%
 56%
 58%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
 Data Collection Period: Jul 01
@@ -181,6 +196,9 @@ Target
 100%
 50%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -253,6 +271,9 @@ Target
 95%
 95%
 95%
+How Are We Doing
+actual target
+Factors Affecting Results
 KPM #6
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
@@ -275,3 +296,6 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

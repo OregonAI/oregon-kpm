@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LTCO_FINAL.pdf
 source_filename: APPR_LTCO_FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: e3f78b742c21513298282db58d1a0fe9bcd0ba0126b62774c9e3f6ffd03b06ce
+source_sha256: 9a6205b692f50b79138afc3a22ead15c36f9e5fe4fb11ac8cdca58651da2f22a
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -63,13 +63,21 @@ Reporting Year 2019
 Published: 9/30/2019 10:02:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+2
 Average initial response time, measured in business days, to LTCO non-referred cases. -
+3
 Average time, measured in business days, to close LTCO non-referred cases. -
+4
 Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+5
 Long-Term Care Certified Ombudsman hours. -
+6
 Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+7
 Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+8
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
 Green
@@ -87,6 +95,7 @@ green
 yellow
 KPM #1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -120,8 +129,10 @@ require legislative or systemic change to reach resolution, or that need further
 Going forward, it is likely unrealistic that the LTCO program will ever receive a 98% resolution of all complaints handled primarily by program volunteers given the program’s changed approach. Not
 all complaints received are situations that can be resolved by the LTCO. Rather, it is more important to report on all complaints addressed by the LTCO and its volunteers so as to better reflect all
 situations confronting Oregonians living in long term care facilities.
+actual target
 KPM #2
 Average initial response time, measured in business days, to LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -151,8 +162,10 @@ business hours.
 Factors Affecting Results
 For the past two years, the LTCO program had a primary “Deputy on Duty,” which is the title of the Deputy State Long Term Care Ombudsman staff person who is assigned to receive case calls
 during business hours. A primary Deputy performing this role establishes consistency from one day to the next to ensure consumer calls are responded to in a timely fashion.
+actual target
 KPM #3
 Average time, measured in business days, to close LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -167,11 +180,13 @@ No Data
 No Data
 No Data
 No Data
+15
 Target
 TBD
 TBD
 TBD
 TBD
+25
 How Are We Doing
 This measure is the period of time between intake date of case/complaint and the time the case is closed by staff or volunteers.
 Prior to 2019, this measure included all calendar days, including weekends and holidays. The measure now reflects actual business days.
@@ -180,8 +195,10 @@ Factors Affecting Results
 Paid staff work monthly with the volunteers to ensure that cases are being addressed and closed as appropriate. Over the past 5 years, staff have increasingly improved in their supervision and
 support of volunteers in resolving and/or closing cases. Additionally, it is believed that consistency in staff – 6 of the 7 Deputy Ombudsman have been with LTCO for over 4 years – may be lending
 to the ongoing improvements in the supervision and support of volunteers, and thus an improvement in the supports needed to resolve cases.
+actual target
 KPM #4
 Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -216,8 +233,10 @@ number of program volunteers decreased from nearly 200 at the beginning of the b
 Additionally, the number of assisted living and residential care facilities licensed in Oregon have continued to increase. In 2012, 465 of these facility types existed throughout the state. Today there
 are 543. Note that the 2019 legislature increased LTCO program staffing by three additional FTE for the 2019-21 biennium. This increase in staffing should allow for the support of an additional 90+
 volunteers, while also allowing existing staff to have smaller regions to cover, thus allowing them to better support and retain volunteers as well.
+actual target
 KPM #5
 Long-Term Care Certified Ombudsman hours. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -252,8 +271,10 @@ Given normal attrition rates of volunteers for the LTCO program, the two breaks 
 for this measure, the total number of volunteer hours. In October 2018, the OLTCO agency combined the volunteer recruitment 1.0 FTE for LTCO and the 0.5 FTE for the Residential Facilities
 Ombudsman program to establish a volunteer recruitment team. The two individuals serving in this combined 1.5 FTE have, after a period of time onboarding with the agency, established combined
 strategies for volunteer recruitment to significantly improve volunteer numbers and hours for both Ombudsman programs going forward.
+actual target
 KPM #6
 Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -278,8 +299,10 @@ TBD
 How Are We Doing
 This is a new measure and data will be reflected in the 2020 APPR.
 Factors Affecting Results
+actual target
 KPM #7
 Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -304,9 +327,11 @@ TBD
 How Are We Doing
 This is a new measure and data will be reflected in the 2020 APPR.
 Factors Affecting Results
+actual target
 KPM #8
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2015
@@ -393,6 +418,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 This measure tabulates the results of primarily on-line responses to an anonymous survey.
 Unlike most of the other KPMs, there has been no recent changes to this overall KPM or its target rates. Targets in this area have always been set at 85%.
 Performance over the years for all of the subsections has ranged between 70% to 89%.

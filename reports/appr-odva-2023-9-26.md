@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODVA_2023-9-26.pdf
 source_filename: APPR_ODVA_2023-9-26.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1b198609bf718eaa1ae86997574b46008be417c1f5a2be2028adf4560a02c89e
+source_sha256: 269b5b6eee7ea4f6a1d8412693fc181aafb101074dbb5665f1816260f68d6df2
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -69,6 +69,7 @@ Department of Veterans’ Affairs
 Annual Performance Progress Report
 Reporting Year 2023
 Published: 9/25/2023 5:34:31 PM
+1/19
 9/25/23, 5:36 PM
 KPM# Approved Key Performance Measures (KPMs)
 KPM - View Report
@@ -105,6 +106,7 @@ Data Collection Period: Jul 01 - Jun 30
 0.2 -
 Year
 0- I I T I
+21
 W actual M™® target
 Report Year 2019 2020 2021 2022 2023
 Percentage of Oregon Department of Veterans’ Affairs home loan accounts that are delinquent
@@ -132,8 +134,10 @@ Data Collection Period: Jul 01 - Jun 30
 40 -
 30 -
 20 -
+10
 Year
 0- I T I
+21
 @ actual M™® target
 Report Year 2019 2020 2021 2022 2023
 Loan Origination shown in Millions
@@ -164,6 +168,7 @@ Data Collection Period: Jul 01 - Jun 30
 20 -
 10 -
 0 | | | | Year
+21
 WM actual ® target
 Report Year 2019 2020 2021 2022 2023
 Oregon Veterans Homes: Occupancy
@@ -195,6 +200,7 @@ Data Collection Period: Oct 01 - Sep 30
 100 -
 50 =
 Year
+21
 @ actual M™® target
 Report Year 2019 2020 2021 2022 2023
 Oregon Veterans' Homes Private Pay Rates
@@ -228,6 +234,7 @@ Data Collection Period: Jul 01 - Jun 30
 6K -
 4K -
 Year
+21
 M@ actual M® target
 Report Year 2019 2020 2021 2022 2023
 Disability Compensation and Pension Benefits per Veteran
@@ -270,6 +277,7 @@ Data Collection Period: Jul 01 - Jun 30
 7,930
 Year
 I I
+21
 @ actual Mi target
 Report Year
 Power of Attorney
@@ -313,6 +321,7 @@ Data Collection Period: Jul 01 - Jun 30
 KPM #5
 100 - ue 95 96 96 95 o42 94 95 52
 90 - E 00 me
+84
 80 - 79
 70 -
 60 -
@@ -320,6 +329,7 @@ KPM #5
 40 -
 30 -
 20 -
+10
 0 - | | , | | | , var
 19 20 21 22 23 19 20 21 22 23 19 20 21 22 23 19 20 21 22 23 19 20 21 22 23 19 20 21 22 23
 WM actual M™ target
@@ -377,6 +387,7 @@ KPM - View Report
 90%
 95%
 90%
+16/19
 KPM #6 Best Practices - Percent of total applicable best practices met by the Board.
 Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
@@ -393,6 +404,7 @@ Data Collection Period: Jul 01 - Jun 30
 10-
 Year
 0O-
+21
 M@ actual ® target
 Report Year 2019 2020 2021 2022 2023
 Percent of total of best practices met by the Committee
@@ -423,6 +435,7 @@ KPM #7
 10-
 Year
 0O-
+21
 WM actual M™ target
 Report Year 2019 2020 2021 2022 2023
 Reducing Veteran Homelessness

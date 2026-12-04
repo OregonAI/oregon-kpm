@@ -4,19 +4,32 @@ Reporting Year 2025
 Published: 9/25/2025 1:30:00 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities and Serious Injuries Rate - Traffic Fatalities and Serious Injuries per 100 million vehicles miles traveled (VMT).
+2
 Pavement Condition - Percent of pavement centerline miles rated “fair” or better out of total centerline miles in the state highway system
+3
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+4
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+5
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+6
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+7
 Transit Rides - Average number of transit rides each year per Oregonian
+8
 Pedestrian and Bicycle Facilities Index - Percent of miles of ODOT priority pedestrian and bicycle corridors in fair or better condition and percent of miles of ODOT priority pedestrian and bicycle corridors that meet target crossing spacing.
+9
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+10
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+11
 Disadvantaged Business Enterprise Utilization - Percent of ODOT Awarded Contracts to Oregon Disadvantaged Business Enterprises (DBEs)
+12
 DMV Service Index - The number of DMV service performance measures trending positive by meeting their goal
+13
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -250,7 +263,17 @@ Report Year
 2025
 Mobility
 Actual
+210
+322
+362
+444
+500
 Target
+550
+570
+580
+550
+550
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2025 reports below and graphs above show 2024 data and performance).
 There are two types of traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion caused by events such as
@@ -354,9 +377,15 @@ Transit Rides
 Actual
 23.70
 11.70
+15
 16.80
 19.80
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2025 reports below and graphs above show 2024 data and performance).
 The target of 32 rides each year per Oregonian was set in 2018 based on 2011-2016 ridership levels. In 2024, the average number of transit riders per Oregonian was 19.8. While ridership per capita
@@ -632,6 +661,9 @@ Actual
 3.25
 3.25
 Target
+4
+4
+4
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2025 reports below and graphs above show 2024 data and performance).
 The DMV KPM was updated in 2023 to capture more components of customer service, expanded from the former single metric of Field Office Wait Time. This metric looks at four points of service,
@@ -647,12 +679,17 @@ Self-Service Options
 - Percentage of customers who complete their transaction using a DMV self-service option.
 Rating
 Definition
+1
 25% under performance goal
+2
 10-25% under performance goal
+3
 <10% under performance goal
 actual target
+4
 Meets, up to 10% greater than
 goal
+5
 10% or more exceeding goal
 From 2023 to 2024, the average index remained steady at 3.25. This marks a notable improvement from the 2022 average index of 2.85, maintaining progress achieved since 2023. Our goal is to
 meet or exceed a 4 rating. No other states publish a similar DMV performance index including specified targets.

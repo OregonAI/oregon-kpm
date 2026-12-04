@@ -4,14 +4,19 @@ Reporting Year 2018
 Published: 10/2/2018 3:49:31 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service
 - percent of customers rating service quality as good or excellent-overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information
+2
 Best Practices
 - Percent of total best practices met by the Commission on Asian/Pacific Islander Affairs
+3
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
+4
 Best Practices
 - Percent of total best practices met by the Commission for Women.
+5
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
 Performance Summary
@@ -118,6 +123,7 @@ TBD
 90%
 90%
 How Are We Doing
+actual target
 Factors Affecting Results
 Customer satisfaction data collection is broken into sections that measure commissioner satisfaction with OACO services in accuracy, expertise, availability of information, helpfulness, timeliness
 and overall satisfaction.  The addition in 2015 of the OACO's first Research and Policy Analyst 3 has positively affected each of these areas putting each category consistently into the 90% range.
@@ -153,6 +159,7 @@ The Chairs and Vice Chairs of the Advocacy Commissions meet regularly and work c
 that the full Commissions are involved in key areas of budget review and approval, commissioner training, reporting and other required benchmarks of best practice.  The review and data collection
 of each area of best practice is considered by the Chair of each Commission each year at the time of the OACO Administrator evaluation. It is the Chair who indicates whether the 15 OAC best
 practices have been met.
+actual target
 KPM #3
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
@@ -184,6 +191,7 @@ The Chairs and Vice Chairs of the Advocacy Commissions meet regularly and work c
 that the full Commissions are involved in key areas of budget review and approval, commissioner training, reporting and other required benchmarks of best practice.  The review and data collection
 of each area of best practice is considered by the Chair of each Commission each year at the time of the OACO Administrator evaluation. It is the Chair who indicates whether the 15 OAC best
 practices have been met.
+actual target
 KPM #4
 Best Practices
 - Percent of total best practices met by the Commission for Women.
@@ -215,6 +223,7 @@ The Chairs and Vice Chairs of the Advocacy Commissions meet regularly and work c
 that the full Commissions are involved in key areas of budget review and approval, commissioner training, reporting and other required benchmarks of best practice.  The review and data collection
 of each area of best practice is considered by the Chair of each Commission each year at the time of the OACO Administrator evaluation. It is the Chair who indicates whether the 15 OAC best
 practices have been met.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
@@ -246,3 +255,4 @@ The Chairs and Vice Chairs of the Advocacy Commissions meet regularly and work c
 that the full Commissions are involved in key areas of budget review and approval, commissioner training, reporting and other required benchmarks of best practice.  The review and data collection
 of each area of best practice is considered by the Chair of each Commission each year at the time of the OACO Administrator evaluation. It is the Chair who indicates whether the 15 OAC best
 practices have been met.
+actual target

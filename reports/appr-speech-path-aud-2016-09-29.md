@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_Speech_Path_Aud__201
 source_filename: APPR_Speech_Path_Aud__2016-09-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 3f9e2102ec28105de75948919efecad6fcbbdc4fa9a89c7492097ea2e087bf38
+source_sha256: 8f5cc65416263324e17cc5d46cda1e68713d075ce0d8d9ad884b60eda21c97dd
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,15 @@ Reporting Year 2016
 Published: 9/29/2016 3:12:45 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of School District Compliance with SLPA supervision requirements outlined in OAR 335-095-0050. -
+2
 Compliant Professional Development Reported
 - Percentage of licensees audited who are in compliance with continuing professional development requirements
+3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices
 - Percent of total best practices met by the Board.
 Green
@@ -106,6 +110,9 @@ Target
 60%
 60%
 60%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Compliant Professional Development Reported
 - Percentage of licensees audited who are in compliance with continuing professional development requirements
@@ -130,6 +137,9 @@ Target
 85%
 0%
 85%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise,
@@ -220,6 +230,9 @@ Target
 94%
 94%
 94%
+How Are We Doing
+actual target
+Factors Affecting Results
 KPM #4
 Best Practices
 - Percent of total best practices met by the Board.
@@ -244,3 +257,6 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

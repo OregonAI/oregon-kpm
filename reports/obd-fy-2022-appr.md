@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/OBD%20FY%202022%20APPR.pd
 source_filename: OBD FY 2022 APPR.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: eebfe38f1a0eef87e8005c2e799221a85ca0d301f5fbec8acab6ff9029b0f361
+source_sha256: 91cff802d5083fb4cc337cba45277f2551384cf5d34c4ce95b73ed186b903679
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2022
 Published: 9/26/2022 1:19:18 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -117,6 +122,7 @@ issues.  One way to do this is to take continuing education courses during their
 requested in investigations and also verified in audits each renewal cycle. Board Staff follows up and ensures all licensees meet their CE requirement.
 Factors Affecting Results
 Board staff work with licensees to communicate the requirements to be in compliance with Board rules.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -131,6 +137,11 @@ Report Year
 2022
 Average time to Investigate Complaints
 Actual
+7
+9
+8
+7
+7
 Target
 7.50
 7.50
@@ -145,6 +156,7 @@ Factors Affecting Results
 The total number of investigations opened in FY 2022 was 150 compared to 195 in FY 2021.
 The number of cases closed in FY 2022 was 154 compared to 205 in FY 2021.
 All new complaints are addressed quickly and investigated in a timely manner.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -159,7 +171,17 @@ Report Year
 2022
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2022 we accomplished this goal. Although there were delays due to the pandemic and other agencies and entities working remotely. OBD Staff continued to work in the downtown Portland
 office and transitioned to a hybrid work model in spring of 2022. All staff were designated "essential personnel" back in March 2020 and remain so at the time of this report. Once all required
@@ -167,6 +189,7 @@ documentation and paperwork is completed, then licenses were issued with minimal
 Factors Affecting Results
 It is one of our priorities that applications and renewals be processed accurately and efficiently. The delay in processing (not issuing) was due to a number of factors beyond OBD Staff control: US
 Postal Service delays, schools delaying classes and transmitting transcripts, testing agencies modifying tests and other issues due to the pandemic.
+actual target
 KPM #4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy,
 helpfulness, expertise, availability of information.
@@ -257,6 +280,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 For FY 2022 we had better results overall than last year. In compliance with the Oregon Legislatures directive, the Board conducts a Customer Service Survey as one tool to determine the customer
 satisfaction with the accuracy of carrying out the statutory requirements and Mission of the Board.
 Factors Affecting Results
@@ -293,6 +317,7 @@ For FY 2022 the Board accomplished this goal. Annually at the August Board Meeti
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board reviewed the Board Best Practices at its August 19,
 2022 Board Meeting.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses

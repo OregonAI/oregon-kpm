@@ -4,11 +4,16 @@ Reporting Year 2024
 Published: 9/30/2024 3:48:57 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
@@ -64,6 +69,7 @@ be among the most proactive and risk concerned. Licensees engaging in this progr
 resolved. As has been noted in OREA’s previous APPR submission, it is our intention to implement a mandatory compliance review process in the 2023-2025 biennium for new licensees in a broker
 supervisory or property management role. In doing so, we anticipate that with a wider net of participants, the program will be more effective and better serve its intended purpose though the
 performance will very likely decline for a period. However, in this case it will result in a greater impact which is preferable to continuing to exceed a target alone.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -97,6 +103,7 @@ performance, the newly introduced oversight and increased accountability measure
 slightly higher than average turnover rate in the last few years. Over the most recent reporting period, the team welcomed three new investigators who were undergoing training and not yet operating
 at full capacity. As new team members gain experience and long-standing employees continue to adapt to new expectations, it is anticipated that performance will continue to improve, assuming
 similar caseloads.
+actual target
 KPM #3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the
 Office of Administrative Hearings.
@@ -127,6 +134,7 @@ conference. In advance of the scheduled meeting, the respondent is provided with
 counsel though the discussion is focused on allowing for new evidence to be brought that hadn’t otherwise been considered or to provide mitigating information, not yet captured. The Agency finds that
 this open and transparent approach supports an equitable outcome. Since the respondent can digest the findings in advance and then has the opportunity to dialogue with the Agency, there is full
 understanding of the regulatory and investigative process as well as the rationale used by the Agency in assessing the proposed sanction, leading to the Agency continuing to meet this metric.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -159,6 +167,7 @@ online examination. These concerns then have a negative resultant impact on the 
 Agency intends to expand the questionnaire to allow the respondent to outline problems experienced in the testing process separate from this KPM. Additionally, the Agency’s contract with the exam
 vendor is nearing term and the Agency intends to conduct an open request for proposal bidding process in the next biennium. As part of that contracting effort, the Agency will be seeking to score
 vendors on matters of frequent customer complaint, such as customer service.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -232,6 +241,7 @@ Target
 93%
 93%
 How Are We Doing
+actual target
 The Oregon Real Estate Agency has prioritized excellence in customer service for the last several years. Licensees have come to expect, and members of the public appreciate, an exacting level of
 accuracy from highly knowledgeable Agency staff in a timely manner. OREA has been, and remains, committed to providing live answer to phone call inquiry from the public and licensees, which
 results in high regard and an outstanding customer service rating from survey respondents.

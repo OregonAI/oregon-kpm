@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DHS_2018-10-
 source_filename: APPRProposed_DHS_2018-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 88c1050da884155e2245d6a25555224da41e7bce47fc6b0be75ab88a5014b226
+source_sha256: 223c5bae92888846ba6a35c827c4882685c5084ac02856a26e81d871ba9c8d04
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,47 +63,67 @@ Reporting Year 2018
 Published: 10/1/2018 1:40:28 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 OVRS CLOSED
 - EMPLOYED – The percentage of Office of Vocational Rehabilitation Services (OVRS) consumers with a goal of employment who are employed.
+2
 TANF FAMILY STABILITY
 - Rate per 1,000 of TANF recipient children entering child welfare (foster care or in home)
+3
 TANF RE-ENTRY
 - The percentage of Temporary Assistance for Needy Families (TANF) cases who have not returned within 18 months after exit due to employment.
+4
 SNAP (Supplemental Nutrition Assistance Program) UTILIZATION
 - The ratio of Oregonians served by SNAP to the number of low-income Oregonians.
+5
 SNAP (Supplemental Nutrition Assistance Program) ACCURACY
 - The percentage of accurate SNAP payments
+6
 ENHANCED CHILD CARE
 - The percentage of children receiving care from providers who are receiving the enhanced or licensed rate for child care subsidized by DHS
+7
 ABSENCE OF REPEAT MALTREATMENT
 - The percentage of abused/neglected children who were not subsequently victimized within 6 months of prior victimization.
+8
 TIMELY REUNIFICATION
 - The percentage of foster children exiting to reunification within 12 months of foster care entry.
+9
 TIMELINESS OF ADOPTION ONCE LEGALLY FREE
 - Percent of Legally free children adopted in less than 12 months
+10
 LTC NEED PREVENTION
 - Percentage of seniors (65+) needing publicly-funded long term care services.
+11
 LTC RECIPIENTS LIVING OUTSIDE OF NURSING FACILITIES
 - The percentage of Oregonians accessing publicly-funded long-term care services who are living outside of nursing facilities.
+12
 DEVELOPMENTAL DISABILITY SUPPORT SERVICES
 - The percentage of eligible adults who are receiving adult support services within 90 days of request.
+13
 PEOPLE WITH DISABILITIES LIVING AT HOME
 - The percentage of individuals enrolled in the Intellectual/Developmental disabilities program who are receiving services in their own home.
+14
 SUPPORTED EMPLOYMENT
 - Increase the number of individuals who receive developmental disability services in supported employment.
+15
 ABUSE OF PEOPLE WITH DEVELOPMENTAL DISABILITIES
 - The percentage of people with developmental disabilities experiencing abuse.
+16
 Abuse Investigation Timeliness - Percent of abuse reports assigned for field contact that meet policy timelines.
+17
 CUSTOMER SERVICE
 - Percentage of customers rating their satisfaction with DHS above average or excellent: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+18
 Disparity in foster youth achieving permanency within 2 years by race/ethnicity - Disparity is calculated by taking the ratio of two percentages:
 Percent of
 Non-White & Hispanic children achieving permanency goals /
 Percent of Non-Hispanic White
 children achieving permanency goals.
 The permanency goal is the percent of foster youth achieved permanency within 24 months (of those that entered 24 months ago)
+19
 CHILDREN SERVED BY CHILD WELFARE RESIDING IN PARENTAL HOME
 - The percent of children served in Child Welfare on an average daily basis (In Home and Foster Care) who were served while residing in their parent's home.
+20
 TANF JOBS PLACEMENTS - The percentage of clients who achieve job placement each month compared to those anticipated to achieve placement.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -207,6 +227,7 @@ In preparation for implementing the sizable increase in data reporting required 
 plan who were not progressing. This resulted in a sizable increase in case closures from plan during State Fiscal Year 2018(SFY). Since the denominator of this KPM is based on the number of
 clients closing from plan, this decreased our performance on this KPM considerably, dropping it from 60% to 57% from SFY17 to 18.  From SFY17-18, the clients rehabilitated declined 3.56%
 versus a 2.9% increase in the number of cases closed from plan.
+actual target
 KPM #2
 TANF FAMILY STABILITY
 - Rate per 1,000 of TANF recipient children entering child welfare (foster care or in home)
@@ -246,6 +267,7 @@ Support and Connections which provides supports to prevent children in at-risk T
 interventions that build on family strengths and address family functioning issues. The services are designed to strengthen and support families by increasing parental protective factors and
 addressing risk factors related to child abuse. Temporary Assistance for Domestic Violence Survivors (TA-DVS) provides temporary financial assistance and support services to families with
 children who need to flee and stay free from domestic violence.
+actual target
 KPM #3
 TANF RE-ENTRY
 - The percentage of Temporary Assistance for Needy Families (TANF) cases who have not returned within 18 months after exit due to employment.
@@ -283,6 +305,7 @@ the Job Opportunity and Basic Skills (JOBS) program and the effectiveness of oth
 program reinvestment in 2015 have begun to impact this measure, particularly the focus on early family assessment and working with families on plans that are driven by their own goals.  Though
 the overall TANF caseload has slightly reduced with the improved economy, those on the current caseload come with complex needs and higher levels of acuity.  In turn, this may impact the ability
 to both secure and retain employment.  The recent data shows the agency is meeting its target which may be due in part to a strong, stable economy.
+actual target
 KPM #4
 SNAP (Supplemental Nutrition Assistance Program) UTILIZATION
 - The ratio of Oregonians served by SNAP to the number of low-income Oregonians.
@@ -327,6 +350,7 @@ Oregon Department of Human Services (DHS), Supplemental Nutrition Assistance Pro
 https://www.oregon.gov/DHS/ASSISTANCE/Branch%20District%20Data/SNAP%20Flash%20Figures%20for%20July%202018.pdf
 [2]
 United States Census Bureau, Oregon population estimates, July 1, 2017 available at: https://www.census.gov/quickfacts/fact/table/or/PST045217
+actual target
 [3]
 United States Department of Agriculture (USDA), Food and Nutrition Service (FNS), “Calculating the Supplemental Nutrition Assistance Program (SNAP) Program Access Index available at:
 https://www.fns.usda.gov/ops/supplemental-nutrition-assistance-program-snap-research
@@ -373,6 +397,7 @@ measures to improve staff performance as well as measures to reduce client cause
 Factors Affecting Results
 During FFY 2018 agency caused errors increased. The most common agency error causes are failing to act on reported information or failing to follow up on inconsistent or incomplete information.
 Client caused errors continue to contribute to the overall error rate and most often are due to information not being reported to DHS.
+actual target
 KPM #6
 ENHANCED CHILD CARE
 - The percentage of children receiving care from providers who are receiving the enhanced or licensed rate for child care subsidized by DHS
@@ -413,6 +438,7 @@ required trainings to become DHS listed, meet regulated subsidy standards, secur
 Provider unions offer guidance and training to home based license-exempt (SEIU) and licensed (AFSCME) family providers. Oregon Registry documents provider training records and maintains
 online trainings such as Introduction to Child Care Health and Safety, and DHS Provider Requirements. DHS coordinates with partners to publicize training and resources available.
 A child care orientation is required for all new license-exempt providers. Provider requirements changed in November 2017 for non-relative license-exempt providers (a.k.a. regulated subsidy) to
+actual target
 th
 complete trainings that must be taken before they are approved to provide care. These include an online Introduction to Child Care Health and Safety, and Recognizing and Reporting Child Abuse
 and Neglect.  In addition, providers must have a current Infant/Toddler First Aid and CPR certificate. Regulated subsidy providers must have a pre-service site visit to verify the safety of the home
@@ -475,6 +501,7 @@ support necessary to make sound child safety decisions.
 Recent Appellate Court decisions have also impacted caseworkers’ ability to seek legal intervention which may result in closing cases prematurely resulting in recurrence of maltreatment in some
 instances.  Full representation for casework staff is hoped to result in better support in ensuring cases have the legal sufficiency when court intervention is necessary.
 Much work continues in the Child Safety Program surrounding Continuous Quality Improvement. Child Safety Consultants are nearing completion of CPS Fidelity Reviews and have completed 13 of
+actual target
 16 districts statewide with a goal of completing all districts by end of 2018.  Action Plans are developed following each review and while each district is able to individualize their plans, all districts
 have similar elements of focus including but not limited to:  ensuring all required interviews are completed, making sufficient collateral contacts, gathering comprehensive safety related information
 and accurately applying the safety threshold criteria. All of these identified efforts should positively impact this measurement.
@@ -516,6 +543,7 @@ reunification. PCAs identify protective capacities that need to change from dimi
 needs to be in place in a home, with some combination of a willing parent and/or safety service providers, in order for children to reunify with their parent(s). When these pieces of work are done to
 fidelity, children can reunify in a safe and timely way. Over the course of the next year, continued focus on training and coaching to fidelity of the OSM should continue to impact this measure in a
 positive direction.
+actual target
 KPM #9
 TIMELINESS OF ADOPTION ONCE LEGALLY FREE
 - Percent of Legally free children adopted in less than 12 months
@@ -548,6 +576,7 @@ Factors Affecting Results
 There are multiple factors affecting the results of this measure - staff turnover, the crisis nature of casework that often puts paperwork lower in priority, field manager’s focus on timeliness, and
 additional time for supervision and finalization for children placed out of state. With the additional staff that has been allocated, along with the implementation of the Program Improvement Plan that
 has several interventions directed at increasing timeliness, Oregon expects to see a positive impact on this measure moving forward.
+actual target
 KPM #10
 LTC NEED PREVENTION
 - Percentage of seniors (65+) needing publicly-funded long term care services.
@@ -581,6 +610,7 @@ Oregon has adopted the Community First Choice Model, also known as the K Plan.  
 independent.  Additionally, the success of the Area Agencies on Aging (AAA) network administering Oregon Project Independence, Older Americans Act programs and the Aging and Disability
 Resource Connection contribute towards keeping older adults independent.  More preventative programs should be considered to ensure targets continue to be met, ultimately resulting in system
 sustainability.
+actual target
 KPM #11
 LTC RECIPIENTS LIVING OUTSIDE OF NURSING FACILITIES
 - The percentage of Oregonians accessing publicly-funded long-term care services who are living outside of nursing
@@ -616,6 +646,7 @@ Factors Affecting Results
 Hospitals continue to discharge patients “sicker and quicker.”  In many cases, hospitals prefer to discharge older adults needing additional care to nursing facilities.  Institutional care may be
 appropriate for certain individuals for short periods of time.  DHS must continue to aggressively ensure that seniors are appropriately transitioned from nursing facilities when their care can be
 supported in less restrictive and costly settings.  Doing this will allow DHS to continue meeting our targets.
+actual target
 KPM #12
 DEVELOPMENTAL DISABILITY SUPPORT SERVICES
 - The percentage of eligible adults who are receiving adult support services within 90 days of request.
@@ -650,6 +681,7 @@ Assurance (QA) team pulled. For instance, only 24 instances across the state wer
 people who received a service within 90 days of being notified of their eligibility for I/DD services.
 Data comes from Express Payment & Reporting System (eXPRS). The reporting cycle is fiscal year. The calculation is: Number of adults receiving adult support services within 90 days of request
 divided by the number of adults who were eligible and referred for adult support services.
+actual target
 KPM #13
 PEOPLE WITH DISABILITIES LIVING AT HOME
 - The percentage of individuals enrolled in the Intellectual/Developmental disabilities program who are receiving services in their own
@@ -686,6 +718,7 @@ Living in home they own or lease: 133,584 individuals (11.44%)
 Factors Affecting Results
 The measure reflects the fact that the majority of adults and children with I/DD live with their families or own home in Oregon. Each individual receiving services in Oregon has the choice of location
 and setting where they receive their I/DD services. Case Managers review these choices annual and inform each recipient of all of the alternative options available to them.
+actual target
 KPM #14
 SUPPORTED EMPLOYMENT
 - Increase the number of individuals who receive developmental disability services in supported employment.
@@ -706,9 +739,11 @@ Actual
 No Data
 No Data
 Target
+0
 3,000
 3,020
 3,140
+0
 How Are We Doing
 For Fiscal Year 2019 we provided supported employment services to 3,012 individuals and continue to be in compliance with Lane v. Brown. DHS continues to grow competitive integrated and
 supported employment for individuals who have I/DD as required by Lane v. Brown, as well as state initiatives. Although we came close to the target for 2018, the growth indicates that DHS
@@ -719,6 +754,7 @@ individuals who have had job coaching supports have moved to natural supports or
 DHS is on target to continue to grow supported employment services for those with I/DD. Executive Order 15-01 and the Lane v. Brown Settlement Agreement require DHS to provide employment
 services to at least 7,000 individuals by 2022.  This means that by 2017 at least 3,000 individuals should have received an employment service; by 2018 3,800; 2019 4,600; 2020 5,400; 2021
 6,200; and 2022 7,000. DHS continues to be in compliance with this requirement.
+actual target
 KPM #15
 ABUSE OF PEOPLE WITH DEVELOPMENTAL DISABILITIES
 - The percentage of people with developmental disabilities experiencing abuse.
@@ -757,6 +793,7 @@ training opportunities, and coordination with partners and stakeholders.  The de
 to analyze risk factors associated with abuse.
 Strategies attributed to the decreased abuse rate include:
 Diligence in monitoring and promoting safety in licensed settings for people with intellectual/developmental disabilities.
+actual target
 Continued coordination between licensing, abuse investigation and program staff to better identify areas of concern and respond effectively.
 Ongoing outreach to increase public awareness of abuse issues facing individuals with intellectual/developmental disabilities.
 Ongoing collaboration with community partners, including brokerages serving people with intellectual/developmental disabilities living in their own homes.
@@ -809,6 +846,7 @@ This is a blended rate of abuse investigations in both facility and community (n
 are double the number of facility investigations, it is difficult to universally apply the reported percentage across all cases.  In addition, current data systems make it difficult to assess the response
 time applied to each individual investigation.  Therefore, certain default assumptions need to be utilized.  The legislative investment in a statewide abuse data management and report writing
 program is now in the implementation phase and will result in a higher level of case specific data and a greater ability to report on this measure.
+actual target
 KPM #17
 CUSTOMER SERVICE
 - Percentage of customers rating their satisfaction with DHS above average or excellent: overall, timeliness, accuracy, helpfulness, expertise, availability of
@@ -900,6 +938,7 @@ Target
 88%
 92%
 How Are We Doing
+actual target
 DHS experienced a decrease among all elements from our Customer Service survey, most notably around Accuracy, Expertise and Overall Satisfaction. No data are available for Helpfulness and
 Availability of Information.
 Factors Affecting Results
@@ -931,6 +970,9 @@ No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic Asian/Pacific Islander Youth
 Actual
 No Data
@@ -941,32 +983,51 @@ No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic White Youth (always=1)
 Actual
 No Data
+1
+1
 No Data
 No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic Native American/Alaska Native Youth
 Actual
 No Data
+1
+1
 No Data
 No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Hispanic (any race) Youth
 Actual
 No Data
+1
+1
 No Data
 No Data
 Target
 TBD
 TBD
+1
+1
+1
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #19
 CHILDREN SERVED BY CHILD WELFARE RESIDING IN PARENTAL HOME
 - The percent of children served in Child Welfare on an average daily basis (In Home and Foster Care) who
@@ -1006,6 +1067,7 @@ managers.  In addition leadership has implemented an intentional facilitation of
 Following these reviews, debriefing sessions with District Managers and Consultants are utilized to create action plans geared at improving identified gaps in OSM fidelity.  By continuing to provide
 fidelity reviews, Consultants then aim to improve case workers consistency in practice and decision making, identify gaps in knowledge and provide updated training, and identify skills and tools to
 support an engagement model of family centered practice.
+actual target
 Determination of support systems and services to keep children safe is key in Strengthening, Preserving and Reunifying Families (SPRF). DHS Child Welfare works with an extensive network of
 community providers which have been contracted to specifically address the needs of children and families in order to maintain a child safely in their home or allow for a child to exit the foster care
 system sooner.  Each county regularly assesses their SPRF service array, to determine gaps in service provision and use of current services.  In an effort to assure these contracts are effective in
@@ -1058,5 +1120,6 @@ The need to access more intensive stability focused services may have an impact 
 also be an impact due to the availability of jobs as the economy growth levels out.  Changes made to the TANF program over the 2017-19 biennium are beginning to help asses and determine
 strategies for assisting individuals to find appropriate employment. These programmatic changes may cause the length of time needed to move an individual into employment to increase.
 The Self-Sufficiency programs are intended to provide a safety net, family stability, and a connection to careers that guide Oregonians out of poverty. With respect to this KPM, the programs will
+actual target
 work in partnership with other workforce system agencies and community partners to help Oregonians connected to our programs exit poverty along a career path. The program will continue to
 monitor the measure and targets. The targets this measure compares to are updated as needed during program planning processes.

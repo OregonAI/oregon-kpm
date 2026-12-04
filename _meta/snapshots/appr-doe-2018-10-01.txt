@@ -4,13 +4,19 @@ Reporting Year 2018
 Published: 10/1/2018 4:32:39 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ENERGY SAVINGS AND PRODUCTION - Annual energy savings and production from the agency's programs.
+2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+3
 APPLICATION PROCESSING
 - Percent of applications reviewed and approved within administrative or statutory deadlines.
+4
 ENERGY USE BY STATE BUILDINGS - Electrical and fossil fuel energy use in state owned buildings by use type and building area.
+5
 GREENHOUSE GAS CONTENT OF OREGON'S ELECTRICITY AND STATIONARY FUEL - Greenhouse gas emissions per unit
+6
 TRANSPORTATION FUELS USED IN OREGON - Percentage of petroleum vs non-petroleum fuels used for transportation in Oregon: a) On-road fuel and b) Non-road fuel.
 Performance Summary
 Green
@@ -44,6 +50,9 @@ Actual
 2,309
 1,430.50
 Target
+0
+0
+0
 2,852
 2,852
 Energy Incentive Programs
@@ -54,18 +63,50 @@ Actual
 2,130
 1,247.90
 Target
+0
+0
+0
 2,700
 2,700
 Small-Scale Energy Loan Program
 Actual
+47
+4
+1
+0
+0
 Target
+0
+0
+0
+0
+0
 Public Buildings
 Actual
+24
+41
+17
+34
+22
 Target
+0
+0
+0
+30
+30
 Residential Programs
 Actual
+73
+93
+103
+139
 144.10
 Target
+0
+0
+0
+116
+116
 How Are We Doing
 Results.
 In 2017, the Legislature set energy saving targets for programs. For this reporting year, ODOE is meeting the energy saving targets for the Residential Energy Tax Credit program. The
@@ -317,6 +358,10 @@ No Data
 48.697
 Target
 TBD
+0
+51
+51
+51
 How Are We Doing
 Results.
 ODOE helped state agencies keep their energy use below average, meeting this target for the reporting year. To make informed energy efficiency investment decisions, state agencies
@@ -425,6 +470,11 @@ No Data
 No Data
 No Data
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 KPM 5 A and B
 OUR STRATEGY
@@ -481,7 +531,10 @@ years. While new generation may be needed in some individual utility service dis
 HOW WE COMPARE
 Due to the Federal Columbia River Power System, Oregon generally has an electricity resource mix that results in a lower greenhouse gas emissions profile than states in other regions. Washington
 also benefits from an even higher percentage of zero-carbon hydropower due to their higher reliance on hydropower. In 2016, 48.9 percent of Oregon’s electricity was generated from zero-carbon
+2
 [1]
+2
+2
 resources. In that same year, 73.9 percent of Washington’s electricity was generated from zero-carbon resources.
 Washington’s RPS requires 15 percent of customer load to be serviced by renewable energy by 2020. Eligible resources under Washington’s RPS include qualifying hydro, wind, solar, geothermal,
 landfill gas, wave, biomass, and wave, ocean, or tidal power.
@@ -528,6 +581,10 @@ goal would require a 42.5 percent decrease in total greenhouse gas emissions fro
 would be 5.3 million metric tons CO
 e. Dividing this by the EIA forecast of stationary fuel use in 2035 yields an interim target of 0.036 metric tons/MMBtu. This target could change if forecast fuel use
 changes due to fuel prices, energy efficiency measures, changes in technology and other factors. There is no requirement for the stationary fuel sector to meet this target, and technological
+2
+2
+2
+2
 barriers may limit the stationary fuel sector’s ability to achieve this level of carbon intensity. Nevertheless, the interim target provides a point of reference for comparison to the trend in carbon
 intensity from this sector.
 [1]
@@ -569,6 +626,7 @@ http://www.oregon.gov/energy/Pages/Oregons_Electric_Power_Mix.aspx
 Resource Mix can be found here:
 http://classic.commerce.wa.gov/Programs/Energy/Office/Utilities/Pages/FuelMix.aspx
 .
+2
 KPM 5 C and D
 Background.
 Stationary fuel use over time is largely driven by population growth, the economy, technology and climate change policy. As an example, the recent increase in residential and
@@ -607,6 +665,8 @@ The EIA forecast fuel consumption used to calculate the interim target for Orego
 No data is currently available to estimate methane leaks from natural gas production in Oregon.
 Accurate tracking of greenhouse gas emissions from wood used for residential heat is problematic at this time due to a lack of state level data. The amount of renewable natural gas and other
 biomass derived stationary energy use is also not uniformly tracked at the state level.
+2
+2
 KPM #6
 TRANSPORTATION FUELS USED IN OREGON - Percentage of petroleum vs non-petroleum fuels used for transportation in Oregon: a) On-road fuel and b) Non-road fuel.
 Data Collection Period: Jan 01

@@ -4,16 +4,27 @@ Reporting Year 2022
 Published: 9/22/2022 8:45:46 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Number of boat patrol hours conducted on the water. -
+2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
+3
 Boating fatalities per 100,000 registered boats. -
+4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
+5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
+6
 Ratio of matching funds from other sources to Marine Board funds. -
+7
 Average number of days it takes to process and award grant funds. -
+8
 Average number of days it takes to process requests for grant reimbursements. -
+9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+10
 Percent of total best practices met by the Board. -
+11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Performance Summary
 Green
@@ -59,6 +70,7 @@ been amplified in areas of life jacket compliance, paddling safety, and a holist
 Factors Affecting Results
 Law enforcement partners are being overwhelmed by nonboating related enforcement priorities, staffing shortages, and budget constraints. Several contracted law enforcement partners reported
 unfilled positions or officers being pulled from marine and assigned to other duties.
+actual target
 KPM #2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
 Data Collection Period: Jul 01
@@ -72,7 +84,17 @@ Report Year
 2022
 Number of Boat Operators Arrested for Boating Under the Influence (BUII)
 Actual
+56
+57
+44
+21
+14
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The number continues to decline as Oregon BUII related incidents and fatalities has declined significantly. However, anecdotal evidence continues to show that the use of alcohol and drugs is still
 common on Oregon's waterways.
@@ -80,6 +102,7 @@ Factors Affecting Results
 Several jurisdictions are less willing to emphasize BUII patrols or even prosecute nonmotorized operators under the influence. It is perceived that nonmotorized operators under the influence impact on
 reactional boating incidents and fatalities is minor compared to motorized boats due to the speed and impact risks involved. Reduced patrol hours on the water also certainly impacts overall BUII arrest
 numbers as less resources are available.
+actual target
 KPM #3
 Boating fatalities per 100,000 registered boats. -
 Data Collection Period: Jan 01
@@ -110,6 +133,7 @@ continue to increase.
 Factors Affecting Results
 Most nonmotorized boaters purchase their kayak or stand up paddleboard at a big box stores. There is a misconception that kayaks and stand up paddleboards are not boats, which often leads
 people with a false sense of security thinking they are not dangerous. Safety compliance with nonmotorized users is very  low, and life jacket safety messaging continues to be an agency focus.
+actual target
 KPM #4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
 Data Collection Period: Jan 01
@@ -140,6 +164,7 @@ looking at accidents and fatalities. Over half of the boat operator fatalities r
 Factors Affecting Results
 The mandatory BEC program has been in place for over twenty years now. Modernizing our education materials and incorporating additional educational courses specific to paddling, coastal
 waterway operations, and towed watersports continues to be a priority.
+actual target
 KPM #5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
 Data Collection Period: Oct 01
@@ -168,6 +193,7 @@ How Are We Doing
 This is below the targeted amount.
 Factors Affecting Results
 The program rules were changed, so this information is reported when grant recipients request reimbursment.
+actual target
 KPM #6
 Ratio of matching funds from other sources to Marine Board funds. -
 Data Collection Period: Jul 01
@@ -195,6 +221,7 @@ Target
 How Are We Doing
 On target.
 Factors Affecting Results
+actual target
 KPM #7
 Average number of days it takes to process and award grant funds. -
 Data Collection Period: Oct 01
@@ -212,9 +239,16 @@ Actual
 40.38
 34.59
 20.70
+19
 Target
+20
+20
+20
+20
+20
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #8
 Average number of days it takes to process requests for grant reimbursements. -
 Data Collection Period: Oct 01
@@ -230,11 +264,19 @@ Average Number of Days it takes to Process Requests for Reimbursements
 Actual
 5.30
 5.27
+7
 4.36
+8
 Target
+8
+7
+8
+8
+8
 How Are We Doing
 On target.
 Factors Affecting Results
+actual target
 KPM #9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -325,6 +367,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Satisfaction levels are slightly below (2%), compared to previous year.
 Factors Affecting Results
 Largest contributing factor is turnover within the registration program.  Within the last year we lost three long term employees and a manager in a small unit.  We have since hired and are currently
@@ -362,6 +405,7 @@ board coordinates with others where responsibilities and interest overlap, the b
 ensure best practices are utilized.
 Factors Affecting Results
 After the pandemic we're currently holding Board Meetings in person and held throughout the state.
+actual target
 KPM #11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Data Collection Period: Jan 01
@@ -395,3 +439,4 @@ staff to start the season with. Additionally, some inspectors left their positio
 staff could be hired and trained and in one situation, the inspection station (Brookings location) never opened for the summer season due to inadequate employment applications. Another contributing
 factor to lower than expected numbers is the high cost of fuel during the summer of 2022. This higher cost of fuel to travel from out-of-state has limted some boaters travel distance and so less boats
 entered the state during 2022 as compared to previous years.
+actual target

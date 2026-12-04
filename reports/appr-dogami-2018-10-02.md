@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOGAMI_2018-10-02.pd
 source_filename: APPR_DOGAMI_2018-10-02.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: ae278dd0479baa8438e0e34d3fce82b5289ff36b0a4e0767d45d4c919a6492e1
+source_sha256: 5344f51d2d0531ab42de31ba29e93bde17fd1aedb9b08bbb5dc4ffa0f50616bc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,20 @@ Reporting Year 2018
 Published: 10/2/2018 10:41:39 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 HAZARD AND RISK ASSESSMENT COMPLETION - Percent of population residing in Oregon Urban Growth Boundary Areas (UGBs) that have completed geologic hazard and risk assessments that are suitable to initiate Department of Land
 Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding hazards.
+2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
+3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
+4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
 Performance Summary
@@ -120,6 +126,7 @@ information is needed for Oregon communities to plan for future disasters and im
 cities over the course of the next few biennia.
 Factors Affecting Results
 The completion of hazards risk assessments is dependent on funding from local, state, and federal resources.
+actual target
 KPM #2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
@@ -150,6 +157,7 @@ This KPM tracks the completion of high resolution geologic maps in Oregon's nomi
 percent coverage of existing high resolution geologic maps to obtain an initial baseline percentage of Oregon's nominal inhabited areas with high resolution geologic maps.
 Factors Affecting Results
 Compiling high resolution geologic maps data in nominal inhabited area is dependent on funding from local, state, and federal resources.
+actual target
 KPM #3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01
@@ -179,6 +187,7 @@ This KPM tracks the percentage Oregon with lidar data at USGS quality level 2 or
 of Oregon with existing lidar data at USGS quality level 2 or better to obtain an initial baseline percent of Oregon with lidar data at USGS quality level 2 or better.
 Factors Affecting Results
 Obtaining lidar data is dependent on funding through local, state, and federal resources.
+actual target
 KPM #4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
 Data Collection Period: Jul 01
@@ -208,6 +217,7 @@ This KPM tracks the percentage mine sites inspection biennially of the total num
 (July to June, 2017-18) of the 2017-19 biennium.
 Factors Affecting Results
 Completing sites inspections is dependent on funding and staffing resources.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -299,6 +309,7 @@ TBD
 95%
 95%
 How Are We Doing
+actual target
 The agency's customer service performance has improved in all areas except "Overall Service" where the percentage dropped 85% in 2017 to 81% in 2018. Survey responses in 2018 were limited
 in number (13 responses) and targeted very limited venues.
 Factors Affecting Results
@@ -340,3 +351,4 @@ members identify and attend appropriate training sessions; 15) The Board reviews
 Factors Affecting Results
 The board and agency have worked diligently to formalize standard operating policies and procedures in administration, finance, human resources and information technology.  In addition, the
 board completed the Director's Performance Evaluation in 2018.
+actual target

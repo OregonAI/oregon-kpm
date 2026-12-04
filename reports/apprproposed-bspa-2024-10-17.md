@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BSPA_2024-10
 source_filename: APPRProposed_BSPA_2024-10-17.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 924b25c96af75aeadf9f3ae7427ffc4e0a82d49ba7eba3e04d48db911d1009a0
+source_sha256: ebd9b65f3943c60fabf91696f114b9d30d7ef1efed616f8ce3650ad4641fee48
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,10 +64,14 @@ Reporting Year 2024
 Published: 10/17/2024 4:41:08 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good"; or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+1
 SLPA Supervision - Percentage of School District Compliance with SLPA supervision requirements outlined in OAR 335-095-0050.
+4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
+5
 Best Practices
 - Percent of total best practices met by the Board.
 Proposal
@@ -154,7 +158,9 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 New metrics may be included in 2025 due to Governor Kotek's new customer service guidelines.
+Factors Affecting Results
 KPM #1
 SLPA Supervision - Percentage of School District Compliance with SLPA supervision requirements outlined in OAR 335-095-0050.
 Data Collection Period: Jan 01
@@ -178,6 +184,8 @@ Target
 60%
 How Are We Doing
 Compliance is not good at all, so the Executive Director is hitting the road to visit with school administrators, and putting out yet another guidance document.
+Factors Affecting Results
+actual target
 KPM #4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
 Data Collection Period: Jan 01
@@ -202,7 +210,9 @@ Target
 How Are We Doing
 Cases in 2023 were very complex and include multiple licensees involved, come including Medicaid fraud that the board referred to DOJ. 8 cases are still open, and we searching for a new full time
 investigator to replace the one that left in early 2024.
+Factors Affecting Results
 The need to hire a new investigator.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Board.
@@ -226,3 +236,5 @@ Target
 100%
 100%
 How Are We Doing
+Factors Affecting Results
+actual target

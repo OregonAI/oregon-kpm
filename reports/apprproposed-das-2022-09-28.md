@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DAS_2022-09-
 source_filename: APPRProposed_DAS_2022-09-28.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b42e402b991f9e6ecffbaa8911d1e69735f852e3fab9637be3ab4251a4d018be
+source_sha256: 860865ccb7ab8bf3447f1a4401d130a363937ade06e230e3f3659c1e94f938ce
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,25 +63,36 @@ Reporting Year 2022
 Published: 9/28/2022 9:25:22 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+8
 INFORMATION SECURITY
 - Overall maturity rating for implementation of the Center for Internet Security’s (CIS) Basic Six critical security controls. This rating is an aggregate score based on the Carnegie Mellon Capability Maturity Model Integration
 (CMMI), and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+9
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
+11
 DATA CENTER
 - Percentage of time systems are available.
+12
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -176,6 +187,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The Department of Administrative Services (DAS) conducted an online customer service survey during August/September 2022. Approximately 5,000 state employees were invited to participate in the
 survey. All categories showed a decline over the last biennium, and the agency is well below the target goal of 90 percent.
 Factors Affecting Results
@@ -186,14 +198,19 @@ employee mask requirements and the implementation of the state’s new remote an
 has worked to be more nimble when approaching these many challenges and finding opportunities for improvement.
 As we begin 2023, DAS is committed to re-building customer relationships through an urgent focus on customer service.  DAS will aim to meet and exceed the expectations of the state workforce and
 our other stakeholders by:
+1
 .
 Setting an internal policy of a 24-hour response time to all customer contacts;
+2
 .
 Delegating authority, where possible, to agencies with proven track records to help customer agencies respond more quickly to Oregonians;
+3
 .
 Develop plans to reduce all backlogs in service areas where turnaround times exceed best practices;
+4
 .
 Support employee innovation and creativity by working with agencies to find faster, better and more effective ways to manage state government operations;
+5
 .
 Lead enterprise-wide discussions across state government to reshape how we improve existing practices.
 KPM #2
@@ -232,6 +249,7 @@ Revenues in recent biennia – 2017-19 and 2019-21, plus 2021-23 to date – hav
 19 this was in part due to taxpayer’s response to the large, federal tax reforms. In 2019-21 the combination of large federal aid during the pandemic, and record-setting asset markets resulted in strong
 tax receipts. In 2021-23 the record-setting asset markets in 2021 resulted in an 80% increase in realized capital gains. The current inflationary environment has also played a large role in generating
 the revenue boom. Tax revenues are not collected on an inflation-adjusted basis, leading to rapid growth across all major tax instruments.
+actual target
 KPM #3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in
@@ -262,6 +280,7 @@ Factors Affecting Results
 The extent and complexity of new accounting and financial reporting standards issued by the Governmental Accounting Standards Board (GASB) affects the agency accounting process.
 Implementation of new standards on a statewide basis requires focused resources to plan, modify systems as needed, update policies, and provide training to state agencies. Another important factor
 affecting results include fiscal staffing levels at state agencies, level of staff expertise, turnover, and the ability of each agency to provide accurate and timely information for the fiscal year-end closing.
+actual target
 KPM #4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
@@ -308,6 +327,7 @@ remote work, and the desire for increased flexibility in the workplace.
 Turnover will continue to be tracked and assessed to determine if this FYE is anomalous or whether turnover increase is part of a larger trend.
 The following table lists reasons for employees leaving the state workforce in both FY 21 and FY 22. One interesting finding is that private sector opportunities and advancement emerged in FY 22
 as top reasons for leaving state employment.
+actual target
 Primary Reasons for Leaving State Service
 FY'22
 FY’21
@@ -371,6 +391,7 @@ Oregon’s historically and currently underserved communities. A recent definiti
 Native Americans, members of Oregon’s 9 federally recognized tribes, American Indians, Alaska Natives;
 Black, Africans, African Americans;
 Latino/a/x, Hispanic;
+actual target
 Asian, Pacific islanders;
 Arab/Middle Eastern/North Africans;
 Immigrants, refugees, asylum seekers;
@@ -425,6 +446,7 @@ reductions and others are awaiting further data. Agencies are still seeing a lar
 footprint of the State.  Inventory in the market remains low and demand for construction and materials are high, continuing to push market costs higher than in previous years.
 However, through many factors (such as external resources, leveraging the buying power of the state as a creditworthy tenant, and negotiating larger leases at more favorable prices), RES has been
 able to continue to lease under the market rate.
+actual target
 2018 Values
 (July 1, 17
 through June
@@ -465,6 +487,11 @@ $2.01
 $2.09
 + 02.00 %
 Quantity of Leases (negotiated in Salem)
+18
+20
+16
+13
+12
 - 8.33 %
 Volume  (Square footage in Salem)
 135,000
@@ -477,6 +504,11 @@ Quantity of Leases (negotiated in
 *
 entire
 portfolio)
+158
+133
+111
+77
+66
 - 16.67 %
 Volume  (Square footage of *entire portfolio)
 795,000
@@ -530,6 +562,7 @@ During this reporting period, the Enterprise averaged a maturity score of 0.8 (o
 5-Optimized) for all CIS v7.1 Basic Six controls, across all assessed Executive Branch agencies, boards, and commissions. On the CMMI, this equates to a maturity score of “1 – Initial / Ad-Hoc.” At
 Maturity Level 1 processes are ad-hoc and generally not documented, are reactive, and rely on institutional knowledge as opposed to formally documented policies, procedures, and standards.
 Success at Maturity Level 1 is generally the result of the individual heroics of the people within the organization, as opposed to documented, managed, measured, and repeatable processes.
+actual target
 Factors Affecting Results
 The most significant factor affecting the overall Enterprise maturity score for the CIS v7.1 Basic Six controls during this reporting period, other than a lack of control implementation, is a consistent lack
 of formal written procedures to support existing controls. Defined and documented procedures are essential to ensure control effectiveness by communicating expectations and directions to relevant
@@ -584,6 +617,7 @@ implemented Enterprise wide until mid-2023. Additionally, because the implementa
 no preliminary results to report for this reporting period. A first preliminary reporting will not be possible until the report on the period July 1, 2023 – June 30, 2024.
 Factors Affecting Results
 n/a
+actual target
 KPM #10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
@@ -619,6 +653,7 @@ we had a claim, from different agencies, accepted related to criminal activity o
 vehicles used severely harmed two of our state employees, during this two-day period. The agencies did everything they could to protect the employees from a safety perspective.  Total
 combined reserves for both claims is $5.5M.
 One more fatality occurred in January due to an employee hitting their head while falling. Reserve on this claim is significant also.
+actual target
 th
 th
 KPM #11
@@ -654,6 +689,7 @@ Increased repeatability and consistency through automation tools used in its ser
 Identification and elimination of single points of failure within system architecture to enable resiliency and availability.
 Investments in monitoring and alerts with tolerance thresholds for system administrators to respond and eliminate potential service outages.
 Continued regulatory compliance and security adherence through regular software updates and patches that help reduce exposure to system by bad actors.
+actual target
 KPM #12
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Data Collection Period: Jan 01
@@ -700,6 +736,7 @@ calculate a GHG baseline for that year, DAS has been unable to calculate an actu
 agencies to set reduction targets with consideration of state GHG emission trends since 1990.
 DAS proposes to work with LFO/CFO to refine annual GHG targets for the next reporting cycle
 using the tool, and factor in overall statewide GHG trends from 1990 to the current reporting year.
+actual target
 For both buildings and fleets, there are data reporting lags, with data for a prior year generally available by the middle of the following year. Future reporting years will include data from the prior
 calendar year. This is due to the effort to collect, verify and process data across the fleet and building portfolio, and to calculate GHG emission factors for both fleet fuels consumed and building
 energy provided by utilities. Data for both fleets and buildings are collected and reported by calendar year in accordance with DAS GHG data reporting requirements, as well as the Oregon

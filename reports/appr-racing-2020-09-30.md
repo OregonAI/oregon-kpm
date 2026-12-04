@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_RACING_2020-09-30.pd
 source_filename: APPR_RACING_2020-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: e90a51134ae6c1dec91e8f5440ae6a5cfa6d889030acf6dcb81ca69a81da01a2
+source_sha256: 31e0932abd4f166f56c260b328527a7f698be82bd73ad11c9232344e279ee5fa
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,9 +63,13 @@ Reporting Year 2020
 Published: 9/30/2020 10:38:04 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of race-related equine fatalities per every 1,000 starters.
+2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
+3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -134,7 +138,17 @@ Report Year
 2020
 ORC KPM #2
 Actual
+50
+100
+100
+100
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Oregon Racing Commission's Licensing Office has a target of issuing licenses within five days of receipt. The office generally issues licenses the same day as received, unless staff is out of town
 or on vacation. The office meets its target of five days.

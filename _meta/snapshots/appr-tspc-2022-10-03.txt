@@ -4,11 +4,16 @@ Reporting Year 2022
 Published: 10/3/2022 2:38:58 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMAIL CUSTOMER SERVICE - Percent of emails responded to within 3 days.
+2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
+3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
+4
 Program Approval Customer Service - Percentage of new program and major modification proposals processed within 30 days of formal submission to the Commission.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -174,10 +179,16 @@ NUMBER SUBMITTED
 NUMBER PROCESSED WITHIN 30 DAYS
 RESULT
 New Program Proposals
+10
+10
 100%
 Major Modifications
+6
+6
 100%
 TOTAL
+16
+16
 100%
 actual target
 Factors Affecting Results

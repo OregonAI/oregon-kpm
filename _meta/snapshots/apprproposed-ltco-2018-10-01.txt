@@ -4,15 +4,25 @@ Reporting Year 2018
 Published: 10/1/2018 12:43:11 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+2
 Average initial response time to close LTCO non-referred cases. -
+3
 Average time to close LTCO non-referred cases. -
+4
 Percentage of nursing facilities visited at least once annually. -
+5
 Percentage of assisted living and residential care facilities visited at least once annually. -
+6
 Percentage of adult foster care homes visited at least once annually. -
+7
 Number of requests for assistance from consumers, the public, facility staff and agencies. -
+8
 Participation in system-wide advocacy meetings at the local, regional, state and national levels. -
+9
 Total number of certified ombudsmen volunteer hours annually. -
+10
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -64,6 +74,7 @@ green
 yellow
 KPM #1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -99,8 +110,10 @@ volunteers need additional training to resolve, that require legislative or syst
 In addition, the cases and complaints being handled by LTCO staff and volunteers are increasingly time consuming due to the complexity and corporate nature of the long-term care industry. To
 achieve resolution often requires contact with multiple facility staff, including reaching corporate staff located outside of the facility, review of involved legal contracts, and auditing of billing
 documents.
+actual target
 KPM #2
 Average initial response time to close LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -135,8 +148,10 @@ primary Deputy performing this role establishes consistency from one day to the 
 However, by having a Deputy primarily assigned to this role, it reduces the number of districts that the Deputy Ombudsmen team can manage. With one less district, the other Deputy Ombudsmen
 are burdened with increased district sizes, which translates into more geographic coverage to address and an increased number of facilities per Deputy. These increases also make it more difficult
 for the Deputy Ombudsman to fully provide the needed supports to the volunteers in their districts.
+actual target
 KPM #3
 Average time to close LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -147,9 +162,16 @@ Report Year
 2020
 Average Days To Close Cases
 Actual
+28
+27
+25
 No Data
 No Data
 Target
+25
+25
+25
+25
 TBD
 How Are We Doing
 This measure is the period of time between intake date of case/complaint and the time the case is closed by staff or volunteers.
@@ -158,8 +180,10 @@ It became more ambitious in 2016, decreasing to a target of 25 calendar days.
 This year’s result of 25 days is the first time meeting this new target measure.
 Factors Affecting Results
 Paid staff work monthly with the volunteers to ensure that cases are being addressed and closed as appropriate. This ensures a timely recording of case closures.
+actual target
 KPM #4
 Percentage of nursing facilities visited at least once annually. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -191,8 +215,10 @@ Since the last additional Deputy Ombudsman was added to the program in 2013 (for
 care facilities, specifically) have been licensed and opened in Oregon. This equates to a total of 675 large care facilities needing to be covered by LTCO. Current program infrastructure is only
 enough to support regularly covering up to 480 of the 675 care facilities. The increase in the number of facilities over the past five years indicates a need for an increase of volunteers, which can
 only be accomplished with additional Deputy Ombudsmen staff to supervise and support the number of additional volunteers needed.
+actual target
 KPM #5
 Percentage of assisted living and residential care facilities visited at least once annually. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -225,8 +251,10 @@ Since 2012, the number of assisted living and residential care facilities licens
 2014 when 96% of the facilities were visited, there were 491 such facilities, meaning that 471 were visited. This year’s outcome on this measure represented 496 facility visits. So although the
 percentage is lower, the actual performance is higher.
 Despite the higher performance, LTCO cannot keep pace with the growth in the number of care facilities without an increase in staff to support the additional volunteers needed for facility visits.
+actual target
 KPM #6
 Percentage of adult foster care homes visited at least once annually. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -261,9 +289,11 @@ occasional visits to Adult Foster Homes.
 The LTCO program’s preference would be for 100% visitation to Adult Foster Homes at least once per year. Residents in these homes often do not fully recognize that concerns they have can be
 called into the LTCO program, even with LTCO posters in every home.
 For much of the state, LTCO has been prioritizing Adult Foster Home visits to those homes that are known to be in need of an Ombudsman visit based on calls to the program or information from
+actual target
 system partners. Need for an Ombudsman visit generally can be categorized as situations where residents’ rights, dignity, independence, safety, or welfare are of potential concern.
 KPM #7
 Number of requests for assistance from consumers, the public, facility staff and agencies. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -296,8 +326,10 @@ More residents in long-term care due to the growth of the long-term care industr
 More volunteers in the field reaching out to residents who need assistance.
 Successful recruitment, educational outreach, and media activities over recent years that increase program awareness.
 Ongoing and increased efforts to require facilities to comply with the statutory requirement to have the LTCO information visibly posted in their facility.
+actual target
 KPM #8
 Participation in system-wide advocacy meetings at the local, regional, state and national levels. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -308,9 +340,16 @@ Report Year
 2020
 System-wide advocacy
 Actual
+310
+507
+240
 No Data
 No Data
 Target
+800
+800
+800
+800
 TBD
 How Are We Doing
 System advocacy consists of the number of events that the State Long Term Care Ombudsman, the Deputy Ombudsman, and the program’s Volunteer Recruiter spend with system partners,
@@ -322,8 +361,10 @@ Factors Affecting Results
 The primary reason for the significant drop in system advocacy events this year can be traced to the budget reductions the program had to confront for the 2017-19 biennium. The reductions in the
 program’s budget for the current biennium resulted in a management decision to significantly reduce travel and related costs for the first six months of the fiscal year. This included a halt during
 those six months on any volunteer recruitment efforts that required expenses, such as for travel (vehicle travel, hotel, per diem costs) or event fees.
+actual target
 KPM #9
 Total number of certified ombudsmen volunteer hours annually. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -353,9 +394,11 @@ Factors Affecting Results
 As with KPM #8, the budgetary need to stop recruiting for volunteers for 6 months of the 12 months in this reporting cycle is believed to be the primary reason for the drop in this year’s volunteer
 hours. Enough LTCO volunteers leave the program over a 6-month period that, without sufficient incoming volunteer recruitment, the number of volunteer hours contributed over the year would be
 expected to be lower – as they are this year.
+actual target
 KPM #10
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2016
@@ -442,6 +485,7 @@ Target
 90%
 TBD
 How Are We Doing
+actual target
 This measure tabulates the results of primarily on line responses to an anonymous survey.
 Unlike most of the other KPMs, there has been no recent increase in target rates. Targets in this area have always been set at 85%.
 Performance over the years for all of the subsections has ranged between 70% to 89%.

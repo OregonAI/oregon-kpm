@@ -24,11 +24,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_CJFD_2022-09
 source_filename: APPRProposed_CJFD_2022-09-28.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 563e45fbcf94af3d0553528e1035d0ee442ff8df05776b0887b72a2b32caaf23
+source_sha256: ad996141899cba5251367f5d7d95bafce32c5825de85dcd2e50d77e2bcad3980
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -64,10 +64,15 @@ Reporting Year 2022
 Published: 9/28/2022 8:29:42 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of Commission recommendations forwarded to the Supreme Court that are upheld by the Supreme Court. -
+2
 Percent of judges prosecuted by the Commission who are not exonerated. -
+3
 Percent of stipulated agreements unchanged and approved by the Supreme Court. -
+4
 Percent of prosecutions completed within two years of first review through date of final Commission action before the Supreme Court. -
+5
 Percent of total best practices met by the Board. -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -92,6 +97,7 @@ green
 yellow
 KPM #1
 Percent of Commission recommendations forwarded to the Supreme Court that are upheld by the Supreme Court. -
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -113,9 +119,12 @@ Target
 100%
 How Are We Doing
 No recommendations were sent to the Supreme Court during this time period.
+Factors Affecting Results
 No recommendations were sent to the Supreme Court during this time period.
+actual target
 KPM #2
 Percent of judges prosecuted by the Commission who are not exonerated. -
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = negative result
 Report Year
@@ -137,9 +146,12 @@ Target
 100%
 How Are We Doing
 No prosecutions took place during this time period.
+Factors Affecting Results
 While the Commission undertook investigations, no prosecutions took place during this time period.
+actual target
 KPM #3
 Percent of stipulated agreements unchanged and approved by the Supreme Court. -
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -159,9 +171,12 @@ Target
 100%
 How Are We Doing
 There were no stipulated agreements during this time period.
+Factors Affecting Results
 No investigations during this time period have required the creation of a stipulated agreement.
+actual target
 KPM #4
 Percent of prosecutions completed within two years of first review through date of final Commission action before the Supreme Court. -
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -183,9 +198,12 @@ Target
 95%
 How Are We Doing
 No prosecutions took place during this time period.
+Factors Affecting Results
 While the Commission undertook investigations, no prosecutions took place during this time perion.
+actual target
 KPM #5
 Percent of total best practices met by the Board. -
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -196,9 +214,18 @@ Report Year
 2024
 Metric Value
 Actual
+100
+100
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Commission met all eight best practices during this time period.
+Factors Affecting Results
 Best Practices:
 1. Executive Director’s performance expectations are current.
 2. Executive Director receives annual performance feedback.
@@ -209,3 +236,4 @@ Best Practices:
 7. The Commission is appropriately accounting for resources.
 8. The Commission reviews its management practices to ensure best practices are utilized.
 All these best practices were met during the last year
+actual target

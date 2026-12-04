@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBMI_2018.pdf
 source_filename: APPR_OBMI_2018.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 7cb75519364ac6ebb6b6e1d1eedf1693cf26d10f5e7f1af12ded8eafb0d4be4c
+source_sha256: 9abb94ed7650cf909f8ee669190a5074544de71f389625df7173eafa2daba024
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2018
 Published: 7/22/2018 4:11:36 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+3
 TIMELY LICENSURE
 - Percent of initial and renewal license and limited permit applications from qualified applicants that are processed within 5 business days.
+4
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+6
 DISCIPLINE RESOLUTION
 - Percentage and number of complaints resolved by means other than from formal administrative hearings within a year.
+7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -122,6 +127,7 @@ Also, for initial license applications, we must submit fingerprints to the Orego
 person, we immediately release the fingerprints (on a website) to the OSP.  Getting the results back from the OSP can take an average of five days (sometimes more; sometimes less), delivered
 electronically through a web-based program.  For initial licenses, the Board's application process effectively begins not when we receive the application, but when we receive the background check
 from the OSP.
+actual target
 KPM #4
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
@@ -156,6 +162,7 @@ Ten percent of OBMI's constituency have limited x-ray permits.  Because the Boar
 an online process.
 Because initial license applicants and all limited permit applciations (initial and renewal) cannot submit applications using an online process, the overall rate of online renewal typically hovers
 between 60 and 65 percent.  Within that total, the group that can renew online (license renewals) do so over 90 percent of the time.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -247,6 +254,7 @@ Target
 95%
 90%
 How Are We Doing
+actual target
 Factors Affecting Results
 KPM #6
 DISCIPLINE RESOLUTION
@@ -279,6 +287,7 @@ licensure in Oregon and failing to fully report criminal background with their i
 Factors Affecting Results
 Once the OBMI instituted OSP/FBI fingerprint background checks, the agency has been catching many out-of-state applicants for failure to fully report criminal background.  Before fingerprint
 background checks, the Board was unable to check for criminal background that occurred outside Oregon.
+actual target
 KPM #7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -306,3 +315,4 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target

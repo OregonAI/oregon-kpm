@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODEM_2024-10
 source_filename: APPRProposed_ODEM_2024-10-15.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: f1ab83fe9b8ff2bbf34e9cab9e214159c46ece95e84af0b9565c6adf64d77b3b
+source_sha256: cd072a49f49bd7cc7cf4c14e50d52781f4fc18e5418a872924101b16f34fe0e4
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,14 +65,22 @@ Reporting Year 2024
 Published: 10/15/2024 3:26:00 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Emergency Information Equity and Accessibility - Percentage of press releases are made available in the top 3 languages spoken in Oregon within 24 hours, graphics provided with alternate text, and public briefings delivered with captioning and ASL
 interpreting.
+2
 Statewide Exercise Participation - Percentage of all safety agencies in Oregon (public and private) that participate in an annual multidisciplinary/multijurisdictional exercise coordinated by ODEM.
+4
 Maximizing Federal Risk Reduction Investments - Percentage of federal preparedness and mitigation grant funds unspent and returned to FEMA.
+5
 State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency Management maturity model.
+6
 Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
+7
 Reducing Future Disaster Risks - Percent of Public Assistance disaster recovery grant completed permanent work projects that incorporate FEMA 406 hazard mitigation funds to reduce future risk and disaster impacts.
+8
 Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
+9
 Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -141,6 +149,8 @@ A. Eleven of 11 press releases in 2024, to date. One of one press release for 20
 B. Only including graphics on the OEM website. OEM has not tracked graphics in emails or social media and does not have the capacity to do so. The total number of graphics in emails and social
 media remains unknown. We will begin tracking graphics on social media as of 2024 Q4. One of one graphic on OEM website for 2024, to date. Zero of zero for 2023 Q4.
 C. Not including committee, council, or board meetings or briefings to regular partners such as the OEM update. One of one briefing in 2024, to date. Zero of zero in 2023 Q4.
+Factors Affecting Results
+actual target
 KPM #2
 Statewide Exercise Participation - Percentage of all safety agencies in Oregon (public and private) that participate in an annual multidisciplinary/multijurisdictional exercise coordinated by
 ODEM.
@@ -161,7 +171,9 @@ Target
 10%
 How Are We Doing
 KPM proposed for deletion 4/2024.
+Factors Affecting Results
 Not applicable.
+actual target
 KPM #4
 Maximizing Federal Risk Reduction Investments - Percentage of federal preparedness and mitigation grant funds unspent and returned to FEMA.
 Data Collection Period: Jul 01
@@ -181,7 +193,9 @@ Target
 3%
 How Are We Doing
 KPM proposed for deletion 4/2024.
+Factors Affecting Results
 Not applicable.
+actual target
 KPM #5
 State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency
 Management maturity model.
@@ -219,6 +233,8 @@ The majority of partners who did not participate are those with a role only in t
 The Oregon Comprehensive Emergency Management Plan has partners from the whole community. Depending on the role and responsibilities of the partner, they may have responsibilities in
 mitigation, response or recovery. In 2024, the focus of exercises were response activities in lead up to the IronOR 2024 State Level Exercise. OEM is currently updating the recovery plan and will pivot
 focus to recovery exercises in 2025.
+Factors Affecting Results
+actual target
 KPM #6
 Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
 Data Collection Period: Jul 01
@@ -238,6 +254,8 @@ Target
 90%
 90%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #7
 Reducing Future Disaster Risks - Percent of Public Assistance disaster recovery grant completed permanent work projects that incorporate FEMA 406 hazard mitigation funds to reduce
 future risk and disaster impacts.
@@ -258,7 +276,9 @@ Target
 25%
 How Are We Doing
 KPM proposed for deletion 4/2024.
+Factors Affecting Results
 Not applicable.
+actual target
 KPM #8
 Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
 Data Collection Period: Jul 01
@@ -280,6 +300,8 @@ Multiple factors have resulted in ODEM's decision to delay seeking enhanced stat
 natural hazard mitigation plan posing significant challenges in meeting the additional requirements for enhanced status before September 2025 plan expiration. If allowed to expire we would be
 ineligible for millions in Federal funds. As such, ODEM will proceed with the scope of work change from enhanced to a standard plan update to avoid expiration.  ODEM will request FEMA conduct a
 mid-plan review for enhanced status in January of 2026.
+Factors Affecting Results
+actual target
 KPM #9
 Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -340,3 +362,5 @@ Target
 75%
 80%
 How Are We Doing
+actual target
+Factors Affecting Results

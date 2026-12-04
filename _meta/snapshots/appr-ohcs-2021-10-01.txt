@@ -4,19 +4,29 @@ Reporting Year 2021
 Published: 10/1/2021 4:44:14 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Reducing Homelessness - Percentage of homeless households who exited into permanent housing and retained that housing for six months or longer.
+2
 Energy Assistance - Of all crisis energy payments, the percentage of payments made to prevent power disconnections. Crisis payments include those for preventing disconnection of service or restoring service which was shut off.
+3
 Affordable Rental Housing - Percentage of regulated multifamily housing units funded with grants, tax credits, and bonds, that will be affordable to households earning at or below 50% of the area median income.
+4
 Affordable Rental Housing for People with Disabilities - Percentage of affordable rental housing units funded that provide rental opportunities for low-income individuals with physical or mental disabilities.
+5
 Affordable Rental Housing (Construction Costs) - Construction costs per square foot for: newly constructed housing units developed through grant and tax credit programs; and construction costs per square foot for rehabilitated housing units developed
 through grant and tax credit programs, as compared to national RS Means data.
+6
 Affordable Rental Housing (Areas of Opportunity) - Percentage of affordable rental housing units funded with 9% Low Income Housing Tax Credits or HOME program funds that will be developed in high opportunity areas. High opportunity areas are
 defined as census tracts that meet two of the following three criteria: low poverty rate, below average unemployment rate, high ratio of jobs to labor force.
+7
 Affordable Rental Housing in Rural Areas - Percent increase in the number of affordable rental housing units that will be developed in rural areas. Rural areas are defined as: communities with population 15,000 or less outside of the Portland Urban
 Growth Boundary in counties within Metropolitan Statistical Areas (Benton, Clackamas, Columbia, Deschutes, Jackson, Josephine, Lane, Marion, Multnomah, Polk, Washington and Yamhill Counties) and communities with 40,000 population or less in
 the balance of the state.
+8
 Homeownership - Percentage of households at or below the county median family income served by the Oregon Bond Residential Loan program.
+9
 Homeownership Services to People of Color - Percentage of people served by all OHCS homeownership programs who identify as people of color.
+10
 Agency Customer Service - Percentage of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: timeliness, accuracy, helpfulness, expertise, availability of information, overall.
 Performance Summary
 Green
@@ -68,6 +78,7 @@ reflects the percentage of those contacted who are still in permanent housing af
 up were successfully contacted. There are several possible reasons some clients were not contacted after exiting homeless assistance programs, and it is certainly possible that many of those unable
 to be contacted had not retained their permanent housing situation. The Community Action Agencies were tasked with administering many new programs related to COVID-19 response and that could
 have affected their ability to do as many follow-up calls as they have been able to do in past years, contributing to this lower contact rate.
+actual target
 In fiscal year 2020, we instituted a new way of ensuring that those exiting to permanent housing don’t require an additional move in the Homeless Management Information System (HMIS) to be
 reported as being in need of follow-up after six months and this is the second year we have collected data using this new reporting method. While this has resulted in improved information and data
 accuracy, it has also resulted in a lower contact percentage overall (from 86% in FY19 to 47% in FY21). OHCS recognizes that improving data quality and reports is an iterative process and is
@@ -106,6 +117,7 @@ payments in FY11 up to 96% in FY21. Measuring the prevention of disconnections c
 efficiency of energy assistance programs. Disconnections are expensive for families, for utility companies, and it is expensive to restore services. Prevention is a much better strategy. Another
 potential factor contributing to this increase in prevention payments may be the additional resources OHCS received to respond to the COVID-19 pandemic and ensure households could continue
 paying their bills and remain stably housed.
+actual target
 KPM #3
 Affordable Rental Housing - Percentage of regulated multifamily housing units funded with grants, tax credits, and bonds, that will be affordable to households earning at or below 50% of the
 area median income.
@@ -140,6 +152,7 @@ funding and a full rollout of our Permanent Supportive Housing (PSH) development
 number of very large projects that focused on housing for people with income at or below 50% of AMI. These figures include the rehabilitation and preservation of public housing properties in addition
 to other preservation and new construction of projects that include project-based rent assistance, which ensure that households only pay 30% of their income towards rent. This fiscal year 28% of the
 units funded either preserved or created project-based assistance, which is similar to the 30% of units with project-based assistance approved last fiscal year.
+actual target
 KPM #4
 Affordable Rental Housing for People with Disabilities - Percentage of affordable rental housing units funded that provide rental opportunities for low-income individuals with physical or
 mental disabilities.
@@ -178,6 +191,7 @@ we work with our partners at Oregon Health Authority (OHA) and Oregon Department
 funded through a grant from the US Dept. of Housing and Urban Development and pays project-based rent assistance for persons who are living with a mental illness or an intellectual/developmental
 disability. The rent assistance is matched with services through OHA and ODHS, who are also responsible for the referral of prospective program participants. Between July 1, 2020 and June 30,
 2021, 20 units were added to the program bring the total number of units statewide to 30.
+actual target
 KPM #5
 Affordable Rental Housing (Construction Costs) - Construction costs per square foot for: newly constructed housing units developed through grant and tax credit programs; and construction
 costs per square foot for rehabilitated housing units developed through grant and tax credit programs, as compared to national RS Means data.
@@ -226,6 +240,7 @@ design standards, the fluctuating costs and availability of materials, and locat
 systems upgrades that would be less likely to have seen reflected in a normal market rehab. These costs escalations were most likely exacerbated by the COVID-19 pandemic, and its impact on
 supply chain and labor. Furthermore, we are using national RS Means data because statewide data is not available, but Oregon construction costs tend to be higher than the national average,
 especially in urban areas. We are assuming that our costs per square foot would be closer to our targets if RS Means data included prevailing wages and a locational factor in its calculations.
+actual target
 KPM #6
 Affordable Rental Housing (Areas of Opportunity) - Percentage of affordable rental housing units funded with 9% Low Income Housing Tax Credits or HOME program funds that will be
 developed in high opportunity areas. High opportunity areas are defined as census tracts that meet two of the following three criteria: low poverty rate, below average unemployment rate,
@@ -261,6 +276,7 @@ Beginning in 2016, we provided points to 9% LIHTC and HOME applications that sho
 to encourage developers to create housing outside of high poverty census tracts, near employment opportunities, and near good schools. However, as required by the 9% LIHTC program, we also
 must provide points to applications for developments in qualified census tracts, which are higher poverty census tracts. These two competing priorities, in addition to the high cost of land, labor, and
 construction in opportunity areas juxtaposed with cost-containment efforts in funding applications, may influence our results on this KPM.
+actual target
 KPM #7
 Affordable Rental Housing in Rural Areas - Percent increase in the number of affordable rental housing units that will be developed in rural areas. Rural areas are defined as: communities
 with population 15,000 or less outside of the Portland Urban Growth Boundary in counties within Metropolitan Statistical Areas (Benton, Clackamas, Columbia, Deschutes, Jackson,
@@ -291,6 +307,7 @@ This year’s unit production data is an anomaly, as this rate of increase is no
 percentage of overall units that are located in rural areas. We can see in the provided data that the percent of units funded in rural areas as a percent of total units funded has increased (from 19% to
 30%) and this indicates a real commitment to reaching more rural communities. Using these two points as a baseline, we would like to continue using this measurement, with a target that 25% of the
 funded units be located in rural areas of the state.
+actual target
 KPM #8
 Homeownership - Percentage of households at or below the county median family income served by the Oregon Bond Residential Loan program.
 Data Collection Period: Jul 01
@@ -313,6 +330,7 @@ target of 70%.
 Factors Affecting Results
 The lowest income limits OHCS uses for the residential loan program is 100% of statewide median family income. The highest limit for a larger size household is 140% of statewide MFI or 140% of
 county MFI, whichever is greater.
+actual target
 KPM #9
 Homeownership Services to People of Color - Percentage of people served by all OHCS homeownership programs who identify as people of color.
 Data Collection Period: Jul 01
@@ -340,6 +358,7 @@ Payment Assistance program served 220 clients in fiscal year 2021 and 42% of tho
 were People of Color and finally, the OFA program served 474 clients and 28% were People of Color. There were an additional 1,984 People of Color who received counseling and education at the
 homeownership centers funded by OHCS, making up 49% of total clients in the fiscal year. These clients were not included in the KPM calculation since they did not necessarily all purchase a home,
 but it is encouraging that such a high percentage of those receiving these services were from communities of color.
+actual target
 OHCS has been working to ensure that our partners are being more proactive in promoting the all of our homeownership programs to communities of color by encouraging partnerships with culturally-
 specific organizations and expanding outreach efforts. Most recently, OHCS started using performance-based contracting with our partners to ensure that they serve and improve outreach to the
 BIPOC community. Homeownership Centers had to submit a Request For Application to the Home Ownership division committing to serving their entire community with a focus on communities of
@@ -434,6 +453,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 We performed our eighth customer service survey in 2020 and we received 168 responses. When asked to rate “the overall quality of service provided by OHCS”, 79% of respondents gave a positive
 answer (“Excellent” or “Good”). We conduct this survey every other year. This is just below our target of 80%.
 Factors Affecting Results

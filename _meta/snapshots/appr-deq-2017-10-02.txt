@@ -4,22 +4,36 @@ Reporting Year 2017
 Published: 10/2/2017 4:43:04 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PERMIT TIMELINESS - Percentage of air contaminant discharge permits issued within the target period.
+2
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions.
+3
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+4
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+5
 PERMIT TIMELINESS - Percent of Title V operating permits issued with the target period.
+6
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+7
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+8
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+9
 CLEANUP - Properties with known contamination cleaned up
+10
 MATERIALS MANAGEMENT - Waste generation
+11
 MATERIALS MANAGEMENT - Waste recovery
+12
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+13
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+14
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Performance Summary
 Green
@@ -71,6 +85,7 @@ construction project receive high priority and get processed before more routine
 Note: The 2017 report is based on data from calendar year 2016.
 Factors Affecting Results
 Maintaining adequate staffing and continuous improvement to permit processing are the key actions for attaining and sustaining the permit timeliness goal. Over the years, the public's concern
+actual target
 about emissions from industrial sources near where they live has increased. The public increasingly expects DEQ to provide more information and more opportunities to comment and express their
 concern for both new or expanding facilities and even renewal of existing permits. DEQ must have sufficient resources to recruit and retain staff to address their concerns. At the same time, DEQ
 must continue to develop new general permits and add procedural improvements like the air quality permitting rule updates adopted in early 2015. The ACDP program is supported by fees along
@@ -96,12 +111,17 @@ Report Year
 2017
 Quantity of diesel particulate emissions (in tons)
 Actual
+0
+0
 2,271
+0
+0
 Target
 2,100
 1,175
 1,175
 1,175
+250
 How Are We Doing
 Diesel particulate matter is a known human carcinogen. This health risk is present not only for those exposed in the workplace but also for about 92 percent of Oregon's population, based on the
 2011 U.S. Environmental Protection Agency National Air Toxics Assessment, the most recent data available.
@@ -116,6 +136,7 @@ Factors Affecting Results
 Retrofitting exhaust controls is a highly cost effective environmental and public health protection measure. However, since this is a voluntary program, there is no regulatory or economic incentive
 for engine owners to purchase new low emitting equipment much before the end of useful life of existing equipment. Retrofits are difficult expenditures for fleet owners to undertake absent any other
 pressure to change. Financial assistance has been crucial to achieving the gains to date.
+actual target
 In 2007, when the Legislature set the diesel goal, they also appropriated $1 million in state funds, as well as tax credits, for clean diesel projects. The economic downturn that quickly followed
 placed extraordinary pressures on the state budget, and the Legislature eliminated the General Fund support in the 2009-2011 biennium. State tax credits for diesel projects sunset after 2011.
 Federal funding available through the Diesel Emission Reduction Act continues but at very reduced levels. The loss of funding for incentive programs has resulted in slower progress toward the
@@ -137,10 +158,30 @@ Report Year
 2017
 National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+41
+212
+73
+144
+6
 Target
+20
+20
+20
+20
+20
 National Standards Number of days when air is unhealthy for all groups
 Actual
+3
+68
+11
+60
+1
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 DEQ strives to fully protect public health from outdoor air pollution. DEQ developed this unhealthy air days measure in 2006 to reflect the annual trend in actual air quality for sensitive individuals -
 children, the elderly and people with existing medical conditions such as asthma, respiratory and heart problems - and all groups in the general population. The sensitive groups are at greater risk
@@ -153,6 +194,7 @@ The unhealthy days were in Bend, Burns, Eugene, Hermiston, Lakeveiw, and Prinevi
 One unhealthy day occurred in Bend in the spring due to a prescribed burn nearby, and one occurred in Hermiston in the summer due to elevated ozone levels.
 ALL GROUPS: In 2016, Oregon recorded one day when air was unhealthy for all groups, down from 60 days in 2015. The unhealthy air day occurred in Lakeview There were no major forest or
 wildfires in 2016.
+actual target
 Factors Affecting Results
 Air pollution levels caused by man-made sources are affected by the amount of pollution-generating activity occurring in each community, the amount of resources dedicated to pollution reduction,
 and, in many cases, simply the weather.  Very cold winters with periods of severe air stagnation can greatly intensify and increase fine particulate levels in communities.  In the summer, prolonged
@@ -177,10 +219,30 @@ Report Year
 2017
 Air Toxics Trends in Large Communities
 Actual
+19
+16
+11
+14
+0
 Target
+15
+13
+12
+10
+9
 Air Toxics Trends in Smaller Communities
 Actual
+15
+13
+10
+10
+9
 Target
+9
+9
+8
+7
+7
 How Are We Doing
 Note: 2017 results are based on monitoring data DEQ collected in the 2016 calendar year.
 Air toxics are chemicals in the air that are known or suspected to cause cancer as well as other detrimental health effects in people. Using current medical studies, DEQ has established threshold
@@ -196,6 +258,7 @@ populations of 50,000 or more. Air toxics, as measured by trends in the five tra
 health benchmark in 2004 to 14 times above the benchmark in 2015.
 The monitoring station did not collect enough data to report on this KPM for calendar year 2016. Due to construction activity immediately adjacent to the monitoring station, the air samples did
 not represent ambient concentrations of key pollutants. DEQ relocated the monitoring station relocated and  will have updated data to report for calendar year 2017.
+actual target
 Smaller Communities
 :
 From 2004 until the fall of 2016, DEQ gathered data for this measure at a mostly residential area on Ash Street in La Grande. La Grande is a small community not
@@ -271,6 +334,7 @@ DEQ experieced a significant decrease in Title V permit timeliness between calen
 that have been in backlog status the longest. Addressing and improving the backlog by working on older/expired permits nagetively affected this measure, which is a composite of the number of
 permits that are issued and the duration of time between receiving an application and issuing the permit.
 DEQ continues to balance the need to issue new permits in a itmely manner while addressing a historic backlog.
+actual target
 KPM #6
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
 Data Collection Period: Jan 01
@@ -308,6 +372,7 @@ the water quality standard for temperature and separate litigation regarding ass
 Evolving federal water quality criteria and standards contribute to delays as demands for enough data to write permits increases. Monitoring and sampling to provide enough data to evaluate a
 permittee's discharge and develop mathematical, science-based standards to protect water quality requires time to complete, often over several seasonal cycles.
 Over the past year, DEQ has implemented work in the Water Quality program around the following areas:
+actual target
 Viewing the program holistically and prioritizing work with an emphasis on quality, timely permit delivery and meeting our core program responsibilities.
 Monitoring metrics on individual NPDES permit issuance by DEQ's leadership team as part of DEQ's outcome-based management system.
 Standardizing permitting tools, including templates for NPDES permit applicants, for the entire permitting program regardless of geographical location to improve consistency and quality.
@@ -350,6 +415,7 @@ Process improvement
 Workload analysis
 Organizational structure
 Policy development
+actual target
 Factors Affecting Results
 The complexities of technical and legal issues encountered during permit development continue to affect DEQ's ability to issue permits in a timely manner. Court decisions and settlement
 agreements cause permit delays by interrupting DEQ's work on permits while we create new policies and procedures, and by increasing the amount of work that goes into developing a permit.
@@ -414,6 +480,7 @@ In 2016, the percent of monitored streams sites with statistically significant i
 in at least a decade. As in 2015, the most improvements in 2016 occurred in the Klamath Basin, where four of the six regularly monitored stream sites showed improving trends. Despite the
 improvements, all four sites remain in the poor or very poor water quality category and efforts to improve quality should continue in the future.
 8b. Percent of monitored stream sites with significantly declining trends in water quality
+actual target
 The 2016 data indicates that six percent (8 of 133 stream sites) of monitored stream sites have declining water quality trends. This is the same percentage as reported in the 2015 report,
 though only three of the sites continued to decline from water year 2015 to water year 2016. Half of the streams with declining trends in water year 2016 are located in the Willamette Basin. The
 remaining four sites are located in the Deschutes, Umpqua, Powder and Owyhee basins. The stream sites in the Owyhee and Powder basins, as well as a site in the Tualatin River, are in the very
@@ -497,6 +564,7 @@ substance sites. This is below the target largely because the universe of contam
 Factors Affecting Results
 Each year DEQ identifies additional sites that need cleanup, creating a "moving target" as the total number of sites increases. This number is hard to project into the future because it depends as
 much or more on economic activity than on agency actions. Nevertheless, DEQ has completed enough cleanups to increase the cleanup percentage. This is especially true for HOT cleanups, which
+actual target
 typically occur during property sales, helping explain why HOTs account for most sites counted in this measure.
 Hazardous substance sites may include a range of contaminants and are often more challenging than petroleum cleanups. State law requires property owners to report and clean up spills of oil or
 hazardous substances that exceed a reportable quantity, as well as any releases from USTs. State law also requires disclosure of HOTs during a property sale. Many hazardous-substance sites
@@ -541,6 +609,7 @@ Waste generation is tied to the economy, as increased income leads to larger hou
 generation of solid waste, and other factors can also play a role. The decline of Oregon waste generation in 2006-2009 was likely related mainly to the recession and steep decline in building
 construction and employment from 2007 through 2010. Another major factor playing a role was the decline in newspapers, magazines and other printed material as people moved more to the
 Internet as a source of information and advertising.  Since then, Oregon’s economy has improved, and in recent years employment in building construction has approached, and in 2017 surpassed,
+actual target
 its previous highs in 2006 and 2007. These factors help to explain the strong increase in waste generation in the past two years.
 KPM #11
 MATERIALS MANAGEMENT - Waste recovery
@@ -580,6 +649,7 @@ in air quality regulation.  Thus, at a time when construction activities were ag
 leading to increased disposal of wood waste as well and decreased recovery. Total wood waste recovery dropped to under 300,000 tons in 2016, compared to about 380,000 tons per year in
 previous years.
 Scrap iron and steel also metal recycling also declined in 2016, probably due to the scrap steel prices in 2016 being the lowest prices in more than a decade. Although metal tonnage dropped only
+actual target
 about 20,000 tons in 2016 compared to 2015, this follows major drops in scrap metal tons recycled each year since 2011. Steel prices starting increasing at the end of 2016, which hopefully will
 lead to an increase in scrap metal recycling in 2017. Unfortunately, no  increase is expected for wood waste recovery.
 KPM #12
@@ -672,6 +742,7 @@ TBD
 85%
 90%
 How Are We Doing
+actual target
 DEQ surveys its customers, as required by the 2005 Legislature of all state agencies. Every other year, DEQ surveys a random sample of its air and water permittees and onsite septic customers
 and uses the results to help inform improvements to overall customer service. The measure identifies the percent of customers rating their satisfaction with the agency's customer service as "good"
 or "excellent" in the following service categories: overall service, timeliness, accuracy, helpfulness, expertise/knowledge and availability of information. The target is 90 percent of customers rating
@@ -722,6 +793,7 @@ In 2016, DEQ met the target goal, with 84.5 percent of local participants rankin
 Solution Team to Oregon communities.
 Factors Affecting Results
 The Governor's Office will conduct the next survey in May 2018. DEQ looks forward to 2018 survey results.
+actual target
 KPM #14
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Data Collection Period: Jan 01
@@ -750,3 +822,4 @@ How Are We Doing
 No data to report for 2017 reporting year (2016 meeting year) due to inability to survey commissioners who served in 2016 meeting year.
 Factors Affecting Results
 This KPM was not measured in 2017 (for the 2016 meeting year) due to a full turnover of commissioners in early 2017 (which is when the self-evaluation survey is typically administered).
+actual target

@@ -4,28 +4,49 @@ Reporting Year 2020
 Published: 9/30/2020 12:52:34 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 OLDER ADULTS NEEDING LONG TERM CARE SERVICES (APD) - The percentage of older adults (65+) needing publicly-funded long term care services
+2
 LONG TERM CARE RECIPIENTS LIVING OUTSIDE OF NURSING FACILITIES (APD) - The percentage of Oregonians accessing publicly-funded long-term care services who are living outside of nursing facilities
+3
 TIMELY APD ABUSE INVESTIGATIONS - The percentage of abuse reports assigned for field contact that meet policy timelines
+4
 ABSENCE OF REPEAT MALTREATMENT OF ABUSED/NEGLECTED CHILDREN (CW) - The percentage of abused/neglected children who were not subsequently victimized within 6 months of prior victimization
+5
 TIMELY REUNIFICATION OF FOSTER CHILDREN (CW) - The percentage of foster children exiting to reunification within 12 months of foster care entry
+6
 TIMELY ADOPTION ONCE CHILDREN ARE LEGALLY FREE (CW) - The percentage of legally free children adopted in less than 12 months
+7
 DISPARITY OF FOSTER YOUTH ACHIEVING PERMANENCY (CW) - The disparity in foster youth achieving permanency with 2 years by race/ethnicity
+8
 CHILDREN SERVED BY CHILD WELFARE RESIDING IN PARENTAL HOME - The percentage of children served in Child Welfare on an average daily basis (in home and foster care) who were served while residing in their parent’s home
+9
 TIMELY ELIGIBILITY DETERMINATION FOR ODDS SERVICES - The percentage of individuals who apply for ODDS services who are determined eligible within 90 days from application
+10
 ADULTS ENROLLED IN ODDS PROGRAM RECEIVING IN-HOME SERVICES - The percentage of adults enrolled in the Intellectual/Developmental Disabilities program who are receiving services in their own home, including family home
+11
 SUPPORTED EMPLOYMENT SERVICES TO OBTAIN COMPETITIVE INTEGRATED EMPLOYMENT - Number of individuals in sheltered workshop target population receiving supported and/or related employment services from ODDS and VR who
 obtain competitive integrated employment
+12
 ABUSE/NEGLECT OF ADULTS WITH DEVELOPMENTAL DISABILITIES (ODDS) - The percentage of substantiated abuse/neglect of adults in licensed and endorsed programs
+13
 HOUSEHOLDS AT, OR ABOVE, LIVING WAGE FOUR QUARTERS AFTER LEAVING SSP PROGRAM - The median percentage of households leaving Self Sufficiency who are at, or above, a living wage four quarters out
+14
 SSP PARTICIPANTS REPORTING HOUSING STABILITY - The percentage of Self Sufficiency participants who report their housing needs are fully met
+15
 SSP PARTICIPANTS REPORTING FOOD SECURITY - The percentage of Self Sufficiency participants who report they did not worry about having enough food, or actually run out of food, in the past 12 months
+16
 SSP PARTICIPANTS REPORTING GREATER SELF-EFFICACY - The percentage of Self Sufficiency participants who report they feel more confident in their ability to improve their current circumstances because of SSP and other services they were
 connected to
+17
 OVRS CONSUMERS WHO ARE SUCCESSFULLY EMPLOYED AT PROGRAM EXIT - The percentage of Office of Vocational Rehabilitation Services (OVRS) consumers with a goal of employment who are employed at program exit
+18
 OVRS CONSUMERS EMPLOYED IN SECOND QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during second quarter following program exit
+19
 OVRS CONSUMERS EMPLOYED IN FOURTH QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during fourth quarter following program exit
+20
 OVRS MEDIAN QUARTERLY WAGE AT SECOND QUARTER FOLLOWING PROGRAM EXIT - Median quarterly wage at second quarter following OVRS program exit
+21
 DHS CUSTOMER SATISFACTION - The percentage of customers rating their satisfaction with DHS above average, or excellent
 Performance Summary
 Green
@@ -75,6 +96,7 @@ US Census no longer publishes the PEPAGESEX table used as the denominator for Or
 2021.  We are using Portland State University’s
 Annual Population Report Tables
 published by Population Research Center instead.
+actual target
 KPM #2
 LONG TERM CARE RECIPIENTS LIVING OUTSIDE OF NURSING FACILITIES (APD) - The percentage of Oregonians accessing publicly-funded long-term care services who are living
 outside of nursing facilities
@@ -108,6 +130,7 @@ Hospitals continue to discharge patients “sicker and quicker.”  In many case
 appropriate for certain individuals for short periods of time.  DHS must continue to aggressively ensure that seniors are appropriately transitioned from nursing facilities when their care can be
 supported in less restrictive and costly settings.  Doing this will allow DHS to continue meeting our targets. APD also needs to focus efforts on developing new adult foster homes and preserving our
 existing provider base.
+actual target
 KPM #3
 TIMELY APD ABUSE INVESTIGATIONS - The percentage of abuse reports assigned for field contact that meet policy timelines
 Data Collection Period: Jan 01
@@ -144,6 +167,7 @@ Nursing Facility investigations completed by the Nursing Facility Survey Unit wi
 During this reporting period, there were 13397 investigations completed by APS (compared with 11,229 from the past reporting period, an increase of 19%).  Of those, 13170 (98.3%) received a timely
 response.
 During this reporting period there were 525 Nursing Facility Investigations (compared with 508 from the past reporting period, an increase of 3.3%).  Of those, 195 (37.1%) received a timely response.
+actual target
 KPM #4
 ABSENCE OF REPEAT MALTREATMENT OF ABUSED/NEGLECTED CHILDREN (CW) - The percentage of abused/neglected children who were not subsequently victimized within 6
 months of prior victimization
@@ -183,6 +207,7 @@ allegation that has already been assessed and being addressed in an open case wi
 visitation plans that are not new allegations of abuse. When these reports are assigned for field assessment, our inexperienced CPS workforce has struggled to understand how to review these
 reports and make an independent CPS decision. For example, in-home cases in which a parent has been founded for neglect due to substance use may have subsequent reports generated if a
 relapse occurs, regardless of impacts on the child(ren).
+actual target
 It should also be noted that the reporting period falls within the period of time Oregon made concerted efforts to complete overdue assessments, resulting in substantially higher numbers of completed
 assessments with dispositions that impacts the data.
 KPM #5
@@ -218,6 +243,7 @@ are several pilot projects aimed at supporting the field in using the Practice M
 partnership with outside service providers and community programs. Oregon has also implemented an internal case transfer process that supports permanency workers engaging with families mere
 days after a child is placed in care. Oregon continues to work with communities and community partners to develop much needed in-home services for families. These efforts have resulted in more
 children exiting foster care to their families quickly and safely.
+actual target
 KPM #6
 TIMELY ADOPTION ONCE CHILDREN ARE LEGALLY FREE (CW) - The percentage of legally free children adopted in less than 12 months
 Data Collection Period: Oct 01
@@ -249,6 +275,7 @@ Oregon, using strategies and activities outlined in our Performance Improvement 
 Office staff to streamline adoption processes, provide technical assistance from central office to field staff (including trainings, process/procedure guides, etc.), and to work with the Courts and other
 entities/partners on methods to better track adoption progress and move adoption work forward more timely for each child who has a plan of adoption. Those efforts have resulted in improved
 timeliness to adoption, and we’re still working to improve the timeliness even more.
+actual target
 KPM #7
 DISPARITY OF FOSTER YOUTH ACHIEVING PERMANENCY (CW) - The disparity in foster youth achieving permanency with 2 years by race/ethnicity
 Data Collection Period: Oct 01
@@ -269,6 +296,9 @@ No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic Asian/Pacific Islander Youth
 Actual
 No Data
@@ -279,29 +309,53 @@ No Data
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic White Youth (always=1)
 Actual
 No Data
+1
+1
+1
+1
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Non-Hispanic Native American/Alaska Native Youth
 Actual
 No Data
+1
+1
+1
+1
 Target
 TBD
 TBD
+1
+1
+1
 Disparity of Hispanic (any race) Youth
 Actual
 No Data
+1
+1
 1.10
+1
 Target
 TBD
 TBD
+1
+1
+1
 How Are We Doing
 We are proposing to delete this KPM. It has not effectively measured or reflected the disparity by race/ethnicity of foster youth achieving permanency.
 Factors Affecting Results
 This measure has gone through thorough analysis including breakdown by decision points and by district in an attempt to look at the variances in foster youth achieving permanency by race/ethnicity
+actual target
 across the state.  Child Welfare leadership believes this measure reports potentially misleading information regarding real disparities and disproportionalities that need addressing.  In response, for
 2021 reporting year, Child Welfare has developed two new equity KPMs to target both the reduction of racial/ethnic disparity in length of stay and the reducition of disproportionality at entry into
 substitute care, and would like to discontinue the use of this measure.
@@ -345,6 +399,7 @@ remain in-home must receive consistent safety management until parents/caregiver
 to the family conditions being fully addressed or insufficient safety planning resulting in removal and placement in foster care. While in-home services may be provided, there is a lack of sustained
 focus on monitoring safety. In order to manage these high-risk cases, caseworkers require in-depth knowledge of Oregon’s practice model which provides specific criteria and guidance for all child
 safety decisions throughout the life of the case.
+actual target
 Placement of children in foster care is the most restrictive and least desirable outcome to manage child safety. Whenever possible, children who can be safety reunified with their family will continue to
 receive services in-home. Currently, Oregon’s practice for offering in-home cases is inconsistent around the state. Additionally, the number of children served in-home has seen minor downward trend
 since the previous FFY. The Department believes the implementation of Family First Act will counter this decline and offer specific focus on children at imminent risk for removal.
@@ -385,6 +440,7 @@ Data extrapolations have identified some variance in quantitative and qualitativ
 evaluation of the data if appropriate.
 Comment: When this data was initially reported in 2019, it was based on a “year to date” calendar year and showed 67% of applicants were determined eligible within 90 days. The measure is now
 based on a fiscal year, beginning July 1 and running through June 30 the following year. The 2019 data was adjusted for fiscal year reporting as well.
+actual target
 KPM #10
 ADULTS ENROLLED IN ODDS PROGRAM RECEIVING IN-HOME SERVICES - The percentage of adults enrolled in the Intellectual/Developmental Disabilities program who are receiving
 services in their own home, including family home
@@ -416,6 +472,7 @@ areas are focused on supporting people’s living options and providing adequate
 Factors Affecting Results
 Group homes and foster homes fulfill an essential role in providing supports and services to those that may not have access to in-home supports or whose support needs are specialized enough that
 providing them in the family home would provide a major disruption to others living in the home.
+actual target
 KPM #11
 SUPPORTED EMPLOYMENT SERVICES TO OBTAIN COMPETITIVE INTEGRATED EMPLOYMENT - Number of individuals in sheltered workshop target population receiving supported
 and/or related employment services from ODDS and VR who obtain competitive integrated employment
@@ -430,8 +487,17 @@ Report Year
 2020
 SUPPORTED EMPLOYMENT - EMPLOYMENT FIRST
 Actual
+399
+542
+780
+914
 1,024
 Target
+235
+395
+565
+735
+885
 How Are We Doing
 At this time, ODDS continues to be in substantial compliance with this metric and the
 Lane v. Brown Settlement Agreement
@@ -440,6 +506,7 @@ experienced temporary and permanent job loss due to COVID-19 during FY 2020. ODD
 Intellectual and Developmental Disabilities.
 Factors Affecting Results
 ODDS continues to be in substantial compliance. It is important to note that thought ODDS continues to exceed the requirements of this metric, growth was slowed this year due to COVID-19.
+actual target
 KPM #12
 ABUSE/NEGLECT OF ADULTS WITH DEVELOPMENTAL DISABILITIES (ODDS) - The percentage of substantiated abuse/neglect of adults in licensed and endorsed programs
 Data Collection Period: Jan 01
@@ -477,6 +544,7 @@ Oregon is in the process of transitioning to a Centralized Abuse Management (CAM
 service cases were included in the second phase of implementation. Piloting began in October 2019 and continued into early August of 2020. The full implementation of CAM will enhance access and
 availability of information across the state and greatly improve the ability to make data informed decisions.
 Factors Affecting Results
+actual target
 Abuse rates for people with intellectual/developmental disabilities can be affected by many factors, including:
 The high acuity and service needs of residents being served in community-based care settings.
 High turnover rate of treatment and support staff in all settings.
@@ -533,6 +601,7 @@ training programs and the effectiveness of other agency and community partnershi
 Over the past four years the Oregon Workforce System became more aligned and includes coordinated partnerships and service
 delivery.
 Data-sharing agreements are in place to include Supplemental Nutrition Assistance Program (SNAP) employment plans in the Oregon Employment Department’s (OED) data-system.
+actual target
 People served by the SNAP-Able-Bodied Adults Without Dependents (ABAWD) program now access enhanced employment services from OED.
 In the Fall 2018, DHS SSP and workforce system partners participated in regional poverty simulations to ensure goals and approach to servicing families are aligned beginning with a common
 understanding and framework.
@@ -591,6 +660,7 @@ Percentage
 I and/or my family need(s) immediate help getting into
 housing
 5.4%
+actual target
 I and/or my family have housing, but it is temporary and/or
 inadequate
 10.5%
@@ -716,6 +786,7 @@ The survey found that 25.3% of respondents reported experiencing food security
 reported experiencing food insecurity, meaning that their access to adequate food is limited by a lack of money or other resources.
 In the current COVID-19 health pandemic, it is possible the higher food security rate reported is attributed in part to the additional federally approved food benefits deployed by ODHS-SSP as well as
 other USDA approved benefits like school lunches, and state-level investments through the food banks.
+actual target
 The following is a breakdown of participant responses to
 :
 “Within the past 12 months, we worried whether our food would run out before we got money to buy more”
@@ -831,6 +902,7 @@ Response
 Percentage
 Strongly agree
 22.3%
+actual target
 Agree
 51.1%
 No opinion
@@ -935,6 +1007,7 @@ numbers.
 We are working to improve placement opportunities by engaging in employer relationships at a much higher degree as required by WIOA and this has resulted in increased training for potential
 employers. Staff in Vocational Rehabilitation meet monthly with staff from the Office of Developmental Disabilities Services (ODDS) to jointly plan and coordinate services and to improve outcomes for
 this population and continue to develop the resources to mainstream this activity to improve on the service delivery model.
+actual target
 KPM #18
 OVRS CONSUMERS EMPLOYED IN SECOND QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during second quarter
 following program exit
@@ -967,6 +1040,7 @@ The program is working to emphasize non-technical employment skills (soft skills
 Factors Affecting Results
 This result is impacted by the sophistication of the individual’s skills in seeking and maintaining employment is a major factor in this measure. The economic realities of the geographic areas in which
 they live and the available workforce supports also impact this measure.
+actual target
 KPM #19
 OVRS CONSUMERS EMPLOYED IN FOURTH QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during fourth quarter
 following program exit
@@ -1000,6 +1074,7 @@ The program is working to emphasize non-technical employment skills (soft skills
 Factors Affecting Results
 This result is impacted by the sophistication of the individual’s skills in seeking and maintaining employment is a major factor in this measure. The economic realities of the geographic areas in which
 they live and the available workforce supports also impact this measure.
+actual target
 KPM #20
 OVRS MEDIAN QUARTERLY WAGE AT SECOND QUARTER FOLLOWING PROGRAM EXIT - Median quarterly wage at second quarter following OVRS program exit
 Data Collection Period: Oct 01
@@ -1033,6 +1108,7 @@ This is influenced by career counseling to individual job seekers to move them t
 requirements of the Lane v Brown settlement, the program is currently placing many clients with intellectually/developmentally disabled for the most part at minimum wage. This large number of
 minimum wage employees has depressed this number.
 Staff are working to meet the needs of employers in sectors offering higher salaries. Additionally, this is impacted by both hourly wage and total hours worked.
+actual target
 KPM #21
 DHS CUSTOMER SATISFACTION - The percentage of customers rating their satisfaction with DHS above average, or excellent
 Data Collection Period: Jan 01
@@ -1122,6 +1198,7 @@ Target
 88%
 92%
 How Are We Doing
+actual target
 Due to other priorities impacting ODHS, such as the pandemic, we were not able to conduct the annual customer satisfaction survey in time for this report. Once new data are available, an update will
 be provided.
 Factors Affecting Results

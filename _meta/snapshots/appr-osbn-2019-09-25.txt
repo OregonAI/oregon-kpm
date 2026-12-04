@@ -4,13 +4,18 @@ Reporting Year 2019
 Published: 9/25/2019 10:26:30 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLUTION OF COMPLAINTS
 - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 TIMELY LICENSING - Percent of licensing applications processed within target.
+5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -60,6 +65,7 @@ The Investigations department completes its investigations and reports to the Bo
 and witness interviews) to enable the Board to make informed and appropriate actions for violations of the Nurse Practice Act.  However, staffing issues and vacancies have created larger than
 normal caseloads for the remaining investigators.  Internal processes to manage caseloads have been implemented and additional investigators hired; however investigators take several months to
 orient to the position until they can maintain a full caseload.
+actual target
 KPM #2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
@@ -91,6 +97,7 @@ Factors Affecting Results
 In its investigative and disciplinary process, the Board works to determine what factors lead to the violation of the Nurse Practice Act.  Disciplinary action is based on addressing those factors to the
 greatest extent possible.  Many situations can be resolved through additional education or monitored practice.  In other situations that are not suitable to remediation, the Board action is more
 punitive in nature as a deterrent to any such future violations.
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
@@ -182,6 +189,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The agency met, or nearly met, all of its targets in FY 2019.  We set our customer service expectations high, based on previous survey results.  As our customer base is very large, at almost 90,000
 people, 100 percent satisfaction may not be attainable.
 Factors Affecting Results
@@ -217,6 +225,7 @@ percent.
 Factors Affecting Results
 The licensing process requires several elements and documents that are not in our control.  However, the agency's staff prides itself in keeping its internal processes timely and continues to
 implement improvements when possible.  We expect to maintain our high level of service.
+actual target
 KPM #5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Data Collection Period: Jan 01
@@ -248,3 +257,4 @@ Factors Affecting Results
 The criteria being evaluated includes Executive Director performance expectations and feedback, strategic management and policy development, and fiscal oversight and board management. The
 agency engages in an ongoing strategic planning process that addresses several of the issues that are evaluated in this measure. Board members discuss fiscal, oversight, and governance issues
 at each in-person Board meeting. The Board president is in constant communication with the agency Executive Director on management issues.
+actual target

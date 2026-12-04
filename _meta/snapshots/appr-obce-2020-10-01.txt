@@ -4,20 +4,30 @@ Reporting Year 2020
 Published: 10/1/2020 1:18:47 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average number of days to resolve a complaint. -
+2
 Percent of sexual misconduct/boundary complaints resolved in 180 days -
+3
 The Percentage of new complaints that are assessed, investigated, and presented to the board for an initial decision within 120 days. -
+4
 Percentage of chiropractic physicians meeting the annual continuing education requirements. -
+5
 The Percentage of licenses issued within 5 days once all application components (that are the responsibility of the applicant) have been received. -
+6
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+7
 Board Best Practices
 - Percent of total best practices met by the Board.
+8
 Days between complaint receipt and investigation preparation for Board.
 - Percent of cases
 having investigative reports written within 120 days from when a complaint is received to when the investigation is prepared for Board review/action.
+9
 Days between investigation preparation and presentation to the Board.
 - Percent of cases, with a prepared investigation that is ready for Board review/action, that are presented to the Board within 30 days of completion.
+10
 Days between Board review/initial action and case closure. - Percent of cases closed within 90 days of Board review/initial action.
 Performance Summary
 Green
@@ -46,7 +56,17 @@ Report Year
 2020
 Average number of days to resolve a complaint.
 Actual
+194
+176
+191
+159
+180
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 The average number of days to resolve a complaint for our last reporting period (2019) was 159. 144 cases were closed during that previous reporting period with 42 cases closing over the 180 days
 target. Of these 42 cases, 28 of our Oregon licensed DCs were involved (1.4% of the total 1942 licensed DCs as of 9/1/19) in 35 cases, CAs were involved in 5 cases over 180 days, and 2 non-
@@ -61,6 +81,7 @@ cases.
 In contrast, the remaining 45 cases (54.8%) were open for a total of 3,151 days, averaging 70 days/case - an average well below our target of 180 days and below our average for this category for the
 last 2 reporting periods (73.43 days/case and 82.5 days/case, respectively).
 Factors Affecting Results
+actual target
 This reporting period has been exceptionally unique. Our investigatory staff, which usually consists of a Healthcare Investigator and another Investigator, has been short staffed 1 investigator since
 November 2019, with the agency retaining the vacancy savings and not opening that position until at least Spring of 2021. Additionally, COVID 19 caused a transition for staff from working in-
 person/in-office to primarily working remotely and, as such, created a slight time lag in case completion rates. Additionally, our case counts have leveled off since the implementation of our citation
@@ -105,6 +126,7 @@ Generally, these types of cases are much more complex and time consuming than no
 traumatized victims (adults and minors) and witnesses, involvement of multiple licensing and law enforcement agencies, cross jurisdictional (state and country) issues, and engagement of expert
 reviewfor psycho- or psychosexual evaluation of the perpetrating physician.  During these cases that involve multiple law enforcement or state agencies (sheriff departments, local police, DHS, DOJ,
 county District Attorneys, school districts, etc.), our cases and investigations are often opened when we receive a complaint or notice of arrest and then often put on hold until the closure of the criminal
+actual target
 proceedings, greatly increasing our resolution time period.
 Also, because these cases involve the possibility of strong discipline - suspension or revocation of a DC's license - DCs most often hire defense counsel to represent them, which is fully within their
 rights to protect their due process.  The fact that defense counsel is involved, however, significantly increases the time in which these cases are resolved.  Counsel often utilize all tools available to
@@ -146,6 +168,7 @@ We had a 27% increase in new complaints during this reporting period over last. 
 due to the agency being shortstaffed. Our results are an expected outcome of increased caseload with half the staff.
 Of the 14 cases over 120 days, 12 of them resulted in non-discipline, insufficient evidence, or no statutory violations found by the Board. The remaining 2 cases were disciplinary in nature. The time
 spent fully investigating these cases, and ensuring our licensees their full due process rights, is time well spent, even if it falls outside of our performance measure target.
+actual target
 KPM #4
 Percentage of chiropractic physicians meeting the annual continuing education requirements. -
 Data Collection Period: Sep 01
@@ -176,6 +199,7 @@ The compliance rates for each DC audit are as follows: 9/19: 91.1%; 10/19: 87.5%
 Factors Affecting Results
 This year seems to be an anomaly in slow reporting and audit compliance on behalf of our licensee base, either due to taking advantage of our temporary rule allowing for CE deferral or other effects
 on business practices that has resulted from the COVID pandemic.
+actual target
 KPM #5
 The Percentage of licenses issued within 5 days once all application components (that are the responsibility of the applicant) have been received. -
 Data Collection Period: Sep 01
@@ -206,6 +230,7 @@ day, and 92.1% of licenses were issued the same day they were eligible - a marke
 Factors Affecting Results
 Because we have such a small staff (5.1 FTE, 6 positions, only 2 full time), staff members' days out of office due to FMLA/OMLA issues, sickness, vacation days, mail related issues, and COVID,
 greatly affect this measure and the processing of license applications. We continue to cross train our staff members in order to obtain the 100% target.
+actual target
 KPM #6
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -297,6 +322,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The target for each of these categories changed from 75% to 90% in the 2017 legislative session. We would have surpassed our target measures at pre-2017 target values but only meet or exceed
 the 90% target for two categories - helpfulness and expertise.
 Factors Affecting Results
@@ -333,6 +359,7 @@ How Are We Doing
 Factors Affecting Results
 Board members at the end of their terms, new board members beginning their terms, or board members not wanting to participate in state HR or management training may have varying responses to
 this KPM.
+actual target
 KPM #8
 Days between complaint receipt and investigation preparation for Board.
 - Percent of cases
@@ -373,6 +400,7 @@ Healthcare Investigator.  As of November, 2019, we have been shortstaffed, with 
 the shortstaffing and having our entire investigatory team being made up of 1 position at .60 FTE. Even so, it is an amazing result to have 23.9% of our cases still come under the 120 day target, and
 be greatly decreased from last reporting period.
 Of the 35 cases that were over target, 2 DCs were responsible for 5 of the 35 cases, 2 of which have resulted in license suspension.
+actual target
 KPM #9
 Days between investigation preparation and presentation to the Board.
 - Percent of cases, with a prepared investigation that is ready for Board review/action, that are presented to the Board
@@ -412,6 +440,7 @@ reports has become more efficient, with investigation reports being written and 
 well within the window for submission instead of running closer to the submission deadline and being bumped to the next meeting.
 With more efficiency, it is anticipated that we will see a continued increase in days between investigation report to board review (downward trend) and a greater discrepancy with the current 30 day
 target. With more data available and this deeper analysis, we may want to consider modifying the 30 day target to 60 days to get to the underlying purpose of this KPM or to reframe the report so that
+actual target
 a downward trend is a positive result.
 KPM #10
 Days between Board review/initial action and case closure. - Percent of cases closed within 90 days of Board review/initial action.
@@ -447,3 +476,4 @@ If licensees, who are being proposed discipline, are not mentally competent to u
 agency in settlement negotiations after the initial board review, there will be an anticipated longer time span bewteen that first review and when the case closes.  The efforts that go into negotiated
 outcomes, especially around mental or physical health decline issues, rather than contested case hearings and possible appeals, is well worth the time spent and possibly not meeting the KPM target
 for those purposes.
+actual target

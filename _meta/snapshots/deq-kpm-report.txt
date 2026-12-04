@@ -4,22 +4,35 @@ Reporting Year 2016
 Published: 2/23/2017 11:08:33 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 PERMIT TIMELINESS - Percentage of air contaminant discharge permits issued within the target period.
+3
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+4
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+5
 CLEANUP - Percent of identified Oregon hazardous substance sites cleaned up
+6
 SOLID WASTE
 - Pounds of municipal solid waste landfilled or incinerated per capita.
+7
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+8
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions.
+9
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+10
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+11
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+12
 PERMIT TIMELINESS - Percent of Title V operating permits issued with the target period.
+13
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -138,6 +151,7 @@ TBD
 TBD
 TBD
 How Are We Doing
+actual target
 DEQ surveys its customers biennially, as required by the 2005 Legislature of all state agencies. DEQ surveys a random sample of its air and water permittees and onsite septic customers and uses
 the results to help inform improvements to overall customer service. The measure identifies the percent of customers rating their satisfaction with the agency's customer service as "good" or
 "excellent" in the following service categories: overall service, timeliness, accuracy, helpfulness, expertise/knowledge and availability of information. The target is 85 percent of customers rating
@@ -193,6 +207,7 @@ Board and one indicator of an efficient permitting program.
 While the 90 percent timeliness goal is not being met, DEQ prioritizes work and makes sure that critical permitting gets done. For example, permits that must be issued before a source can proceed
 with a construction project receive high priority and get processed before more routine work, resulting in more routine work not meeting timeliness targets.
 Factors Affecting Results
+actual target
 Maintaining adequate staffing and continuous improvement to permit processing are the key actions for attaining and sustaining the permit timeliness goal. Over the years, the public’s concern
 about emissions from industrial sources near where they live has increased. They are demanding more information and more opportunities to comment and express their concern for both new or
 expanding facilities and even renewal of existing permits. DEQ must have sufficient resources to recruit and retain staff to address their concerns. At the same time, DEQ must continue to develop
@@ -241,6 +256,7 @@ Lawsuits can cause DEQ to temporarily halt the issuance of permits while issues 
 the water quality standard for temperature and separate litigation regarding associated Total Maximum Daily Loads.
 Evolving federal water quality criteria and standards contribute to delays as demands for enough data to write permits increases. Monitoring and sampling to provide enough data to evaluate a
 permittee’s discharge and develop mathematical, science-based standards to protect water quality requires time to complete – often over several seasonal cycles.
+actual target
 KPM #4
 UPDATED PERMITS - Percent of total wastewater permits that are current.
 Data Collection Period: Jan 01
@@ -282,6 +298,7 @@ impact, low
 cost internal solutions to reduce the amount of time it takes to issue permits, and has been
 implementing recommendations that came out of that process. Over the last year, this work included the following initiatives:
 Viewing the program holistically and prioritizing work with an emphasis on quality, timely permit delivery and meeting our core program responsibilities.
+actual target
 Quarterly and monthly review of metrics related to individual NPDES permit issuance by DEQ’s leadership team as part of DEQ’s outcome based management business model.
 Standardizing permitting tools, including the development of templates and checklists for NPDES permit applicants to improve consistency and quality throughout the state.
 Drawing on experience obtained from implementing last year’s statewide permit and inspection plan and refining workload analysis tools.
@@ -362,6 +379,7 @@ of all tank sites cleaned up, over the target of 83 percent (5b); and completed 
 This work involved the cleanup in 2015 of an additional 1,610 sites, for a total of 37,857 sites that DEQ has addressed since the late 1980s, out of 45,944 known sites. The cumulative percentage
 completed has increased by at least one percentage point per year since tracking began in 1996. We believe the trend in completing cleanups will continue upwards, towards at least 90 percent. It
 is noteworthy that Oregon has consistently exceeded the national average of regulated tank sites cleaned up.
+actual target
 Factors Affecting Results
 Each year DEQ identifies additional sites that need cleanup, creating a "moving target" as the total number of sites increases. Nevertheless, DEQ has completed enough cleanups to increase our
 cleanup percentage. This is especially true for home heating oil tank cleanups, which typically occur during property sales.
@@ -414,6 +432,7 @@ The framework focuses DEQ’s efforts on identifying the most significant impact
 of significant greenhouse gas and other environmental impacts associated with the full life cycle of products and materials and identify and pursue strategies to reduce them; reduce waste
 generation by working with businesses on initiatives for better product design and preventing the wasting of food; inform and promote more sustainable consumption, including efforts to improve
 state purchasing and reduce purchase and use of household toxic chemicals; and target high impact materials for optimal waste recovery.
+actual target
 KPM #7
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
@@ -472,6 +491,7 @@ In 2015, the percent of monitored streams sites with statistically significant i
 in at least a decade. Overall, the most improvements in 2015 occurred in the Klamath Basin where four of the six regularly monitored stream sites showed improving trends. Despite the
 improvements, all four sites remain in the poor or very poor water quality category and efforts at improving quality should continue in the future.
 7b. Percent of monitored stream sites with significantly declining trends in water quality
+actual target
 The 2015 data indicates that six percent (8 of 131 stream sites) of monitored stream sites have declining water quality trends, a three percent increase from the 2014 report. These stream sites are
 spread across the state. Two are located in the Deschutes Basin, while one is located in each of the Grand Ronde, North Coast, Owyhee, Powder, South Coast and Upper Willamette basins. The
 stream sites in the Owyhee and Powder basins are in the very poor water quality category and were the two of the lowest scoring stream sites in the state.
@@ -518,6 +538,8 @@ Target
 1,175
 1,175
 1,175
+250
+250
 How Are We Doing
 Diesel particulate matter is a known human carcinogen. This health risk is present not only for those exposed in the workplace but also for about 92 percent of Oregon’s population, based on the
 2011 U.S. Environmental Protection Agency National Air Toxics Assessment, the most recent data available.
@@ -533,6 +555,7 @@ Retrofitting exhaust controls is a highly cost effective environmental and publi
 for engine owners to purchase new low emitting equipment much before the end of useful life of existing equipment. Retrofits are difficult expenditures for fleet owners to undertake absent any other
 pressure to change. Financial assistance has been crucial to achieving the gains to date.
 In 2007, when the Legislature set the diesel goal, they also appropriated $1.0 million in state funds, as well as tax credits, for clean diesel projects. The economic downturn that quickly followed
+actual target
 placed extraordinary pressures on the state budget, and the Legislature eliminated the General Fund support in the 2009-2011 biennium. State tax credits for diesel projects sunset after 2011.
 Federal funding available through the Diesel Emission Reduction Act continues but at very reduced levels. The loss of funding for incentive programs has resulted in slower progress toward the
 target and legislative goal.
@@ -549,15 +572,29 @@ Report Year
 2018
 National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+212
+73
+144
 No Data
 No Data
 Target
+20
+20
+20
+20
 TBD
 National Standards Number of days when air is unhealthy for all groups
 Actual
+68
+11
+60
 No Data
 No Data
 Target
+3
+3
+3
+3
 TBD
 How Are We Doing
 DEQ strives to fully protect public health from outdoor air pollution. DEQ developed this unhealthy air days measure in 2006 to reflect the annual trend in actual air quality for sensitive individuals -
@@ -571,6 +608,7 @@ for this measure. Communities most impacted by forest or wild fires in 2015 were
 The 22 unhealthy air days unrelated to forest or wildfires were spread among nine communities with Medford and La Grande experiencing the most with five unhealthy air days each followed by
 Prineville with three days. The balance of days was spread among a number of communities. All but one of these unhealthy air days occurred in the wintertime when Oregon normally experiences
 the most unhealthy air days.
+actual target
 ALL GROUPS: In 2015, Oregon recorded 60 days when air was unhealthy for all groups, up from 11 days in 2014. The unhealthy air days occurred in 25 cities or airsheds throughout the state. Of
 the 60 unhealthy air days, 58 were attributable to forest or wildfires. This is by far the highest number of unhealthy air days attributable to forest or wildfires since DEQ began collecting data for this
 measure. Communities most impacted by the forest or wildfires in 2015 were Shady Cove with eight days, Medford with seven days and Enterprise and John Day with five days each.
@@ -600,14 +638,29 @@ Report Year
 2018
 Air Toxics Trends in Large Communities
 Actual
+16
+11
+14
 No Data
 No Data
 Target
+13
+12
+10
+9
+9
 Air Toxics Trends in Smaller Communities
 Actual
+13
+10
+10
 No Data
 No Data
 Target
+9
+8
+7
+7
 TBD
 How Are We Doing
 These 2016 measures are based on monitoring data DEQ collected in the 2015 calendar year.
@@ -622,6 +675,7 @@ or more. Air toxics, as measured by trends in the five tracked pollutant concent
 14 times above the benchmark in 2015. Compared to 2014, the 2015 annual average level of acetaldehyde was twice as high, and the level of benzene was one time higher. This may be partly
 explained by the higher than usual winds and atmospheric mixing in 2014, and a return to more typical weather patterns in 2015. Statewide, pollutant levels were lower in 2014 because of the lack of
 strong inversions or air stagnation periods when air pollutants become more concentrated. Compared to 2012 and 2013, the five tracked air toxics continue to show downward trends in 2015.
+actual target
 Smaller Communities: Data for this measure is gathered at a mostly residential area on Ash Street in La Grande. The site is representative of a typical smaller community neighborhood. La Grande
 is a small community not influenced by surrounding development or heavy industrialization. Compared to larger communities, such as Portland, fewer air toxics in La Grande come from vehicle
 emissions. An interstate highway runs through La Grande, and it is a regional freight distribution center, but there are lower levels of congestion and traffic volume. Air toxics, as measured by trends
@@ -692,6 +746,7 @@ DEQ's rating was 75.4 percent in 2012, 72.3 percent in 2014 and 84.5 percent in 
 We have increased our outreach to communities over the past year
 We have convened or participated in task forces when problems were identified
 We have juggled resources to meet tight permitting deadlines for economic development when possible
+actual target
 It would be helpful if the same customers were surveyed from year to year, more customers responded and customers gave written feedback on what we are doing well and what we need to
 improve. We could then evaluate how we could improve our performance.
 KPM #12
@@ -731,6 +786,7 @@ applications are processed in a timely manner. Regional air managers developed a
 plan lists each permit application that DEQ will process during this timeframe and the anticipated timeline for issuing the permit. The permitting plan is updated quarterly and an explanation must be
 provided if a permit is not issued by the expected date. This new process ensures that regional managers and permitting staff are held accountable for issuing permits in a timely manner and
 provides data that can be used to help accurately forecast the time needed to issue permits.
+actual target
 KPM #13
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Data Collection Period: Jan 01
@@ -761,3 +817,4 @@ responsibilities.The performance measure has a summary target of 100 percent, an
 Factors Affecting Results
 In meeting-year 2015, DEQ had several key communications positions vacant. The commissioners noted in their survey results that these vacancies negatively affected DEQ's ability to provide
 frequent and comprehensive communications updates to commissioners. DEQ has fillled the positions during meeting-year 2016, which has resulted in a noticeable improvement.
+actual target

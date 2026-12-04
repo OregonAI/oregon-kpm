@@ -4,30 +4,43 @@ Reporting Year 2024
 Published: 10/10/2024 2:28:20 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ESCAPES
 - Number of escapes per fiscal year.
+2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
+3
 YOUTH TO YOUTH INJURIES
 - Number of injuries to youth by other youth per fiscal year.
+4
 STAFF TO YOUTH INJURIES
 - Number of injuries to youth by staff per fiscal year.
+5
 SUICIDAL BEHAVIOR
 - Number of youth with serious suicidal behavior, including attempts, during the fiscal year.
+6
 INTAKE ASSESSMENTS
 - Percent of youth who received an OYA Risk/Needs Assessment (OYA/RNA) within 30 days of commitment or admission.
+7
 CASE MANAGEMENT - Percent of close-custody and community youth with active case plans that are up-to-date
+8
 EDUCATIONAL SERVICES
 - Percent of youth committed to OYA for more than 60 days whose records indicate that they received the education programming prescribed by their OYA case plan.
+9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains) identified in OYA case plan.
+10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both within 30 days of placement.
+11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
+12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s)
 at 36 months.
+13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s) at 36
 months.
@@ -67,7 +80,17 @@ Report Year
 2024
 Completed Escapes
 Actual
+4
+5
+3
+4
+6
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 During FY 2024, OYA supervised an average of 374 youth per day in its close-custody facility system. OYA operates two levels of security and programming. The highest levels of security are
 maintained in five youth correctional facilities, where the expectation is zero escapes. In the four transitional facilities, the cumulative yearly target is set at five or fewer.
@@ -102,7 +125,17 @@ Report Year
 2024
 Runaways
 Actual
+238
+170
+131
+105
+118
 Target
+255
+255
+255
+255
+255
 How Are We Doing
 There were 118 runaway episodes during FY 2024, somewhat higher than last year’s number of 105 and well below OYA’s target of 255. The OYA Community Resources Unit (CRU) continues to
 work with providers to reduce the number of runaways and address the various factors that may affect runaway rates. Field service providers also play a vital role in strengthening youth connections,
@@ -140,10 +173,30 @@ Report Year
 2024
 a. Facility
 Actual
+23
+33
+31
+29
+18
 Target
+25
+25
+25
+25
+25
 b. Field
 Actual
+0
+0
+0
+0
+0
 Target
+2
+2
+2
+2
+2
 How Are We Doing
 a. Facilities: The agency met its goal in FY 2024 of 25 or fewer incidents of youth-to-youth injuries in facilities. The actual number of injuries was 18. This is the lowest number of youth injuries in the
 last 5 years. Although the agency strives for no youth-to-youth injuries in facilities, many OYA youth have been identified as needing skill development around emotion and anger management. OYA
@@ -179,10 +232,30 @@ Report Year
 2024
 a. Facilities
 Actual
+1
+0
+0
+1
+0
 Target
+3
+3
+3
+3
+3
 b. Field
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 a. Facilities: In FY 2024 there were no staff-to-youth injuries in facilities. OYA is committed to operating safe close-custody facilities and minimizing physical intervention with youth. Accordingly, OYA
 will continue to emphasize the refinement of staff proactive problem-solving and verbal de-escalation skills and continue to provide formal training in the use of safe physical intervention techniques
@@ -225,10 +298,30 @@ Report Year
 2024
 a. Facility
 Actual
+2
+14
+25
+13
+17
 Target
+10
+10
+10
+10
+10
 b. Field
 Actual
+1
+5
+4
+2
+3
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 a. Facilities: Suicidal behavior in facilities increased in FY 2024 from 13 incidents to 17. The most recent biennial Youth Biopsychosocial Summary data (2022) show that 10 percent of males and 22
 percent of females in OYA close custody had attempted suicide in the three years prior, compared to 14 percent of males and 30 percent of females on the 2020 survey. These statistics indicate that
@@ -1040,22 +1133,27 @@ position to a larger team of people, as well as focusing on improving our effect
 It’s important to note that some surveys suffered from low response rates this year. As part of our commitment to continuous improvement and inclusivity, OYA will conduct a comprehensive review of
 the surveys currently administered to youth and families. The goal of this review is to ensure that our methods of gathering feedback are both relevant and effective, aligning with modern practices in
 data collection. To achieve this, we will:
+1
 .
 Evaluate Current Surveys:
 We will assess the content, format, and delivery mechanisms of our existing surveys to ensure they are clear, accessible, and culturally appropriate for our diverse
 population of youth and families.
+2
 .
 Incorporate Modern Technologies:
 We will explore and implement new technologies, such as mobile-friendly surveys, SMS-based outreach, and web-based platforms, to make it easier for
 respondents to participate at their convenience. This approach will help broaden access, particularly among younger respondents who may prefer digital interaction.
+3
 .
 Utilize Evidence-Based Approaches:
 Drawing from the latest research on survey methodology, we will explore best practices designed to enhance response rates, such as personalized
 messaging, shortened surveys, and user-friendly interfaces.
+4
 .
 Pilot New Approaches:
 We will test new survey methods and technologies on a small scale to determine their effectiveness in reaching a wider audience and improving engagement,
 especially among hard-to-reach populations.
+5
 .
 Monitor and Adjust:
 Following the implementation of these changes, we will continuously monitor response rates and feedback to adjust and refine our survey strategies, ensuring we remain

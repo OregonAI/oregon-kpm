@@ -4,11 +4,16 @@ Reporting Year 2023
 Published: 9/29/2023 12:10:34 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -62,6 +67,7 @@ to redesign this program, making it a compulsory compliance review program. We b
 nonregulatory review.
 The redesigned review will rank prioritize property manager participation within the first four years of practice, given the elevated risk associated with handling property management related funds and
 trust account reconciliation. Principal Broker and Broker licensees as well as those with more time in the profession will be given secondary priority for review.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -95,6 +101,7 @@ This division has adopted a series of process improvements and quality controls 
 duration targets as well as collective team and individual performance indicators. Further the division has implemented strategic case planning sessions with Senior Case Analysts and check points
 through the life of a case with the investigator, leads and management participating. This continuous feedback model and scope guidance has returned case management results back to above
 expectations while ensuring quality investigations are completed in a timely manner.
+actual target
 KPM #3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the
 Office of Administrative Hearings.
@@ -131,6 +138,7 @@ To maintain consistency as well as equity in the sanctioning process, the Agency
 The Agency aims disrupt inequitable outcomes and seeks to provide the most fair and consistent offer from the outset, regardless of legal representation in the process.
 All respondents retain the right to refuse the Agency's offer and seek a hearing before an Administrative Law Judge. In such cases this KPM is impacted, when a hearing is held. Though in this
 period of 43 actions, only one went to hearing.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -166,6 +174,7 @@ whereas Oregon statute only refers to “duties and responsibilities” of a lic
 Despite having conducted a thorough exam update with a robust work group in October 2020, comprised of seasoned real estate licensees and professional psychometricians, there was no
 statistically significant change in the performance of this KPM.
 The Agency will continue to closely monitor the comments associated with this KPM to determine if new actionable feedback is given.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -257,6 +266,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 Overal performance is down from the previous reporting period from 93% to 89%. While this remains above target for the reporting period, it is a concern that the number has decreased by 4% over
 the last year.
 Factors Affecting Results

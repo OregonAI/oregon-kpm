@@ -4,22 +4,35 @@ Reporting Year 2021
 Published: 9/17/2021 8:39:08 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Measure 17 compliance - Percentage of Adults in Custody (AIC) in compliance with 40-hour work/education requirements of the constitution (M17)
+2
 Successful Completion of Treatment, Education, and/or Cognitive Programming - Percentage of moderate/high-risk released Adults in Custody (AIC) with an identified education, cognitive, or treatment need who successfully completed at least one of
 the identified need programs before release.
+3
 Recidivism - Percent of offenders: 1. Arrested for a new crime within 3 years of release from a facility to parole/post-prison supervision;
 2. Convicted of a new misdemeanor or felony within 3 years of release from a facility to parole/post-prison
 supervision; AND 3. Incarcerated for a new felony within 3 years of release from a facility to parole/post-prison supervision
+4
 Staff Assaults - The number of Class 1 assaults on individual staff per year.
+5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
+6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
+7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
+8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
+9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
+10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
+11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 Offsite Medical Healthcare - Percent of total Adult in Custody (AIC) healthcare encounters that occur offsite.
+13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
 Performance Summary
 Green
@@ -74,6 +87,7 @@ Outside work crews are limited by the amount of funding public entities have ava
 outside work crews reduces the number of AIC available for these crews. OCE continues to work on expansion of work opportunities offered, yet continues to struggle to fund overtime salaries for
 correctional officer staffing to support expansion efforts. Despite the difficulties, OCE averaged just over 1,400 AIC participating in its programs, a number similar to the previous reporting period.
 While the Department and OCE add positions every year, fluctuation in the AIC population inhibits the Department’s ability to increase the percentage assigned to qualifying assignments.
+actual target
 The Department will continue to evaluate future job market trends and offer work and programming opportunities to provide the skills necessary for AICs to obtain employment in industries where
 there is projected growth for job openings. Staff will continue to develop community relationships and innovative ways of supplying work crews for the needs of local communities (e.g., host agency
 crews, etc.) in support of Ballot Measure 17. The Department has initiated teams to evaluate and identify the root causes of compliance issues at local institutions and will use its findings to identify
@@ -120,6 +134,7 @@ The
 2020 wildfire evacuations
 disrupted programming, which affected AICs’ ability to successfully complete programs they had begun.
 As mentioned previously, DOC worked continuously with its contractors to find ways to safely continue programming in modified formats, class sizes, etc.; but the cumulative impacts of COVID-19 and
+actual target
 wildfire evacuations had significant impacts on program completions.  In addition, due to programmatic changes, DOC can no longer accurately pull the data for this measure as currently defined; and
 we will be requesting permission from the Legislature to revise KPM #2 to reflect current program eligibility criteria.
 KPM #3
@@ -171,6 +186,7 @@ This includes use of the Level of Service/Case Management Inventory (LS/CMI), a 
 department and county community corrections agencies have begun using the Women’s Risk Need Assessment (WRNA) tool which targets identification of risks and needs correlated with the female
 population.  Ongoing system improvements have been made to better target in-prison interventions and to conduct more careful and coordinated release planning. In addition, community corrections
 agencies statewide continue to work collaboratively with the department to enhance the effective and efficient transition of AICs from prison to our communities. Such efforts are centered on a
+actual target
 commitment to implement and enhance evidence-based practices throughout Oregon’s criminal justice system.
 The department continues to target interventions and resources on those at highest risk to commit new crimes as well as focus on the preparation and transition of AICs back into the community with
 the goal of reducing future criminal behavior. However, it is recognized that in addition to our efforts, there are many factors impacting recidivism, to include individual local county practices.
@@ -187,7 +203,13 @@ Report Year
 2021
 Staff Assaults
 Actual
+95
+121
+114
 Target
+80
+80
+80
 How Are We Doing
 A careful review of each incident determined that in 27 separate incidents, staff assaults were mischaracterized or were duplicated entries.  In the mischaracterized incidents, the assaults should have
 been designated as class 2 Staff Assaults.  The reason for this large discrepancy is a training issue.  In order to be considered a class 1 Staff Assault, the assault has to either involve a body fluid
@@ -201,6 +223,7 @@ assault staff with body fluids and meeting the needs of the mental health treatm
 Factors Affecting Results
 All but 17 of the assaults occurred in a Special Housing Unit and mental health issues was a major contributing factor. Will work with Institution management staff to ensure the proper assessment of
 staff assaults to ensure they are categorized correctly in the future.
+actual target
 KPM #5
 Walk-a-Ways - The number of Adult in Custody (AIC) walk-a-ways from outside work crews per year.
 Data Collection Period: Jul 01
@@ -214,7 +237,13 @@ Report Year
 2021
 Walk-a-Ways
 Actual
+0
+2
+2
 Target
+0
+0
+0
 How Are We Doing
 ODOC realizes the importance of this measure in terms of public safety and customer service to the citizens of Oregon.  This measure gives an indication of how well the institutions are functioning
 with respect to management of the minimum custody inmate work crews. The Department utilizes an automated system to assist in the identification of adults in custody who are appropriate for
@@ -224,6 +253,7 @@ Screening and classification reviews continue to be done to ensure that only app
 annual training is also provided for work crew supervisors.  There were no indicators in either Walk Away that would have caused staff to anticipate an incident. ODOC had 2 AICs walk away from a
 work crew during our reporting period. ODOC reviews each case to determine causal factors and applies corrective measures to assist in preventing future walk aways. The department continues to
 refine our classification tool to ensure adults in custody are correctly classified and are appropriate for minimum custody institutions.
+actual target
 KPM #6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
@@ -257,6 +287,7 @@ target goal.  Climate changes in weather (compared to 30-year average weather co
 education and awareness for employees and Adults in Custody engagement around behavior practices that effect energy usage. ODOC did not have Sustainability Manager/Coordinator actively
 working for several months of this fiscal year due to the previous Manager working with the Agency Operations Center (AOC) and then moving on to a different job and the person currently in this
 position is still learning the job.
+actual target
 KPM #7
 Adult in Custody (AIC) Misconducts - The number of Adults in Custody (AIC) sanctioned for level 1 misconducts, including Violations Not Responsible (VNR)
 Data Collection Period: Jul 01
@@ -271,6 +302,8 @@ Report Year
 Adult in Custody (AIC) Misconducts
 Actual
 1,704
+928
+803
 Target
 1,300
 1,300
@@ -282,6 +315,7 @@ Factors Affecting Results
 The DOC has invested significant energy into the Oregon Way and a focus on managing AIC behavior through lower levels of accountability including the use of short-term cell-ins, more teaching and
 better role modeling. We are pleased and proud of the work we have done in reducing this key performance measure.  The DOC continues to see a significant value in better, pro-social interactions
 with AICs which help shape their behavior without the use of formal discipline.
+actual target
 KPM #8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
 Data Collection Period: Jul 01
@@ -295,7 +329,17 @@ Report Year
 2021
 Annual escapes from secure-custody facilities
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 ODOC realizes the criticality of this measure in terms of public safety and customer service to the citizens of Oregon.  This performance measure gives an indication of how well the institutions are
 functioning.  It also, is an indicator of the effectiveness of the Oregon Accountability Model (OAM).  This model, in part, requires staff to hold adults in custody accountable by providing both positive
@@ -308,6 +352,7 @@ Police, county and local police agencies and the department’s Special Investig
 security practices to guard against breaches in security.
 Although the Department is proud of the work we have don’t to reduce the risk of escapes from secure custody, we continue to focus on security audits with the express purpose of making our
 institutions safer and ensure no weaknesses in our secure perimeters exist that can be taken advantage of by AICs.  The effort to reduce complacency is an ongoing effort.
+actual target
 KPM #9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
 Data Collection Period: Jul 01
@@ -321,7 +366,17 @@ Report Year
 2021
 The number of escapes from DOC unarmed perimeter facilities
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 We met our target for this reporting year.  ODOC realizes the criticality of this measure in terms of public safety and customer service to the citizens of Oregon.  This performance measure gives an
 indication of how well the institutions are functioning.  There is no such thing as an acceptable escape.  The department has approximately 2,600 minimum-custody beds.  The department continues to
@@ -333,6 +388,7 @@ Police, county and local police agencies and the department’s Special Investig
 security practices to guard against breaches in security.
 When an escape does occur from an unarmed facility, the incident is reviewed to identify causal factors, deficiencies, and determine a course of action.  ODOC will continue to hold staff to this high
 standard.  The department continues to refine our classification tool to ensure adults in custody are correctly classified as minimum custody and are appropriate for minimum custody institutions.
+actual target
 KPM #10
 Leave Programs - The percentage of Adults in Custody (AIC) who complete transitional leave and non-prison leave (AIP)
 Data Collection Period: Jan 01
@@ -370,6 +426,7 @@ also increased (92.68%) when compared with the 2019-20 reporting period.  Short-
 2019-2020, to an average of 103 per month, representing approximately one fifth of the monthly releasing population. The primary reason for this drop in participation is the increased use of
 commutations during the 2020-21 reporting period. A key barrier to increasing participation rates for all transitional leave programs continues to be inadequate housing in the community. An additional
 barrier to increasing AIP transitional leave participation, is limited treatment program bed space, which must be used for both AIP and non-AIP participants.
+actual target
 DOC continues to review, refine, and streamline its internal processes to ensure it is targeting those most appropriate for STTL. This includes development of automation designed to further increase
 both efficiency and effectiveness of the process, as well as substantially improve both the quality and quantity of data collected and analyzed. Phase I of automation was completed in 2017 and Phase
 II, which was designed to greatly enhance efficiency and the ability for all stakeholders to track individual offender history and current STTL status, rolled out September 2019. Work on Phase III,
@@ -455,6 +512,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 Factors Affecting Results
 KPM #12
 Offsite Medical Healthcare - Percent of total Adult in Custody (AIC) healthcare encounters that occur offsite.
@@ -488,6 +546,7 @@ Health Services saw a 22% decrease in the offsite versus onsite healthcare ratio
 changes with this measure.  The COVID-19 pandemic has increased the volume of care provided to the patients within the facilities. We have experienced staffing impacts because of the pandemic
 resulting in less staff availability at the institutions. It should also be noted that the data is likely skewed because of significant delays for routine or non-urgent offsite care.  Much like our communities,
 these delays are a result of offsite providers limiting services and availability. We also have limitations as a result of transportation limitations at some institutions.
+actual target
 KPM #13
 OSHA Recordable Rate - Average number of OSHA recordable injuries per 100 employees who work a whole year.
 Data Collection Period: Jan 01
@@ -505,8 +564,10 @@ Actual
 3.10
 2.80
 Target
+0
 6.50
 6.50
 How Are We Doing
 During the lat year, our staff were injured approximately 40% of the rate of prisons in the United States. The federal standard is 6.3, as you can see DOC is significantly lower.
 Factors Affecting Results
+actual target

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODAV_2024-10
 source_filename: APPRProposed_ODAV_2024-10-09.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 36195dafc0733f0afd8f9cfb3679fb327a865df9039121b6f85db5291f28d765
+source_sha256: d8d5a6388c4cb4708798b1cf40f8b965ea3d5e08c85800caeab01ba5c616f2f1
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,19 @@ Reporting Year 2024
 Published: 10/9/2024 2:13:43 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of runways in good or better condition. -
+2
 Percent of runways meeting or exceeding approach surface standards. -
+3
 Number of public use airport inspections conducted. -
+4
 Percentage of total Federal Funds obligated or spent. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 Percent of aircraft registered -
+7
 Percent of total best practices met by the board. -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -122,6 +129,7 @@ Factors Affecting Results
 Weather conditions, availability of matching funds for local municipalities and construction scheduling are all factors that may potentially affect results in any given period. Over time heavy emphasis
 on crack sealing instead of surface treatments has had the effect of decreasing overall pavement condition. We have since put surface sealants ahead of small crack filling and are seeing much better
 results and performance. A complete PMP study was conducted and ODAV has incorporated recommendations that will enhance pavement preservation.
+actual target
 KPM #2
 Percent of runways meeting or exceeding approach surface standards. -
 Data Collection Period: Jan 01
@@ -150,6 +158,7 @@ Factors Affecting Results
 Several airports have more than one runway and therefore may have at least one runway that meets this standard. Obstructions are most commonly trees but can also be unchangeable such as hills
 or mountains. This KPM measures all of the runways at public use airports which is 105. Of these 64 meet this standard.
 Note: ODAV is proposing to delete this KPM and replace it with a KPM that measures only State-owned airports and does not include unchangeable obstructions.
+actual target
 KPM #3
 Number of public use airport inspections conducted. -
 Data Collection Period: Jan 01
@@ -163,7 +172,14 @@ Report Year
 2026
 Airport Inspections
 Actual
+131
+134
+135
 Target
+144
+143
+144
+144
 How Are We Doing
 ODAV completed 135 out of 144 inspections or 94%. This KPM measures the number of airports that have received inspections the past year in comparison with the total possible inspections. ODAV
 conducts 97 FAA sponsored inspections (5010s) over a three-year period. One third of the inspections are conducted annually (32 in 2024). ODAV conducts quarterly self-inspections at 28 state
@@ -172,6 +188,7 @@ Factors Affecting Results
 All 32 of this year’s 5010 inspections were completed. 103 out of the possible 112 quarterly inspections were conducted at state-owned airports. The Owyhee Reservoir State Airport is inaccessible by
 land, and accounts for 3 missed quarterly self-inspections this year. ODAV relies on pilot reports for field conditions at Owyhee.  The other missed inspections were for remote airports such as Rome,
 McDermitt, Alkali Lake and Toketee.  All airports did receive at least one inspection for the year.
+actual target
 KPM #4
 Percentage of total Federal Funds obligated or spent. -
 Data Collection Period: Jan 01
@@ -199,6 +216,7 @@ minimize the amount of funds to be returned to the Federal Aviation Administrati
 Factors Affecting Results
 The state owns 28 airports and 12 of these are part of the National Plan of Integrated Airport Systems (NPIAS). Each non-primary NPIAS airport may receive up to $150,000 in airport improvement
 (AIP) grant funds annually for qualifying projects.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
@@ -271,6 +289,7 @@ Target
 91%
 91%
 How Are We Doing
+actual target
 The agency strives to provide excellent customer service to all that are served. The agency's customer service ratings have improved over last year's results but have not reached the target of 91%.
 The agency plans to review the survey comments to look for areas of improvement.
 Factors Affecting Results
@@ -304,6 +323,7 @@ grant match to Federal Aviation Administration (FAA) grants for airport improvem
 Factors Affecting Results
 ODAV works in collaboration with the Department of Revenue to collect delinquent aircraft registration revenue.  The agency is currently reviewing its collection process to see if any improvements can
 be made to increase efficiency.
+actual target
 KPM #7
 Percent of total best practices met by the board. -
 Data Collection Period: Sep 25
@@ -335,3 +355,4 @@ Factors Affecting Results
 Board members were asked to participate in an anonymous survey that asked fifteen yes or no questions addressing the Director and the Aviation Board Best Practices. These questions were based
 on LFO and DAS best board practice recommendations that cover the board's involvement with the agency including key communications, agency goals, policy making, board training, finances,
 budget as well as annual performance and review of the director.
+actual target

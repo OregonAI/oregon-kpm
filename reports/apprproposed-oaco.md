@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OACO.pdf
 source_filename: APPRProposed_OACO.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 82111edf9800db8b61b7572b1468d8cfe1497e9e83d48135434fbd8252b03f1e
+source_sha256: 5c6a50fdb829cd0e2e420ba067d7cff4aa502b7c0e440bd6a026fbaef5f9776c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,16 +63,23 @@ Reporting Year 2024
 Published: 11/12/2024 1:11:04 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+0
 New Commissioner Onboarding - Survey of new commissioners to gauge the quality of our onboarding training and process.
+1
 Customer Service - Percent of commissioners who rate the Oregon Advocacy Commissions Office service quality as good or excellent- overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information
+2
 Applied Policy Research - Percent of stakeholders who worked with the Commissions on equity-focused policy research projects and rated OAC Applied Policy Research quality as good or excellent- relevance, accuracy, helpfulness, timeliness,
 expertise, availability of information, and overall effectiveness.
+3
 Best Practices
 - Percent of total best practices met by the Commission on Asian/Pacific Islander Affairs
+4
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
+5
 Best Practices
 - Percent of total best practices met by the Commission for Women.
+6
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
 Proposal
@@ -134,6 +141,7 @@ commissioners.
 Factors Affecting Results
 We had one commissioner respond to our survey stating that they were left feeling unclear about their individual roles as  commissioners and how each commissioner can effect
 change. The respondent also mentioned they did not know the Governors parameters for our advocacy work as commissioners.
+actual target
 KPM #1
 Customer Service - Percent of commissioners who rate the Oregon Advocacy Commissions Office service quality as good or excellent- overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information
@@ -206,21 +214,29 @@ Target
 100%
 100%
 How Are We Doing
+actual target
 OACO created a survey for customer service for the 2024 Calendar year. Overall, OACO staff are providing quality, reliable, accurate information in a timely manner to community. There are
 opportunities for process improvement. At the time of updating this KPM, we have received 59 responses. Out of the 59 responses, 31 organizations and community members have interacted with us
 the last year, most through attending community events. Below are the questions that we used to gather feedback for the results listed above:
+1
 .
 The Advocacy Commissions Office are knowledgeable and helpful. 4.68/5
+2
 .
 My inquiries and requests are addressed in a timely manner. 4.55/5
+3
 .
 The Oregon Advocacy Commissions Office provides useful resources and information. 4.45/5
+4
 .
 Communication from Oregon Advocacy Commissions Office is clear and timely. 4.48/5
+5
 .
 Has Oregon Advocacy Commissions Office facilitated community connections? 27/31
+6
 .
 Are you interested in continuing partnership with the Oregon Advocacy Commissions Office? 25 Yes, 6 Maybe
+7
 .
 Overall, how satisfied are you with the service provided by the Oregon Advocacy Commissions Office? 4.55/5
 Factors Affecting Results
@@ -287,6 +303,7 @@ Target
 100%
 100%
 Relevance
+actual target
 Actual
 95%
 Target
@@ -329,6 +346,7 @@ How Are We Doing
 In conversation with CFO, LFO and Governor's Office we have decided that we will consolidate each commission specific best practice into one KPM for all commissions. We are not reporting any
 numbers for this reporting period as we are in the process of creating a new survey for commissioners.
 Factors Affecting Results
+actual target
 KPM #4
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
@@ -355,6 +373,7 @@ In conversation with CFO, LFO and Governor's Office we have decided that we will
 numbers for this reporting period as we are in the process of creating a new survey for commissioners.
 Factors Affecting Results
 No data collected.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Commission for Women.
@@ -381,6 +400,7 @@ In conversation with CFO, LFO and Governor's Office we have decided that we will
 numbers for this reporting period as we are in the process of creating a new survey for commissioners.
 Factors Affecting Results
 No data collected.
+actual target
 KPM #6
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
@@ -407,3 +427,4 @@ In conversation with CFO, LFO and Governor's Office we have decided that we will
 numbers for this reporting period as we are in the process of creating a new survey for commissioners.
 Factors Affecting Results
 No data collected.
+actual target

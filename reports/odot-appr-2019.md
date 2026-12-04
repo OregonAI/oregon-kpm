@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/ODOT%20APPR%202019.pdf
 source_filename: ODOT APPR 2019.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6fd7f5d561e4ac6677ec53b637e010e89d946f720bd49b85a0cd3b0cc97e3403
+source_sha256: 795209c4e4cf111c0c65fa412b43b1fa2639e8a4e438bd6de278e85f611c1414
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,24 +63,41 @@ Reporting Year 2019
 Published: 10/1/2019 10:38:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities - Traffic fatalities per 100 million vehicles miles traveled (VMT).
+2
 Serious Traffic Injuries (Rate) - Serious traffic injuries per 100 million vehicle miles traveled (VMT)
+3
 Large Truck At-Fault Crashes - Number of large truck at-fault crashes per million vehicle miles traveled (VMT).
+4
 Rail Crossing Incidents - Number of highway-railroad at-grade incidents.
+5
 Derailment Incidents - Number of train derailments caused by human error, track, or equipment.
+6
 Pavement Condition - Percent of pavement lane miles rated “fair” or better out of total lane miles in state highway system.
+7
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+8
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+9
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+10
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+11
 Transit Rides - Average number of transit rides each year per Oregonian
+12
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+13
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+14
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+15
 Certified Firms (DMWESB*) - Percent of ODOT Awarded Contracts to Oregon Certified Small Businesses.
+16
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+17
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -244,7 +261,17 @@ Report Year
 2019
 Rail Crossing Incidents
 Actual
+14
+15
+18
+22
+19
 Target
+11
+10
+10
+10
+10
 How Are We Doing
 In 2018, 19 rail crossing incidents occurred, which under-performed our goal of 10. The incident data for 2018 includes 10 incidents involving motor vehicles, four incidents involving bicyclists and
 five incidents involving pedestrians. The bicycle and pedestrian incidents resulted in six injuries and two fatalities. In 2018, there were 19 rail crossing incidents, a decrease from 22 in 2017, and an
@@ -278,7 +305,17 @@ Report Year
 2019
 Derailment Incidents
 Actual
+23
+15
+14
+16
+20
 Target
+25
+25
+25
+25
+25
 How Are We Doing
 In 2018, there were 20 derailment incidents, an increase from 16 derailments in 2017. From 2009 to 2018, derailments have increased and decreased from year to year with the average being 17.
 In 2014, we lowered the target to 25. The number of inspections, which is proportional to the number of qualified inspectors on staff, is a factor in the reduction of derailments. In 2018, ODOT
@@ -482,10 +519,14 @@ Actual
 No Data
 No Data
 No Data
+615
+500
 Target
 TBD
 TBD
 TBD
+515
+525
 How Are We Doing
 There are two types of delay caused by traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion due to
 events such as traffic incidents, weather, and construction work zones. Much of the demand for transportation is influenced by economic activity, which is beyond public-sector control. However,
@@ -582,6 +623,11 @@ Actual
 30.79
 30.37
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 (2018 performance data is an estimate. National Transit Database ridership data from the Federal Transit Administration (FTA) is not released until late October 2019.) The average number of
 reported rides per capita during the 2011 to 2018 period was 32.51 rides per Oregonian. Ridership declined an average of 0.05% and population growth averaged 1.31%, resulting in a 1.24%

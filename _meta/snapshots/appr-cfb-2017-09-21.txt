@@ -4,11 +4,15 @@ Reporting Year 2017
 Published: 9/21/2017 9:21:31 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT - Percentage of Vocational Rehabilitation participants who are employed in unsubsidized, competitive, integrated settings the second quarter after exiting the program.
+2
 INDEPENDENT LIVING - Percentage of eligible individuals closed successfully and unsuccessfully in the Older Blind Independent Living Program who reported feeling that they are in greater control and are more confident in their ability to maintain
 their current living situation as a result of services received.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES
 - Percent of total best practices met by the Commission.
 Performance Summary
@@ -96,64 +100,81 @@ Report Year
 2017
 Expertise
 Actual
+100
+91
 94.30
+94
 88.90
 Target
 96.50
 96.50
 96.50
+95
 96.50
 Availability of Information
 Actual
 98.10
 87.80
 91.40
+88
 81.50
 Target
 96.50
 96.50
 96.50
+95
 96.50
 Helpfulness
 Actual
 98.10
 90.90
 92.80
+95
 92.60
 Target
 96.50
 96.50
 96.50
+95
 96.50
 Accuracy
 Actual
 98.10
 84.80
+90
+86
 85.20
 Target
 96.50
 96.50
 96.50
+95
 96.50
 Overall
 Actual
+100
 90.90
 94.20
+92
 85.20
 Target
 96.50
 96.50
 96.50
+95
 96.50
 Timeliness
 Actual
+100
 84.40
 92.80
+90
 77.80
 Target
 96.50
 96.50
 96.50
+95
 96.50
 How Are We Doing
 actual target

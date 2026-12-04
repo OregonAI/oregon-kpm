@@ -4,16 +4,27 @@ Reporting Year 2020
 Published: 10/1/2020 5:56:52 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Number of boat patrol hours conducted on the water. -
+2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
+3
 Boating fatalities per 100,000 registered boats. -
+4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
+5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
+6
 Ratio of matching funds from other sources to Marine Board funds. -
+7
 Average number of days it takes to process and award grant funds. -
+8
 Average number of days it takes to process requests for grant reimbursements. -
+9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+10
 Percent of total best practices met by the Board. -
+11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Performance Summary
 Green
@@ -64,6 +75,7 @@ long-term contributing factor is that many agencies used to provide matching fun
 contribute to the reduction in staffing and hours. In some situations, marine enforcement positions have gone unfilled due to a lack of viable candidates, which is part of a national trend. Another
 contributing factor is the required additional training for law enforcement to maintain their certifications. This functionally means that "patrol hours" are converted to "program hours" and do not directly
 support the marine patrol activities.
+actual target
 KPM #2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
 Data Collection Period: Jul 01
@@ -77,7 +89,17 @@ Report Year
 2020
 Number of Boat Operators Arrested for Boating Under the Influence (BUII)
 Actual
+50
+62
+56
+57
+44
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 This year's BUII arrests were down markedly. The target of 100 appears unattainable for multiple reasons. Marine officers are still to be adequately trained to recognize and appropriately confront
 impaired boaters, but reasons for the decline are numerous.
@@ -87,6 +109,7 @@ requiring extensive rewriting of laws related to DUII and BUII detection and pro
 must be permanently practiced. Inexperienced officers struggle with applying classroom experience to on-water conditions. Lastly, some sheriffs and district attorney's lack the resources, capability or
 desire to aggressively prosecute impaired operation, viewing boating as a recreational opportunity and discounting the serious risk of drug and alcohol impairment. This has a definite chilling effect on
 officers' willingness to actively seek impaired operation.
+actual target
 KPM #3
 Boating fatalities per 100,000 registered boats. -
 Data Collection Period: Jan 01
@@ -121,6 +144,7 @@ The COVID-19 pandemic is generally credited with encouraging people to look for 
 heavily restricted starting in March 2020, people looked for alternate activities. Eight fatalities occurred between March 21 and May 25 as people flocked to cold, swift waterways without good
 preparation. Deputies reported historic levels of water-based recreation. Two fatalities involved boats striking non-boaters - a very concerning anomaly. Many involved falls overboard or simple paddle
 craft capsizing.
+actual target
 KPM #4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
 Data Collection Period: Jan 01
@@ -151,6 +175,7 @@ Factors Affecting Results
 This number is consistently high year to year. As this applies only to motorized boat operators, the compliance calculation compares the number of documented boater education card violations to the
 overall number of documented inspections and violations (citations and warnings). Of the 12,350 stopped boats from January 1 to September 15, 483 were warned or cited for no Boater Education
 Card.
+actual target
 KPM #5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
 Data Collection Period: Oct 01
@@ -180,6 +205,7 @@ This is below the targeted amount, and it shows a decrease of 2.70 percent compa
 Factors Affecting Results
 Pumpouts, dump stations and floating restrooms are typically located on lakes or reservoirs.  Changes in water flow management has an impact on usability of the equipment. Some facility owners did
 not open the facilities due to the COVID-19 pandemic, and some were impacted by the recent fires and are unable to provide sewage collection information.
+actual target
 KPM #6
 Ratio of matching funds from other sources to Marine Board funds. -
 Data Collection Period: Jul 01
@@ -209,6 +235,7 @@ This is slightly below the targeted amount.
 Factors Affecting Results
 The impact of the COVID-19 pandemic on city, county, port, park district, state and federal agency budgets through closures and partial openings has reduced the amount of match available to our
 grant programs.
+actual target
 KPM #7
 Average number of days it takes to process and award grant funds. -
 Data Collection Period: Oct 01
@@ -228,11 +255,17 @@ Actual
 40.38
 34.59
 Target
+25
+25
+20
+20
+20
 How Are We Doing
 This is above the target amount, but shows small improvement from 2019.
 Factors Affecting Results
 Nine grant recipients did not return their signed agreements in a timely manner. These nine recipients averaged 73 days.  If those nine recipients are removed from the list, the average number of
 days would be 8 (and within the target amount).
+actual target
 KPM #8
 Average number of days it takes to process requests for grant reimbursements. -
 Data Collection Period: Oct 01
@@ -250,13 +283,18 @@ Actual
 9.05
 5.30
 5.27
+7
 Target
 2.40
 2.40
+8
+7
+8
 How Are We Doing
 This is within the target.
 Factors Affecting Results
 The training provided to grant recipients on the reimbursement process has proven to be effective.
+actual target
 KPM #9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -347,6 +385,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Satisfaction levels are 12% below, compared to previous year.
 Factors Affecting Results
 The restrictions imposed by the State due to the COVID-19 pandemic took a toll on the boaters' perception. Since the agency's office was closed to the public, the number of phone inquiries increased
@@ -386,6 +425,7 @@ ensure best practices are utilized.
 Factors Affecting Results
 During the last fiscal year, two new members joined the Board. The last self-evaluation did not encompass the view of the five current members. An additional survey will be performed shortly in order
 to reassess the board's performance.
+actual target
 KPM #11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Data Collection Period: Jan 01
@@ -420,3 +460,4 @@ submitted applications for the job when it was posted.
 It appears that 2020 is trailing behind 2019 in the total number of inspections as this is most likely due to the COVID-19 pandemic. Stations opened a full month later than in past years and the state
 pandemic shut-down executive order issued by the Governor significantly changed boaters plans to travel with their boats.  Boating traffic entering the state is where our inspections occur and so our
 lower numbers could be a result of boaters deciding to stay within their home state and not travel as much.
+actual target

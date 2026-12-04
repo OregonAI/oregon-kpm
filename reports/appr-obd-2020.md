@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBD%202020.pdf
 source_filename: APPR_OBD 2020.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d71ee8184bda7cf5bc8b3d1cb737be9f29186d238928f5b69181ef79c55cfa53
+source_sha256: c65002fa3d3d509f65a58aa6bd014a8019d5e41143a3cbf18bd8058b0db73b99
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2020
 Published: 9/28/2020 8:18:04 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -117,6 +122,7 @@ For FY 2020 we accomplished this goal by requiring our Licensees to complete con
 audits. Staff follows up with Licensees as needed to ensure all requirements are met.
 Factors Affecting Results
 Experienced staff work with our Licensees to communicate effectively regarding the continuing education requirements.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -131,6 +137,11 @@ Report Year
 2020
 Average time to Investigate Complaints
 Actual
+11
+8
+7
+9
+8
 Target
 3.50
 3.50
@@ -145,6 +156,7 @@ cooperation of the parties as well.
 Factors Affecting Results
 The total number of investigations opened in FY 2020 was 216, compared to 281 in FY 2019. The number of cases closed in FY 2020 was 286, compared to 315 in FY 2019. We surmise the lower
 number of new cases opened was because the pandemic closed or severely limited operations at many dental practices for 4 months of this reporting period.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -159,13 +171,24 @@ Report Year
 2020
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2020 we achieved this goal. The Board's strategy is that the processing of accurate and complete paperwork for the issuance of a new or renewed license, should take place in a reasonable
 period of time to fulfill one of our statutory requirements of those desiring ta license from the Oregon Board of Dentistry in a timely fashion.
 Factors Affecting Results
 It is one of our top priorities that applications and renewals be processed accurately and efficiently and that we not create any barriers for someone to practice once they meet all applicable statutes
 and rules.
+actual target
 KPM #4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness,
@@ -257,6 +280,7 @@ Target
 85%
 90%
 How Are We Doing
+actual target
 For FY 2020 we did not achieve this goal. Although targets were not met, the overall response is positive and we will continue to encourage people to submit feedback and review the comments
 received, to assess our service. The survey results were negatively impacted due to the pandemic and subsequent feedback from licensees that were less than pleased with decisions by the state to
 permit dental operations to resume. As the pandemic and response to it carried on through the year the overall response to our surveys were more in line with past results, and overall positive.
@@ -294,6 +318,7 @@ compliance with Best Practices Performance Measurements for Governing Boards and
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board reviewed the Board Best Practices at its August 21, 2020
 Board meeting.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses

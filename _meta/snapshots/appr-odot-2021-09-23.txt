@@ -4,20 +4,33 @@ Reporting Year 2021
 Published: 9/23/2021 11:27:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities and Serious Injuries Rate - Traffic Fatalities and Serious Injuries per 100 million vehicles miles traveled (VMT).
+2
 Pavement Condition - Percent of pavement centerline miles rated “fair” or better out of total centerline miles in the state highway system
+3
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+4
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+5
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+6
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+7
 Transit Rides - Average number of transit rides each year per Oregonian
+8
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+9
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+10
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+11
 Disadvantaged Business Enterprise Utilization - Percent of ODOT Awarded Contracts to Oregon Disadvantaged Business Enterprises (DBEs)
+12
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+13
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -231,7 +244,15 @@ Report Year
 2021
 Mobility
 Actual
+510
+500
+520
+210
 Target
+515
+525
+540
+550
 How Are We Doing
 There are two distinct types of traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion due to events such as
 traffic incidents, weather, and construction work zones. Much of the demand for transportation is influenced by economic activity, which is beyond public-sector control. However, there are ways in
@@ -327,6 +348,11 @@ Actual
 30.79
 29.90
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 The effects of COVID-19 on local and regional transit ridership in Oregon have been substantial. This is consistent with national trends, where ridership fell by more than half between 2019 and 2020.
 PTD continues to analyze the impact of the pandemic and timing for recovery.

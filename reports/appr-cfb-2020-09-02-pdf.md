@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_CFB_2020-09-02%20PDF
 source_filename: APPR_CFB_2020-09-02 PDF.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 3e17310d0cb38e9dd90ef0e176dccbe71c87ab3029f65cd7e1c99df313effe1e
+source_sha256: 385ec6811a1c214c85ec2f7c00727f534e873ad682c38eba15b3a5bf20f04b40
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,15 @@ Reporting Year 2020
 Published: 9/2/2020 10:17:36 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT - Percentage of Vocational Rehabilitation participants who are employed in unsubsidized, competitive, integrated settings the second quarter after exiting the program.
+2
 INDEPENDENT LIVING - Percentage of eligible individuals closed successfully and unsuccessfully in the Older Blind Independent Living Program who reported feeling that they are in greater control and are more confident in their ability to maintain
 their current living situation as a result of services received.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES
 - Percent of total best practices met by the Commission.
 Performance Summary
@@ -127,11 +131,15 @@ Independent Living
 Actual
 No Data
 No Data
+93
 95.50
 94.15
 Target
 TBD
 TBD
+91
+91
+93
 How Are We Doing
 OCB provides specialized instructional services to older blind individuals in order to instill confidence and provide alternative skills to perform daily tasks around their homes and communities. We
 know that with teaching interventions, we are able to maximize our clients’ independence in all aspects of their lives. If Oregonians who experience vision loss remain independent in their
@@ -162,61 +170,78 @@ Report Year
 2020
 Expertise
 Actual
+94
 88.90
 92.30
 90.30
+90
 Target
+95
 96.50
 96.50
 96.50
 96.50
 Availability of Information
 Actual
+88
 81.50
 86.50
 75.60
+88
 Target
+95
 96.50
 96.50
 96.50
 96.50
 Helpfulness
 Actual
+95
 92.60
 94.20
 90.20
+88
 Target
+95
 96.50
 96.50
 96.50
 96.50
 Accuracy
 Actual
+86
 85.20
 86.50
 85.40
+85
 Target
+95
 96.50
 96.50
 96.50
 96.50
 Overall
 Actual
+92
 85.20
 88.50
 91.10
 92.50
 Target
+95
 96.50
 96.50
 96.50
 96.50
 Timeliness
 Actual
+90
 77.80
 78.80
 84.50
+86
 Target
+95
 96.50
 96.50
 96.50

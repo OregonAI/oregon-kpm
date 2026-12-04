@@ -4,29 +4,41 @@ Reporting Year 2016
 Published: 8/18/2016 4:42:04 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Transportation Safety
 - Enhance transportation safety by reducing fatalities on state and interstate highways where the Oregon State Police (OSP) have primary responsibility.
+2
 Traffic Incident Management
 - Percent of lane blocking crashes cleared within 90 minutes.
+3
 Criminal Apprehension/Detection
 - Increase the percentage of traffic stops resulting in an arrest or criminal citation.
+4
 Angler and Hunter Contacts
 - Increase interactions with anglers and hunters.
+5
 Illegal Harvest
 - Improve detection of illegally harvested fish and wildlife.
+6
 Crime Reduction
 - Percent of major crime team call-outs resolved within 12 months from date of call-out.
+7
 Crime Reduction
 - Number of Dismantled or Disrupted Drug Trafficking Organizations (DTO's).
+8
 Forensic Analysis
 - Percentage of analytical requests completed within 30 days or less.
+9
 Identification Services Turn Around Time
 - Average number of calendar days, from the date of receipt of criminal justice fingerprint cards by the Identification Services Section, until the criminal justice data is posted into the Computerized Criminal
 History (CCH) Files.
+10
 Property Protection
 - The percentage of threatened residential and commercial properties saved from destruction by an approaching wildfire after initiation of operations by OSFM mobilized resources.
+11
 RESIDENTIAL FIRE DEATH RATE:
 - Number of Oregonians per capita that die in a residential fire.
+12
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Green
 Yellow
@@ -57,10 +69,14 @@ Actual
 No Data
 No Data
 No Data
+110
+149
 Target
 TBD
 TBD
 TBD
+131
+128
 How Are We Doing
 The overall goal for this KPM is to help ensure Oregonians safe and secure.  The success metric for the outcome is to reduce traffic fatalities by 25 percent over a 10 year period.  This results in a
 yearly reduction of 2.5 percent.  To determine the yearly targets over the next 10 years, the number of fatal crashes between 2008 and 2012 was averaged to determine the starting point (134)
@@ -79,6 +95,7 @@ Enforcement plans focused on changing driving behaviors in an effort to reduce c
 on engineering and education efforts aimed at reducing crashes.  There are other variables that affect crash rates outside the control of OSP’s enforcement, education, engineering and emergency
 medical services efforts.  Some of these variables include the economy, adverse weather events, number of licensed drivers, and changes in annual vehicle miles traveled.  Shortfalls to the
 Oregon’s General Fund coupled with normal attrition can also impact the Department’s ability to meet its targets in the future.
+actual target
 KPM #2
 Traffic Incident Management
 - Percent of lane blocking crashes cleared within 90 minutes.
@@ -114,6 +131,7 @@ Actions to clear travel lanes after a crash can range from being simple, such as
 public and private responders.  The complexity of the response effort impacts the results of this measure.  An incident that involves a police investigation, hazardous material spill, cargo recovery
 effort, or fatality are all factors that influence the roadway clearance time.  While the initial on-scene focus must be on responder and public safety, collaborating with other responders on a
 secondary focus to re-establish traffic flow can result in more quickly opening the lanes.
+actual target
 KPM #3
 Criminal Apprehension/Detection
 - Increase the percentage of traffic stops resulting in an arrest or criminal citation.
@@ -148,6 +166,7 @@ Factors Affecting Results
 Two of the main factors affecting this KPM are staffing and training.  The division struggles to keep pace with a high attrition rate coupled with the length of time it takes to hire and train new
 troopers.  This can be compounded by shortfalls to Oregon’s General Fund.  Trooper knowledge of current case law is also critical to ensure successful prosecution of criminal cases investigated
 during traffic stops.
+actual target
 KPM #4
 Angler and Hunter Contacts
 - Increase interactions with anglers and hunters.
@@ -181,6 +200,7 @@ In 2015, the Fish and Wildlife Division achieved 68,742 angler and hunter contac
 Factors Affecting Results
 Budget constraints impacted staffing levels in the first part of 2015, whereas in the second half and at the start of the 2015-2017 biennium, the Division’s budget allowed for filling some trooper
 vacancies due to 2013-2015 budget shortfalls.  Consequently, with more positions filled the Division has experienced an increased trend in the number of overall contacts with anglers and hunters.
+actual target
 KPM #5
 Illegal Harvest
 - Improve detection of illegally harvested fish and wildlife.
@@ -214,6 +234,7 @@ harvesting Oregon’s fish and wildlife resources, while providing a deterrent f
 Factors Affecting Results
 The Fish and Wildlife Division exceeded the target for this performance measure.  It is believed that by filling vacant positions, the detection rate of illegally harvested fish and wildlife increased.
 More troopers increased the capability to detect more illegally harvested animals and provide greater deterrence.
+actual target
 KPM #6
 Crime Reduction
 - Percent of major crime team call-outs resolved within 12 months from date of call-out.
@@ -255,6 +276,7 @@ The complex nature of major crime investigations, the availability of resources 
 result of this performance measure.  Other contributing factors are attrition to our workforce, and an increased role in Oregon’s distressed timber counties.  For instance, in June 2012, the
 Josephine County Sheriff’s Office began referring a large portion of all their criminal investigations.  The Oregon State Police’s Southwest Region saw an increase of 35 percent in Major Crime
 Team callouts from 2011 through 2014.
+actual target
 KPM #7
 Crime Reduction
 - Number of Dismantled or Disrupted Drug Trafficking Organizations (DTO's).
@@ -270,9 +292,15 @@ Number of Drug Trafficking Organizations Dismantled / Disrupted
 Actual
 No Data
 No Data
+22
+30
+30
 Target
 TBD
 TBD
+20
+20
+20
 How Are We Doing
 Since 2011, the Oregon State Police Drug Enforcement Section has been tracking data related to the dismantling or disruption of DTO’s, where the Department is involved.  The definition of what
 constitutes a DTO and whether it has dismantled or disrupted, has been standardized by the President’s Office of National Drug Control Policy (ONDCP).  To determine this KPM’s target, the
@@ -284,6 +312,7 @@ longer in duration, while street level investigations tend to be direct in natur
 consistent and reinforced knowledge of the definition of a DTO that has been standardized by the ONDCP.  A concerted effort has been made by drug task forces to accurately capture data based
 on the standardized DTO criteria and submit documentation to HIDTA and/or the appropriate law enforcement reporting agency reflecting their efforts and end results.  In addition, OSP has had a
 consistent, tenured presence on drug task forces statewide, particularly those larger in size, that have a greater case volume and are focused on higher level illegal drug activity.
+actual target
 KPM #8
 Forensic Analysis
 - Percentage of analytical requests completed within 30 days or less.
@@ -323,6 +352,7 @@ The Division continues to be impacted by changes in the forensic sciences, emerg
 submission practices of Sexual Assault Kits by law enforcement agencies will require a continuing shift in resources and focus.  Backlogs in the forensic disciplines of Chemistry, Biology and DNA
 are expected to continue increasing for much of the next year.
 The methodology the division used to calculate its turnaround time changed in April of 2014.  Prior to April 2014, when a piece of evidence was submitted to the division, the turnaround time was
+actual target
 calculated using the length of time it took to perform each forensic analysis discipline separately.  Beginning in April 2014, the turnaround time has been calculated from when the evidence is
 submitted to the division to when all analysis has been completed and the results have been provided to the customer.  This had two adverse effects: it increases overall average turnaround time
 and it biases the data in favor of cases in the “over 90 day” category.
@@ -340,7 +370,17 @@ Metric
 2016
 Average number of calendar days from the receipt of criminal justice fingerprint card, until posted into the CCH file
 Actual
+2
+3
+2
+2
+4
 Target
+4
+4
+4
+4
+4
 How Are We Doing
 Historically, the Oregon State Police’s ability to meet this performance measure’s target solely depended on staff resources in the CJIS Division.  In 2005, the turnaround target was 8 days, but the
 implementation of automated transmissions in 2008 and 2009 resulted in the turnaround target being reduced to 4 days (beginning with calendar year 2009).  For calendar year 2015, the manual
@@ -351,6 +391,7 @@ significantly improve the Department’s ability to provide real-time results.  
 a growing number of local police departments also acquiring livescan technology.  All agencies using livescan devices submit fingerprints using the automated process.  However, there continue to
 be instances where manually captured prints are necessary.  There were a total of 4,467 manually submitted arrest fingerprint cards for 2015, which is approximately 3.28 percent of the total arrest
 card submissions.
+actual target
 KPM #10
 Property Protection
 - The percentage of threatened residential and commercial properties saved from destruction by an approaching wildfire after initiation of operations by OSFM
@@ -391,6 +432,7 @@ Because firefighter and public safety remains the number one priority, there are
 can all make a structure unsafe to defend during an active firefight.  Sometimes fire personnel must pull back and wait until the fire front has passed before they return.
 Ultimately, a variety of factors including the size and rate of advancement of the fire will be the determining factor affecting the results of this key performance measure.  Recent fires in California,
 Washington, Idaho and Montana have resulted in catastrophic losses in the number of residences destroyed by the fast-moving wildland fires.  The hazards and vulnerabilities faced in these other
+actual target
 states are similar to those in Oregon.
 KPM #11
 RESIDENTIAL FIRE DEATH RATE:
@@ -409,6 +451,7 @@ No Data
 4.40
 5.10
 4.80
+4
 Target
 TBD
 6.40
@@ -430,6 +473,7 @@ their residences.  Cultural differences prevent understanding of the life-saving
 sufficient number of working smoke alarms.  The OSFM works to address these issues in its fire prevention and life safety education programs.  In addition, key regulations regarding smoke alarms
 (OAR 837.045), fire standard compliant cigarettes (OAR 837.035), and novelty/toylike lighters (OAR 837.046) were put in place with the intent of reducing fires, injuries, and fatalities.  Still, the
 biggest factor affecting the results in this area is the awareness and behavior of the individuals in and around a residence that catches fire.
+actual target
 KPM #12
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency customer service as “good” or “excellent”: overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -520,6 +564,7 @@ TBD
 TBD
 88%
 How Are We Doing
+actual target
 The most recent survey results showed the Oregon State Police (OSP) improved in one of the six customer satisfaction categories when compared to 2014 data (“Expertise”).  Declines in “Overall”
 (87 percent to 81 percent), “Accuracy” (90 percent to 86 percent), “Availability of Information” (79 percent to 72 percent), “Helpfulness” (98 percent to 91 percent), and “Timeliness” (82 percent to
 73 percent) were demonstrated when compared to 2014 data.  Only two of the six criteria managed to exceed the performance measure’s target of 88 percent.

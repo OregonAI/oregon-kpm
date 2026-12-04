@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BOLI-2017.pdf
 source_filename: APPR_BOLI-2017.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 4c4a79e1fa71213ce516a53f1809c720e7adfd822f825049065df8939b3c6d54
+source_sha256: a76e28e2dbf1091d3d7b7d6eb52277a1f8df2b2127c290a4c2637652a508424b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -82,6 +82,7 @@ Performance Summary Green Yellow Red
 Summary Stats: 90.91% 9.09% 0%
 KPM #1  CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or
 "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+Data Collection Period: Jul 01 - Jun 30
 Report Year  2013  2014  2015  2016  2017
 Overall
 Actual  100  95  89  91  93
@@ -126,6 +127,7 @@ workload of the unit has been significantly expanded by the legislative enactmen
 including minimum wage, sick time, pay equity and employee scheduling laws, among others.
 KPM #2  Timely Processing of Civil Rights Complaints - Percentage of target met for timely: intake, completion of perfected charge,
 initial interview and investigation (composite measure).
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Percentage of target met for timely: intake, completion of perfected charge, initial
@@ -142,6 +144,7 @@ performance goals in the timely drafting of perfected charges, and stable fundin
 biennium contributed to the division's ability to meet its investigative goals.
 KPM #3  Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction
 determination; demand letter, investigation: Composite measure.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Timely Processing of Wage and Hour Complaints: Percentage of target met for timely:
@@ -158,6 +161,7 @@ The single most critical factor in the division's wage claim performance is the 
 wage claims. In order to resolve wage claims efficiently and expediently, the division requires adequate compliance and support
 resources to maintain service levels.
 KPM #4  WHD - Percentage of WSF claims processed within fewer than 30 days.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 WHD: Percentage of Wage Security Fund Claims Processed within 30 Days
@@ -173,6 +177,7 @@ Security Fund wage claim performance is the availability of trained staff to pro
 wage claims efficiently and expediently, the division requires adequate resources to retain compliance and support staff and
 maintain service levels.
 KPM #5  WHD - Percentage of PWR investigations completed within 90 days.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Wage and Hour Division: Percentage of PWR Investigations Completed within 90 Days
@@ -189,6 +194,7 @@ records for work performed by contractors on public works projects. The time req
 them and resolve any wage issues discovered during the investigation affect the division's ability to conduct timely investigations.
 Staff become more proficient in efficiently conducting these investigations with experience and training.
 KPM #6  ATD - Number of apprentices receiving journey level certificates.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Apprenticeship and Training Division: Number of Apprentices Receiving Journey Level
@@ -207,6 +213,7 @@ In FY 2015, apprentice completions reached their lowest point in 16 years, with 
 Completions increased in 973 in FY 2016, showing a gradual increase as anticipated, resulting from the gradual increase in the
 number of new registrations starting in 2013 as the economy recovered, spurring more employment.
 KPM #7  ATD - Number of newly registered apprentices.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 ATD: Number of Newly Registered Apprentices
@@ -220,6 +227,7 @@ The economic acceleration the state experienced in 2013 has continued to gradual
 short term. Statewide job growth is currently at its strongest since 2006 and in turn, employers are hiring more apprentices to
 address new work and replace its aging workforce.
 KPM #8  Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 ATD: Percentage of Minority Apprentices
@@ -232,6 +240,7 @@ Factors Affecting Results
 Success in attaining minority participation goals are primarily the result of the efforts of ATD staff in providing technical assistance
 to apprenticeship programs on strategies for recruiting and retaining minorities.
 KPM #9  Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Percentage of cases scheduled for hearing within 30 days of assignment to APU.
@@ -245,6 +254,7 @@ Factors Affecting Results
 The primary factors affecting results for this KPM are maintaining stable and experienced staffing and the overall caseload of the
 unit.
 KPM #10  TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 TA: Percentage of calls responded to within two business days.
@@ -270,6 +280,7 @@ through the provision of seminars and sales of handbooks and posters, which is n
 and unit's manager (also Other Funded) on a full-time basis.
 KPM #11  Prevailing Wage Rate Pre-determinations - Response time for requests by public agencies concerning potential coverage
 of projects under state Prevailing Wage laws.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year  2013  2014  2015  2016  2017
 Wage and Hour Division: Percentage of PWR Predeterminations Processed within 15 days

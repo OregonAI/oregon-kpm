@@ -4,16 +4,27 @@ Reporting Year 2016
 Published: 9/27/2016 11:57:14 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Number of boat patrol hours conducted on the water. -
+2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
+3
 Boating fatalities per 100,000 registered boats. -
+4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
+5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
+6
 Ratio of matching funds from other sources to Marine Board funds. -
+7
 Average number of days it takes to process and award grant funds. -
+8
 Average number of days it takes to process requests for grant reimbursements. -
+9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+10
 Percent of total best practices met by the Board. -
+11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Green
 Yellow
@@ -57,8 +68,10 @@ that shore-based patrol can also be an efficient means of contacting boaters.  W
 last year due to an improved funding outlook at the county level and improved water conditions. Other likely factors include an improved fleet of patrol boats and increasing use of personal
 watercraft, plus more intensive coordinated patrol efforts to address impaired boat operation and recreational/commercial boat conflict on the Columbia River. The Marine Board further increased
 funds in 2016-17 that should result in a further increase in on-water patrol hours.
+Factors Affecting Results
 Factors that could impact the ability to achieve the target include boating activity (number of boat use days), weather, salary and fuel cost, water levels, and boater compliance.  The number of on-
 water patrol hours is directly related to the level of funding for patrol services.
+actual target
 KPM #2
 Number of boat operators arrested for boating under the Influence of Intoxicants (BUII). -
 Data Collection Period: Jul 01
@@ -71,13 +84,25 @@ Report Year
 2016
 Number of Boat Operators Arrested for Boating Under the Influence (BUII)
 Actual
+53
+72
+36
+44
+50
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The target was lowered in 2008, but over the last several years the Marine Board has not reached the adjusted target.  With legal recreational marijuana, the Marine Board has increased emphasis,
 training, and outreach related to BUII.  BUIIs increased 13% this last year due in part to increased emphasis and saturation patrols. Several serious accidents and at least one fatality in 2016 likely
 involved impaired operation. OSMB continues to participate in the National Operation Dry Water campaign, continues Advanced Roadside Impaired Driver Enforcement training for officers, and is
 conducting saturation patrols in select areas with good success.
+Factors Affecting Results
 Boater education on the impact of impairment, patrol presence (saturation patrol efforts) and officer training and commitment affect results.
+actual target
 KPM #3
 Boating fatalities per 100,000 registered boats. -
 Data Collection Period: Jan 01
@@ -91,6 +116,7 @@ Report Year
 Boating Fatalities per 100,000 Registered Boats
 Actual
 11.80
+6
 4.20
 9.80
 No Data
@@ -102,7 +128,9 @@ Target
 6.50
 How Are We Doing
 This is a calendar year measure.  Data will be updated after December 31, 2016
+Factors Affecting Results
 No data as of September 30th.
+actual target
 KPM #4
 Percent of inspected boaters who are in compliance with the requirement to carry a Mandatory Boater Education Card -
 Data Collection Period: Jan 01
@@ -128,7 +156,9 @@ Target
 86%
 How Are We Doing
 This is a calendar year measure.  Data will be available December 31, 2016.
+Factors Affecting Results
 No data as of September 30th.
+actual target
 KPM #5
 Number of gallons of boater generated-sewage not deposited in Oregon waters as a result of Marine Board facilities. -
 Data Collection Period: Oct 01
@@ -154,7 +184,9 @@ Target
 750,000
 How Are We Doing
 This is a federal fiscal year measure.  The Marine Board is still gathering data for 2016.
+Factors Affecting Results
 No data as of September 30th.
+actual target
 KPM #6
 Ratio of matching funds from other sources to Marine Board funds. -
 Data Collection Period: Oct 01
@@ -180,7 +212,9 @@ Target
 2.10
 How Are We Doing
 This is a federal fiscal year measure.  The Marine Board is still gathering the data for 2016.
+Factors Affecting Results
 No data to report.
+actual target
 KPM #7
 Average number of days it takes to process and award grant funds. -
 Data Collection Period: Oct 01
@@ -193,11 +227,22 @@ Report Year
 2016
 Average Number of Days it takes to Process and Award Grant Funds
 Actual
+33
+39
+13
+6
 No Data
 Target
+25
+25
+25
+25
+25
 How Are We Doing
 This is a federal fiscal year measure.  The Marine Board is still gathering data for 2016.
+Factors Affecting Results
 No data to report.
+actual target
 KPM #8
 Average number of days it takes to process requests for grant reimbursements. -
 Data Collection Period: Oct 01
@@ -210,7 +255,9 @@ Report Year
 2016
 Average Number of Days it takes to Process Requests for Reimbursements
 Actual
+4
 7.40
+7
 9.40
 No Data
 Target
@@ -221,7 +268,9 @@ Target
 2.40
 How Are We Doing
 This is a federal fiscal year measure.  The Marine Board is still gathering data for 2016.
+Factors Affecting Results
 No data to report.
+actual target
 KPM #9
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
 availability of information.
@@ -312,10 +361,12 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The Marine Board sent an electronic survey to Aquatic Invasive Species Permit holders, Outfitter & Guides, and registered boat owners.  The 2016 survey showed a decline from previous years in
 all areas; accuracy, information availability, expertise, helpfulness, timeliness, and overall quality.  The overall score decreased to 78.3%.  This drop was anticipated due to the transition to the new
 registration database and resulting backlogs from the transition.    Many customers were not satisfied with the amount of time it took to receive boat titles or registrations in the mail.  Also customers
 experienced difficulty using the online system.
+Factors Affecting Results
 In the summer of 2014 the Marine Board transitioned to a new registration system.  An increased workload was created because the old system lacked some information and it takes more time for
 staff to update the boat descriptions in the system to comply with new United States Coast Guard requirements mandated to be implemented in 2017.  There is also significant amount of data
 related to multiple contact records that need to be cleaned up and/or merged from the older database.  Therefore the process has taken longer, but once the records are updated service times will
@@ -346,8 +397,10 @@ Target
 How Are We Doing
 According to the Board there were a few areas the agency could improve upon.  The Marine Board needs to effectively engage the public and stakeholders. Also, the Board members need to act in
 accordance with their roles as public representatives.
+Factors Affecting Results
 The Director's performance was not evaluated on June 30th, therefore the question relating to this was excluded from the survey.  During the time of the evaluation the Board did not have
 enough members available to evaluate the Director.  This year the Board was given more time to complete the survey.
+actual target
 KPM #11
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Data Collection Period: Jan 01
@@ -373,4 +426,6 @@ Target
 5,000
 How Are We Doing
 This is a calendar year measure and no data is available.  The data will be updated by December 31, 2016
+Factors Affecting Results
 No data as of September 2016.
+actual target

@@ -4,20 +4,28 @@ Reporting Year 2023
 Published: 10/2/2023 9:08:43 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Hunting License Purchases
 - Percent of the license buying population in Oregon with hunting licenses and/or tags
+2
 Angling License Purchases
 - Percent of the license buying population in Oregon with angling licenses and/or tags.
+3
 Wildlife Damage
 - Number of wildlife damage complaints addressed annually.
+4
 Oregon Species of Concern
 - Percent of fish species of concern (listed as threatened, endangered, or sensitive) being monitored
+5
 Oregon Species of Concern Percent of wildlife species of concern (listed as threatened, endangered, or sensitive) being monitored. -
+6
 Decreasing the Number of Unscreened Water Diversions
 - Number of unscreened priority water diversions.
+7
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent. Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" for timeliness, accuracy,
 helpfulness, expertise and availability of information.
+8
 Boards and Commissions
 - Percent of total best practices met by the Department of Fish and Wildlife, State Fish and Wildlife Commission.
 Performance Summary
@@ -74,6 +82,7 @@ access fees.
 Participation is also influenced by the quality and quantity of hunting opportunities. Populations of some game species have declined due to a variety of factors, such as: (1) landscape-scale changes
 in habitat as a result of climate change (timing of precipitation and increased temperatures), (2) increased control of wildfires and reduced timber harvest on federal lands resulting in less early seral
 stage habitat, (3) invasive annual grass such as cheatgrass, ventenada, and medusahead outcompeting/replacing native species that provided better forage for wildlife, (4) increased predation
+actual target
 resulting from increased protection of bears and cougars, and now the return of wolves, (5) increased human population and development means less habitat for wildlife and connectivity across the
 landscape, particularly lower elevation winter range, (6) increased disease issues, including Adenovirus and Epizootic Hemorrhagic Disease impacts to deer. Hunting opportunities were also limited by
 the continued closure of portions of the Willamette National Forest and Mount Hood National Forest due to ongoing safety concerns from uncharacteristically large wildfires which burned in 2020.
@@ -119,6 +128,7 @@ have put pressure on household budgets.
 Participation can also be affected by the quality and quantity of fishing opportunities. Target fish abundances are a key driver for some fisheries, such as those in the Columbia River, but there are
 many other influencing factors, such as the weather and public access. Following several years of poor ocean survival for salmon and steelhead, returns have been reduced in many areas, and
 angling effort has declined in response. Conversely, opportunities for marine finfish have generally increased, and those for trout and warm water species have generally been stable.
+actual target
 KPM #3
 Wildlife Damage
 - Number of wildlife damage complaints addressed annually.
@@ -158,6 +168,7 @@ such as changing from pastures and forestry to nurseries and vineyards. Environm
 complaints of damage caused by deer and elk increase because animals move to agricultural lands, many of which are irrigated. In another example, the number of reported conflicts with bears
 increases during years when there are poor wild berry and acorn crops because in these years, bear rely more on foods associated with humans.  Additionally, years with distemper outbreaks result in
 increased raccoon and fox related complaints.
+actual target
 KPM #4
 Oregon Species of Concern
 - Percent of fish species of concern (listed as threatened, endangered, or sensitive) being monitored
@@ -195,6 +206,7 @@ Factors Affecting Results
 The actual level and types of data collected, timeframe, context of threats and species status are factors related to prioritization of monitoring efforts. Given these factors, the actual level of monitoring
 and dedicated resources could increase without an increase or decrease in number of species monitored. In addition, when a species is removed from the list, which would be considered a positive
 development, that change can have the effect of lowering the percentage of listed species being monitored. Several species that typically are monitored biennially or episodically were not monitored in
+actual target
 2022 (Alvord chub, Borax Lake chub, Foskett speckled dace, Goose Lake redband trout, Lahontan cutthroat trout). New genetic monitoring methods, developed through a collaboration among
 research programs at ODFW, Oregon State University, and the U.S. Forest Service Pacific Northwest Research Station were piloted in the Goose Lake basin by the Oregon Cooperative Fish and
 Wildlife Research Unit. These methods are expected to improve future monitoring of Oregon’s fish species of concern.
@@ -242,6 +254,7 @@ Few species of concern are monitored exclusively by the department. Monitoring a
 academia, and conservation organizations. ODFW plays various roles in these efforts, from providing the technical expertise to leading large-scale monitoring efforts. The species monitored and the
 extent of the effort can vary from year to year. ODFW does not necessarily control the level of effort and is often directed or affected by other external mandates. ODFW and conservation partners will
 continue to seek funding sources that will allow for new or sustained monitoring of wildlife priority species.
+actual target
 The lists of threatened and endangered species were last updated in 2022 to reflect the Commission’s up-listing of the Marbled Murrelet from threatened to endangered in July 2021 and relisting of the
 gray wolf under the federal ESA in a portion of Oregon. The list of sensitive species was updated in 2021. These lists can be found through the links below:
 http://www.dfw.state.or.us/wildlife/diversity/species/threatened_endangered_species.asp
@@ -291,6 +304,7 @@ assist water users with maintenance on fish screens installed through the ODFW C
 screens installed increases, maintenance responsibility and costs also rise. Budget cuts to the Fish Screening and Passage Program have reduced staff in headquarters and in field operations.
 Increasing costs to install and maintain fish screens along with reduced funds and staff decrease the ability of the Fish Screening Program to maintain existing screening infrastructure and install new
 screens.
+actual target
 KPM #7
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent. Percent of customers rating their satisfaction with the agency's customer
@@ -382,6 +396,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 ODFW sends an online customer survey directly to customers each quarter. This survey measures satisfaction ratings of customers who purchased a license or permit during the previous three
 months. In report year 2023 (calendar year 2022), a total of 556 customer survey responses were recorded, 93% of survey respondents ranked the overall quality of services as “good” or “excellent”.
 For all six of the categories the percentage of customers that ranked customer service as “good” or “excellent” ranged between 87% and 94%. Expertise was the lowest ranking area, while
@@ -448,4 +463,5 @@ Related to training and coordination, specifically best practices 12-“Commissi
 responsibilities and interests overlap”, and 14-“Commission members identify and attend appropriate training sessions”, comments suggest expanded on-boarding resources and more interaction with
 related commissions (i.e., Forestry) would be helpful.
 Factors Affecting Results
+actual target
 Many of the best practices are met by routine commission activities. Keeping on schedule for these activities will allow the Commission to continue to meet these practices.

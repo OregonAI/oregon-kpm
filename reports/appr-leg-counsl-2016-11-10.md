@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20COUNSL_2016-11
 source_filename: APPR_LEG COUNSL_2016-11-10.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: aa12a25187907a8f6c351db79b470e8ef4675d3b528a42818c99ee46c32d5f28
+source_sha256: b497d98ee4b7b51bce6060331b6910c6f8f00ba42b257c4564626d77a7e4b41c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,9 +65,13 @@ Reporting Year 2016
 Published: 11/10/2016 2:01:11 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
+3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
+4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Performance Summary
 Green
@@ -173,8 +177,10 @@ TBD
 90%
 88%
 How Are We Doing
+actual target
 Following the 2015 legislative session, the legislative branch conducted a customer satisfaction survey of the members of the Legislative Assembly and legislative staff. Survey participants were
 asked to rate LC's performance in areas of timeliness, accuracy, helpfulness, expertise, information available and overall performance.
+Factors Affecting Results
 Factors that impact customer satisfaction are volume, legislative process deadlines, timeliness requirements and staff experience. All factors outside of Legislative Counsel's direct control.
 Response totals show approximately 59 to 71 individuals elected to evaluate LC. Sample size and composition should be considered when evaluating this information.
 KPM #2
@@ -203,6 +209,8 @@ Target
 How Are We Doing
 Following the 2015 legislative session, the legislative branch conducted a customer satisfaction survey of the members of the Legislative Assembly and legislative staff. Survey participants were
 asked to rate LC's performance in areas of timeliness, accuracy, helpfulness, expertise, information available and overall performance.
+Factors Affecting Results
+actual target
 KPM #3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -229,6 +237,8 @@ Target
 How Are We Doing
 Following the 2015 legislative session, the legislative branch conducted a customer satisfaction survey of the members of the Legislative Assembly and legislative staff. Survey participants were
 asked to rate LC's performance in areas of timeliness, accuracy, helpfulness, expertise, information available and overall performance.
+Factors Affecting Results
+actual target
 KPM #4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -255,3 +265,5 @@ Target
 How Are We Doing
 In the 2015 legislative survey, 94% of the participants rated the quality of products produced by Legislative Counsel (i.e. ORS, Oregon Laws, bill index and specialty publications) as "Good" or
 "Excellent".
+Factors Affecting Results
+actual target

@@ -4,16 +4,24 @@ Reporting Year 2019
 Published: 10/2/2019 10:12:23 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Sales to Minors
 - Percentage of licensees who refuse to sell to minor decoys.
+2
 RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
+3
 Licensing Time - Average days from application receipt to license issuance.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 OLCC Rate of Return
 - Net OLCC distribution divided by actual expenses.
+6
 Best Practices - Percent of total best practices met by the Board.
+7
 Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
+8
 Time to license- marijuana
 - Average days to license completed marijuana applications.
 Performance Summary
@@ -132,7 +140,17 @@ Report Year
 2019
 Average Number of Days to Issue (Below Target Is Better)
 Actual
+72
+78
+80
+81
+79
 Target
+75
+75
+75
+75
+75
 How Are We Doing
 The FY 2019 average licensing time statewide was 79 days. This is above the legislatively set target of 75. The average time to license for FY 2019 is below the old target of 90 days.  A small
 number of licenses have an extraordinarily long time to license because of a variety of factors unique to each of those licensees.  In fiscal year 2019, 19 licensees took an average of 441 days to
@@ -417,10 +435,15 @@ Time to license- marijuana
 Actual
 No Data
 No Data
+100
+161
+204
 Target
 TBD
 TBD
 TBD
+85
+85
 How Are We Doing
 The FY 2019 mean marijuana licensing time statewide was 204 days for the 439 cases for which there is complete data. The median time to license is 141 days indicating that a small number of
 outstanding license are influencing the mean. The average time to license for FY 2019 is well above the target of 85 days.  The Commission continues to adapt in order to implement the

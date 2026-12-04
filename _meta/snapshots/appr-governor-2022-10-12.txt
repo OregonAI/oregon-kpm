@@ -4,8 +4,11 @@ Reporting Year 2022
 Published: 10/12/2022 5:18:59 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green
@@ -200,18 +203,24 @@ $
 3,929,150,253.00
 $
 39,425,072.00
+35
+26
 1.0%
 2012
 $
 1,770,200,609.00
 $
 21,446,766.00
+36
+20
 1.2%
 2013
 $
 2,099,222,928.00
 $
 36,147,065.00
+34
+22
 1.7%
 actual target
 2014
@@ -219,44 +228,60 @@ $
 1,758,035,190.00
 $
 12,762,419.00
+32
+19
 0.7%
 2015
 $
 2,855,051,377.20
 $
 94,423,195.00
+33
+23
 3.3%
 2016
 $
 4,178,055,231.08
 $
 29,408,719.00
+34
+22
 0.7%
 2017
 $
 2,347,725,162.58
 $
 30,721,868.00
+35
+24
 1.3%
 2018
 $
 2,598,852,600.00
 $
 43,521,287.00
+33
+18
 1.6%
 2019
 $1,729,404,795.00
 $
 11,832,925.00
+33
+16
 0.7%
 2020
 $
 1,762,559,228.00
 $ 9,782,767.00
+33
+19
 0.6%
 2021
 $2,743,854,331.00
 $5,187,768.00
+28
+9
 0.2%
 Table 2. Results from analysis performed 9/24/21 for FY2021
 FY
@@ -275,6 +300,8 @@ to COBID
 2021
 $2,743,854,331.00
 $5,187,768.00
+28
+9
 0.2%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2021.
 PA
@@ -352,63 +379,85 @@ $
 3,929,150,253.00
 $
 39,425,072.00
+35
+26
 1.0%
 2012
 $
 1,770,200,609.00
 $
 21,446,766.00
+36
+20
 1.2%
 2013
 $
 2,099,222,928.00
 $
 36,147,065.00
+34
+22
 1.7%
 2014
 $
 1,758,035,190.00
 $
 12,762,419.00
+32
+19
 0.7%
 2015
 $
 2,855,051,377.20
 $
 94,423,195.00
+33
+23
 3.3%
 2016
 $
 4,178,055,231.08
 $
 29,408,719.00
+34
+22
 0.7%
 2017
 $
 2,347,725,162.58
 $
 30,721,868.00
+35
+24
 1.3%
 2018
 $
 2,598,852,600.00
 $
 43,521,287.00
+33
+18
 1.6%
 2019
 $
 1,729,404,795.00
 $
 11,832,925.00
+33
+16
 0.7%
 2020
 $
 1,762,559,228.00
 $ 9,782,767.00
+33
+19
 0.6%
 2021
 $2,743,854,331.00
 $5,187,768.00
+28
+9
 0.2%
 2022
 $ value of contracts unavailable from OregonBuys at this time
@@ -428,9 +477,15 @@ Awarded
 to COBID
 2021
 1,707
+35
+35
+26
 2.05%
 2022
 2,033
+109
+36
+20
 5.4%
 Table 2. Results from analysis performed 10/3/22 for FY2022
 FY
@@ -450,6 +505,9 @@ to
 COBID
 2022
 2,033
+109
+30
+14
 5.4%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2021.
 PA
@@ -501,15 +559,55 @@ Ethnicity/gender - Actively Certified
 As of
 9.27.2022
 African American - Male
+158
+181
+195
+200
+203
+197
+153
+160
+173
 African American - Female
+63
+80
+94
+107
+113
+118
+86
+95
+91
 Asian Pacific - Male
+87
+94
+95
+106
+97
+103
+89
+89
+88
 Asian Pacific - Female
+81
+91
+95
+112
+112
+113
+90
+100
+100
 Caucasian - Male
 1145
 1205
 1177
 1143
 1070
+873
+629
+553
+506
 Caucasian - Female
 1241
 1334
@@ -521,15 +619,105 @@ Caucasian - Female
 1058
 1066
 Hispanic American - Male
+203
+208
+211
+224
+236
+234
+188
+194
+192
 Hispanic American - Female
+77
+94
+104
+113
+116
+117
+88
+86
+99
 Native American - Male
+76
+79
+72
+74
+66
+62
+55
+64
+63
 Native American - Female
+29
+30
+29
+32
+28
+33
+20
+26
+26
 Subcontinent Asian - Male
+48
+49
+52
+58
+63
+61
+53
+57
+52
 Subcontinent Asian - Female
+21
+24
+26
+30
+27
+26
+20
+23
+22
 *Unknown - Male
+4
+3
+1
+2
+2
+4
+4
+4
+4
 *Unknown - Female
+1
+0
+0
+0
+1
+1
+0
+0
+0
 *Other - Male
+2
+1
+4
+4
+6
+6
+3
+5
+5
 *Other - Female
+0
+0
+1
+2
+2
+4
+2
+6
+7
 Totals:
 3236
 3473
@@ -568,35 +756,134 @@ Decertified
 Withdrawn
 Graduation
 African American
+60
+11
+53
+16
+1
 Asian Pacific
+30
+3
+28
+6
+3
 Caucasian - Female
+155
+32
+127
+51
+21
 Caucasian - Male
+95
+20
+109
+10
+31
 Hispanic American
+53
+8
+43
+15
+8
 Native American
+8
+1
+10
+8
+1
 Subcontinent Asian
+6
+5
+14
+4
+3
 Unknown
+0
+0
+0
+0
+0
 Other
+3
+0
+1
+0
+0
 Totals:
+410
+80
+385
+110
+68
 African
 American
+25
+10
+152
+20
+2
 Asian
 Pacific
+11
+3
+71
+12
+4
 Caucasian
 -
 Female
+55
+20
+474
+88
+24
 Caucasian
 -
 Male
+54
+12
+340
+28
+27
 Hispanic
 American
+23
+10
+142
+29
+6
 Native
 American
+2
+0
+33
+3
+1
 Subcontinent
 Asian
+7
+3
+26
+6
+1
 Unknown
+0
+0
+0
+0
+0
 Other
+1
+1
+6
+4
+0
 Totals:
+178
+59
 1244
+190
+65
 COBID may award certification to a business regardless of the length of time the business has been in operation. According to the U.S. Small Business Administration, 50% of businesses do not
 survive longer than five years of operation. The majority of certified firms are from the non-traded sector and are increasingly subject to market and economic volatility, especially due to the current
 economy and recent pandemic.
@@ -626,20 +913,86 @@ New Applications by type
 2021
 As of 9.27.2022
 ACDBE
+34
+40
+28
+38
+4
+5
+5
+1
+6
 DBE
+119
+115
+99
+123
+122
+106
+101
+76
+91
 Interstate
+7
+73
+62
+52
+108
+65
+57
 DBE (FAA)
+1
+1
+0
 MBE
+149
+135
+146
+166
+176
+170
+258
+207
+165
 WBE
+221
+250
+274
+274
+274
+293
+313
+267
+233
 SDVBE
+2
+29
+26
+26
+35
+45
+31
+12
 ESB
+455
+441
+422
+437
+471
+497
+482
+404
+330
 Totals:
+978
+983
 1005
 1137
 1135
 1158
 1313
 1052
+894
 Overall Applications Per Type
 2014
 2015
@@ -652,9 +1005,24 @@ Overall Applications Per Type
 As of  9.27.2022
 Expansion
 *
+5
+7
+12
+16
+27
+45
+20
+19
 Interstate
 *
 *
+7
+73
+62
+52
+108
+75
+67
 NCA
 2487
 1872
@@ -666,16 +1034,25 @@ NCA
 2450
 1864
 New
+978
+983
+993
 1001
 1014
 1106
 1205
+987
+837
 3-Year Review
 1239
 1254
+757
 1097
+885
 1033
 1017
+842
+695
 Totals:
 4704
 4114
@@ -810,12 +1187,18 @@ Male
 All
 Pct. All
 American Indian/Alaska Native
+462
+351
+813
 1.9%
 Asian
 1,045
+718
 1,763
 4.1%
 Black/African American
+603
+580
 1,183
 2.8%
 Hispanic
@@ -824,9 +1207,13 @@ Hispanic
 4,186
 9.8%
 Native Hawaiian/Other Pacific Islander
+166
+107
+273
 0.6%
 Two or More Races
 1,023
+613
 1,636
 3.8%
 White
@@ -856,12 +1243,17 @@ Male
 Race/Ethnicity
 People of Color
 1,444
+853
+774
 White
 2,852
 2,433
 2,187
 Disability Status
 Reported
+37
+70
+64
 Not Reported
 4,455
 3,305
@@ -893,15 +1285,21 @@ potential as a state employee.
 The Governor’s Office of Equity and Racial Justice exists to ensure State compliance with Title VI and VII of the 1964 Civil Rights Act, covering nondiscrimination in public funds and affirmative action,
 Oregon Revised Statutes 200 and 659, as well as implementing the Governor’s Executive Order No. 22-11 relating to Affirmative Action, Equal Employment Opportunity, Diversity, Equity and
 Inclusion. The Office has prioritized the following actions in 2022-2023:
+1
 .
 Develop guidelines for 2023-2025 Affirmative Action Plans and Statements.
+2
 .
 Identify state agencies’ affirmative action goals and review their 2023-2025 Affirmative Action Plans to measure progress on affirmative action goals.
+3
 .
 Review and approve state agency 2021-2023 biennium Affirmative Action Plans and Statements.
+4
 .
 Develop the Governor’s 2023-2025  Affirmative Action Report and implement the Governor’s Executive Order 12-11.
+5
 .
 Engage with state agencies, boards and commissions to assess employee, board and commission member recruitment, hiring, retention, and promotion.
+6
 .
 Ensure agencies comply with state and federal equal employment opportunity laws, rules, regulations, and processes.

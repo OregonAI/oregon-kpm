@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DEQ_2022-10-03_FINAL
 source_filename: APPR_DEQ_2022-10-03_FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: c667fa26a806076190d17816a2c208faf1750394cfecd81b1ff3bdcc66672356
+source_sha256: 2dee064f35c1cd3c8833e41ace8d609f9035893646f0ce2124304e1dafa286f7
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,26 +63,41 @@ Reporting Year 2022
 Published: 10/3/2022 4:48:06 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions (in tons).
+2
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+3
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+4
 Permit Timeliness - Issuance of new permits
 - Percentage of new air quality permits that are issued within timeliness targets.
+5
 Permit Timeliness - Issuance of Permit Modifications
 - Percentage of air quality permit modifications issued within the target timeliness period.
+6
 Permit Timeliness - Current Permits
 - Percent of air quality permits that are current (not on administration extension)
+7
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+8
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+9
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+10
 CLEANUP - Properties with known contamination cleaned up
+11
 MATERIALS MANAGEMENT - Waste generation
+12
 MATERIALS MANAGEMENT - Waste recovery
+13
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+15
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Performance Summary
 Green
@@ -114,6 +129,7 @@ Actual
 2,486
 2,394
 Target
+250
 2,069
 1,837
 1,837
@@ -122,8 +138,10 @@ How Are We Doing
 Diesel particulate matter is a known human carcinogen. Although there is a particular health risk for those exposed to diesel particulate in the workplace, about 92 percent of Oregon's population face
 an exposure health risk of some kind, based on the 2011 U.S. Environmental Protection Agency (EPA) National Air Toxics Assessment, the most recent data available.
 The measure reflects the anticipated decline in diesel engine emissions over time attributable to following factors:
+1
 .
 The natural turnover of older, higher emitting trucks and equipment
+2
 .
 The early replacement and retrofitting of older diesel trucks and equipment that occur because of policy and funding programs implemented by the department.
 Diesel engine emissions in Oregon remain slightly above the target.  DEQ derives the data for this measure from an assessment of all air pollutants from all sources in the state that EPA
@@ -154,10 +172,30 @@ Report Year
 2022
 a. National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+191
+154
+37
+64
+137
 Target
+20
+20
+20
+20
+25
 b. National Standards Number of days when air is unhealthy for all groups
 Actual
+177
+166
+9
+243
+159
 Target
+3
+3
+3
+3
+6
 How Are We Doing
 NOTE: The 2022 report is based on data from calendar year 2021
 This measure was developed in 2006 to reflect the annual trend in actual air quality for the general population. The measure indicates that air quality is unhealthy for sensitive populations on some
@@ -189,10 +227,30 @@ Report Year
 2022
 a. Air Toxics Trends in Large Communities
 Actual
+11
+11
+10
+23
+17
 Target
+9
+9
+7
+7
+8
 b. Air Toxics Trends in Smaller Communities
 Actual
+10
+8
+10
+24
+21
 Target
+7
+7
+5
+5
+8
 How Are We Doing
 NOTE: 2022 report year will be based on data from calendar year 2021.
 Air toxics are chemicals in the air we breathe that are known or suspected to cause cancer or other detrimental health effects in people. Using current medical studies, DEQ has established threshold

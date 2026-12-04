@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2022-10-06.pdf
 source_filename: APPR_OVMEB_2022-10-06.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 3eaa0cca2ebbce4238769643d0c7ca39d255df6fed2a819b4fc3170faa536019
+source_sha256: e9775fea9a087243dd0ae2a2d2ff6ec4ba68eb37afa312f5fa3efc61e241d334
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2022
 Published: 10/6/2022 6:22:57 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
+5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Performance Summary
 Green
@@ -103,7 +108,14 @@ Actual
 126.66
 82.15
 121.48
+169
+264
 Target
+150
+180
+180
+180
+180
 How Are We Doing
 The OVMEB has not met this target for the current reporting period.
 Factors Affecting Results
@@ -111,6 +123,7 @@ With the onset of COVID and folks staying and working from home, there was a lar
 However, that wave of need was met with a serious lack of providers to provide for that level of care. As a result, the OVMEB has been inundated with almost a doubling of complaints within the last
 year. We are working through them and have started the process of hiring another investigator on a temporary basis and have included a request for a second investigator position as a Policy Option
 Package within our 2023-25 Agency Request Budget.
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -139,6 +152,7 @@ Target
 How Are We Doing
 The OVMEB has met and exceeded this target.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -229,6 +243,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 It is unclear how these values were determined in reporting years prior to 2021, whether the "excellent," "good," and "fair" responses were added together or just the "excellent" and "good." If the "fair"
 responses were added, the results are more similar to the trends seen in years past. By comparing 2021 results with 2022 including "fair" responses, we see continued improvement in every criteria:
 Timeliness: 76.0% to 77.9%; Accuracy: 78.5% to 84.5%; Helpfulness: 69.7% to 72.4%; Expertise: 67.7% to 82.1%; Availability of Information: 80.3% to 82.1%; Overall: 79.8% to 84.5%. However, the
@@ -267,6 +282,7 @@ were able to determine a 74% of best practices being met. For the current report
 Factors Affecting Results
 As board members become more familiar with these types of evaluations, and more familiar with their roles and the materials reviewed at their meetings, I anticipate that the board will continue to
 improve and meet this KPM in next years' reporting.
+actual target
 KPM #5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Data Collection Period: Jan 01
@@ -301,3 +317,4 @@ COVID restrictions and statewide safety protocols had greatly impacted the compl
 while statewide restrictions were in place until January 2022. Once restrictions were lifted, our Inspector attempted to recommence inspections but immediately contracted COVID. Onsite inspections
 were put on hold again. No full facility inspections were conducted during April, May, or June 2022 due to the impending retirement of the Inspector. The Inspector is developing a training plan for
 transitioning to a replacement.
+actual target

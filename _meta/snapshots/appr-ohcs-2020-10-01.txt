@@ -4,16 +4,25 @@ Reporting Year 2020
 Published: 10/1/2020 11:36:42 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Reducing Homelessness - Percentage of homeless households who exited into permanent housing and retained that housing for six months or longer.
+2
 Energy Assistance - Of all crisis energy payments, the percentage of payments made to prevent power disconnections. Crisis payments include those for preventing disconnection of service or restoring service which was shut off.
+3
 Affordable Rental Housing - Percentage of regulated multifamily housing units funded with grants, tax credits, and bonds, that will be affordable to households earning at or below 50% of the area median income.
+4
 Affordable Rental Housing for People with Disabilities - Percentage of affordable rental housing units funded that provide rental opportunities for low-income individuals with physical or mental disabilities.
+5
 Affordable Rental Housing (Construction Costs) - Construction costs per square foot for: newly constructed housing units developed through grant and tax credit programs; and construction costs per square foot for rehabilitated housing units developed
 through grant and tax credit programs, as compared to national RS Means data.
+6
 Affordable Rental Housing (Areas of Opportunity) - Percentage of affordable rental housing units funded with 9% Low Income Housing Tax Credits or HOME program funds that will be developed in high opportunity areas. High opportunity areas are
 defined as census tracts that meet two of the following three criteria: low poverty rate, below average unemployment rate, high ratio of jobs to labor force.
+7
 Homeownership - Percentage of households at or below the state’s median household income served by our single family programs.
+8
 Homeownership (People of Color) - Percentage of OHCS residential loan program loans issued to people of color.
+10
 Agency Customer Service - Percentage of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: timeliness, accuracy, helpfulness, expertise, availability of information, overall.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -92,6 +101,7 @@ It is important to note that the denominator used in this calculation is the num
 reflects the percentage of those contacted who are still in permanent housing after 6 months and does not include those who were not contacted. In fiscal year 2020, 62% of all people due for follow-
 up were successfully contacted and 67% of all veterans due for follow-up were successfully contacted. There are several possible reasons some clients were not contacted after exiting homeless
 assistance programs, and it is certainly possible that many of those unable to be contacted had not retained their permanent housing situation.
+actual target
 In response, we instituted a new way of ensuring that those exiting to permanent housing don’t require an additional move in the Homeless Management Information System (HMIS) to be reported as
 being in need of follow-up after six months and this is the first year we have collected data using this new reporting method. While this has resulted in improved information and data accuracy, it has
 also resulted in a lower contact percentage overall (from 86% in FY19 to 62% in FY20). OHCS recognizes that improving data quality and reports is an iterative process and is continuing to work on
@@ -129,6 +139,7 @@ Factors Affecting Results
 There has been a concerted effort by the state and our community action partners to get restoration numbers down and prevention numbers up – and in fact, they have gone from 82% of crisis
 payments in FY11 up to 90% in FY20. Measuring the prevention of disconnections compared to restorations is an established and well-researched method of understanding the effectiveness and
 efficiency of energy assistance programs. Disconnections are expensive for families, for utility companies, and it is expensive to restore services. Prevention is a much better strategy.
+actual target
 KPM #3
 Affordable Rental Housing - Percentage of regulated multifamily housing units funded with grants, tax credits, and bonds, that will be affordable to households earning at or below 50% of the
 area median income.
@@ -162,6 +173,7 @@ The majority of our funding sources serve households earning at or below 60% of 
 approved a number of very large projects that focused on housing for people with income at or below 50% of AMI. These figures include the rehabilitation and preservation of public housing properties
 in addition to other preservation and new construction of projects that include project-based rent assistance, which ensure that households only pay 30% of their income towards rent. This fiscal year
 30% of the units funded either preserved or created project-based assistance, which is a decrease from 42% of units with project-based assistance last fiscal year.
+actual target
 KPM #4
 Affordable Rental Housing for People with Disabilities - Percentage of affordable rental housing units funded that provide rental opportunities for low-income individuals with physical or
 mental disabilities.
@@ -198,6 +210,7 @@ the total regulated units approved this fiscal year. While these units are not d
 example, anyone who is served with our Permanent Supportive Housing resources would be chronically homeless – which is a population defined both by the duration and recurrence of
 homelessness in addition to having co-occurring disabilities. Housing for those with disabilities like these often require intensive services be provided in order to make the projects successful and
 ensure tenants remain stable within their housing.  It is only with these specifically dedicated PSH resources that we are able to serve these populations with higher needs.
+actual target
 KPM #5
 Affordable Rental Housing (Construction Costs) - Construction costs per square foot for: newly constructed housing units developed through grant and tax credit programs; and construction
 costs per square foot for rehabilitated housing units developed through grant and tax credit programs, as compared to national RS Means data.
@@ -245,6 +258,7 @@ Many requirements can increase costs in the development or rehabilitation of aff
 design standards, the fluctuating costs and availability of materials, and locational factors. Furthermore, we are using national RS Means data because statewide data is not available, but Oregon
 construction costs tend to be higher than the national average. We are assuming that our costs per square foot would be closer to our targets if RS Means data included prevailing wages and a
 locational factor in its calculations.
+actual target
 KPM #6
 Affordable Rental Housing (Areas of Opportunity) - Percentage of affordable rental housing units funded with 9% Low Income Housing Tax Credits or HOME program funds that will be
 developed in high opportunity areas. High opportunity areas are defined as census tracts that meet two of the following three criteria: low poverty rate, below average unemployment rate,
@@ -280,6 +294,7 @@ Beginning in 2016, we provided points to 9% LIHTC and HOME applications that sho
 to encourage developers to create housing outside of high poverty census tracts, near employment opportunities, and near good schools. However, as required by the 9% LIHTC program, we also
 must provide points to applications for developments in qualified census tracts, which are higher poverty census tracts. These two competing priorities, in addition to the high cost of land in opportunity
 areas juxtaposed with cost-containment efforts in funding applications, may influence our results on this KPM.
+actual target
 KPM #7
 Homeownership - Percentage of households at or below the state’s median household income served by our single family programs.
 Data Collection Period: Jul 01
@@ -312,6 +327,7 @@ The lowest income limits OHCS uses for the residential loan program is 100% of s
 county MFI, whichever is greater. While the KPM language indicates we would look at state household median income, the residential loan program uses state or county median family incomes to
 determine eligibility, so median family income is the more appropriate measure to use. If we had used state median family income, the result for this KPM would have been 79%. If we evaluated our
 performance using county median family income, the result for this KPM would have been 76%.
+actual target
 KPM #8
 Homeownership (People of Color) - Percentage of OHCS residential loan program loans issued to people of color.
 Data Collection Period: Jul 01
@@ -347,6 +363,7 @@ outreach efforts. In addition
 ,
 it is important to note that 19% of our clients are non-respondents to the race or ethnicity questions. If we excluded these unknowns from the total number of loans, we
 would see 31% of our loans would be going to borrowers and/or co-borrowers who identify as BIPOC on their loan applications.
+actual target
 KPM #10
 Agency Customer Service - Percentage of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: timeliness, accuracy, helpfulness, expertise,
 availability of information, overall.
@@ -437,6 +454,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 We performed our eighth customer service survey in 2020 and we received 168 responses. When asked to rate “the overall quality of service provided by OHCS”, 79% of respondents gave a positive
 answer (“Excellent” or “Good”). We conduct this survey every other year. This is just below our target of 80%.
 Factors Affecting Results

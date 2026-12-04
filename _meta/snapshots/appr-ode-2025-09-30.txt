@@ -4,11 +4,17 @@ Reporting Year 2025
 Published: 9/30/2025 12:15:41 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 REGULAR ATTENDANCE - Percentage of students who are present for 90% or more of their enrolled days in the school year
+2
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade language arts
+3
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+4
 HIGH SCHOOL GRADUATION - Percentage of students who graduate high school within four years
+5
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+6
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Performance Summary
 Green
@@ -116,6 +122,10 @@ In the 2025-26 school year, the Every Day Matters team is hosting an Attendance 
 create a learning network for those working to improve attendance outcomes.
 Existing grants will be renewed for the 25-27 biennium and the Department anticipates expanding the program to add at least one grantee in a region identified as a priority in the first granting
 period.
+1
+2
+3
+4
 The Department is implementing SB 141, the Education Accountability Act, including the addition of a new Performance Growth Target for K-2 attendance. ODE will work with school districts
 and grantees to set targets for this area and to update existing regular attendance targets.
 HB 3199
@@ -176,6 +186,8 @@ Cumulative Average Daily Membership Policy Manual 2024-25
 Graduates Center (2012),
 The Importance of Being In School
 .
+1
+2
 According to the Oregon SEED Survey, administered to students in grades 3-11, in 2021-22, there is a strong positive relationship between sense of belonging and attendance rates across grade
 levels, with four indicators showing particularly strong association: “I feel welcome at school”, “I have friends at school”, “I like going to school”, and “There are adults at my school who care about me.”
 (ODE, 2023,
@@ -187,7 +199,11 @@ Rethinking Chronic Absenteeism: Why Schools Can't Solve it Alone
 Childs, J., & Lofton, R. (2021). Masking attendance: How education policy distracts from the wicked problem (s) of chronic absenteeism.
 Educational Policy
 ,
+35
 (2), 213-234.
+2
+3
+4
 KPM #2
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade language arts
 Data Collection Period: Feb 01

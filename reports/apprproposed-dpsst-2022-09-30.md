@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DPSST_2022-0
 source_filename: APPRProposed_DPSST_2022-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 205be9e72a0579b64df1752c411dfb79ba2963c38aa33bf2c38de7b13eb5905b
+source_sha256: bf7a4d3e097cb0a548842ad76d641e093e3dccd1124c69a314c0d583c20e5db7
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,13 +64,21 @@ Reporting Year 2022
 Published: 9/30/2022 1:57:42 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average increase in Police Officer Trainee test scores based on assessments at entry and completion of Police Basic Training. -
+2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
+5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
+6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to successfully complete the required annual training
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
+9
 Average increase in the Center for Policing Excellence test scores based on assessments at entry and completion of Supervisory Leadership Academy and Organizational Leadership Management Academy
 -
 Proposal
@@ -137,6 +145,7 @@ There are a number of factors that may have contributed to this outcome. The ave
 about 68% to 78%) while the classes’ average final test scores remained fairly constant (at around 91%). This affected the total average increase in test scores across classes for the reporting period.
 Additional factors may come from outside the academy. Changing recruitment standards at individual agencies and the level of prior knowledge of incoming students, are likely contributors to the
 differences in pre-test scores.
+actual target
 KPM #2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
 Data Collection Period: Jul 01
@@ -167,6 +176,7 @@ During this time, team staffing has remained the same as prior years, and once t
 expectations. In this year’s customer service satisfaction survey, the CJ Regional training program received many positive responses in the open-ended questions. Some examples include:
 “Being in the NE corner I'd like to say the regional training coordinators have been more readily available the last couple years than I can remember in the past.”
 “I regularly work with Regional to assist in training my officers.  They are always knowledgeable and professional.”
+actual target
 KPM #3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
 Data Collection Period: Jul 01
@@ -195,6 +205,7 @@ Factors Affecting Results
 Based on the customer service satisfaction survey, the best way to support this upward trend is to explore increasing regional training offerings statewide, maintain and further develop consistent
 communication with fire service constituents throughout the state. The first step to achieve these goals will be to address the high vacancy factor the program is currently experiencing to ensure we are
 properly staff while maintaining the integrity of quality training and standards.
+actual target
 KPM #4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
 Data Collection Period: Jul 01
@@ -220,6 +231,7 @@ No data to report.
 Factors Affecting Results
 No cases completed the appellate process during the reporting period, so there is no data to report at this time. One case was submitted for appeal on May 5, 2021; however, the case was dismissed
 at the individual’s request on June 12, 2022.
+actual target
 KPM #5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
 Data Collection Period: Jul 01
@@ -247,6 +259,7 @@ improvement in test scores during the current reporting period was 36%, which is
 Factors Affecting Results
 Factors affecting these results include students’ various backgrounds and levels of prior knowledge gained from such sources as on-the-job training, the completion of portions of field training prior to
 Academy attendance, and years of related experience prior to participating in the Basic Corrections Local courses.
+actual target
 KPM #6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to
 successfully complete the required annual training
@@ -280,6 +293,7 @@ successfully completed, submitted to, and accepted by DPSST by the due date. Ind
 provide armed private security services.
 The high rate highlights the effectiveness of the Board’s established training standards for Oregon armed private security providers and the DPSST’s ability to enforce these established standards.
 Both of which contributes to the professionalism, public trust, public safety and confidence in Oregon’s private security providers.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
 Data Collection Period: Jul 01
@@ -351,6 +365,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Overall, DPSST received generally positive feedback on the required dimensions (Figure 2), however the target of 90% or 95% “excellent” or “good” responses was only met in one area - Helpfulness
 (93.8%).
 The survey’s open-ended questions shed light on the off-target results. Constituents identified three primary areas where DPSST can focus efforts on improvement – desire for more training
@@ -397,6 +412,7 @@ Factors Affecting Results
 Factors affecting these results include students’ various backgrounds, educational levels, and years of related experience prior to participating in the SLA or OLM courses. Additionally, during the
 reporting period, CPE continued adjusting to pandemic conditions and delivered both virtual and in-person classes depending on circumstances. Nevertheless, results indicate positive improvements
 in all students following training.
+actual target
 Note: In the next APPR, DPSST will be requesting a change to the language of this question to better reflect the data that we are and have been reporting.
 To better reflect this change, the analysis of the 2022 data was done slightly differently than 2021. Equivalent results for 2020 and 2021 are listed below. 2020: 45% (avg. pre score: 2.43, avg. post
 score: 3.43); 2021: 42% (avg. pre score: 2.51, avg. post score: 3.42)

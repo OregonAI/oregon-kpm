@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OYA_2019-03-
 source_filename: APPRProposed_OYA_2019-03-20.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b0f9101a561bbc7095a09ce4f497fd878e7535406535140ba78c28572ddbd9e3
+source_sha256: 0dacae60b5307aec3ad3c1b1bc65c8d97e6bba9002734d9672c5d104ec616031
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,34 +63,48 @@ Reporting Year 2018
 Published: 3/20/2019 2:37:29 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ESCAPES
 - Number of escapes per fiscal year.
+2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
+3
 YOUTH TO YOUTH INJURIES
 - Number of injuries to youth by other youth per fiscal year.
+4
 STAFF TO YOUTH INJURIES
 - Number of injuries to youth by staff per fiscal year.
+5
 SUICIDAL BEHAVIOR
 - Number of youth with serious suicidal behavior, including attempts, during the fiscal year.
+6
 INTAKE ASSESSMENTS
 - Percent of youth who received an OYA Risk/Needs Assessment (OYA/RNA) within 30 days of commitment or admission.
+7
 CORRECTIONAL TREATMENT
 - Percent of youth whose records indicate active domains in an OYA case plan as identified in the OYA/RNA, within 60 days of commitment or admission.
+8
 EDUCATIONAL SERVICES
 - Percent of youth committed to OYA for more than 60 days whose records indicate that they received the education programming prescribed by their OYA case plan.
+9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains) identified in OYA case plan.
+10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both within 30 days of placement.
+11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
+12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal
 year(s) at 36 months.
+13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s) at
 36 months.
+14
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -137,9 +151,16 @@ Report Year
 2020
 Completed Escapes
 Actual
+5
+2
+0
 No Data
 No Data
 Target
+5
+5
+5
+5
 TBD
 How Are We Doing
 OYA operated two levels of security and programming in its 610-bed close-custody facility system during FY 2018. The highest levels of security are maintained in five youth correctional facilities
@@ -155,6 +176,7 @@ community setting. Prior to the placement at a transition camp, youth have met e
 develop and practice skills under supervision in the community, such as supervised community work, engagement in social activities, and volunteering in the community. These opportunities in the
 community increase the likelihood a youth will experience a successful transition, but also pose a higher potential risk for escape. These factors make complete elimination of escapes from transition
 programs unlikely. In FY 2018, there were no escapes from OYA facilities or transition camps.
+actual target
 KPM #2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
@@ -169,9 +191,16 @@ Report Year
 2020
 Runaways
 Actual
+336
+336
+382
 No Data
 No Data
 Target
+255
+255
+255
+255
 TBD
 How Are We Doing
 Data show there were 382 runaway episodes during FY 2018, exceeding the target of 255 or fewer. The OYA Community Resources Unit has revised its action plan of working with providers to
@@ -188,6 +217,7 @@ risk/needs assessment to effectively match youth needs with placement options. O
 have done historically at different placement options. The use of Youth Placement Scores is intended to facilitate better matching of youth and programs, which may increase successful delivery of
 services and reduce runaway episodes.
 Additionally, multi-disciplinary team (MDT) meetings are held every 90 days to discuss youth needs and to review each youth's individualized case plan. These meetings involve youth, families,
+actual target
 assigned OYA juvenile parole/probation officers, the community residential provider, and other treatment staff. A key component of this process involves outlining specific transition activities. This
 forward-thinking approach aims to ensure youth are ready for transition, which includes the goal of decreasing the likelihood youth will run from community settings.
 Research shows youth engagement with education and/or vocational services is related to a decreased risk for running away. Every effort is made to positively engage youth in school as quickly as
@@ -206,15 +236,29 @@ Report Year
 2020
 Facility
 Actual
+20
+30
+26
 No Data
 No Data
 Target
+32
+32
+32
+25
 TBD
 Field
 Actual
+0
+0
+0
 No Data
 No Data
 Target
+2
+2
+2
+2
 TBD
 How Are We Doing
 a. Facilities:
@@ -232,6 +276,7 @@ behavior management techniques, and Positive Human Development principles.
 OYA has updated its policies on time out, isolation, special program placements, and behavioral management guidelines, emphasizing proactive problem-solving, emotion regulation and conflict
 resolution. Skill Development Coordinators (SDCs) in three youth correctional facilities focus on using a Positive Human Development approach to proactive skill development and emotion
 regulation with youth identified as having behavioral volatility. In 2015, the agency added seven more skill development coordinators who are assigned to work specifically with youth whose behavior
+actual target
 had previously required the use of isolation due to presenting an immediate risk to the safety of others. These skill development coordinators work with individual youth on de-escalation, problem-
 solving, and restorative justice, and work with the youth's living unit (including youth and staff) on developing a plan to support the youth's successful reintegration to the living unit community.
 OYA also has continued to expand its training of all staff on Positive Human Development and engagement. The ongoing development of the Youth Reformation System has provided risk
@@ -257,15 +302,29 @@ Report Year
 2020
 Facilities
 Actual
+9
+2
+4
 No Data
 No Data
 Target
+3
+3
+3
+3
 TBD
 Field
 Actual
+0
+0
+0
 No Data
 No Data
 Target
+0
+0
+0
+0
 TBD
 How Are We Doing
 a. Facilities
@@ -283,6 +342,7 @@ behavioral change, and positive interactions and engagement among youth and staf
 crisis management that includes verbal de-escalation, personal protection and physical restraint, behavior management techniques, and Positive Human Development principles.
 Additionally, the agency continues to implement and train staff on updated comprehensive physical intervention techniques, with an emphasis on early intervention and best practices around
 physical interventions. The most common physical interventions, including intervening in youth fights and removing an escalated youth from a group living environment, have historically resulted in
+actual target
 most of our staff and youth injuries. Based on best practices, the agency trained internal master instructors and developed an ongoing training schedule for the entire physical intervention
 continuum that includes verbal de-escalation, youth escort, physical intervention, group control techniques, and defensive tactics.
 These steps are intended to create environments best suited for positive change, healthy development in youth, and to maintain physically, psychologically, and emotionally safe environments for
@@ -308,15 +368,29 @@ Report Year
 2020
 Facility
 Actual
+9
+15
+8
 No Data
 No Data
 Target
+10
+10
+10
+10
 TBD
 Field
 Actual
+17
+4
+10
 No Data
 No Data
 Target
+1
+1
+1
+1
 TBD
 How Are We Doing
 a. Facilities:
@@ -333,6 +407,7 @@ our community settings suggests that, as with our OYA facility placements, there
 behavioral health needs of youth in community placements may exceed the capacity of available community residential providers in OYA.
 Factors Affecting Results
 An OYA psychologist reviews all incidents of suicidal behavior to determine if the situation meets the criteria for inclusion in the performance measure data and, as needed, consults with staff and
+actual target
 clinicians on appropriate follow-up and intervention. This process allows staff and providers to better identify suicidal behavior, directly affecting the results of this measure.
 OYA continues to focus
 efforts on youth safety and suicide prevention, and has increased its efforts to connect all youth with the Oregon Health Plan and other entitlement services when they are eligible so that youths'
@@ -394,6 +469,7 @@ Key factors influencing OYA's results on this measure include staff training and
 environment, which makes interviews and assessments easier to complete. As a result, timely completion of intake assessments is quite high in close-custody facilities, routinely exceeding the
 timeline target of 90 percent. In community settings, access to the youth can sometimes be more difficult to arrange. A factor affecting both facility and field intake assessments is the ready
 availability of background information on youth cases.
+actual target
 KPM #7
 CORRECTIONAL TREATMENT
 - Percent of youth whose records indicate active domains in an OYA case plan as identified in the OYA/RNA, within 60 days of commitment or admission.
@@ -432,6 +508,7 @@ critical first step, it does not measure ongoing case management. Regular case m
 and enrichment, throughout their time with OYA. The proposed revision will allow us to measure the activities that our case plan managers are performing every 90 days throughout a youth's entire
 commitment to OYA. We will report the percentage of youth who have active case plans that are up-to-date, including whether reviews for the overall plan, long-term goals, and competencies were
 completed on time. This addresses ongoing case management rather than a one-time snapshot of case planning during intake.
+actual target
 KPM #8
 EDUCATIONAL SERVICES
 - Percent of youth committed to OYA for more than 60 days whose records indicate that they received the education programming prescribed by their OYA case
@@ -467,6 +544,7 @@ continued use of the multi-disciplinary team approach. Another factor affecting 
 information and previous educational transcripts for youth, particularly those youth who have been away from academic programming for some time. Additionally, the data collection for this measure
 is from a secondary versus direct source, which results in issues around data integrity. The agency is working with its educational partners to identify direct data sources and enter into data-sharing
 agreements in order to more accurately capture agency performance on this measure.
+actual target
 KPM #9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains)
@@ -503,6 +581,7 @@ local areas. Services focus on skill development and prosocial engagement in the
 Office of Inclusion and Intercultural Relations provides transition services for minority youth returning from facilities to the community. During 2018, OYA partnered with the Employment Department
 to increase access to, and opportunities for, employment and training for youth as they enter the community. It is hoped that these resources will further support the youth during these vulnerable
 transitions.
+actual target
 KPM #10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both
@@ -541,6 +620,7 @@ OYA collaborates with numerous partners to provide opportunities for youth, incl
 transition to mainstream schools, business-to-hire programs, and professional mentors. Agreements between OYA and school districts and other community partners provide avenues for
 addressing this challenge. As part of these agreements, youth are provided a copy of their official education transcript upon leaving a close-custody facility to ensure youth can be enrolled in school
 after release. Additionally, OYA strongly encourages partners to participate in multi-disciplinary team meetings for youth in OYA.
+actual target
 KPM #11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
@@ -580,6 +660,7 @@ Youth in close-custody facilities have limited access to earning money or perfor
 payments because they can gain employment or participate in specific work programs aimed at earning money for restitution. JJIS (the Juvenile Justice Information System) is the source of reporting
 information for this KPM; it is not always inclusive of all payments. The Odyssey, or "eCourt," system maintained by the Oregon Judicial Department is the official record of restitution paid. While
 OYA tries to ensure the complete payment balance is recorded in JJIS at the time the condition is closed, incomplete data is a possibility.
+actual target
 KPM #12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal
@@ -613,6 +694,7 @@ Factors Affecting Results
 OYA continues to work on reducing recidivism through the implementation of a standardized risk/needs assessment to determine criminogenic risk and need factors. This serves as the first step in
 creating a comprehensive treatment plan focused on factors highly correlated with recidivism. OYA also has implemented a number of evidence-based curricula in its close-custody facilities and has
 trained all facility and field staff on cognitive behavioral interventions.
+actual target
 KPM #13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal
@@ -647,6 +729,7 @@ Factors Affecting Results
 OYA continues to work on reducing recidivism through the implementation of a standardized risk/needs assessment to determine criminogenic risk and need factors.  This serves as the first step in
 creating a comprehensive treatment plan focused on factors highly correlated with recidivism. OYA also has contracted with providers using evidence-based practices and has trained all field staff
 on cognitive-behavioral interventions.  Other factors, such as keeping youth engaged in school or work, also can significantly impact recidivism rates.
+actual target
 KPM #14
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -737,6 +820,7 @@ Target
 80%
 TBD
 How Are We Doing
+actual target
 Annually, OYA mails Youth Safety Surveys to youth and their families who are terminated from any kind of OYA supervision or custody. Included in that mailing is the legacy customer service survey.
 The mailing reached 893 people, and of that, only 4.1 percent responded (37 surveys). They indicated that, during FY 2018, the agency experienced a profound decrease in the customer service
 standards of timeliness, availability of information, expertise, accuracy, and helpfulness. "Overall satisfaction" dropped nearly 22 percentage points from 70 percent in FY 2017 to 48.1 percent in FY

@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2018-10-
 source_filename: APPR_LEG ADMIN_2018-10-12.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1a41cb435f9a3647c307e47c871226ab9c3caeb45f43a5db6ae6204e59c48bbb
+source_sha256: 0d08790fdd91ff34db97fa2ddacd7e251fa5dfe729503920c1c9bb701b8bf234
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2018
 Published: 10/12/2018 8:13:47 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEB-SITE - The percentage approval rating of web-site users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Performance Summary
@@ -181,7 +187,9 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Data not currently available and will be updated with next years report
+Factors Affecting Results
 KPM #2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
@@ -210,8 +218,10 @@ Target
 How Are We Doing
 Positive reponses from customers indicate Information Services is meeting the goal to provide quality service to Legislative customers at the target of 95% or better. Of the customers who
 responded to the surveys, 97% rated services as "above average" or "excellent".
+Factors Affecting Results
 The Legislature has a strong IT organizatioin with committed staff, a high standard for customer service, attention to unique user requirements, and continuously improving procedures, systems and
 processes.
+actual target
 KPM #3
 WEB-SITE - The percentage approval rating of web-site users.
 Data Collection Period: Jan 01
@@ -238,6 +248,8 @@ Target
 80%
 How Are We Doing
 Data not currently available and will be updated with next years report
+Factors Affecting Results
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -265,7 +277,9 @@ Target
 100%
 How Are We Doing
 The State of Oregon diversity is 12.5% for non-white employees in the workforce. Currently the agency is exceeding that by 17%
+Factors Affecting Results
 The agency has had a low turnover rate over the last year and has maintained a stable diversity rate.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -293,7 +307,9 @@ Target
 20%
 How Are We Doing
 The goal is to have no more than 20% voluntary turnover and the agency is substantially exceeding that.
+Factors Affecting Results
 The economy is stable, but expansion is slowing and reducing opportunities outside of the agency.
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -308,7 +324,18 @@ Report Year
 2018
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+5
+5
+4
+4
 No Data
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 Gold Stars are not yet issued for FY 2018
+Factors Affecting Results
+actual target

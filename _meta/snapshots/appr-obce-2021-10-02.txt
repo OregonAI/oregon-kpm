@@ -4,20 +4,30 @@ Reporting Year 2021
 Published: 10/2/2021 2:21:40 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Days between complaint receipt and investigation report finalized for Board (investigative process step one)
 - Percent of cases having investigative reports written within 120 days from when a complaint is received to when the investigation is prepared
 for Board review/action.
+2
 Days between investigation report finalized and presentation to the Board (investigative process step two)
 - Percent of cases, with a prepared investigation that is ready for Board review/action, that are presented to the Board within 60 days of
 completion.
+3
 Summary of investigative steps: Percentage of new complaints that are assessed, investigated, and presented to the board for an initial decision within 120 days. -
+4
 Days between Board review/initial action and case closure (investigative process step three). - Percent of cases closed within 90 days of Board review/initial action.
+5
 Summary of investigative steps: Average number of days to resolve a complaint. -
+6
 Percent of sexual misconduct/boundary complaints resolved in 180 days -
+7
 Percentage of chiropractic physicians meeting the annual continuing education requirements. -
+8
 Percentage of licenses issued within 5 days once all application components (that are the responsibility of the applicant) have been received. -
+9
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+10
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -72,6 +82,7 @@ Healthcare Investigator. Beginning in November 2019, we have been shortstaffed, 
 of May 2021, our .6FTE Healthcare Investigator retired, leaving us with no investigation staff until our recent hire of that position, who began at the end of September 2021. Our results for this KPM is a
 direct reflection of our shortstaffing and utilizing independently contracted investigation assistance during this period.
 Of the 29 cases that were over target, 4 DCs were responsible for 10 cases, 3 of which included civil penalties.
+actual target
 KPM #2
 Days between investigation report finalized and presentation to the Board (investigative process step two)
 - Percent of cases, with a prepared investigation that is ready for Board
@@ -104,6 +115,7 @@ meetings occuring every other month.
 With that change, we have exceeded our target with 100% of our cases (43/43) being presented within 60 days. Even at the original 30 day target, we would have almost met that target at 83.7% of
 our cases (36/43) being presented within 30 days.
 Factors Affecting Results
+actual target
 KPM #3
 Summary of investigative steps: Percentage of new complaints that are assessed, investigated, and presented to the board for an initial decision within 120 days. -
 Data Collection Period: Sep 01
@@ -135,6 +147,7 @@ Factors Affecting Results
 We had 68% decrease in new complaints being presented to the board during this reporting period over last. This decreased number is expected due to our lack of investigation staff during much of
 our current reporting period. It is anticipated that next reporting period will reflect an increase in cases reported and assessed by the board.
 The 2021 Legislative session changed the target from 90% to 75% cases reported within 120 days for reporting year 2022 and future years.
+actual target
 KPM #4
 Days between Board review/initial action and case closure (investigative process step three). - Percent of cases closed within 90 days of Board review/initial action.
 Data Collection Period: Sep 01
@@ -165,6 +178,7 @@ target, all of which resulted in either disciplinary action or license restricti
 Factors Affecting Results
 While we have met this KPM, we have been extremely shortstaffed for most, if not all, of this reporting period, which is illiustrated in the 75.8% result versus the last few reporting periods at 87.1%,
 92.3%, etc. It is anticipated that we will improve these numbers once fully staffed and trained up.
+actual target
 KPM #5
 Summary of investigative steps: Average number of days to resolve a complaint. -
 Data Collection Period: Sep 01
@@ -178,7 +192,17 @@ Report Year
 2021
 Average number of days to resolve a complaint.
 Actual
+176
+191
+159
+180
+209
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 The average number of days to resolve a complaint for our last reporting period (2020) was 180. 82 cases were closed with 37 cases closing over the 180 day target. Of those 37 cases, 28 of our
 Oregon licensed DCs were involved (1.5% of the total 1931 licensed DCs as of 9/2/10). In 31 cases, CAs were involved in 3 cases over 180 days, and 3 non-licensed individuals were involved in 3
@@ -192,6 +216,7 @@ responsible for the three longest running cases, which had been appealed to the 
 In contrast, the remaining 45 cases (60.8%) were open for an average of 62.6 days/case - an average well below our target of 180 days and below our average for this category for the last 3 reporting
 periods.
 Factors Affecting Results
+actual target
 In addition to all of the unanticipated struggles that have been COVID related during this reporting period, we were extremely shortstaffed with no investigators for almost half the year. Even with that
 shortstaffing, I am proud of the work our staff continues to do and look forward to our new investigation staff coming on board and getting back up and running.
 KPM #6
@@ -231,6 +256,7 @@ come to, as well as educating our licensee base about these dynamics within thei
 The relatively small number of cases make up an even smaller percentage of our overall caseload and often includes an even smaller number of chiropractic physicians (DCs) responsible for multiple
 cases around similar circumstances and a large expenditure of time, effort, and resources.
 Generally, these types of cases are much more complex and time consuming that non-sexual misconduct/boundary casess (e.g. recordkeeping, over treatement, etc.) often due to multiple and/or very
+actual target
 traumatized victims (adults and minors) and witnesses, involvement of multiple licensing and law enforcement agencies, cross jurisdictional (state and country) issues, and engagement of expert
 review for psycho- or psychosexual evaluation of the perpetrating physician. During the cases that involve multiple law enforcement or state agencies (sheriff departments, local police, DHS, DOJ,
 county District Attorneys, school districts, etc.), our cases and investigations are often opened when we receive a complaint or notice of arrest and then often put on hold until the closure of the criminal
@@ -276,6 +302,7 @@ An aspect of whether this KPM is met is whether our DCs respond to our audit in 
 continuing education (CE) in a timely manner. With the roll out and implementation of our new data management system, which will require licensees to upload proof of the CE in order for them to
 renew their licenses, it is anticipated that we will meet this KPM in the future.
 We have temporarily halted CE audits due to shortstaffing and our data management system roll out.
+actual target
 KPM #8
 Percentage of licenses issued within 5 days once all application components (that are the responsibility of the applicant) have been received. -
 Data Collection Period: Sep 01
@@ -306,6 +333,7 @@ postiion's job duties due to our shortstaffing issue.
 Factors Affecting Results
 Since transitioning our office to primarily remote processes, it has allowed a faster turnaround time once we receive a completed application packet from applicants. Additionally, licensees get notified
 that same day and receive their certificate of licensure electronically rather than waiting for it to be mailed to them.
+actual target
 KPM #9
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -397,6 +425,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 We did not meet any of our targets for this KPM this reporting period.
 Factors Affecting Results
 Implementing the Governor's Executive Orders and OHA's vaccine and masking requirements to protect the public from COVID-19 and the Delta variant has caused conflict between the agency and
@@ -432,3 +461,4 @@ Target
 How Are We Doing
 5 of our 7 board members responded, with an aggregate 100% assessment score, meeting our target.
 Factors Affecting Results
+actual target

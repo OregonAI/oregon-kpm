@@ -4,17 +4,22 @@ Reporting Year 2016
 Published: 9/28/2016 2:08:25 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 APPELLATE CASE PROCESSING
 - Median number of days to file opening brief.
+2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 BEST PRACTICES FOR BOARDS AND COMMISSIONS
 - Percentage of total best practices met by Commission.
+4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1]
 [1]
 Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are:
 criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases.
 (http://www.oregon.gov/OPDS/docs/CBS/ModelContractTerms/documents/ModKJan2014.pdf)
+5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-
 making capacity.[1]
 [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on
@@ -45,7 +50,17 @@ Report Year
 2016
 Median Number of Days to File Opening Brief
 Actual
+234
+223
+227
+223
+209
 Target
+210
+210
+180
+180
+180
 How Are We Doing
 The Appellate Division has made significant progress over the past ten years and is on track for further improvements. In 2006, the median number of days to file the opening brief was 328; by
 2009 that number was reduced to 236 days. During the next six years, the number fluctuated between a low of 223 (2013, 2015) and a high of 234 (2011, 2012). For fiscal year 2016, the median
@@ -58,6 +73,7 @@ or more years of experience, the agency anticipates making significant strides t
 Factors Affecting Results
 The ability to meet and exceed the goal correlates positively to the number of experienced attorneys and negatively to the number of cases. The agency does not control the number of referred
 cases. Attracting, training, and retaining competent attorneys affect progress toward the goal.
+actual target
 KPM #2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -149,6 +165,7 @@ TBD
 TBD
 95%
 How Are We Doing
+actual target
 The most recent survey was conducted in June 2016. The survey results indicated a high level of customer satisfaction with the agency. The overall service provided by OPDS was rated as good or
 excellent by more than 90% of the respondents. The standard reporting measure for state agencies groups both “good” and “excellent” into one category. In the categories of helpfulness of OPDS
 employees, over 94% of respondents rated the agency’s service as “good” or “excellent”. The lowest rating was in the category of availability of information, where 87% of the respondents rated the
@@ -187,6 +204,7 @@ How Are We Doing
 At the Commission’s July 25, 2016 meeting, commission members reviewed the self-assessment in detail and confirmed that the agency met all of the best practices for boards and commissions.
 Factors Affecting Results
 There are no factors that would prohibit the agency from meeting all of the best practices.
+actual target
 KPM #4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of
 law in which they provide public defense representation.[1]
@@ -221,6 +239,7 @@ This was the first time this agency requested all public defense lawyers across 
 three years, this request was outside of their normal reporting period, and required them to take additional steps to report CLE activities.  Additionally, the contract provision requiring lawyers to
 earn at least 12 CLE hours each year in their areas of public defense practice didn’t go into effect until January 2016.  This survey was structured to collect information from 2015, when there may
 have been less incentive to obtain credits.
+actual target
 KPM #5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases
 which the attorney represents a parent or child with decision-making capacity.[1]
@@ -262,6 +281,7 @@ reunification and guardianship and third, the use of foster care has declined.
 [1]
 Annual Report 2014-2015, Parent Child Representation Program.  http://www.oregon.gov/OPDS/docs/Reports/PCRP_report_PDSC_Jan_2016.pdf
 The Parent Child Representation Program includes case managers, social service professionals who are part of the legal representation team, in 12% of cases.  The use of case managers who
+actual target
 work with attorneys to address non-legal barriers to sensible case resolution is a best practice and a critical component of the success of the PCRP.  The PCRP case managers are required to
 spend at least 85% of their time in direct service work.  If the time case managers spend in direct service is added to the time attorneys spend with clients, an average of 48% of the time invested by
 the defense team from July 2015-June 2016 is spent with clients or in direct client service.

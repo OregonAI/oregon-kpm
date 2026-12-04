@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBLPCT_2019-09-26.pd
 source_filename: APPR_OBLPCT_2019-09-26.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6ffeffbf4ca1b2086ac398fa2c52cf17968e1941bea4115d3ef12accd5f9cb8a
+source_sha256: 450ecde8c3408847e4a86cc29cc379fc87800c71d03ebac4f466aaf688e40182
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,12 +64,16 @@ Reporting Year 2019
 Published: 9/26/2019 4:32:11 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 -
 Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Board Best Practices
 - Percent of total best practices met by the Board.
+3
 Timely Investigations - Percent of complaints presented to the Board within 120 days of receipt of complaint.
+4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Performance Summary
 Green
@@ -177,6 +181,7 @@ Target
 75%
 75%
 How Are We Doing
+actual target
 The Board exceeded its targets in all areas of customer service.
 Overall Customer Satisfaction
 increased by two points from 2018, and is ten points above the target of 75%.  From 2018 to
@@ -229,6 +234,7 @@ Factors Affecting Results
 Agency leadership continues to look for opportunities for improved performance and increased transparency, regardless of the Board members' reports of success. Board staff sends materials with
 this survey to help clarify the survey questions and explain how they directly relate to agency operations; however, members report on their perceptions of best practices which could reflect
 aspirational rather than actual performance levels.  The survey will fall below 100% if just one of the eight Board members indicates that any one of the 15 best practice measures are not being met.
+actual target
 KPM #3
 Timely Investigations - Percent of complaints presented to the Board within 120 days of receipt of complaint.
 Data Collection Period: Jan 01
@@ -267,6 +273,7 @@ days from receipt of the complaint. Particularly at issue this past biennium has
 investigator positions due to the significant amount of time needed to complete the recruitment process through DAS CHRO (on average, it has taken 17.1 weeks to recruit and hire new
 investigators).  The Agency has been working diligently to train new staff members and improve complaint-processing speed, but without compromising the integrity of the investigation process, and
 expects to show improvement on the 2020 annual report.
+actual target
 KPM #4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Data Collection Period: Jan 01
@@ -284,11 +291,13 @@ No Data
 No Data
 No Data
 No Data
+3
 Target
 TBD
 TBD
 TBD
 TBD
+15
 How Are We Doing
 The Board has well surpassed its goal to take an average of no more than 15 calendar days to approve a completed licensure application.  For 2019, it took an average of just 3 days.
 Factors Affecting Results
@@ -296,3 +305,4 @@ As part of the new Agency organization under Mental Health Regulatory Agency, ma
 that has enabled more efficient application processing.  Additionally, the Agency has benefited from the addition of 1.0 FTE licensing staff that was approved as part of the 2017-19 budget. Despite
 these good results, the Agency is still continuously looking for ways to improve, including a new licensing database, cross-training between staff to help cover for absences and vacancies, and
 continuous feedback.
+actual target

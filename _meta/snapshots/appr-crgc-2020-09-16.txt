@@ -4,12 +4,17 @@ Reporting Year 2020
 Published: 9/16/2020 9:53:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 County Decisions - Percentage and number of county decisions where Gorge Commission comments were addressed in the decision: a)fully; b) partially
+2
 Percentage of Commission Development Reviews in which Commission staff spend no more than 72 days to make a decision after the application is deemed complete.
 - When Commission staff require a different design or additional information from
 the applicant or a federal, state, or local agency, the days waiting for that information are not included in the 72-day staff decision period.
+3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent"; overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 Percent of total best practices met by the Board. -
+5
 Number of presentations to civic and community groups each year - Increase public awareness of the National Scenic Area Act and Management Plan.
 Performance Summary
 Green
@@ -307,10 +312,14 @@ Actual
 No Data
 No Data
 No Data
+27
+49
 Target
 TBD
 TBD
 TBD
+40
+40
 How Are We Doing
 The Columbia River Gorge National Scenic Area Act was passed by Congress and signed into law by President Ronald Reagan on November 17, 1986. The Columbia River Gorge Commission was
 established in 1987 by the states of Oregon and Washington through an interstate compact, the Columbia River Gorge Compact. The purpose of the Columbia River Gorge National Scenic Area

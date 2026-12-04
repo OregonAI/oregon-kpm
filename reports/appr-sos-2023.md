@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_SOS_2023.pdf
 source_filename: APPR_SOS_2023.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 38ed8bb49d80518e2429f1af5c766b7a75751ed73ccef4c319fb701dd1729d0c
+source_sha256: ab925097f998730f58444944e5389761b6f6be7c5cc8572914ad5cbb51acc531
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,23 @@ Reporting Year 2023
 Published: 2/12/2024 4:13:39 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Electronic Access to Public Information - Percentage of targeted records made available electronically.
+2
 Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+3
 Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+4
 Business registration - Document processing turnaround time from receipt.
+5
 Notary - Document processing turnaround time from receipt.
+6
 UCC - Document processing turnaround time from receipt.
+7
 Campaign Finance Information - Percent of committee filings determined to be sufficient.
+8
 Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+9
 Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
 Green
@@ -112,8 +121,10 @@ Target
 99%
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #2
 Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -145,8 +156,10 @@ fiscal impact is but one of the many benefits produced by our performance audit 
 effectively program services are being delivered do not always have a tie to dollar savings.  For example, reports issued in fiscal year 2023 included a comprehensive look at how Water
 Security is being approached in the state, the Need to Modernize Oregon’s Unemployment Insurance System, and the Persistent Wage Gaps for Women and People of Color all delivered
 important information to decision makers and the public but did not have specific cost savings to report.
+actual target
 KPM #3
 Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -175,8 +188,10 @@ We simplified our methodology to report one fiscal year after the recommendation
 implemented in 2018, we found a 3% increase in action taken on our recommendations compared to our previous KPM reporting. Given more time, we expect agencies will continue to
 increase the number of fully implemented recommendations. Some of our audits include a review of prior audit recommendations, however if the recommendations were issued before fiscal
 year 2022, the implementation results are not captured here.
+actual target
 KPM #4
 Business registration - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -203,8 +218,10 @@ Related to business registry KPM, our business support team is processing within
 Factors Affecting Results
 During fiscal year 2023, the Business Support team was not fully staffed, which impacted turnaround times. Paper filings require additional staff time to process in comparison to online business
 registration. With automation (online processing), we will see an improvement.
+actual target
 KPM #5
 Notary - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -228,8 +245,10 @@ Target
 0.20
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #6
 UCC - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -253,8 +272,10 @@ Target
 0.20
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #7
 Campaign Finance Information - Percent of committee filings determined to be sufficient.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -278,8 +299,10 @@ Target
 99%
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #8
 Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2019
@@ -334,6 +357,7 @@ Factors Affecting Results
 Factors contributing to our ability to meet targets are driven in part by the applicant pool for vacant positions as well as our relatively small workforce and the impact of even minor attrition, which
 significantly fluctuates our representation.  We have increased our outreach and continue to assess our overall recruitment strategies to progress our goals and are encouraged by our continued
 progress particularly around representation of people of color.
+actual target
 KPM #9
 Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise
 and availability of information.
@@ -424,4 +448,5 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Factors Affecting Results

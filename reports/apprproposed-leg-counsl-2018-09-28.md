@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LEG%20COUNSL
 source_filename: APPRProposed_LEG COUNSL_2018-09-28.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: fcf007276ee67613a33264ca7f6f3a51d82dbaea6ed0802fea22e371bf99a663
+source_sha256: 7664b7f4bcab7db4c2e13259e39e8ba85268fbda19d8d57b9f06153ab4feb000
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,9 +65,13 @@ Reporting Year 2018
 Published: 9/28/2018 9:36:33 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
+3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
+4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -181,10 +185,13 @@ Target
 90%
 0%
 How Are We Doing
+actual target
 LC's goal is to provide premium legal and publication services to the Legislative Assembly. In July 2018, a customer satisfaction survey was conducted to rate the overall service of the agency. The
 survey was sent to Legislators, legislative staff and the lobby. There were 107 respondents who rated the Legislative Counsel section of the survey. The percentage of respondents who rated
 Customer Service as "Good" or "Excellent" for Timeliness - 89%; Accuracy - 79%; Helpfulness - 90%; Expertise - 92%; Overall Quality of Services - 92%; and Quality of Legal Advice - 92%. Ninety-
 two percent of respondents answered that the Quality of Services Provided by Legislative Counsel were "Getting Better" or "Staying the Same".
+Factors Affecting Results
+The Legislative Administrator indicated lobbyists participated in the survey in significantly greater numbers than in years past.
 KPM #2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -211,6 +218,9 @@ Target
 0%
 How Are We Doing
 The customer satisfaction survey showed 84% of respondents rated their satisfaction with the agency’s ability to provide services in a fair, objective and nonpartisan basis as “Good” or “Excellent”.
+Factors Affecting Results
+The Legislative Administrator indicated lobbyists participated in the survey in significantly greater numbers than in years past.
+actual target
 KPM #3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -238,6 +248,9 @@ Target
 How Are We Doing
 LC’s goal is to cultivate strong working relationships with our customers to ensure that all requests for legal services are handled in a confidential manner. Ninety-three percent of respondents
 responded “Good” or “Excellent” when rating Legislative Counsel’s success in maintaining confidentiality.
+Factors Affecting Results
+The Legislative Administrator indicated lobbyists participated in the survey in significantly greater numbers than in years past.
+actual target
 KPM #4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -269,3 +282,6 @@ Oregon Laws
 Oregon Revised Statutes
 and other legislative publications in an accurate, economical and timely
 manner. Ninety-seven percent of respondents responded “Good” or “Excellent” when rating the quality of the legislative publications produced by Legislative Counsel.
+Factors Affecting Results
+The Legislative Administrator indicated lobbyists participated in the survey in significantly greater numbers than in years past.
+actual target

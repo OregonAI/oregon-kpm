@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OJD_2019-02-
 source_filename: APPRProposed_OJD_2019-02-14.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6a2c756f99c0d9698c8f27ee5067c06f8c48b872ef93cfb56c99a32ca4a2d94c
+source_sha256: d697a9dfe34571286507a9d502c9d33546ae759709f4741851dcf2013352f5c9
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,17 +63,23 @@ Reporting Year 2018
 Published: 2/14/2019 9:27:03 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Access and Fairness - The Access and Fairness survey was developed by the National Center for State Courts. The anonymous survey asks questions on access and fairness, along with background information about the respondent. The
 questions are clear, concise, and most importantly, actionable. The rating method is straightforward so the survey can be completed in 5 minutes or less.
+2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting disposition will grow. This measure is a single number that can
 be compared within the court for any and all case types, from month to month and year to year, or between one court and another.
 This information can help courts pinpoint emerging problems and indicate where improvements can be made.
+3
 Time to Disposition - This measure, in conjunction with Clearance Rates, is a fundamental management tool that assesses the length of time it takes a court to process cases. It compares a court’s performance with national guidelines for timely case
 processing. The measure takes into account periods of inactivity beyond the court’s control and provides a framework for meaningful measurement across all case types
+4
 Time to Judgement Entry - The average number of days between signature of a judgment and the date of entry into the official record
+5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care, the longer they are in doubt as to where their permanent home
 will be and the more likely it is that they will have multiple placements.
 Percent of cases that have first permanency hearing within 14 months
+6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
 This measure focuses solely on violations to evaluate the timeliness and effectiveness of collection actions. Most violations do not have the same barriers to
@@ -82,15 +88,18 @@ amounts owed).
 By evaluating violations only, OJD can determine which collection practices are most successful and what needs to change to see improvement.
 The collection practices that apply well in violations can often be applied to
 misdemeanor and felony cases even if the collection rate will be lower in those case types because of the barriers to collection described above.
+7
 Oregon Recidivism Rates - The arrest, conviction, or incarceration of adults who have previously been convicted of a crime within three years of the date of conviction or release from custody of the previously convicted crime
 HB 3194 (2013)
 provides a new statewide definition of recidivism. The definition includes the arrest, conviction, or incarceration for a new crime within three years. The Department of Corrections (DOC) tracks recidivism for offenders starting felony probation and
 for offenders starting post-prison supervision or parole supervision in six month cohorts. This cohort is the starting population to track recidivism. The Oregon Judicial Department (OJD) submits quarterly circuit court case data to the Criminal Justice
 Commission (CJC) so it can be combined with the DOC data, along with arrest data from Oregon State Police (OSP), to track the three components of recidivism. The three components (incarceration, conviction, arrest) of this new recidivism
 analysis are tracked separately; a single offender can contribute to all three measures, or a subset depending on the criminal justice system’s response to the new criminal activity committed.
+8
 Effective Use of Jurors - The percentage of available jurors who are selected for jury duty who are qualified and available to serve (juror yield) The National Center for State Courts (NCSC) commonly uses a juror yield goal of 40 percent, a value
 demonstrated to be realistic in many well-managed courts. The national average juror yield is approximately 53 percent. Although variations are expected, points falling well above or well below the average can alert the court to the need for
 possible adjustments to the number of persons summoned.
+9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative Service (DAS) annual retention rate.
 Proposal
@@ -158,6 +167,9 @@ TBD
 0%
 0%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting
 disposition will grow. This measure is a single number that can be compared within the court for any and all case types, from month to month and year to year, or between one court and
@@ -185,15 +197,18 @@ Target
 100%
 100%
 0%
+How Are We Doing
 This is a new performance measure for OJD, the first reporting year was 2017.  We are not able to report on data from prior years during the OJIN to Odyssey conversion (2011-2016) due to
 significant data entry clean up efforts courts were doing prior to their conversion to Odyssey. During those years, there were thousands of old cases that were coded as 'closed' but were
 adjudicated in prior years. As a result, clearance rates for those years are inflated and do not accurately reflect court work.
 When courts exceed the clearance rate targets, dispositions are outpacing filings and when courts fall below their clearance rate targets, caseflow management practices and resource allocations
 need to be reviewed.
+Factors Affecting Results
 Changes in caseload could impact the allocation of judicial officers to certain case types and initiate caseflow management improvements. Time to disposition rates may also vary due to the
 seriousness or complexity of the caseload, charging and pleading practices, variation in court case management practices, and the use of statewide business processes.
 Courts are currently not meeting their time to disposition targets and filings are outpacing dispositions, so the pending backlog of cases continues to grow.  As of the end of 2018, circuit courts had
 over 230,000 pending cases, 27% of which were over two years old.
+actual target
 KPM #3
 Time to Disposition - This measure, in conjunction with Clearance Rates, is a fundamental management tool that assesses the length of time it takes a court to process cases. It compares
 a court’s performance with national guidelines for timely case processing. The measure takes into account periods of inactivity beyond the court’s control and provides a framework for
@@ -217,6 +232,12 @@ No Data
 Target
 TBD
 TBD
+0
+0
+0
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #4
 Time to Judgement Entry - The average number of days between signature of a judgment and the date of entry into the official record
 Data Collection Period: Jul 01
@@ -236,10 +257,18 @@ Actual
 No Data
 No Data
 Target
+3
+2
+2
+2
+0
+How Are We Doing
 In 2013, several courts started to prepare for the transition to Oregon eCourt and the data conversion that would be necessary. While this measure primarily reflects timeliness, it is also dependent upon and
 reflective of data entry accuracy. As more courts transitioned to Odyssey and business processes were standardized and automated, the days to judgment entry has improved.
+Factors Affecting Results
 When court staff manually enter data, human error is always possible. These errors are mitigated through standard data entry protocols as well as education programs and monitoring procedures to ensure
 that corrections can be made to court practices. This measure is not only a way to measure data timeliness and accuracy, but also a tool to identify training or resource needs at the courts.
+actual target
 KPM #5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care,
 the longer they are in doubt as to where their permanent home will be and the more likely it is that they will have multiple placements.
@@ -267,6 +296,9 @@ Target
 95%
 95%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
@@ -299,6 +331,9 @@ Target
 90%
 90%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #7
 Oregon Recidivism Rates - The arrest, conviction, or incarceration of adults who have previously been convicted of a crime within three years of the date of conviction or release from
 custody of the previously convicted crime
@@ -330,6 +365,9 @@ TBD
 0%
 0%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #8
 Effective Use of Jurors - The percentage of available jurors who are selected for jury duty who are qualified and available to serve (juror yield) The National Center for State Courts (NCSC)
 commonly uses a juror yield goal of 40 percent, a value demonstrated to be realistic in many well-managed courts. The national average juror yield is approximately 53 percent. Although
@@ -356,6 +394,9 @@ TBD
 53%
 53%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative
@@ -382,3 +423,6 @@ Target
 88%
 88%
 0%
+How Are We Doing
+Factors Affecting Results
+actual target

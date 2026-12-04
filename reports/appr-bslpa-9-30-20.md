@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BSLPA%209.30.20.pdf
 source_filename: APPR_BSLPA 9.30.20.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: c95f231863d33930e4b53d14262459a95ed79162eaeb377ab953d8e2c7f8a069
+source_sha256: 78be6642a4a65d9b1bcd7d75bbd555265b8eb04879ee1bc9193538d00cb6987a
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2020
 Published: 9/30/2020 3:20:00 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of School District Compliance with SLPA supervision requirements outlined in OAR 335-095-0050. -
+2
 Compliant Professional Development Reported
 - Percentage of licensees audited during the renewal cycle, which occurs every even-numbered year, who are in compliance with continuing professional development requirements.
+3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good"; or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices
 - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
 Performance Summary
 Green
@@ -114,6 +119,7 @@ Factors Affecting Results
 The audit usually takes place in the spring. However, the COVID-19 pandemic hit Oregon in late February, and school districts closed their doors in late March, making it difficult or impossible to
 obtain records.  For the December, 2019 biennial renewal process, the Board moved to a new database and has begun the transition to a paperless licensing process.  The Board updated the SLPA
 rules effective 1/1/20. For these reasons, the Board is delaying the audit until October, 2020. The audit will also be used to clean up the new database and provide compliance guidance.
+actual target
 KPM #2
 Compliant Professional Development Reported
 - Percentage of licensees audited during the renewal cycle, which occurs every even-numbered year, who are in compliance with continuing
@@ -142,6 +148,7 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good"; or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise,
@@ -233,6 +240,7 @@ Target
 90%
 95%
 How Are We Doing
+actual target
 Factors Affecting Results
 Old database glitch was not providing results. Moved to new licensing system and database in December which does not have this tool. As such, the Board will use Survey Monkey or another tool for
 the next survey, which will be conducted in October, 2020.
@@ -263,6 +271,7 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
 Data Collection Period: Jan 01
@@ -292,3 +301,4 @@ Factors Affecting Results
 Since this KPM begins with the year 2020, the Board will be reporting the results of this measurement for the first time 180 days after the close of 2020. Progress so far has been good and the Board
 is on target for meeting this goal. As of September 30, 2020, of the cases opened from January through June, 2020, only two are still open and the percentage closed within 180 days is 89.4%. The
 Board will report final results for 2020 on June 30, 2021.
+actual target

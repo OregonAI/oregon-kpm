@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR.RACING.2019.pdf
 source_filename: APPR.RACING.2019.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 507c33aac303ed4ff3cffa352f9c90a22d06615b252e745603f848d2cf242067
+source_sha256: ea394fa9832b752881252dd9e18794b9f5fe5cef801b9eacf8f7fbaf13e185b2
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,10 +63,14 @@ Reporting Year 2019
 Published: 9/26/2019 9:00:44 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of horses euthanized by the Oregon Racing Commission veterinarian due to catastrophic injury occuring during racing per every 1,000 starters. The target represents 1.5 horses per every 1,000 starters. Results in 2018
 represented 0.874 per 1,000 starters.
+2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
+3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -136,7 +140,17 @@ Report Year
 2019
 ORC KPM #2
 Actual
+100
+50
+100
+100
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Oregon Racing Commission's Licensing Office has a target of issuing licenses within five days of receipt.  The office generally issues licenses the same day as received, unless staff is out of
 town or on vacation.  The office meets its target of five days.

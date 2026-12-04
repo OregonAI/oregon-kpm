@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODA_2025.pdf
 source_filename: APPR_ODA_2025.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 638a31ce5f4c28457383110e76596eb7804ffa41de80d6e579c1167429105827
+source_sha256: 1152de37e91355d663e98e6038d269309f9564f6be9513d89e96b7617ae80b1b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,30 +63,43 @@ Reporting Year 2025
 Published: 4/16/2026 10:09:45 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -141,6 +154,7 @@ significantly—but the number of inspectors has increased by only 5%.
 Today, retail grocery stores often go beyond traditional packaged food sales, incorporating food service and food manufacturing operations. Likewise, many food manufacturing facilities now include
 food service components—some operating at the scale of full-service restaurants.
 Note: 2025 data updated March of 2026 to reflect the full 2025 calendar year.
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -174,6 +188,7 @@ Factors Affecting Results
 The program's inspection caseload continues to increase.  Twenty-five years ago ODA licensed 49,000 devices, in 2020 it grew to 62,000 and by the end of 2024 ODA licensed approximately 65,000
 devices.  Our field inspectors tested a little more than 52,000 (~80%) devices last year.
 Updated in April 2026 with 2025 year-end data.
+actual target
 KPM #3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
@@ -217,6 +232,7 @@ establishing in Oregon, protecting Oregon's natural resources and agricultural e
 invertebrates and terrestrial wildlife. Academic institutions conduct research on various invasive pests.
 Factors Affecting Results
 The OISC discontinued maintaining a 100 Worst List to track progress on preventing the introduction of invasive species. The list was last updated in 2016. Information is now tracked through the
+actual target
 Information Hub through the updating of species profiles.
 KPM #4
 Noxious Weed Control
@@ -256,6 +272,7 @@ is currently communicating with counterparts in Idaho to establish a coordinated
 areas of Hells Canyon. This multi-state infestation is the only known occurrence in North America. Management of known populations of A-rated Yellow Floating Heart has been successful, however,
 we continue to find new, isolated populations that were previously unmanaged.
 *Updated March 2026 with 2025 year-end data.
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -298,6 +315,7 @@ delisting. Still, others remain critically imperiled and have shown recent decli
 rediscovered on lands that fall under the jurisdiction of the program. Staff are currently planning baseline monitoring projects and coordinating with landowners to develop short and long-term action
 plans.
 *Updated in March 2026 with 2025 year-end data.
+actual target
 KPM #6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
@@ -338,6 +356,7 @@ In 2025, the program released four school IPM modules in both English and Spanis
 https://oda.fyi/IPMSchoolsPlaylist
 ), available as a free resource. The program also strengthened its
 outreach through partnerships with other agencies, contributing articles and delivering presentations to further broaden its impact.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -374,6 +393,7 @@ audit report package to USDA since ODA does not issue the certification decision
 weeks to months to issue the final certificate which comes to ODA and is forwarded to the customer. Delays in getting final certifications to customers are due to delays at the USDA level of review
 and not a systemic ODA program issue.
 Updated April of 2026 with 2025 year-end data.
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -411,6 +431,7 @@ domestic trade show participation and work done through WUSATA on international 
 2025 data includes a large one-time increase ($16,000,000) over 2024 data that was specifically the result of a USDA Section 32 purchase of pink shrimp.  While ODA staff was instrumental in
 working with the seafood industry and USDA, this is a one-time purchase and should not be considered the establishment of a baseline expectation in future years.
 Updated March of 2026 to reflect 2025 year-end data.
+actual target
 KPM #9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based
@@ -426,13 +447,24 @@ Report Year
 2025
 Ag Employment
 Actual
+93
+143
+131
+267
+234
 Target
+160
+160
+175
+160
+160
 How Are We Doing
 The method of calculating this measure is driven directly The ODA does not conduct many business recruitment initiatives and the number of jobs in the food manufacturing and agricultural sector is
 trending in a direction of fewer staff and more mechanized workforce.
 Factors Affecting Results
 KPM #9 is calculated as a result of KPM #8 and is thus impacted by the same economic factors.
 Updated March of 2026 to reflect 2025 year-end data.
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -468,6 +500,7 @@ education and outreach to livestock industry. In addition, the impacts of highly
 beyond the program’s goal of routine inspections every ten months.
 Note: 2025 data was not available at the time of this report. The report will be updated when year-end data is available
 2025 Data updated 2/2/2026
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -482,7 +515,17 @@ Report Year
 2025
 Metric Value
 Actual
+0
+8
+3
+1
+4
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 Field burning is an essential practice for producers of certain grass seed kinds and other seed and cereal grain crops on steep terrain that require thermal sanitation to stimulate plant growth and
 reduce disease, weeds, and pests. The Smoke Management Program administers a Willamette Valley field burning program where registered growers can burn up to 15,000 acres in the Silverton
@@ -496,6 +539,7 @@ locations, priority areas, and public needs each day to determine if, when, and 
 changes in wind direction or speed or field microclimates that are inconsistent with forecasts or pilot balloon readings can lead to smoke plumes that do not behave as predicted, leading to intrusions.
 Another consideration is the location of the nephelometers. Three nephelometers are located contiguously within the North Santiam Canyon – in Lyons, Mill City, and Detroit. Because of their
 relationship to each other, sampler locations may register smoke impacts redundantly, impacting the overall number of intrusions recorded for the same event.
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -555,6 +599,7 @@ Quality, the Oregon Department of Fish and Wildlife, and the USDA Natural Resour
 This measure was established in 2005 using the DEQ data pertinent to agriculturally dominated areas.
 Factors Affecting Results
 This KPM is based on the Oregon Water Quality Index (OWQI) at 64 stations across Oregon in non-point source waters that are partially influenced by agriculture.  These are measurements of water
+actual target
 quality affected by many factors, including increasing temperatures and reduced stream flows. Temperature, biological oxygen demand, and bacteria concentrations are the predominant parameters in
 decline. Temperature is significantly degrading (getting warmer) in 58% of all DEQ monitored stations that had adequate data to be assessed (2022 Oregon Statewide Status and Trends
 Report). Also, reduced stream flows effect bacteria concentrations, as bacteria quantity can remain the same, but a reduced flow will show an increased bacteria concentration.
@@ -663,6 +708,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The Oregon Department of Agriculture (ODA) has taken note of the decline customer satisfaction with our service, we acknowledge that his has led to frustration among our customers and a decrease
 in overall satisfaction in performance. The agency is fully aware of this issue and is committed to making immediate improvements. We are reviewing our processes, providing additional training for
 our team, and implementing new strategies to ensure that we consistently meet and exceed customer expectations moving forward.

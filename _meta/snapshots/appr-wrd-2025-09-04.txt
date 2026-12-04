@@ -4,30 +4,43 @@ Reporting Year 2025
 Published: 9/4/2025 12:40:41 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 FLOW RESTORATION
 - Percent of watersheds that need flow restoration for fish that had a significant quantity of water put instream through WRD administered programs.
+2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders issued to protect senior water rights.
+3
 MONITOR COMPLIANCE
 - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
+4
 STREAM FLOW GAGING
 - Percent change from 2001 in the number of WRD operated or assisted gauging stations.
+5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
+6
 EQUIP CITIZENS WITH INFORMATION
 - Number of times water management related data was accessed through the WRD's Internet site.
+7
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
+8
 PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS
 - Percent of water management and conservation plans that received a preliminary review within 90 days of plan submittal.
+9
 PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING
 - Percent of water right applications that receive an initial review within 45 days of application filing.
+10
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
 - Percent of transfer final orders issued within 120 days of application filing.
+11
 INCREASE WATER USE REPORTING
 - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
+12
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+13
 PROMOTE EFFICIENCY IN TEMPORARY TRANSFER APPLICATION PROCESSING
 - Percent of temporary transfer applications issued within 120 days of application filing.
 Performance Summary
@@ -80,6 +93,7 @@ The 2025 reporting period was the calendar year 2024.  Streamflow restoration ef
 on the hard work of our conservation partners, our staff, and a general increased comfort level with dedicating water instream among water users. Streamflow restoration benefits from well-
 established, active conservation partners with 33 percent of Oregon's flow restoration transactions involving a third party such as The Freshwater Trust, Deschutes River Conservancy, or Trout
 Unlimited, while the remaining 67 percent of flow restoration activities occur directly between the water right holder and the Department.
+actual target
 KPM #2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders
@@ -120,6 +134,7 @@ flows with instream water rights are met naturally throughout the season which d
 streams regulated is likely to go down. In years with lower stream flows the total number of streams regulated is likely to go up because of the greater demand and less water supply for all beneficial
 uses. The number of streams regulated varies with the amount and timing of rainfall and snowmelt run off, temperatures, as well as the availability of staff resources. In addition, actions taken by field
 staff help to address unauthorized uses of water benefit instream needs even if not fully reflected by this particular metric.
+actual target
 KPM #3
 MONITOR COMPLIANCE
 - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
@@ -160,6 +175,7 @@ increases in previous years (1,142 in 2023, 894 in 2022, and 732 in 2021). This 
 from the agency, and staff being out on extended leave. Despite a temporary decrease in capacity in 2024, the number of compliance checks reported in 2024 (29,605) is on par with those reported in
 2023 (29,304).
 As part of the regulatory actions, 102 notices of violation (NOV) were issued in calendar year 2024. This is a decrease from the previous year in which the Department issued 162 NOVs. Both the
+actual target
 regulated and unregulated cannabis industry accounts for a large number of the sites where NOV’s are issued. The decrease in the number of NOVs can be attributed to a decrease in the cannabis
 industry and changes in statute to clarify how to legally use hauled water (HB 4061). The formation of the Enforcement Section (ES) in 2022 resulted in the streamlining of enforcement processes. The
 new section continues to assist in enforcement efficiencies to include better track the of enforcement referrals leading to issuance of orders and regulatory notices. In addition to the above NOV totals,
@@ -202,6 +218,7 @@ improve the data quality of measurement of flood events. The 2023 Legislature ap
 update. To date, over 20 sites were visited, six locations have been identified for gages, three sites have permitting acquired, and one has been installed and is fully operational. Increasing the size of
 the gaging network requires the Department to have ongoing and consistent funding for sufficient equipment, hydrographers, and field staff to provide ongoing station operation and maintenance,
 training, and quality assurance and quality control of the data gathered from the statewide gage network.
+actual target
 KPM #5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
@@ -242,6 +259,7 @@ The percentage of monitored wells has increased as the Department added new well
 network. Since 2013, the Legislature included dedicated funding for observation wells in the Department's budget, though the total budget has varied from biennium to biennium. This funding is used
 for a combination of drilling new wells and maintaining access to existing wells by paying for measurement tubes and other related alterations. In the 2023-2025 biennium, OWRD completed nine
 access alterations and drilled five new observation wells. Apart from the 29 new observation wells added by the Department in the last decade, State Observation Wells are largely owned by private
+actual target
 and other public entities. This can create a long-term access issue to wells, as the Department must rely on private well owners for continued participation in the network and the ongoing reliability and
 maintenance provided by those outside parties. When the Department loses access to an observation well, the Department tries to find or drill a suitable replacement well in the same general area
 targeting the same aquifer, but this process takes time, staff and fiscal resources. As a result, the number and location of State Observation Wells vary from year to year.
@@ -269,6 +287,7 @@ Target
 4.50
 4.50
 4.75
+5
 How Are We Doing
 In the 2025 reporting period, the Department exceeded the established goal of 5 million website hits and recorded 11.49 million hits on public facing web applications that serve agency reports and
 data.  Additionally, this represents nearly 58 percent growth compared to the previous year’s activity on the agency site. New applications that have been added to the Department’s website in recent
@@ -279,6 +298,7 @@ information and data have been made publicly available and posted to the agency 
 of the increased site activity. Additionally, for several years, the agency has incorporated usage of branded shortlinks (e.g. owrd.info/email-signup) and QR codes to drive visitors to the website for
 more information on a variety of topics. The portal for researching water right data through the Water Rights Information System (WRIS) remains the site’s most visited page, and agency expects this
 to continue rising as the Department continues to promote compliance with water right conditions.
+actual target
 KPM #7
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
@@ -319,6 +339,7 @@ While the FSD has experienced an increase in staff over the past several years, 
 developmental opportunities where staff promote internally or to other agencies after gaining valuable field experience. Capacity in the field has been varied due to promotions, extended leave, and
 departures from the agency, however, compliance checks have not decreased. The agency must respond to suspicions of and complaints from the public related unauthorized water use, as well as
 ongoing drought and subsequent regulation which all increase regulatory workloads on staff; this limits progress on this KPM. The installation of measuring devices typically occurs outside the
+actual target
 irrigation season and is weather dependent, particularly in freezing conditions. Targeted outreach and education are needed to help landowners with measuring device installations. Success with
 measuring device installation is directly related to time spent by Department field staff, primarily watermasters and assistant watermasters, working with landowners and consultants.
 KPM #8
@@ -362,6 +383,7 @@ Department contributes a recurring feature on their Facebook site,
 The Conservation Corner
 , which provides municipalities with practical water management strategies, grant funding opportunities,
 conservation tips, and guidance for preparing for emergency water shortages. The Department is also working to develop several new tools to further assist municipalities in preparing both progress
+actual target
 reports and WMCPs.
 In addition, the Department maintains comprehensive guidebooks, water conservation fact sheets, and water curtailment plan guidance on its website. Staff regularly communicate with and provide
 direct assistance to entities developing new or updated WMCPs. These efforts reflect the Department’s ongoing commitment to improving water management and conservation throughout Oregon.
@@ -403,6 +425,7 @@ reporting period were not subject to these new streamlining provisions. The Depa
 next year, the Department anticipates a temporary slowdown in application processing while staff are participating in the rulemaking and working to implement the new application processes. Once the
 Department can implement new process improvements resulting from the 2025 legislation and the agency’s other process improvement efforts, the Department anticipates reduced processing times
 and improved performance on this measure.
+actual target
 KPM #10
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
 - Percent of transfer final orders issued within 120 days of application filing.
@@ -444,6 +467,7 @@ determinations (PD), and final orders (FO)) as compared to the temporary and dro
 times required in rule and statute total 105 days – this figure does not factor in any time necessary for evaluating an application, awaiting completion of injury reviews from the watermaster and
 Groundwater Section hydrogeologists, preparing the required documents (DPD, PD, public notice, and FO), completing data entry and other administrative processing tasks, or awaiting responses
 from the applicant. It is difficult for staff to meet this KPM when processing standard permanent transfer applications. In addition, there is continued utilization of the District Temporary Transfer Pilot
+actual target
 Project, which does not require processing of the transfers by Salem staff and significantly reduced the number of easy-to-process temporary district transfer applications, further limiting the
 Department’s ability to meet this KPM. Further, in many parts of the state, significant time is required by the Department’s hydrogeologist staff to review groundwater transfer applications because of
 the technical nature of groundwater injury reviews.
@@ -490,6 +514,7 @@ Department staff have identified two major challenges that reporters often face:
 right holders lack the necessary equipment or staff time, while others experience lapses in compliance due to knowledge not being transferred during personnel changes.
 Currently, about 22 percent of required reporters are out of compliance. Of these, 38 percent are federal entities, 28 percent are non-governmental organizations, 20 percent are irrigation or special
 districts, 12 percent are cities or counties, and two percent are state entities. It is possible that each of these groups requires different types of support to improve compliance.
+actual target
 KPM #12
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy,
@@ -563,6 +588,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The Department conducts the customer service survey once a biennium. The last survey was completed in 2024, with results available in the 2024 report. The next survey will be completed in 2026,
 with the results being reported in the 2026 report.
 Factors Affecting Results
@@ -587,3 +613,4 @@ reporting period. Informal rough calculations completed during the legislative s
 approximately 21 percent of temporary transfers took more than 200 days.
 Factors Affecting Results
 The agency is working to develop processing expectations and guidelines for staff, as well as monitoring and assistance plans to help track progress on meeting this performance measure.
+actual target

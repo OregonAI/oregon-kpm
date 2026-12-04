@@ -4,12 +4,16 @@ Reporting Year 2016
 Published: 10/10/2016 10:38:18 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
 Green
 Yellow
@@ -54,6 +58,7 @@ Factors Affecting Results
 While the Board has acheived 100% on site facility inspection, we are still facing difficulty completeing document and record reviews for all facilities, especially smaller cemeteries, where
 coordination with vollunteer staff takes much longer than with other facilities.  These facilities present lower risk, however, as the number of interments is very low, relative to large for profit
 cemeteries and funeral homes.  Additional staffing has been allocated to address the needs of this program.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -82,6 +87,7 @@ How Are We Doing
 After significant operational improvements, we have resolved a long standing gap in invetigatory timelines, greatly improving overall efficiency of our complaint investigation process.  For the second
 year, we have acheived targets.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -173,6 +179,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Factors Affecting Results
 KPM #4
 BEST PRACTICES - Percent of total best practices met by the Board.
@@ -199,3 +206,4 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target

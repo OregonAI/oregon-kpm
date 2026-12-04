@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR%20CCB%202020.pdf
 source_filename: APPR CCB 2020.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1b8ecc77191354450ffa709f816339b615800779fb25f98a714aea7a9892ef2f
+source_sha256: b62f175c568caef41da9b8d45b97d47c2603637b548f193e1e7a3041e247eb80
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -63,15 +63,25 @@ Reporting Year 2020
 Published: 9/14/2020 3:34:32 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Tested Contractors - Reduce the percent of CCB tested contractors that have a final order for damages that remain unpaid after 60 days, or that are discharged in bankruptcy.
+2
 Homeowner Awareness - Percent of homeowners who are aware of their rights and responsibilities and the services of CCB.
+3
 Unlicensed Recidivism Rate - Percent of offenders who perform work without a CCB license within three years of first offense.
+4
 Contractors Who Fail to Pay Damages - Percent of licensed contractors operating in Oregon that fail to pay in full final dispute resolution complaints for damages.
+5
 Enforcement Investigations - Average days to close an enforcement investigation.
+6
 Dispute Resolution Final Orders - Average days to issue a dispute resolution (claims) final order.
+7
 Fair and Impartial Dispute Resolution Process - Percent of parties to claims who perceive claims process to be fair and impartial.
+8
 License and Renewal Processing - Percent of contractors satisfied with the agency's processing of license and renewal information.
+9
 Customer Service - Percent of customers rating the agency's customer service as "good" or "excellent". Ratings cover timeliness, accuracy, helpfulness, expertise, availability of information and overall performance.
+10
 Best Practices - Percent of best practices met by the Board.
 Performance Summary
 Green
@@ -89,6 +99,7 @@ green
 yellow
 KPM #1
 Tested Contractors - Reduce the percent of CCB tested contractors that have a final order for damages that remain unpaid after 60 days, or that are discharged in bankruptcy.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -115,8 +126,10 @@ The agency achieved the goal for FY 2020 (7/1/19-6/30/20).
 Factors Affecting Results
 Factors leading to contractors not paying their debts include poor economic conditions, family changes such as divorce, and emergency expenditures. Two programs may influence this KPM, the
 mediation service and the enforcement license suspension/revocation authority.
+actual target
 KPM #2
 Homeowner Awareness - Percent of homeowners who are aware of their rights and responsibilities and the services of CCB.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -148,8 +161,10 @@ The slight shift is likely due to a change in the age of homeowners surveyed. A 
 better represent the population of Oregon homeowners, CCB used census data to determine what percentage of homeowners fell into each age category. Quotas were established for each age group.
 As a result, a larger percentage of survey responses came from younger homeowners, who likely have completed fewer home improvement projects and have less experience with contractors overall.
 This new information will help CCB focus its messaging efforts and reach its target audience in the future.
+actual target
 KPM #3
 Unlicensed Recidivism Rate - Percent of offenders who perform work without a CCB license within three years of first offense.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -180,8 +195,10 @@ improvement has caused the recidivism rate to steadily decline as the chart show
 the unlicensed contractors are more inclined to become licensed. Additionally, in early 2017 CCB initiated a “Buyer Beware” web page featuring some of the most active violators. This web page has
 caused a significant buzz in the community as well as media attention. The net result has been that some of the offenders have become licensed and some of the others are feeling the pressure from
 the web page which makes it more difficult to obtain unlicensed work.
+actual target
 KPM #4
 Contractors Who Fail to Pay Damages - Percent of licensed contractors operating in Oregon that fail to pay in full final dispute resolution complaints for damages.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -210,8 +227,10 @@ The agency’s mediation service offers parties alternative ways to resolve disp
 opportunity to take care of the dispute in a way that preserves their license. Because of the 2011 changes to the Dispute Resolution Services, process complainants are more likely to settle disputes
 through mediation without going to court.  Because a high percentage of the claimants that do go to court use the Small Claims Courts, the contractor’s bond is able to act as a backup when the
 contractor can’t pay a judgement award.
+actual target
 KPM #5
 Enforcement Investigations - Average days to close an enforcement investigation.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -222,13 +241,25 @@ Report Year
 2020
 Enforcement Program - Average Days to Closure
 Actual
+10
+41
+25
+24
+28
 Target
+60
+60
+60
+60
+40
 How Are We Doing
 In FY 2020 (7/1/19-6/30/20), CCB is well under the target limit of 50 average days to resolution.
 Factors Affecting Results
 The current target of 50 days is realistic when allowing 21 minimum days for due process responses. Since 2016, CCB Compliance Section has remained well under the current target for this KPM
+actual target
 KPM #6
 Dispute Resolution Final Orders - Average days to issue a dispute resolution (claims) final order.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -239,15 +270,27 @@ Report Year
 2020
 DRS Complaints - Average Days to Final Order
 Actual
+158
+184
+158
+145
+151
 Target
+155
+155
+155
+155
+155
 How Are We Doing
 The agency acheived its target for FY 2020 (7/1/19-6/30/20).
 Factors Affecting Results
 The current program offers mediation to the parties in an attempt to reconcile the dispute. If the parties cannot come to an agreement, the complaining party must file a complaint in court. If a judgment
 is awarded, the complaining party may file the judgment with the agency seeking payment from the contractor’s bond. One factor that contributes to the timeliness of our services is the time it takes for
 a court or arbitration to issue a ruling for parties that chose to file actions. This is not within the scope of the agency’s control.
+actual target
 KPM #7
 Fair and Impartial Dispute Resolution Process - Percent of parties to claims who perceive claims process to be fair and impartial.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -273,8 +316,10 @@ How Are We Doing
 The agency met its target for FY 2020 (7/1/19-6/30/20).
 Factors Affecting Results
 The agency continues to evaluate ways to improve the survey results. Electronic surveying was implemented in late 2017.
+actual target
 KPM #8
 License and Renewal Processing - Percent of contractors satisfied with the agency's processing of license and renewal information.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -302,9 +347,11 @@ Factors Affecting Results
 The licensing and education staff members continuously strive to help contractors understand the numerous and varying requirements related to obtaining and maintaining their licenses.  The agency
 continues to work on improving its website, streamlining forms and processes, and providing ongoing staff training and outreach about contractor requirements, continuing education, and law and rule
 changes.
+actual target
 KPM #9
 Customer Service - Percent of customers rating the agency's customer service as "good" or "excellent". Ratings cover timeliness, accuracy, helpfulness, expertise, availability of information
 and overall performance.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2016
@@ -391,6 +438,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The agency’s performance in FY 2020 (7/1/19-6/30/20) met the target in categories #1, #2, #5 and #6, and fell below the target in categories #3 and #4. While these statistics are from a lower
 percentage of surveys returned than in the past, CCB staff works hard to maintain a high level of customer satisfaction while incorporating frequent changes in licensing and continuing education
 requirements, and looking for ways to improve customer satisfaction levels.
@@ -398,6 +446,7 @@ Factors Affecting Results
 CCB continues to work on finding ways to improve communications with our customers, and to simplify processes to make them more user friendly.
 KPM #10
 Best Practices - Percent of best practices met by the Board.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -423,3 +472,4 @@ How Are We Doing
 The partnership between the agency’s Administrator and the Board helps the agency achieve 100 percent compliance. Other factors include training of Board members on their roles and
 responsibilities; including looking for opportunities to improve performance and increase transparency.
 Factors Affecting Results
+actual target

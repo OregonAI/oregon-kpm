@@ -4,27 +4,46 @@ Reporting Year 2018
 Published: 9/24/2018 2:54:51 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities - Traffic fatalities per 100 million vehicles miles traveled (VMT).
+2
 Serious Traffic Injuries (Rate) - Serious traffic injuries per 100 million vehicle miles traveled (VMT)
+3
 Large Truck At-Fault Crashes - Number of large truck at-fault crashes per million vehicle miles traveled (VMT).
+4
 Rail Crossing Incidents - Number of highway-railroad at-grade incidents.
+5
 Derailment Incidents - Number of train derailments caused by human error, track, or equipment.
+6
 Pavement Condition - Percent of pavement lane miles rated “fair” or better out of total lane miles in state highway system.
+7
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+8
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+9
 Special Transit Rides - Average number of special transit rides per each elderly and disabled Oregonian annually.
+10
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+11
 Incident Response - Percent of lane blocking crashes cleared within 90 minutes.
+12
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+13
 Fish Passage
 - Stream miles of access restored or improved to blocked fish habitat.
+14
 Jobs from Construction Spending - Number of jobs sustained as a result of annual construction expenditures.
+15
 Construction Project Completion Timeliness - Percent of projects with the construction phase completed within 90 days of original contract completion date.
+15
 Certified Firms (DMWESB*) - Percent of ODOT Awarded Contracts to Oregon Certified Small Businesses.
+16
 Construction Projects On Budget - Percent of original construction authorization spent.
+16
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+17
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -212,9 +231,17 @@ Report Year
 2020
 Rail Crossing Incidents
 Actual
+15
+18
+22
 No Data
 No Data
 Target
+10
+10
+10
+10
+10
 How Are We Doing
 In 2017, 22 rail crossing incidents occurred, which underperformed our goal. The data shows that in 2017, 14 incidents involved motor vehicles and eight incidents involved pedestrians. There were
 six fatalities and seven injuries.  In 2017, there were 22 rail crossing incidents, an increase from 18 incidents in 2016, 15 in 2015, 13 in 2014 and nine in 2013. There were no injuries or fatalities
@@ -248,9 +275,17 @@ Report Year
 2020
 Derailment Incidents
 Actual
+15
+14
+15
 No Data
 No Data
 Target
+25
+25
+25
+25
+25
 How Are We Doing
 In 2017, there were 15 derailment incidents, an increase from the 14 derailments in 2016. From 2008 to 2017, derailments have decreased 37.5 percent from 24 to 15. According to FRA’s 2017
 data for Oregon and its neighboring states, derailments increased in Oregon and California and decreased in Washington and Nevada. Idaho was unchanged. The rail systems differ among the
@@ -444,6 +479,11 @@ Actual
 No Data
 No Data
 Target
+24
+24
+24
+24
+24
 How Are We Doing
 The total number of reported rides per senior and disabled Oregonian went up in 2009 since fixed route transit trips were added to the way rides were counted. But, the annual average number of
 riders went down from 22.50 rides per person in 2009 to 20.29 in 2017 because the general population and senior population is growing faster than available funding. Our goal is for the number of
@@ -627,6 +667,11 @@ Actual
 No Data
 No Data
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 During fiscal year 2017 ODOT constructed one high priority fish passage project that restored access to 2.1 miles of habitat for listed Coho salmon at Joe Creek, a tributary of the Necanicum River.
 In addition, ODOT retrofit another culvert on Eel Creek near Lakeside that improved access to an additional 5.2 miles of habitat for Coho salmon and lamprey. From 1997-2017 this program

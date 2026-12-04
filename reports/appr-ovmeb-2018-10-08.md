@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2018-10-08.pdf
 source_filename: APPR_OVMEB_2018-10-08.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5514e7e5b0d508a5f208a7b764d4c5f3a437ef614e072e8f572ff93a31ad5b90
+source_sha256: b3f6c06481672c017e036ac0960aa1aedf3094a6d0c6951679551f5d814a7b24
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,16 @@ Reporting Year 2018
 Published: 10/8/2018 10:26:23 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
 Performance Summary
@@ -99,9 +103,20 @@ Report Year
 2018
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+164
+217
+196
 No Data
 126.66
 Target
+125
+125
+125
+125
+150
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -127,6 +142,9 @@ Target
 95%
 95%
 95%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -216,6 +234,9 @@ Target
 90%
 90%
 90%
+How Are We Doing
+actual target
+Factors Affecting Results
 KPM #4
 BEST PRACTICES
 - Percent of best practices met by the Board.
@@ -241,3 +262,6 @@ TBD
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

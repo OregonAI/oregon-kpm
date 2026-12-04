@@ -4,11 +4,16 @@ Reporting Year 2025
 Published: 10/16/2025 10:01:18 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMAIL CUSTOMER SERVICE - Percent of emails responded to within 3 days.
+2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
+3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
+4
 Program Approval Customer Service - Percentage of new program and major modification proposals processed within 30 days of formal submission to the Commission.
+5
 CUSTOMER SATISFACTION - Percent of customers rating their satisfaction with the TSPC customer service as "good" or "excellent": Overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -54,6 +59,7 @@ period of June 2 through June 30, 2025, the average email response time was thre
 Factors Affecting Results
 The agency has reviewed reports on this metric from past years and discovered an inaccuracy in reported data since 2019. Since 2019, the agency has been unable to track this metric utilizing the
 system currently in place.
+actual target
 KPM #2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
 Data Collection Period: Jun 03
@@ -81,6 +87,7 @@ Between the dates of June 2, 2025, and June 30, 2025, 100% of license applicatio
 Factors Affecting Results
 Staff proficiency with the online system continues to improve, and unit management monitors its use closely. Districts increasingly recognize that the system functions effectively when applicants
 follow instructions, check their messages regularly, and submit supporting documentation promptly. Applicants, in turn, are also becoming more adept at navigating and using the system.
+actual target
 KPM #3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
@@ -140,6 +147,7 @@ Professional Practices team. Their timeline for investigating cases remains depe
 continues to prioritize cases impacting the safety of children.
 Factors Affecting Results
 The unpredictability of the sheer number of cases and the severity of cases is an important factor in this KPM. The time necessary for each investigation varies, depending on cooperation of
+actual target
 complainants, witnesses and the educators themselves. With a consistent history of greater than 50% of received complaints being dismissed by the agency, TSPC continues to evaluate how to best
 communicate with the field regarding offenses that would lead to a sanction from the agency. In addition, TSPC is evaluating how to best ensure that complaints submitted are tied to an actionable
 offense by statute and rule. By ensuring that cases reported to TSPC tie to statute and rule violations under the agency's authority and reducing the number of reported cases which do not, staff will
@@ -181,6 +189,7 @@ Final approval considered at the Commission meeting
 Factors Affecting Results
 Though the agency has not considered an alternative KPM as anticipated, the changes required to meet the new early literacy education preparation standards will have an impact across all Oregon
 Educator Preparation Programs. Staff anticipate an increase in the number of new program and major modification proposals and, thus, recommend this measure stay in place for the next biennium.
+actual target
 KPM #5
 CUSTOMER SATISFACTION - Percent of customers rating their satisfaction with the TSPC customer service as "good" or "excellent": Overall customer service, timeliness, accuracy,
 helpfulness, expertise, and availability of information.
@@ -211,6 +220,7 @@ f. Availability of Information
 Actual
 Target
 How Are We Doing
+actual target
 The agency has not yet surveyed customers to calculate the percent of customers rating their satisfaction with the TSPC customer service as "good" or “excellent” with respect to overall customer
 service, timeliness, accuracy, helpfulness, expertise, and availability of information. The agency will submit data in 2026, if not before.
 Factors Affecting Results

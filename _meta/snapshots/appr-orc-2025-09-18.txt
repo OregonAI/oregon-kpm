@@ -4,15 +4,21 @@ Reporting Year 2025
 Published: 9/18/2025 1:24:44 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - This measure tracks the number of horse fatalities in regulated races.
 The Legislature's target is no more than 1 fatality per 1,000 starters. A lower percentage indicates that actual fatalities exceeded the target.
+2
 Horse welfare - This measure tracks the percentage of equine drug tests that exceed approved thresholds for controlled substances, with a goal of no more than 1 positive result per 250 tests. Performance is reported as a percentage of the target met,
 where 100% means the threshold was not exceeded. A lower percentage indicates that the rate of positive tests was higher than the targeted 1 positive in 250 tests.
+3
 Equine safety - Injuries - This measure tracks the number of horses that sustain injuries during regulated races, expressed per 1,000 starts. The Legislature's target is no more than 3 injuries per 1,000 starts. Performance is reported as a percentage of
 the target met, with 100% indicating the injury rate was at or below the target. A lower percentage means the number of injuries exceeded the target.
+4
 License Turnaround Time - This measure tracks the average number of workdays from receipt of a complete individual application and questionnaire to the completion of the criminal background check. Oregon's target is a 5-day turnaround.
 Performance is reported as a percentage of the target met, with 100% indicating the process was completed within the 5-day goal. A lower percentage means the turnaround time exceeded the 5-day target.
+5
 Best Practices - Percent of total best practices met by the Board.
+6
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Performance Summary
 Green
@@ -117,19 +123,24 @@ actual target
 =100% of goal
 Factors Affecting Results
 Several factors contributed to the change in positive test rates:
+1
 .
 Expanded testing scope:
 We are now testing more horses and for more substances.
+2
 .
 Dual sample collection:
 In the second half of the fiscal year, we began collecting both blood and urine samples, rather than one or the other.
+3
 .
 Extended holding times:
 Also beginning in the second half of the fiscal year, horses were held for up to 60 minutes, which significantly increased the number of samples collected. Previously,
 they were held for 30 minutes.  This increase in holding time allowed for greater collection of urine samples.
+4
 .
 Laboratory changes:
 After our previous lab lost its accreditation, we transitioned to a new laboratory for testing.
+5
 .
 Veterinary staff retraining:
 We implemented extensive retraining for veterinary staff to reinforce best practices in sample collection.
@@ -166,26 +177,32 @@ The ORC result is
 1.83 per 1,000 which is 163.9 percent of goal.
 Factors Affecting Results
 Factors Influencing Injury Results
+1
 .
 Expanded staffing in the test barn
 The hiring of additional staff allowed for more professional oversight of horses leaving the track after a race.
 This increased the ability to detect and respond quickly to potential injuries, ensuring early intervention and reporting accuracy.
+2
 .
 Enhanced veterinary oversight
 Commission veterinarians and stewards conducted more thorough pre-race and post-race examinations.
 Standardized injury reporting protocols helped capture even minor incidents that might otherwise have been overlooked.
+3
 .
 Improved track surface management
 Regular maintenance, inspection, and conditioning of the racing surface reduced uneven footing and minimized risks of musculoskeletal injury.
 Adjustments based on weather conditions (watering, harrowing, etc.) also contributed to safer racing conditions.
+4
 .
 Horse welfare initiatives
 Stricter screening of entries helped ensure only sound horses were allowed to race.
 Enhanced monitoring of rest periods, training intensity, and use of therapeutic medications likely contributed to healthier horses on race day.
+5
 .
 Regulatory and procedural improvements
 Adoption of extended monitoring and sample collection protocols increased the ability to identify risk factors and trends.
 Shifting to accredited labs and retraining veterinary staff reinforced the integrity of the testing and monitoring program.
+6
 .
 Jockey and trainer awareness
 Safety outreach and education for horsemen may have helped promote better decision-making regarding training regimens, racing strategies, and recognizing signs of horse fatigue or
@@ -205,7 +222,17 @@ Report Year
 2025
 ORC KPM #2
 Actual
+98
+99
+100
+95
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The licensing department achieved this goal.
 Factors Affecting Results

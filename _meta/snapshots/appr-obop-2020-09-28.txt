@@ -4,11 +4,17 @@ Reporting Year 2020
 Published: 9/28/2020 3:23:22 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of inspected pharmacies that are in compliance annually. -
+2
 Percent of audited pharmacists who complete continuing education on time. -
+3
 Percent of pharmacies inspected annually. -
+4
 Average number of days to complete an investigation from complaint to board presentation. -
+5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness, Expertise, and Availability of Information.
+6
 Board Best Practices
 - Percent of total best practices met by the Board.
 Proposal
@@ -70,6 +76,7 @@ Advisory Committees were formed to discuss pending large rule changes related to
 related to dual language prescription label and reader requirements. The new rules contributed to outlets focusing on implementation of large projects which may have contributed to noted deficiencies
 and non-compliance.
 Staff continues to work to communicate effectively with all outlets to improve patient safety by achieving compliance with laws and rules.
+actual target
 KPM #2
 Percent of audited pharmacists who complete continuing education on time. -
 Data Collection Period: Jan 01
@@ -100,6 +107,7 @@ odd numbered years.
 Factors Affecting Results
 The results for this audit are similar to the previous audit and within the target goal. This measure is the responsibility of individual pharmacist to complete their continuing education within the
 specified timeframe identified by rule. The audit was finished in early 2020.
+actual target
 KPM #3
 Percent of pharmacies inspected annually. -
 Data Collection Period: Feb 01
@@ -133,6 +141,7 @@ The 2020-2021 inspection cycle will include all Oregon Retail and Institutional 
 Drug Distribution Agents.
 Factors Affecting Results
 With a fully developed Compliance team, were were able to achieve and complete 100% of the required inspections as well as 8 additional registration types.
+actual target
 KPM #4
 Average number of days to complete an investigation from complaint to board presentation. -
 Data Collection Period: Jan 01
@@ -146,9 +155,17 @@ Report Year
 2022
 Number of days to process complete investigation from complaint to Board presentation.
 Actual
+106
+103
+102
 No Data
 No Data
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The total number of investigations/inspections that resulted in cases from January 1, 2019 - December 31, 2019 was 776 which is a decrease of 26 from  2018. This number is inclusive of all cases,
 which include those initiated from inspection results, licensee application cases, drug diversion and theft cases, impairment cases, fraud / misrepresentation cases and all consumer complaints. Cases
@@ -156,6 +173,7 @@ are triaged to ensure that the public's safety is maintained which may
 cause delays in processing of other types of cases. On average, cases are reported and presented to the Board within 102 days.  This is a decrease of 7 days from 2018.
 Factors Affecting Results
 Full staffing, continuous process improvement, and case triage are all contributors to ensuring patient safety through timely Board review / action.
+actual target
 KPM #5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy,
 Helpfulness, Expertise, and Availability of Information.
@@ -246,6 +264,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Our overall average of 87.7% is a decrease of .55% from 2018. The Board continues to see licensee growth which increases application processing times.
 Factors Affecting Results
 We had several factors that impacted the decreases noted in the results:
@@ -287,3 +306,4 @@ The Board regularly works to follow best practices.
 Factors Affecting Results
 This year, eight out of nine members participated in providing feedback to this measure. Of those, three out of nine members were new since February 2020, one of those since July.  The opportunity
 to regularly orient the Board to best practices and answer questions is very useful.
+actual target

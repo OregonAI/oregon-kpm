@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DCBS_2016-12
 source_filename: APPRProposed_DCBS_2016-12-08.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 72fffaedd1a2ebf351ea5b82abb851feffe41fba8aec34a48282a8b8eb97875b
+source_sha256: c211afd562abee9f1898d238cbbe760905b545e48b844e72542e3955ebcea52b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,27 +64,41 @@ Reporting Year 2016
 Published: 12/8/2016 3:21:05 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PERFORMANCE OF FINANCIAL SERVICE ENTITIES
 - Percentage of financial services entities rated satisfactory or higher.
+2
 INSURANCE CONSUMER RELIEF - Percent of confirmed complaints resolved with relief for the consumer.
+3
 OCCUPATIONAL INJURY AND ILLNESS INCIDENCE RATES - Number of occupational injury and illness cases per 100 full-time workers.
+4
 TIMELY WORKER BENEFITS
 - Percent of injured workers who receive timely benefits from insurers.
+5
 ACCURATE WORKER BENEFITS - Percent of injured workers who receive accurate benefits from insurers.
+6
 REEMPLOYMENT FOR INJURED WORKERS
 - Difference in percentage of eligible workers who return to work using return-to-work programs from those who do not use return-to-work programs.
+7
 WAGE RECOVERY FOR INJURED WORKERS - Difference in percentage wage recovery for workers who use return-to-work programs versus workers who do not.
+8
 WORKERS' COMPENSATION COVERAGE
 - Number of claims against employers without workers' compensation coverage per 1,000 accepted disabling claims.
+9
 WORKERS' COMPENSATION INSURER PERFORMANCE
 - Percentage of workers' compensation insurers meeting standards for benefit delivery and reporting.
+10
 UPHELD WORKERS' COMPENSATION DECISIONS
 - Percent of Workers' Compensation Board decisions affirmed on appeal to the Judiciary.
+11
 PERMITS FOR MINOR CONSTRUCTION WORK
 - Number of building permits that can be used by contractors in multiple jurisdictions for minor construction work.
+12
 ON-TIME WORK - Percent of timelines for key department activities that are met.
+13
 E-TRANSACTIONS FOR CUSTOMERS
 - Percent of customer transactions completed electronically.
+14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
@@ -160,6 +174,7 @@ The department’s risk-based approach to regulation affects results as well. Ex
 focusing on these areas is a more effective use of limited resources and provides greater protection to Oregonians, it can lead to decreased ratings for the examined companies in the short term. In
 the long term, these risk-based examinations have resulted in greater compliance, and eventually better exam scores, as financial entities adjust performance to comply with laws and regulations.
 Now with fewer exams of troubled banks, there are fewer scores of unsatisfactory or worse to bring down the numerical average.
+actual target
 KPM #2
 INSURANCE CONSUMER RELIEF - Percent of confirmed complaints resolved with relief for the consumer.
 Data Collection Period: Jul 01
@@ -192,6 +207,7 @@ example, the unit allows consumers to file complaints online and encourages the 
 outreach and education efforts. As a result, complaints are often submitted to the Advocacy Unit earlier in the process, increasing the ease of resolution. Externally, changes in policies and
 procedures by insurers can affect the number of complaints and the results. For example, an insurer might add a mechanism for consumers to appeal decisions, which would decrease the number
 of complaints the division receives because more cases would be settled between the consumer and the insurer. An insurer’s willingness to settle a particular type of dispute may also affect results.
+actual target
 KPM #3
 OCCUPATIONAL INJURY AND ILLNESS INCIDENCE RATES - Number of occupational injury and illness cases per 100 full-time workers.
 Data Collection Period: Jan 01
@@ -207,6 +223,8 @@ Actual
 4.10
 3.90
 3.70
+0
+0
 Target
 4.60
 4.50
@@ -221,6 +239,7 @@ The injury and illness incidence rates are based on an annual survey of Oregon e
 approximately 4,000 Oregon employers are selected to participate and the sample size is consistent with other states. Ultimately, the safety and health practices of Oregon employers and
 employees affect this measure. Also, economic factors, such as the relative number of new employees in the workforce or the availability of employer resources to invest in safety training and
 equipment can affect the injury and illness incidence rates.
+actual target
 KPM #4
 TIMELY WORKER BENEFITS
 - Percent of injured workers who receive timely benefits from insurers.
@@ -254,6 +273,7 @@ benefit payments or untimely payments during audits, we assess civil penalties f
 beyond the insurer’s control can impact results as well, such when the employer delays notifying the insurer of an injury. When employers do not notify insurers in a timely fashion, this may lead to a
 late first benefit payment to the injured worker. To improve performance in this area, WCD continues to encourage insurers to educate their insured employers of the importance of notifying them of
 claims quickly to ensure workers receive their benefits on time.
+actual target
 KPM #5
 ACCURATE WORKER BENEFITS - Percent of injured workers who receive accurate benefits from insurers.
 Data Collection Period: Jul 01
@@ -285,6 +305,7 @@ The majority of factors that can impact results are within an insurer’s contro
 area, the Workers’ Compensation Division (WCD) assesses civil penalties against insurers that do not meet performance standards, provides training on accurate benefit calculation and payment
 requirements for individual insurers, and may conduct follow-up audits. Additionally, WCD provides tools, such as a Web-based benefit calculator, to help companies ensure their benefit payments
 are accurate. Who and what WCD audits within the fiscal year can also greatly impact the results.
+actual target
 KPM #6
 REEMPLOYMENT FOR INJURED WORKERS
 - Difference in percentage of eligible workers who return to work using return-to-work programs from those who do not use return-to-work
@@ -305,6 +326,11 @@ Actual
 No Data
 No Data
 Target
+11
+11
+11
+11
+11
 How Are We Doing
 The return-to-work programs assist approximately 4,000 workers per year. In 2016, workers who used return-to-work programs had an employment rate nine percentage points higher than those
 who qualified but did not use the programs. Though the employment rate between those that use the program versus those that don’t has decreased, the overall employment rate for workers
@@ -320,6 +346,7 @@ benefitting both the injured workers and the employers. This growth within the E
 program. The non-user group grew at double the rate that the user group did, which created less of a difference in the measurement. Based on the numbers, it appears that employers are bringing
 their injured workers back to work without having to use the program benefits. This culture change, if sustained, was the original purpose of initiating this program. This results in the measure having
 a lower number, but in reality is a positive because the rate of employment the system is experiencing for those who are eligible for re-employment assistance is increasing.
+actual target
 KPM #7
 WAGE RECOVERY FOR INJURED WORKERS - Difference in percentage wage recovery for workers who use return-to-work programs versus workers who do not.
 Data Collection Period: Jul 01
@@ -353,6 +380,7 @@ Changes in the Oregon economy or in business practices may affect this measure b
 department initiatives during the various times employees or employers trigger the use of return-to-work programs. For example, the Workers’ Compensation Division has streamlined the rules and
 processes for the Employer-at-Injury Program to enable more workers and their employers to participate. This resulted in significant growth in the use of this program during the past several years,
 benefiting both the injured workers and the employers.
+actual target
 KPM #8
 WORKERS' COMPENSATION COVERAGE
 - Number of claims against employers without workers' compensation coverage per 1,000 accepted disabling claims.
@@ -367,10 +395,16 @@ Report Year
 Claims Against Employers w/o WC Coverage
 Actual
 1.90
+2
 2.10
 No Data
 No Data
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 The department continues to achieve a high level of compliance with workers’ compensation coverage laws, which protects both the employer and the employee in the event of a workplace injury.
 For fiscal year 2016, 2 out of every 1,000 accepted disabling injured worker claims were made against an employer without workers’ compensation coverage. This indicates that, on average, 99.8
@@ -381,6 +415,7 @@ noncomplying employer claims is so low. In the past three years, the department 
 noncomplying employers. Also, changes in the Workers’ Compensation Division (WCD) investigation processes or insurance coverage costs may affect results. Mandatory electronic reporting of
 workers’ compensation insurance policies, which became effective July 1, 2009, gives WCD additional information that helps improve compliance of employers to purchase workers’ compensation
 insurance coverage for Oregon workers.
+actual target
 KPM #9
 WORKERS' COMPENSATION INSURER PERFORMANCE
 - Percentage of workers' compensation insurers meeting standards for benefit delivery and reporting.
@@ -415,6 +450,7 @@ Size of the insurer does not influence the outcome of this measure, however, rai
 levels. This data is self-reported by the insurers which mean the results could be influenced by an individual insurer’s reporting. There is also the risk of incorrect reporting if not properly monitored.
 WCD verifies the accuracy of insurer reporting during the annual audit. Ongoing education, further clarification of standards, and focused auditing and enforcement should improve insurer
 compliance with requirements and use audit resources more efficiently over time.
+actual target
 KPM #10
 UPHELD WORKERS' COMPENSATION DECISIONS
 - Percent of Workers' Compensation Board decisions affirmed on appeal to the Judiciary.
@@ -446,6 +482,7 @@ Factors Affecting Results
 The percentage for fiscal year 2016 is understated due to a recent Court of Appeals decision establishing new case law decided after the issuance of the Board’s orders. The court’s decision is
 currently pending before the Supreme Court. When WCB decisions are appealed, the Court of Appeals reviews the decision for errors of law and to determine whether substantial evidence and
 reason supports WCB’s factual findings and conclusions.
+actual target
 KPM #11
 PERMITS FOR MINOR CONSTRUCTION WORK
 - Number of building permits that can be used by contractors in multiple jurisdictions for minor construction work.
@@ -480,6 +517,7 @@ the number of building permits sold. However, the economic downturn and problems
 construction levels have began rebounding in urban areas, rural areas continue to stagnate. The increase recorded for fiscal year 2016 is likely attributable to a combination of the increase in
 construction in urban areas and a continuation of contractors’ focus on small repairs and alterations to existing buildings. Additionally, in an attempt to reduce operating costs in this strained
 economy, many building owners have replaced aging equipment with modern, energy efficient counterparts – modifications that can be done using the minor label program.
+actual target
 KPM #12
 ON-TIME WORK - Percent of timelines for key department activities that are met.
 Data Collection Period: Jul 01
@@ -510,6 +548,7 @@ Factors Affecting Results
 Reaching our targets can be challenging because in many cases we hold ourselves to a higher standard than what is required by law. There are many factors the department evaluates as a result
 of this data: staffing levels and available resources; clarity of our processes and ease of customer compliance; and customer completeness and follow-through. Regardless of the contributing factor,
 we strive to perform at high levels and take action to constantly improve our performance.
+actual target
 KPM #13
 E-TRANSACTIONS FOR CUSTOMERS
 - Percent of customer transactions completed electronically.
@@ -547,6 +586,7 @@ system for insurance health benefits was added in recent years, which falls belo
 calculation of percent of transactions, we combine the average percent of electronic transactions for each division into an overall agency average. This minimizes the impact of a few systems that
 have an extremely large number of transactions as well as equalizes the impact of each division's efforts. The data is reported annually and represents averages for the Oregon fiscal year (July 1-
 June 30). Contact DCBS for more detailed information on electronic transactions by division. Also, DCBS reports final values to only 1 decimal place.
+actual target
 KPM #14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -638,6 +678,7 @@ Target
 90%
 0%
 How Are We Doing
+actual target
 The department’s overall rating of 98 percent is a strong performance, especially since many of our customers are entities we regulate, audit, or inspect. Our ongoing focus on customer satisfaction
 has resulted in high ratings that have consistently performed well compared to our target since measurement began in 2007. We conduct customer satisfaction surveys in a number of areas within
 DCBS.

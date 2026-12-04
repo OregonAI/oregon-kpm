@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_CRGC_2018-09
 source_filename: APPRProposed_CRGC_2018-09-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d6f3e8641c3769ca9ce6c7a22fb9727882781399d9590fc7fde5480584440da3
+source_sha256: 1a71225944d6a14c0c92d872f69f99d1b2d4cd5f112ab60993e08a0708c81f37
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,15 @@ Reporting Year 2018
 Published: 9/27/2018 11:05:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 County Decisions - Percentage and number of county decisions where Gorge Commission comments were addressed in the decision: a)fully; b) partially
+2
 Percentage of Commission Development Reviews in which Commission staff spend no more than 72 days to make a decision after the application is deemed complete.
 - When Commission staff require a different design or additional information from
 the applicant or a federal, state, or local agency, the days waiting for that information are not included in the 72-day staff decision period.
+3
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent"; overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 Percent of total best practices met by the Board. -
 Proposal
 Proposed Key Performance Measures (KPMs)

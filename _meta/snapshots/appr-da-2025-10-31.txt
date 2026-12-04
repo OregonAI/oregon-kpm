@@ -4,12 +4,16 @@ Reporting Year 2025
 Published: 10/31/2025 11:21:18 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Child Support Collections
 - Percentage of current child support collected relative to total child support owed.
+2
 Services to Victims
 - Percentage of adult criminal cases where the named victim(s) are provided "prompt notice" of their rights as crime victims.
+3
 Early and Special Resolution Programs
 - Percentage of District Attorney offices resolving cases through early and special resolution, number of cases resolved.
+4
 Implicit Bias Training
 - Percentage of district attorneys receiving implicit bias training each biennium.
 Performance Summary
@@ -58,6 +62,7 @@ Factors Affecting Results
 Last year there were a total of 18 offices that had a child support division.   For varrious reasons but primairly budget motivated, three of the offices have turned collections over to the
 State.   These three officies collectively were above average in their collections, so thier loss has pulled the average down.   An additional factor affecting the results is a shift in focus
 from pure debt collection to a social services approach with the goal of "supporting parents to support children."
+actual target
 KPM #2
 Services to Victims
 - Percentage of adult criminal cases where the named victim(s) are provided "prompt notice" of their rights as crime victims.
@@ -88,6 +93,7 @@ Most offices report 100% compliance with this goal.  Last year was 97% so we are
 Factors Affecting Results
 Those offices that report less than 100% indicate challenges with uncooperative victims who refuse to show up for grand jury, as well as difficulty in locating victims who do not have
 stable addresses for notification.
+actual target
 KPM #3
 Early and Special Resolution Programs
 - Percentage of District Attorney offices resolving cases through early and special resolution, number of cases resolved.
@@ -119,6 +125,7 @@ Factors Affecting Results
 All of the counties that do not have early resolution programs have a lower volume of cases and are among the smallest of counties by population.  Since early resolution programs
 requires the cooperation of the Court, these smaller counties simply have decided the programs are not worth the time and expense.  This is also a KPM that should be reevaluated
 going forward.
+actual target
 KPM #4
 Implicit Bias Training
 - Percentage of district attorneys receiving implicit bias training each biennium.
@@ -142,3 +149,4 @@ How Are We Doing
 This is the second year of this KPM and the first time we have meet the goal.
 Factors Affecting Results
 Implicit bias training was added to our summer conference and for the first time we have added an online option for this training which has been well received.
+actual target

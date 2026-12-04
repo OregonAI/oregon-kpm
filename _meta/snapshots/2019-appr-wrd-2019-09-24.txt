@@ -4,28 +4,40 @@ Reporting Year 2019
 Published: 9/24/2019 5:22:54 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 FLOW RESTORATION
 - Percent of watersheds that need flow restoration for fish that had a significant quantity of water put instream through WRD administered programs.
+2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders issued to protect senior water rights.
+3
 MONITOR COMPLIANCE
 - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
+4
 STREAM FLOW GAGING
 - Percent change from 2001 in the number of WRD operated or assisted gauging stations.
+5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
+7
 EQUIP CITIZENS WITH INFORMATION
 - Number of times water management related data was accessed through the WRD's Internet site.
+8
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
+9
 PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS
 - Percent of water management and conservation plans that received a preliminary review within 90 days of plan submittal.
+10
 PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING
 - Percent of water right applications that receive an initial review within 45 days of application filing.
+11
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
 - Percent of transfer final orders issued within 120 days of application filing.
+13
 INCREASE WATER USE REPORTING
 - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
+14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
@@ -79,6 +91,7 @@ The 2019 reporting period was the calendar year 2018.  Streamflow restoration ef
 result of the hard work of our conservation partners, our programmatic staff, our field staff and a general increased comfort level with these programs among water users. Streamflow restoration
 benefits from well-established, active conservation partners - 42 percent of Oregon's flow restoration transactions involve a third party such as The Freshwater Trust, Deschutes River Conservancy,
 or Trout Unlimited. The remaining 58 percent of flow restoration activities occur directly between the water right holder and the Department.
+actual target
 KPM #2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders
@@ -119,6 +132,7 @@ Instream water rights are often junior to other surface water rights, but many a
 met throughout the season and do not require significant regulation on their behalf.  In years with high stream flows, the total number of streams regulated is likely to go down, while in years with
 lower stream flows, the total number of streams regulated is likely to go up because of greater demand and less supply.  The number of streams regulated varies with the amount and timing of
 rainfall in any given year, as well as staff resources.  The KPM is specific to regulation for instream water rights.
+actual target
 KPM #3
 MONITOR COMPLIANCE
 - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
@@ -159,6 +173,7 @@ ultimately educate individuals about water laws. Litigation reduces the time som
 Oregon regarding marijuana and hemp operations.
 In 2018, Watermasters and assistant watermasters entered data into a new Field Activity Database (FAD), which replaced the 20-year old Surface Water Summary database.  The new database
 allows activity tracking in more detail.  Because 2018 was the first year the database was used by staff, reported data are less than the actual level of field activity.  The Department continues to
+actual target
 improve the FAD and staff training to improve data capture and reporting.
 KPM #4
 STREAM FLOW GAGING
@@ -195,6 +210,7 @@ Session.  The Department faces challenges in ensuring that it has a sufficient n
 statewide gage network.  Staffing levels have not been commensurate with the continuous workload associated with collecting, maintaining, processing and analyzing the data from these stations.
 The 2019 Legislature approved additional hydrographics staff as part of the groundwater basin study package, which should help address these challenges, particularly in areas where groundwater
 basin studies are slated to occur.
+actual target
 KPM #5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
@@ -237,6 +253,7 @@ Factors Affecting Results
 Since 2013, the Legislature has included funding for dedicated observation wells in the Department's budget. With the exception of the 22 new observation wells drilled by the Department since
 2013, the state observation wells monitored by the Department were installed by private and other public entities. Long-term access to wells is commonly an issue, as the Department must rely on
 well owners for access to the wells. As property changes hands, some owners discontinue their participation in the network, or wells fall into disrepair. In some cases, the Department tries to find or
+actual target
 drill a suitable replacement well in the same general area targeting the same aquifer. As a result, the number and location of state observation wells varies somewhat from year-to-year. Continuing
 to expand the network of dedicated observation wells drilled and owned by the State of Oregon will help ensure continued access to long-term groundwater level data. The Department expects to
 continue to make gains in this metric, as the 2019 Legislature provided additional funding for this work.
@@ -264,6 +281,7 @@ Target
 2.25
 2.25
 2.75
+3
 How Are We Doing
 We continue to increase the number of hits on our website with the applications selected for monitoring. For the 2019 reporting period, containing data from July 1, 2018 to June 30, 2019, the
 number of hits increased to 4.3 million.
@@ -273,6 +291,7 @@ availability, water rights, and the document vault.  Every attempt is made to id
 been a number of new web applications that have been released, but are not monitored in this KPM to ensure continuity and parity with historical information.  The Department launched an updated
 website in September 2018, which was focused on making data easier for the public to find - although individuals accustomed to the Department's prior website had to take time to adjust to the new
 format.
+actual target
 KPM #8
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
@@ -287,6 +306,8 @@ Report Year
 2019
 Number of Significant Diversions with Measurement Devices Installed
 Actual
+908
+995
 1,037
 1,059
 1,082
@@ -310,6 +331,7 @@ directly related to time spent by Department field staff, primarily watermasters
 monitored by this KPM, the number of devices installed under this KPM will decline reflecting the fewer staff working on it. This KPM does not account for all of the measuring devices installed
 annually as a result of Department actions, as the significant points of diversion are a subset. The Department is working on a new plan for increasing water use measurement, which may result in
 proposed changes to this KPM in the future to more broadly reflect the work of the agency on water use measurement.
+actual target
 KPM #9
 PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS
 - Percent of water management and conservation plans that received a preliminary review within
@@ -349,6 +371,7 @@ water management practices, and guidance on preparing for emergency water shorta
 Guidebooks providing direction and aid in the preparation of agricultural and municipal water management and conservation plans are available on the Department’s website.  Staff regularly
 communicate with and provide assistance upon request to entities that are in the process of developing a new or updated water management and conservation plan.
 On December 21, 2018, the Water Resources Commission adopted amendments to the water management and conservation plan rules under OAR Chapter 690, Division 086.  The purpose of the
+actual target
 rule revisions was to address some of the challenges faced by small water suppliers in developing a water management and conservation plan, while still encouraging implementation of water
 conservation activities to help meet existing and future water demands.  These recent actions demonstrate the Department’s continued efforts to improve water management and conservation in the
 state.
@@ -389,6 +412,7 @@ Another factor to consider is the number of groundwater applications received by
 groundwater applications.  Groundwater applications involve an additional technical review that is unique for each application, and typically takes longer than the 45 days established for this KPM.
 During the reporting period, 6 percent of groundwater applications received an Initial Review within 45 days.  This represents a 4 percent improvement over the previous reporting period for this
 type of application.
+actual target
 KPM #11
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
 - Percent of transfer final orders issued within 120 days of application filing.
@@ -429,6 +453,7 @@ within 120 days of filing will increase.
 Transfer staff turnover during 2017 to 2019, along with the time involved in training new staff, resulted in application processing delays.  As positions are filled and new staff are fully trained, the
 KPM percentage should increase.  Other factors causing a reduction in the KPM percentage are longer processing times for groundwater reviews for groundwater transfer applications due to
 workloads within the Groundwater Section, and the more technical nature of groundwater reviews.
+actual target
 KPM #13
 INCREASE WATER USE REPORTING
 - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
@@ -464,6 +489,7 @@ required reports.  In 2008, the Program Coordinator position was re-authorized a
 again eliminated.  The percent of reports received subsequently ranged from 17 to 27 percent during the 2009-2012 water years.  Re-establishing the position in 2013 has allowed customers to
 receive reminders, technical assistance, and prompt customer service responses, which has again driven up the rate of compliance.  Agency staff continues to evaluate and improve the online
 reporting program and user interface, which helps customers who are trying to submit or use the data and may help the Department achieve additional increases in compliance.
+actual target
 KPM #14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy,
@@ -555,6 +581,7 @@ TBD
 85%
 85%
 How Are We Doing
+actual target
 The Department conducts the customer service survey once a biennium.  The last survey was completed in 2018, with results available in the 2018 report. The next survey will be completed in
 2020, with the results being reported in the 2020 report.
 As reported in the 2018 report, the Department saw improvements across all categories since the prior survey, with expertise seeing the largest increase. The Department attributes this increase to

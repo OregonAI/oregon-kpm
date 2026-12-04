@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2021-11-02.pdf
 source_filename: APPR_OVMEB_2021-11-02.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: cc904d9edf041e860489f5e151421dd12fe2e20ffd0363027e5e2075ba84e156
+source_sha256: 4a2350be454ebe6eaf61308bb157044f25414391bfbb68d6aab74c856c26bd97
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2021
 Published: 11/2/2021 5:06:44 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
+5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Performance Summary
 Green
@@ -103,10 +108,17 @@ Actual
 126.66
 82.15
 121.48
+169
 Target
+125
+150
+180
+180
+180
 How Are We Doing
 The OVMEB has met this target for the current reporting period.
 Factors Affecting Results
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -135,6 +147,7 @@ How Are We Doing
 The OVMEB has met and exceeded this target. Of the 71 closed cases during this reporting period, only one (1) board determination has been contested and currently awaits a case hearing before an
 administrative law judge.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -219,6 +232,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The OVMEB did not meet any of these targets within its Customer Satisfaction Survey.
 It is unclear how these values were determined in reporting years past, whether the "excellent," "good," and "fair" responses were added together or just the "excellent" and "good." If the "fair"
 responses were added, the results are more similar to the trends seen in years past: Timeliness: 76.0%; Accuracy: 78.5%; Helpfulness: 69.7%; Expertise: 67.7%; Availability of Information: 80.3%;
@@ -255,6 +269,7 @@ For the missing 2020 reporting year, I was able to obtain information from 5 of 
 Factors Affecting Results
 I anticipate that the board will meet this KPM in next years' reporting, once a permanent Executive Director is hired and able to participate in annual feedback, policy option packages and full budget
 process being fully explained, as well as newer board members becoming more familiar with these types of evaluations.
+actual target
 KPM #5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Data Collection Period: Jan 01
@@ -282,3 +297,4 @@ The OVMEB has not met this target.  However, by law and rule, facility inspectio
 Completion rate for pharmacy inspections is 98% because they can and have been done remotely.
 Factors Affecting Results
 Because facility inspections are done in person, COVID and its safety protocols has greatly effected the completion rate during this time. As of January 1, 2022, inspections will resume in-person.
+actual target

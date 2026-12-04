@@ -4,12 +4,19 @@ Reporting Year 2020
 Published: 9/29/2020 9:53:28 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of runways in good or better condition. -
+2
 Percent of runways meeting or exceeding approach surface standards. -
+3
 Number of public use airport inspections conducted. -
+4
 Percentage of total Federal Funds obligated or spent. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 Percent of aircraft registered -
+8
 Percent of total best practices met by the board. -
 Performance Summary
 Green
@@ -59,6 +66,7 @@ Factors Affecting Results
 Weather conditions, availability of matching funds for local municipalities and construction scheduling are all factors that may potentially affect results in any given period. Over time heavy emphasis
 on crack sealing instead of surface treatments has had the effect of decreasing overall pavement condition. We have since put surface sealants ahead of small crack filling and are seeing much better
 results and performance. A complete PMP study was conducted and ODA has incorporated recommendations that will enhance pavement preservation.
+actual target
 KPM #2
 Percent of runways meeting or exceeding approach surface standards. -
 Data Collection Period: Jan 01
@@ -90,6 +98,7 @@ runways meeting or exceeding approach surface standards.
 Factors Affecting Results
 Note that several airports have more than one runway and therefore may have at least one runway that meets this standard. Obstructions are most commonly trees but can also be unchangeable such
 as hills or mountains.  This KPM measures all of the runways at public use airports which is 104. Of these 64 meet this standard.
+actual target
 KPM #3
 Number of public use airport inspections conducted. -
 Data Collection Period: Jan 01
@@ -103,7 +112,17 @@ Report Year
 2020
 Airport Inspections
 Actual
+136
+136
+137
+137
+124
 Target
+140
+138
+139
+141
+143
 How Are We Doing
 ODA completed 124 of 143 inspections. This KPM measures the number of airports that have received inspections the past year in comparison with the total possible inspections. ODA conducts 97
 FAA sponsored inspections (5010s) over a three year period. One third of the inspections are conducted annually (31 in 2020). ODA conducts quarterly self-inspections at 28 state owned airports.
@@ -113,6 +132,7 @@ While all 31 of this year’s 5010 inspections were completed, there was a decre
 of staff is the result of decreased agency operating revenue caused by impacts from COVID-19. Other factors include adverse weather conditions. These factors caused staff’s trips to some of
 Oregon’s most remote airports to be postponed for three quarters, which accounts for 15 missed quarterly self-inspections this year.
 The Owyhee Reservoir State Airport is inaccessible by land, and accounts for 4 missed quarterly self-inspections this year. ODA relies on pilot reports for field conditions at Owyhee.
+actual target
 KPM #4
 Percentage of total Federal Funds obligated or spent. -
 Data Collection Period: Jan 01
@@ -143,6 +163,7 @@ coordination of the transfer of NPE funds between other airports to minimize the
 Factors Affecting Results
 In the future we may see a loss in federal funds that stay in Oregon due to the uncertainty of Aviation System Action Program Grants and Connect Oregon grants for aviation projects. There may be
 non-state owned airports that are unable to make their grant match.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
@@ -233,6 +254,7 @@ Target
 91%
 91%
 How Are We Doing
+actual target
 The agency strives to provide excellent customer service to all that are served.  In 2020 the agency has received high scores in helpfulness, accuracy, expertise and availability of information. The
 agency will strive to improve its scores in timeliness and overall customer service in the future.
 Factors Affecting Results
@@ -271,6 +293,7 @@ Factors Affecting Results
 The increase in percent of Aircraft Registered is due to stronger collection efforts and collaboration with the Department of Revenue to collect delinquent aircraft registration revenue. The agency is
 continually looking for ways to improve the collection process. The agency's finance team and aircraft registration specialist have worked together to make improvements to the agency's collection
 policy and it has shown with the agency surpassing this target for the past three years.
+actual target
 KPM #8
 Percent of total best practices met by the board. -
 Data Collection Period: Sep 25
@@ -305,3 +328,4 @@ Factors Affecting Results
 Board members were asked to participate in an anonymous survey that asked fifteen yes or no questions addressing the Director and the Aviation Board Best Practices. These questions were based
 on LFO and DAS best board practice recommendations that cover the board's involvement with the agency including key communications, agency goals, policy making, board training, finances,
 budget as well as annual performance and review of the director. At the time of the survey six out of seven of the Aviation Board seats were filled and this survey had 100% participation.
+actual target

@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BOPPPS_2016-
 source_filename: APPRProposed_BOPPPS_2016-10-14.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 0d05cdbb47f9ad902848ce93d72fab711ac3165fcea146d7af06d0a1f95f9ab6
+source_sha256: 71d96522ca382bfda254e78c0647742d6bd93225e8d4814d319b9794052b5209
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,22 @@ Reporting Year 2016
 Published: 10/14/2016 7:49:46 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PAROLE RECIDIVISM - Percentage of Matrix Inmates (applies to offenders whose crime(s) were committed before November 1, 1989), Dangerous Offenders (sentenced by the court as a dangerous offender pursuant to ORS 161.725 and ORS
 161.735), and Aggravated Murderers convicted of a new felony within three years of initial release. (Subset of OBM #64)
+2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before the offender's release date from prison.
+3
 VICTIM NOTIFICATION - Percentage of active registered victims for which the Board has an accurate point of contact for notification of hearings and of an offender's release.
+4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
+5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
+6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from parole or post-prison supervision.
+7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
+8
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the Agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -128,6 +136,7 @@ regardless of their crime dates. Because of the reduced number of offenders unde
 of recidivism will have a significant impact on this measure.
 Of the 21 offenders released:  12 Murder/Aggravated Murder; 6 Sex Offenses; 1 Arson; 1 Measure 11; 1 Matrix case. Of those released, only one (1) had been designated as a Dangerous
 Offender.
+actual target
 KPM #2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or
 before the offender's release date from prison.
@@ -160,6 +169,8 @@ offenders on parole and post-prison supervision in the community. The Board has 
 from DOC, pursuant to HB3194 (2013)Additionally, while the rewrite of the Board’s primary information system is aimed at improved order accuracy and timeliness, there have been development
 training errors that have resulted in inaccurate information and delayed response time in processing orders.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 7 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #3
 VICTIM NOTIFICATION - Percentage of active registered victims for which the Board has an accurate point of contact for notification of hearings and of an offender's release.
 Data Collection Period: Jul 01
@@ -191,6 +202,8 @@ accurate point of contact" if no other contact can be made.
 Additionally, although the rewrite of the Board's primary information system intends to improve accuracy of this process, there have been some developmental issues that the Board is working to
 resolve. The data conversion in the new information created gaps in information, which could make these statistics skewed.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 5 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
 Data Collection Period: Jul 01
@@ -223,6 +236,8 @@ Board must request approval from the Governor’s office; at times, this could t
 accuracy and timely issuance, there have been development issues that have caused additional delay. There has also been a turnover in the warrant desk staff due to promotion and termination,
 which decreases productivity during the training process.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 4 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
 Data Collection Period: Jul 01
@@ -253,6 +268,8 @@ The Board imposes structured sanctions for offenders in violation of conditions 
 continually fail to comply with supervision requirements. Actual supervision of these offenders is conducted by local supervisory authorities in the counties. Additionally, although the rewrite of the
 Board's primary information system intends to improve accuracy and timeliness of this process, there have been some developmental and training issues that the Board is working to resolve.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 3 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from
 parole or post-prison supervision.
@@ -284,6 +301,8 @@ The Board monitors and adjusts an offender’s status on supervision, and proces
 of offenders on supervision has resulted in increased workloads for Board staff, including an increase in the duties covered by this performance measure. Additionally, although the rewrite of the
 Board's primary information system intends to improve accuracy and timeliness of this process, there have been some developmental and training issues that the Board is working to resolve.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 4 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
 Data Collection Period: Jul 01
@@ -317,6 +336,8 @@ Significant workload demands on Board members and key support staff have eroded 
 Additionally, although the rewrite of the Board's primary information system intends to improve accuracy and timeliness of this process, there have been some developmental issues that the Board
 is working to resolve.
 Due to the abovementioned development issues and additional issues with data conversion, KPM results were only recorded for 10 of 12 months. The Board is researching the ability to
+manually pull that information and will update the APPR when it becomes available.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the Agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise, and availability of information.
@@ -407,6 +428,7 @@ TBD
 100%
 TBD
 How Are We Doing
+actual target
 Althought the Board did not meet the 100% target, we are doing very well, in general, with all scores above 90%
 Factors Affecting Results
 The number and complexity of the various requests received, as well as the rising overall workloads for Board staff are key factors. Staff absences and turnover have contributed to delays in

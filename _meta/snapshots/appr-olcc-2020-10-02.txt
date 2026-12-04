@@ -4,16 +4,24 @@ Reporting Year 2020
 Published: 10/2/2020 11:58:10 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Sales to Minors
 - Percentage of licensees who refuse to sell to minor decoys.
+2
 RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
+3
 Licensing Time - Average days from application receipt to license issuance.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 OLCC Rate of Return
 - Net OLCC distribution divided by actual expenses.
+6
 Best Practices - Percent of total best practices met by the Board.
+7
 Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
+8
 Time to license- marijuana
 - Average days to license completed marijuana applications.
 Performance Summary
@@ -130,7 +138,17 @@ Report Year
 2020
 Average Number of Days to Issue (Below Target Is Better)
 Actual
+78
+80
+81
+79
+85
 Target
+75
+75
+75
+75
+75
 How Are We Doing
 The FY 2020 average licensing time statewide was 85 days. This is above the legislatively set target of 75. The average time to license for FY 2020 is 6 days higher than the FY 2019 alcohol days to
 license of 79 days. The Commission continues to adapt in order provide prompt service to alcohol licensees.
@@ -392,9 +410,16 @@ Report Year
 Time to license- marijuana
 Actual
 No Data
+100
+161
+204
+195
 Target
 TBD
 TBD
+85
+85
+85
 How Are We Doing
 The FY 2020 mean marijuana licensing time statewide was 195 days for the 237 cases for which a new recreational marijuana license was issued during fiscal year 2020. The median time to license
 is 147 days indicating that there are a relatively small number of cases that disproportionately raise the average. However, even the median time of 147 days is well above the target of 70 days to

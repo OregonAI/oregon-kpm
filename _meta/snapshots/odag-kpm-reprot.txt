@@ -4,30 +4,43 @@ Reporting Year 2018
 Published: 9/24/2019 11:00:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -82,6 +95,7 @@ apply regulations to new and existing types of food establishments.
 The Food Safety Program must maintain staffing levels and resources necessary to create and maintain professional relationships with industry partners, conduct a sufficient number of inspections
 to motivate compliance, and ensure public safety. Additionally, the program must track and respond to areas of noncompliance that are noted during inspections in a uniform and consistent manner,
 including ensuring the resolution of enforcement action.
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -122,6 +136,7 @@ to educate and train them on the proper placement, use and maintenance of these 
 With inspection caseloads increasing over the last several years (1999 = 48,632 devices, 2019 = 62,275 devices), along with new duties and responsibilities being added to the weights and
 measures inspectors caseload (2007​- Enforcing Oregon’s Renewable Fuel Standard, 2011-​ Enforcing Egg-Laying Hen Standards, 2015 - Assisting with Food Safety Audits) it is becoming
 increasingly more difficult to maintain annual examination rates across the state. ODA's Weights and Measures Program depends on highly trained staff to carry out the responsibilities of the
+actual target
 program. When positions are vacated, recruitment and retention issues may affect the programs ability to keep up with caseload demands.  (Note: Program received 2 additional inspector position
 during 17-19 legislative session.)
 The program also needs the capacity to maintain and acquire specialized testing equipment (e.g. newly acquired railroad testing unit) and advancements in mobile applications, automated IT
@@ -162,6 +177,7 @@ the actual exclusion rate was 90%. In 2018, no change occurred. The Oregon Invas
 opportunities for the next five years in battling invasive species in Oregon.
 Factors Affecting Results
 Introductions of invasive species are the direct result of trade and travel. As globalization increases, so does the risk of introducing harmful invasive species. ODA conducts surveys for gypsy moth,
+actual target
 sudden oak death, kudzu, and many other invasive plant pests, diseases, and weeds. Three-fourths of the species on the OISC's 100 most dangerous list are invasive terrestrial invertebrates,
 invasive plant diseases, and noxious weeds. A major focus of the Plant Protection Programs Area is to exclude these invasive species or contain them if they become established before they can
 spread throughout the state. Unfortunately, specific traps or other efficient survey tools are only available for about a third of the target species. Effective, environmentally acceptable controls are
@@ -201,6 +217,7 @@ Factors Affecting Results
 Introductions of invasive noxious weed species are the direct result of trade and travel. The Noxious Weed Control Program works to prioritize limited resources for a targeted approach. This
 includes identification of pathways of potential new weed introductions, implementation of the survey and early detection of new emerging noxious weed infestations and eradicating them before
 they get well established and Implementing effective biological control efforts on established widespread infestations. Successful eradication requires sustained efforts over a long period of time.
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -240,6 +257,7 @@ In FY 2018, ODA staff coordinated with 20 federal, state, and local government a
 Falls and Salem regional airports, Division of State Lands, Oregon Department of Parks and Recreation, Oregon Department of Transportation, Oregon Military Department, Oregon Department of
 Energy, and various counties and cities) regarding listed plant species on public lands throughout the state.  Conservation work was initiated and continued for 10 of Oregon's 59 listed plants, in 9
 counties, including 13 recovery-related projects.  Of the 10 species worked within FY 2018, the conservation status of 6 species is considered to be generally stable, although not necessarily
+actual target
 improving.
 KPM #6
 Pesticide Investigations
@@ -276,6 +294,7 @@ Factors that may affect annual results include new state or federal pesticide la
 misuse, increased public awareness or concern regarding pesticide use practices, increased focus on pesticide use activities, increased focus by the regulated community to follow
 requirements, and trends previously documented.
 The increase of enforcement actions during the last two years is related to investigations and violations associated with the growing of cannabis.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -309,6 +328,7 @@ USDA GAP/GHP/HGAP/HGAP Plus reports were handled in a timely manner 6 percent of
 GAP/GHP/HGAP processing times are within the target parameter established within the cooperative agreement with USDA. Any delays with submissions are largely auditor-specific and not a
 systemic issue. Organic Certification fell short of meeting the targeted goal of 15 days, however, standard procedures are to certify producers/handlers within 30 days of a successful inspection,
 due to staffing constraints - ODA was able to meet this target at 69 percent.
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -348,6 +368,7 @@ through programs like the Farm to School Program and the Farm Direct Nutrition P
 fostered the development and growth of women farmers and business entrepreneurs.
 The Market Access and Certification Program Area provide additional critical services and programs not captured through sales numbers.  Whether helping to solve foreign regulatory issues to
 enhance market access, increasing producer and product marketability through certification, or administering the Agency’s Machinery and Equipment program, these efforts directly and positively
+actual target
 support Oregon’s agricultural industry.
 Factors Affecting Results
 A strong dollar makes Oregon’s high quality, high-value agricultural goods more expensive for our emerging markets (particularly in Asia), and slows the total volume of sales.  The industry
@@ -370,7 +391,17 @@ Report Year
 2018
 Ag Employment
 Actual
+117
+99
+99
+94
+77
 Target
+160
+160
+160
+160
+160
 How Are We Doing
 The program has had challenges meeting the target for this measure in recent years.  The program is considering alternative measurements for the performance of business development and
 recruitment activities, which may not be measured in jobs.  The program will work with our partners in other economic development agencies to assess joint reporting and ensure consistent
@@ -380,6 +411,7 @@ Agricultural or food processing jobs may be lost despite growth or expansion due
 assisted without resulting in additional employment.  Annual measurements are unlikely to capture employment that results from large or long-term development and recruitment efforts that produce
 inconsistent jobs from year to year.  The measurement of jobs also conflicts with the objective of assisting small and medium-sized companies where success would result in fewer jobs created or
 retained.
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -416,6 +448,7 @@ The reporting period for this KPM is January 1 - December 31.
 Factors Affecting Results
 Change in ownership of CAFOs, the technology available to operators, and weather conditions all affect compliance with the state permit.  Ongoing staff interaction with operators using a
 progressive compliance approach is necessary to prevent problems or address them while they are small.
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -430,7 +463,17 @@ Report Year
 2018
 Metric Value
 Actual
+13
+7
+11
+7
+0
 Target
+8
+8
+8
+8
+11
 How Are We Doing
 In the Silverton Hills of Marion County and a small section of northwestern Linn County, grass seed and cereal grain residue is burned following harvest (primarily July-September). Field burning is
 conducted following careful meteorological examination to ensure maximum smoke evacuation, while reducing the potential of smoke “impacts” on the public. Precise prediction of weather patterns
@@ -442,6 +485,7 @@ Another consideration is the field location.  Some fields require southerly wind
 can change.  In the Willamette Valley, a field’s location in relation to dominant prevailing winds has a great effect on the number of impacts recorded.  Consequently, the number of impacts can vary
 depending upon any given year’s prevailing wind direction, field location, and the locations of air quality samplers. For example, three samplers are located contiguously from Lyons, then “up-
 canyon” in Mill City and Detroit. These sampler locations may register smoke impacts redundantly.
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -500,6 +544,7 @@ Districts, other local organizations, the Oregon Watershed Enhancement Board, th
 Natural Resources Conservation Service.
 This measure was established in 2005 using the DEQ data pertinent to agriculturally dominated areas.
 Factors Affecting Results
+actual target
 ODA has worked with partners to add a strategic approach to our partnerships, education and regulatory work.  Through an effort called Coordinated Streamside Management, ODA works with
 partners to identify small watersheds for focused outreach, regulatory work, technical and financial assistance, and long-term monitoring.  ODA assesses ag lands and based on opportunities for
 improvement, pursues voluntary and regulatory measures to achieve compliance with water quality rules and the attainment of water quality goals. Drier spring conditions affected water quality in
@@ -595,6 +640,7 @@ TBD
 90%
 90%
 How Are We Doing
+actual target
 ODA’s mission is to ensure healthy natural resources, environment, and economy for Oregonians now and in the future through inspection and certification, regulation, and promotion of agriculture
 and food. ODA’s strategy is to employ core values that guide the actions of employees as they carry out the mission of the agency in a way that provides customer satisfaction. ODA conducts its
 customer survey through a convenience sample of individuals (complier, consumer and constituent) who have had recent contact with the agency. The survey is conducted for three months, during

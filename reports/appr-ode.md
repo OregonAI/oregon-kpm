@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODE.pdf
 source_filename: APPR_ODE.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 304576a238cdb8fe65f749ab6fe0d3b0f348aa85c0bec1c3cd2a4f66bba7c41d
+source_sha256: eb7aa8a8d6b1e0b0e154e3fd0c4bed3488704520f8afe51b1882c98db8208b2e
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,16 +63,26 @@ Reporting Year 2018
 Published: 9/28/2018 3:27:30 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 QUALITY LEARNING ENVIRONMENTS - Increase the number of early learning and development programs participating in the statewide Quality Rating and Improvement System
+2
 QUALITY LEARNING ENVIRONMENTS - Increase the percentage of high quality early learning and development programs as measured by the statewide Quality Rating and Improvement System (rated as 3, 4, or 5 star)
+3
 KINDERGARTEN ASSESSMENT - Increase performance of entering kindergarten children on the Kindergarten Assessment
+4
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade reading
+5
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+6
 HIGH SCHOOL COMPLETION - Percentage of students who complete high school within four years
+7
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+8
 PRIORITY AND FOCUS SCHOOLS - Percentage of priority and focus schools achieving sufficient growth for all students such that they would no longer be identified as a priority and focus school based on the criteria used for their original
 identification
+9
 HIGH QUALITY STAFF - Percentage of ODE staff performing at or above standard on evaluation
+10
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -120,6 +130,8 @@ Actual
 No Data
 No Data
 Target
+656
+750
 1,500
 1,675
 1,675
@@ -131,6 +143,7 @@ This stabilization of numbers is to be expected as the focus in the last year is
 additional support and time to increase their documented quality. In addition, there has not been an increase in resources to add additional Quality Improvement Specialists to work with more
 programs. Spark is also undergoing a revision porcess which has resulted in some programs waiting to complete their documentation until the revisions are rolled out. Finally, the vast majority of
 Head Start programs have achieved the highest rating therefore there is little change or additions expected in this large category of providers.
+actual target
 KPM #2
 QUALITY LEARNING ENVIRONMENTS - Increase the percentage of high quality early learning and development programs as measured by the statewide Quality Rating and Improvement
 System (rated as 3, 4, or 5 star)
@@ -166,6 +179,7 @@ Spark has a streamlined, supported mechanism for rated programs to resubmit thei
 Commitment to Quality and 3 star categories, there is much potential for programs to resubmit for higher ratings. These traditional child care programs moving to 4 or 5 star is where much of the
 growth is seen. In addition, there has not been an increase in resources to add additional Quality Improvement Specialists to work with more programs. Spark is also undergoing a revision process
 which ahs resulted in some programs waiting to complete their documentation until the revisions are rolled out. However, programs already engaged in Spark seem to be moving up.
+actual target
 nd
 KPM #3
 KINDERGARTEN ASSESSMENT - Increase performance of entering kindergarten children on the Kindergarten Assessment
@@ -256,6 +270,7 @@ TBD
 95%
 95%
 How Are We Doing
+actual target
 Over the last two years, the Oregon Department of Education and the Early Learning Division have shifted how we measure the Kindergarten Assessment Outcomes. The rationale behind this
 change is to better align with the change in the Early Literacy measures and allow for the use of interpretive guidance. By taking a deeper look at what the data is telling us, we are able to provide
 better outcomes for students entering kindergarten.
@@ -350,6 +365,7 @@ Implementation of more rigorous ELA standards and assessment
 : Oregon’s statewide summative ELA assessment administered annually at grades 3 – 8 and 11 moves beyond using
 rote memorization to complete typical fill in the bubble multiple choice tests. Students are asked to write, reason, think critically, and solve multi-step problems.  The assessment better reflects
 real world problem-solving and is well aligned to the rigorous standards Oregon educators have been implementing in their classrooms over the past seven years.  Like the assessments,
+actual target
 these rigorous standards are designed to ensure students are ready for college and career by the time they graduate high school.  These shifts have resulted in a need for change in our
 instructional strategies, and learning routines.  This past year ODE has implemented several resources to help align our efforts, and help with the implementation of these standards and best
 practices.  As these new systems and strategies continue to be implemented, we hope to see the fruits of these efforts in future assessment results:
@@ -466,6 +482,7 @@ ODE created guidance and a self-assessment system for districts to use as they a
 ODE partnered with the Confederation of Oregon School Administrators and Stand for Children to support trainings and sharing of practices from districts in Oregon implementing 9
 grade
 on track systems.
+actual target
 th
 th
 ODE provided support for local districts to improve engaging math and science programs through grants such as: Math in Real Life, Adaptive Math, and First Robotics;
@@ -545,6 +562,7 @@ students of color graduated in the four-year cohort in 2016-17, up from 63.7% in
 14.
 It is important to note that not all those who do not graduate in four years drop out of school. Many go on to a fifth year or earn GED credentials.
 Factors Affecting Results
+actual target
 ODE has begun implementation this year of a comprehensive plan to address chronic absenteeism, backed by a $7.4 million investment by the 2017 Legislature. ODE will also expand access to
 career and technical education (CTE) and other hands-on learning experiences, put best practices in place system wide, and help districts implement counseling programs and early indicator and
 intervention systems. Students in Career and Technical Education (CTE) courses have a far higher graduation rate than the state average.
@@ -643,6 +661,7 @@ A number of factors affect the college participation and success of Oregon high 
 early grades.  A number of other factors, however, also affect the rate at which students enter college and the success they have there, including the impact students’ financial and family
 circumstances has on their ability to attend college and to remain there once they start. In addition, college attendance rates are sensitive to labor market conditions, with fewer students enrolling in
 college when job prospects are better in a growing economy.
+actual target
 KPM #8
 PRIORITY AND FOCUS SCHOOLS - Percentage of priority and focus schools achieving sufficient growth for all students such that they would no longer be identified as a priority and focus
 school based on the criteria used for their original identification
@@ -677,6 +696,7 @@ districts with identified schools will be responsible for developing, implementi
 identified schools. This shift will improve statewide capacity for supporting schools and will provide better mechanisms for monitoring improvement plans and improved outcomes for Oregon's
 students.
 Factors Affecting Results
+actual target
 KPM #9
 HIGH QUALITY STAFF - Percentage of ODE staff performing at or above standard on evaluation
 Data Collection Period: Jul 01
@@ -704,6 +724,7 @@ Target
 How Are We Doing
 Data is not currently available for this measure.
 Factors Affecting Results
+actual target
 KPM #10
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Data Collection Period: Dec 01
@@ -793,6 +814,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 ODE completed its 2017 customer satisfaction survey in January 2018. Although ODE did not meet its increased target of 85 percent rating ODE’s customer service as good or excellent, ODE’s
 2017 ratings generally represent a trend of continuous improvement since 2007, the first year in which ODE administered a customer service survey. Helpfulness remains ODE’s highest rated
 service criteria, with 81 percent of respondents rating ODE as good or excellent. Timeliness remains ODE’s lowest rated service criteria, holding steady with 68 percent of respondents rating ODE

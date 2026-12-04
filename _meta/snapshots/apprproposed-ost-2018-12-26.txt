@@ -4,18 +4,29 @@ Reporting Year 2018
 Published: 12/26/2018 1:57:19 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon Public Employees Retirement Fund Net Performance of 5-Year Rolling Average Compared to Policy Benchmark -
+2
 Common School Fund Net Performance of 5-Year Rolling Average Compared to Policy Benchmark. -
+3
 Oregon Short-Term Fund Returns Compared to Benchmark -
+4
 Expense to Assets Ratio for the Oregon Short-Term Fund -
+5
 Local Government Participation in the Oregon Short-Term Fund -
+6
 Banking Services
 - Average Cost per Transaction
+7
 Oregon School Bond Guaranty Program Bonds Outstanding -
+8
 Number of Oregon 529 College Savings Network Accounts -
+9
 Percentage of Minors (under age 25) with 529 College Savings Network Accounts -
+10
 Oregon Debt Issuance Activity -
 Levels of Transaction Volume and Total State Government Debt Outstanding by Fiscal Year
+11
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
@@ -81,6 +92,7 @@ opportunities and also in terms of heightened risk management considerations and
 Consistent with its fiduciary duty, the OIC has directed OST investment staff to diversify OPERF among multiple asset classes, geographies and strategies, including a substantial and peer-leading
 commitment to private market and other alternative investments. Deliberate and broad diversification is designed to maximize risk-adjusted, long-term investment returns, and OPERF’s historically
 strong performance record, which has significantly reduced contribution obligations for Oregon taxpayers and businesses, is testament to the success of this approach.
+actual target
 th
 Current economic and financial conditions are historically unique and present, relative to the OIC’s mission and fiduciary responsibilities, an unprecedented set of investment and governance
 challenges. Although U.S. interest rates have risen, international interest rates remain near historic lows. U.S. public equity markets continue to trade at all-time highs, while international public
@@ -127,6 +139,7 @@ opportunities and also in terms of heightened risk management considerations and
 investment staff to diversify CSF among multiple asset classes, geographies and strategies including allocations to select private market investments. Deliberate and broad diversification is
 designed to maximize risk-adjusted, long-term investment returns for CSF, and its historically strong performance record is testament to the success of this approach.
 Current economic and financial conditions are historically unique and present, relative to the OIC’s mission and fiduciary responsibilities, an unprecedented set of investment and governance
+actual target
 th
 challenges. Although U.S. interest rates have risen, international interest rates remain near historic lows. U.S. public equity markets continue to trade at all-time highs, while international public
 equity markets, led by those in emerging countries, have delivered strong performance recently due to improving global economic growth prospects. Yields on liquid, high-quality investments remain
@@ -166,6 +179,7 @@ Fund investments with original maturities greater than three months are marked-t
 2017, the Federal Reserve’s Federal Open Market Committee increased the target Federal Funds three times which moved its corresponding target rate to 1.25-1.50%. This increase benefitted the
 Oregon Short Term Fund by providing incrementally higher front-end interest rates enabling the fund to earn a greater return in 2017 than has been achievable in the past several years. According
 to Federal Open Market Committee member forecasts, continued increases in the Federal Funds rate are expected which should increase payments to fund participants in the year ahead.
+actual target
 KPM #4
 Expense to Assets Ratio for the Oregon Short-Term Fund -
 Data Collection Period: Jan 01
@@ -196,6 +210,7 @@ cash management services to state agencies and local governments. In 2017, annua
 average of 0.18%.
 Factors Affecting Results
 The Oregon Short Term Fund is operated not-for-profit and as such provides services at a lower cost than external, for-profit commercial enterprises.
+actual target
 KPM #5
 Local Government Participation in the Oregon Short-Term Fund -
 Data Collection Period: Jul 01
@@ -234,9 +249,12 @@ Year
 Participants
 Participation Rate
 2006
+967
 63%
 2007
+982
 64%
+actual target
 2008
 1,003
 65%
@@ -247,20 +265,28 @@ Participation Rate
 1,003
 65%
 2011
+990
 64%
 2012
+985
 64%
 2013
+979
 63%
 2014
+991
 64%
 2015
+992
 64%
 2016
+995
 64%
 2017
+995
 64%
 2018
+997
 64%
 Year
 Participants
@@ -297,6 +323,7 @@ Factors Affecting Results
 As part of the Cash Management Improvement & Renewal Program (CMIRP), Treasury is in the midst of transitioning ACH and wire transfer services to a new financial services provider. Our goal in
 this effort is to mitigate risk, and better support contingency planning and readiness, while striving to continue to provide low cost services to customers. As we pursue changes in this area, impacts
 to cost per transaction may occur, including potential for some increase overall. Notwithstanding these potential impacts, Treasury expects to meet or beat the target moving forward.
+actual target
 KPM #7
 Oregon School Bond Guaranty Program Bonds Outstanding -
 Data Collection Period: Jul 01
@@ -329,6 +356,7 @@ Factors Affecting Results
 The amount of debt outstanding for Oregon State Bond Guaranty participants is determined by many factors, including the number and size of new district general obligation borrowings, which in
 turn is determined by the ability of various districts to receive voter authorization for the sale of general obligation bonds for their projects. In addition, districts will only use this program if their
 general obligation credit rating is lower than the State’s general obligation rating, as the guaranty allows them to sell their bonds at lower interest rates than would otherwise be available to them.
+actual target
 KPM #8
 Number of Oregon 529 College Savings Network Accounts -
 Data Collection Period: Jul 01
@@ -358,6 +386,7 @@ The goal of KPM 8 to track growth in the number of 529 college savings accounts 
 continue to grow at a steady pace, and the expectation, based on historical performance, is for continued growth.
 Factors Affecting Results
 The economy, unemployment, the financial markets, and an insufficient and outdated state tax deduction will affect overall results.
+actual target
 KPM #9
 Percentage of Minors (under age 25) with 529 College Savings Network Accounts -
 Data Collection Period: Jul 01
@@ -391,6 +420,7 @@ Portland State, who defined a minor as under 25 years of age.  Therefore, the 20
 title from the legislature to remove the reference to ‘under age 25’ and will adjust the historical percentages accordingly in upcoming iterations of this report.
 Factors Affecting Results
 The economy, unemployment, the financial markets, and the lack of a meaningful and targeted state tax credit for low income Oregonians will affect overall results.
+actual target
 KPM #10
 Oregon Debt Issuance Activity -
 Levels of Transaction Volume and Total State Government Debt Outstanding by Fiscal Year
@@ -438,6 +468,7 @@ Factors Affecting Results
 The improved state economy and revenue picture has allowed the state to step up its capital project renewal and replacement efforts while still remaining within prudent overall state debt limits.
 Growth in local government debt reflect this trend as well, as there has been a steady increase in the amount of voter approved school district general obligation bonds issued to meet the facility
 improvement and infrastructure needs of the state’s growing population.
+actual target
 KPM #11
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -529,6 +560,7 @@ TBD
 TBD
 TBD
 How Are We Doing
+actual target
 The goal of KPM 11 is to maintain a high level of customer satisfaction. Targets have been established at the 100% level in all categories. While this may not be possible, the target offers stretch
 goals for the agency.
 Please note that as previously reported to the legislature, Treasury did not perform a customer service satisfaction survey in 2014 due to extenuating circumstances. Additionally, the survey

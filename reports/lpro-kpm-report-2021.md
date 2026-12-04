@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/LPRO%20KPM%20Report%20202
 source_filename: LPRO KPM Report 2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8a0ac850ad65fd7037cfb587ff649a395d6262599f14416fd66ebe5cc3a7ac88
+source_sha256: 13185edda45796592c53f3e779d1fdee82f753e5d4b6906ea891e649150a6d31
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -88,6 +88,13 @@ l
 90 91 91 7�
 ::16 ·111
 73 70
+60
+50
+40
+30
+20
+10
+0
 17 18
 Report Year
 Overall
@@ -99,6 +106,7 @@ Target
 c. Accuracy
 Actual
 Target
+19
 d. Helpfulness
 Actual
 Target
@@ -111,6 +119,7 @@ Actual
 Target
 How Are We Doing
 S8-16 I
+79
 17 18
 "' "'
 98 "
@@ -118,10 +127,12 @@ S8-16 I
 95 1
 � - ■ ia
 19 20 21
+78
 >-0
 94 9�i "
 u 8,.
 9.0
+76
 96 97.5i
 -5
 17 18 19 20 21 17 18 19 20 21
@@ -156,10 +167,13 @@ u 8,.
 94 92 6:i
 17 18 19 20 21
 C
+0
 �
 E
 e e £lil e I �
 76.92 78o"t
+71
+55
 17 18 19 20 21
 2019
 90%

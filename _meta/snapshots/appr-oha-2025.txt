@@ -4,63 +4,89 @@ Reporting Year 2025
 Published: 12/4/2025 4:42:43 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 INITIATION OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received initiation of AOD treatment within 14 days of diagnosis.
+2
 ENGAGEMENT OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received two or more services within 30 days of initiation visit.
+3
 FOLLOW-UP AFTER HOSPITALIZATION FOR MENTAL ILLNESS
 - Percentage of enrollees 6 years of age and older who were hospitalized for treatment of mental health disorders and who were seen on an outpatient basis or were in intermediate
 treatment within seven days of discharge.
+4
 MENTAL, PHYSICAL, AND DENTAL HEALTH ASSESSMENTS FOR CHILDREN IN DHS CUSTODY
 - Percentage of children in DHS custody who receive a mental, physical, and dental health assessment within 60 days of the state notifying CCOs
 that the children were placed into custody with DHS (foster care).
+5
 30 DAY ILLICIT DRUG USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used illicit drugs in the past 30 days.
+6
 30 DAY ALCOHOL USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used alcohol in the past 30 days.
+7
 ACCESS TO CARE
 - Percentage of members who responded "always" or "usually" to getting care quickly.
+8
 MEMBER SATISFACTION OF CARE
 - Composite measurement: how well doctors communicate; health plan information and customer service (Medicaid population).
+9
 RATE OF TOBACCO USE (POPULATION)
 - Rate of tobacco use among adults.
+10
 RATE OF OBESITY (POPULATION)
 - Percentage of adults who are obese among Oregonians.
+11
 CUSTOMER SERVICE - Percentage of OHA customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+12
 HEALTH EQUTY MEASURE – COMPONENT #1: MEANINGFUL LANGUAGE ACCESS TO CULTURALLY RESPONSIVE HEALTH CARE SEVICES FOR CCO MEMBERS - Component 1 is based on an annual language access self-assessment
 survey and designed to evaluate the development of structures and workflow processes to provide quality and consistent interpreter services.
+13
 HEALTH EQUITY MEASURE - COMPONENT #2: MEANINGFUL LANGUAGE ACCESS TO CULTURALLY RESPONSIVE HEALTH CARE SERVICES FOR CCO MEMBERS - Component 2 is based on the reporting of quarterly utilization data on
 interpreter services and designed to measure quality of interpreter services.
+14
 INFANT MORTALITY RATE - Numerator: # of deaths of infants <365 days of age in specified time period
 Denominator: # of live births in specified time period. Rate calculation: (Num/Denom)*1,000
+15
 REDUCTION OF SEVERE MATERNAL MORBIDITY - Numerator: # of cases of severe maternal morbidity* in specified time period Denominator: # of delivery hospitalizations in specified time period Rate calculation: (Num/Denom)*10,000 (read out as
 “[number] per 10,000 delivery hospitalizations”)
 *Note: Severe maternal morbidity cases are determined by using a validated set of ICD-10 diagnosis and procedure codes to examine hospital data.
+16
 QUALITY OF LIFE - POOR PHYSICAL HEALTH - Average number of physically unhealthy days in the past 30 among adults. Measuring health-related quality of life helps build understanding around people’s lived experience with disabilities and chronic
 diseases across the population. Self-report of days when physical health was not good is a reliable estimate of recent health status.
+17
 QUALITY OF LIFE - POOR MENTAL HEALTH - Average number of mentally unhealthy days in the past 30 days (age 18+). Measuring health-related quality of life helps build understanding around people’s lived experience with disabilities and chronic
 diseases across the population. Self-report of days when mental health was not good is a reliable estimate of recent health status.
+18
 PREMATURE DEATH - Number of years of potential life lost (YPLL) per 100,000 before age 75. Premature death is measured by summing the years between age at death and age 75 across all people who died before reaching that age. It’s a way of
 quantifying the societal impact of early deaths in a population. Causes of death that are more likely to affect younger people – such as congenital anomalies and accidental injuries – contribute to higher rates of premature death.
+19
 MORTALITY FROM DRUG OVERDOES - Number of deaths per 100,000 from drug overdoses excluding suicide. Drug overdose deaths account for a major proportion of all premature deaths and are largely preventable.
+20
 TOBACCO USE - TEENS - Percent of 11th graders who use tobacco (past 30 days). Cigarette smoking is the most common cause of preventable death and disease. It is identified as a cause of various cancers, cardiovascular disease, and respiratory
 conditions, as well as low birthweight and other adverse health outcomes. Many teen smokers become adult smokers. Measuring the prevalence of tobacco use in the youth population can alert communities to potential adverse health outcomes and
 can be valuable for assessing the need for prevention programs or the effectiveness of existing programs.
+21
 OBESITY - TEENS - Percent of 11th graders who are obese (BMI >= 95th percentile for age/sex). Obesity is the second leading cause of preventable death in Oregon. It is a major risk factor for high blood pressure, high cholesterol, diabetes, heart
 disease, and cancer. Obese teens are at an increased risk of becoming obese adults.
+22
 STATEWIDE SUSTAINABLE COST OF CARE - Comparison of health care cost changes to personal income changes. Any value 0 or higher is green because we want per capita income growth to equal or exceed per capita health care cost growth. By
 way of background, the statewide sustainable cost of care measure is a comparison between per person growth in income in Oregon and health care spending growth in Oregon. Historically, health care costs have grown faster than income and Oregon
 is trying to change that with the Cost Growth Target program and other initiatives. When the result from subtracting per person income growth minus per person health care cost growth is 0 or positive, it means income is growing at the same pace or
 faster than health care costs, which is good.
 When the measure is a negative number, it means health care costs are growing faster than income, which is not good.
+23
 OHA SUSTAINABLE COST OF CARE - Difference between real personal income and health care inflation. Any value 0 or higher is green because we want per capita income growth to equal or exceed OHA’s per person spending on PEBB, OEBB, and
 OHP. By way of background, the OHA sustainable cost of care measure is a comparison between per person growth in income in Oregon and health care spending growth for OHA’s three health programs: Oregon Health Plan, Public Employees
 Benefits and Oregon Educators Benefits. When the result from subtracting per person income growth in Oregon minus per person spending on PEBB, OEBB, and OHP is 0 or positive, it means income is growing at the same pace or faster than OHA’s
 health care costs, which is good. When the measure is a negative number, it means the cost of OHA’s three health care programs is growing faster than income, which is not good.
+24
 CRITICAL EVENTS MEETING THE 14-CALENDAR DAY TIMELINE TO PROVIDE CORRESPONDENCE TO TRIBAL LEADERS - To track compliance with the OHA Tribal Consultation Policy timelines, % of critical events meeting the timeline. Total
 number of critical events meeting the timeline/total number of identified critical events.
+25
 TRIBAL CONSULTATIONS MEETING THE 30-CALENDAR DAY TIMELINE FOR REPORTING OF OUTCOME OF CONSULTATION - To track compliance with the OHA Tribal Consultation Policy timelines, % of consultations reporting outcome within
 30 calendar days. Total number of consultations meeting reporting timeline/total number of consultations
+26
 TIMELINESS OF TRANSLATIONS DURING EMERGING PUBLIC HEALTH EVENTS - To allow for equitable access to important public health information during public health events. Meet Federal and state legal obligations to provide information in
 alternative languages and formats, including Title VI of the Civil Rights Act. Compliance with agency policies, including DHS|OHA-010-013 Alternate Formats and Language Access Services. Number of hours from Incident Manager approval of an
 important (expedited) public information document for an identified public health event to the return of translated documents to the incident’s Joint Information Center.
@@ -112,6 +138,7 @@ from 2023 to 2024 and is above the 2019 pre-pandemic rate. Data prior to 2022 ar
 Factors Affecting Results
 It is possible that the increased statewide emphasis on alcohol and drug use screening (SBIRT) due to the CCO incentive measure in 2020 resulted in an increase in initiation of alcohol and drug
 treatment, as more individuals with risky or problematic substance use are identified and referred to treatment services.
+actual target
 KPM #2
 ENGAGEMENT OF ALCOHOL AND OTHER DRUG DEPENDENCE TREATMENT
 - Percentage of members with a new episode of alcohol or other drug dependence who received two or
@@ -143,6 +170,7 @@ The percentage of members who continued their treatment was 16.5% in 2024. This 
 directly comparable due to a methodology change.
 Factors Affecting Results
 This was selected to be an incentive measure beginning in 2020, which possibly brought increased focus on this measure.
+actual target
 KPM #3
 FOLLOW-UP AFTER HOSPITALIZATION FOR MENTAL ILLNESS
 - Percentage of enrollees 6 years of age and older who were hospitalized for treatment of mental health disorders and
@@ -174,6 +202,7 @@ The percentage of members who received a follow-up visit within seven days after
 pre-pandemic rate. Results prior to 2022 are not directly comparable to later years.
 Factors Affecting Results
 Starting in 2022, this measure now aligns with HEDIS specifications, which requires services be provided by mental health providers and not be on the same day as discharge.
+actual target
 KPM #4
 MENTAL, PHYSICAL, AND DENTAL HEALTH ASSESSMENTS FOR CHILDREN IN DHS CUSTODY
 - Percentage of children in DHS custody who receive a mental, physical, and dental
@@ -204,6 +233,7 @@ How Are We Doing
 The statewide assessment rate increased slightly from 87.8% in CY2023 to 88.9% in CY2024, with the improvements seen in 10 CCOs.
 Factors Affecting Results
 CCOs continue to improve care coordination workflow and the appointment timeliness and availability for children newly entered foster care.
+actual target
 KPM #5
 30 DAY ILLICIT DRUG USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used illicit drugs in the past 30 days.
@@ -232,6 +262,7 @@ percentage of 8th graders who report using marijuana, misusing prescription opio
 administered annually starting in 2024.
 Factors Affecting Results
 This key performance measure does not account for lifetime marijuana use or prescription opioid misuse, which are more common than illicit substance uses among Oregon youth.
+actual target
 KPM #6
 30 DAY ALCOHOL USE AMONG 8TH GRADERS
 - Percentage of 8th graders who have used alcohol in the past 30 days.
@@ -261,6 +292,7 @@ related harms in Oregon.
 Factors Affecting Results
 Alcohol use and binge drinking among youth has been declining over the past decade. The COVID-19 pandemic and subsequent stay-at-home policies contributed to further declines in more recent
 years. It is yet to be seen if this measure returns to pre-pandemic levels. Use of other substances such as cannabis or new nicotine products may also have an effect on these results.
+actual target
 KPM #7
 ACCESS TO CARE
 - Percentage of members who responded "always" or "usually" to getting care quickly.
@@ -307,6 +339,7 @@ onward are not comparable to previous years. Starting in 2020, OHA refined calcu
 from the general population. Starting in 2021, we began including the oversample of target race and ethnicity groups in our results.
 Factors Affecting Results
 The COVID-19 pandemic may have affected most recent performance. This measure is included in the state's Medicaid demonstration agreement with CMS.
+actual target
 KPM #8
 MEMBER SATISFACTION OF CARE
 - Composite measurement: how well doctors communicate; health plan information and customer service (Medicaid population).
@@ -353,6 +386,7 @@ The percentage of adults who were satisfied with their child's experience of car
 ethnicity groups in our results.
 Factors Affecting Results
 The COVID-19 pandemic may have affected most recent performance. This measure is included in the state's Medicaid demonstration agreement with CMS.
+actual target
 KPM #9
 RATE OF TOBACCO USE (POPULATION)
 - Rate of tobacco use among adults.
@@ -382,6 +416,7 @@ How Are We Doing
 Also though traditional tobacco products (cigarettes and chew) have seen significant reductions, new types of nicotine are increasing.
 Factors Affecting Results
 The current measure does not fully reflect tobaccos use.  A new measure is recommended that stays current with a changing nicotine/tobacco commercial landscape.
+actual target
 KPM #10
 RATE OF OBESITY (POPULATION)
 - Percentage of adults who are obese among Oregonians.
@@ -412,6 +447,7 @@ The obesity rate continues to increase (worsen) in Oregon.
 Factors Affecting Results
 The main factor affecting Oregonian’s results is limited funds for statewide initiatives that promote healthy environments where access to physical activity is improved and barriers to nutrition security
 are reduced.
+actual target
 KPM #11
 CUSTOMER SERVICE - Percentage of OHA customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness,
 expertise, availability of information.
@@ -502,6 +538,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Overall - Results continue to be stable year over year, but we did see a slight increase from 2023 to 2024. 2024 and 2025 overall results are the same.
 Accuracy - We saw a three percent increase from 2023 to 2024 results. 2024 and 2025 are the same.
 Avail of Info - Results continue to be stable year over year, with a slight improvement over last year's results.
@@ -539,6 +576,7 @@ Factors Affecting Results
 domains; meet the minimum points and percentage score; in the measurement year.What factors are contributing to the results:(1) There were more must pass questions and attestation requirements
 for 2025 compared to 2024. The increase in questions is part of the glidepath approach to implementing this metric.(2) OHA is aligning agency-wide work to address CCO needs for this metric,
 including hiring a consultant to work with CCOs to improve their capacity to collect required data for this metric.
+actual target
 KPM #13
 HEALTH EQUITY MEASURE - COMPONENT #2: MEANINGFUL LANGUAGE ACCESS TO CULTURALLY RESPONSIVE HEALTH CARE SERVICES FOR CCO MEMBERS -
 Component 2 is based on the reporting of quarterly utilization data on interpreter services and designed to measure quality of interpreter services.
@@ -563,6 +601,7 @@ CCO performance is mixed. While all but 1 CCOs passed component 1, the overall a
 though there has been a slight improvement compared to data from their last performance in 2022.
 Factors Affecting Results
 Most CCOs are unable to consistently identify members who need interpretation services, provide them the appropriate interpretation services, and capture and report.
+actual target
 KPM #14
 INFANT MORTALITY RATE - Numerator: # of deaths of infants <365 days of age in specified time period
 Denominator: # of live births in specified time period. Rate calculation:
@@ -596,6 +635,7 @@ Results:Approximately two-thirds of infant deaths occur in the neonatal period (
 related to prematurity, congenital anomalies, and other perinatal conditions. Postneonatal mortality is mostly attributable to sudden unexpected infant death (SUID), congenital anomalies, infection,
 and injury. Inequities in infant mortality by race and ethnicity are driven by institutional and systemic racism, which lead to inequities in access to both healthcare and social determinants of health, and
 contribute to lifelong toxic stress among marginalized communities.
+actual target
 KPM #15
 REDUCTION OF SEVERE MATERNAL MORBIDITY - Numerator: # of cases of severe maternal morbidity* in specified time period Denominator: # of delivery hospitalizations in specified
 time period Rate calculation: (Num/Denom)*10,000 (read out as “[number] per 10,000 delivery hospitalizations”)
@@ -614,7 +654,10 @@ Reduction of Severe Maternal Morbidity
 Actual
 8.18
 81.80
+118
 Target
+75
+75
 How Are We Doing
 118.0 per 10,000 deliveries for calendar year 2024.
 The rate of overall severe maternal morbidity (SMM), excluding cases of blood product transfusion only, has increased from 94 per 10,000 deliveries in 2023, to 118 per 10,000 deliveries in 2024.
@@ -625,6 +668,7 @@ composite measure, two indicators with the highest incidence rates, Acute Renal 
 hospitalizations also showed significant year over year increases. Additionally, the increase in SMM in Oregon follows national trends, where significant inequities exist by race and ethnicity. The most
 recent available data for Oregon by race and ethnicity show the highest incidence of SMM among Non-Hispanic Native Hawaiian/Pacific Islander populations (114 per 10,000 delivery hospitalizations
 in 2020-2023) and the lowest incidence among Non-Hispanic White populations (77 per 10,000 delivery hospitalizations in 2020-2023).
+actual target
 KPM #16
 QUALITY OF LIFE - POOR PHYSICAL HEALTH - Average number of physically unhealthy days in the past 30 among adults. Measuring health-related quality of life helps build
 understanding around people’s lived experience with disabilities and chronic diseases across the population. Self-report of days when physical health was not good is a reliable estimate of
@@ -643,6 +687,8 @@ Actual
 3.30
 4.70
 Target
+3
+3
 How Are We Doing
 The average number of physically unhealthy days reported by Oregonians has climbed steadily from a low in 2020 (2.9 days) to the highest level in 2024 since 2010 (4.7) days. The increase puts the
 measure in the red (> 4.4 days) for the second time since 2019. The target is 3.0 days.
@@ -653,6 +699,7 @@ Factors Affecting Results
 - Access to health care
 - Health behaviors such as poor nutrition that increase prevalence of chronic disease
 - Access to quality physical and mental health care
+actual target
 KPM #17
 QUALITY OF LIFE - POOR MENTAL HEALTH - Average number of mentally unhealthy days in the past 30 days (age 18+). Measuring health-related quality of life helps build
 understanding around people’s lived experience with disabilities and chronic diseases across the population. Self-report of days when mental health was not good is a reliable estimate of
@@ -672,6 +719,9 @@ Actual
 5.70
 6.10
 Target
+3
+3
+3
 How Are We Doing
 The average number of mentally unhealthy days reported by Oregonians was the highest in 2024 than it’s been since 2010 (6.1 days vs. 4.2 days). The measure has climbed steadily since 2020 and
 has been in the red since 2016. The target is 3.1 days.
@@ -682,6 +732,7 @@ Factors Affecting Results
 - Access to quality physical and mental health care
 - Safe homes and neighborhoods
 - Living wage jobs
+actual target
 - Quality Education
 - Adverse childhood experiences
 KPM #18
@@ -709,26 +760,37 @@ Rising drug deaths and COVID started to contribute to the increasing years of po
 decreased to below the 2020 level by 2023. However, drug death-related YPLL continued to rise sharply until 2023. A decline occurred in 2024.
 Factors Affecting Results
 Leading causes of premature death in 2024
+1
 .
 Accidents​
+2
 .
 Drug overdose​
+3
 .
 Cancer​
+4
 .
 Suicide​
+5
 .
 Heart disease​
+6
 .
 Chronic liver disease and cirrhosis​
+7
 .
 Perinatal conditions​
+8
 .
 Diabetes​
+9
 .
 Congenital conditions​
+10
 .
 Homicide​
+actual target
 KPM #19
 MORTALITY FROM DRUG OVERDOES - Number of deaths per 100,000 from drug overdoses excluding suicide. Drug overdose deaths account for a major proportion of all premature
 deaths and are largely preventable.
@@ -757,6 +819,7 @@ Factors Affecting Results
 - Access to drug treatment programs and behavioral health care
 - Unsafe household storage of unused medications
 - Access to naloxone, the opioid reversal medication
+actual target
 KPM #20
 TOBACCO USE - TEENS - Percent of 11th graders who use tobacco (past 30 days). Cigarette smoking is the most common cause of preventable death and disease. It is identified as a
 cause of various cancers, cardiovascular disease, and respiratory conditions, as well as low birthweight and other adverse health outcomes. Many teen smokers become adult smokers.
@@ -785,6 +848,7 @@ Factors Affecting Results
 - Media, food and beverage industries and entertainment industries
 - Stigmatizing language, images, attitudes, policies, and weight-based discrimination
 - Parenting and feeding practices that promote healthy behaviors related to diet and physical activity
+actual target
 KPM #21
 OBESITY - TEENS - Percent of 11th graders who are obese (BMI >= 95th percentile for age/sex). Obesity is the second leading cause of preventable death in Oregon. It is a major risk
 factor for high blood pressure, high cholesterol, diabetes, heart disease, and cancer. Obese teens are at an increased risk of becoming obese adults.
@@ -812,6 +876,7 @@ Available neighborhood food choices and exercise opportunities​
 Media, food and beverage and entertainment industries​
 Stigmatizing language, images, attitudes, policies and weight-based discrimination​
 Parenting and eating practices that promote healthy behaviors related to diet and physical activity
+actual target
 KPM #22
 STATEWIDE SUSTAINABLE COST OF CARE - Comparison of health care cost changes to personal income changes. Any value 0 or higher is green because we want per capita income
 growth to equal or exceed per capita health care cost growth. By way of background, the statewide sustainable cost of care measure is a comparison between per person growth in income
@@ -832,11 +897,16 @@ Statewide Sustainable Cost of Care
 Actual
 -2.91
 -4.07
+0
 Target
+0
+0
+0
 How Are We Doing
 From 2022 to 2023, per person health care expenditures spending grew 5.2%.
 Factors Affecting Results
 Per capita income also grew by 5.2% over the same time period.
+actual target
 KPM #23
 OHA SUSTAINABLE COST OF CARE - Difference between real personal income and health care inflation. Any value 0 or higher is green because we want per capita income growth to
 equal or exceed OHA’s per person spending on PEBB, OEBB, and OHP. By way of background, the OHA sustainable cost of care measure is a comparison between per person growth in
@@ -858,12 +928,16 @@ Actual
 -2
 4.60
 Target
+0
+0
+0
 How Are We Doing
 This measure can be volatile because it reflects the relationship between two data points: the growth of personal income in Oregon and the growth of OHA’s health program costs (OHP, PEBB, and
 OEBB). The most recent data point shows that personal income growth was higher than OHA’s health program costs, which is good.
 Factors Affecting Results
 Oregon’s economic condition is a major factor that affects the results of this measure. From 2023 to 2024, Oregon’s personal income grew by 5.1%, which is large relative to previous years. The
 recent personal income growth was due to wage increases and inflationary pressures. OHA’s health program cost growth was much lower, which allowed for this measure to meet our target.
+actual target
 KPM #24
 CRITICAL EVENTS MEETING THE 14-CALENDAR DAY TIMELINE TO PROVIDE CORRESPONDENCE TO TRIBAL LEADERS - To track compliance with the OHA Tribal Consultation
 Policy timelines, % of critical events meeting the timeline. Total number of critical events meeting the timeline/total number of identified critical events.
@@ -890,6 +964,7 @@ We continue to partner with the Tribes in relationship to all the measures. We c
 Factors Affecting Results
 By measuring the time and distribution of Dear Tribal Leader Letters, we effectively support our Consultation and Confer Policy and uphold our Government to Government relationships with the nine
 Federally Recognized Tribes of Oregon and our Urban Indian Health Program.
+actual target
 KPM #25
 TRIBAL CONSULTATIONS MEETING THE 30-CALENDAR DAY TIMELINE FOR REPORTING OF OUTCOME OF CONSULTATION - To track compliance with the OHA Tribal
 Consultation Policy timelines, % of consultations reporting outcome within 30 calendar days. Total number of consultations meeting reporting timeline/total number of consultations
@@ -916,6 +991,7 @@ We continue to partner with the Tribes in relationship to all the measures. We c
 Factors Affecting Results
 By measuring the time and distribution of Dear Tribal Leader Letters, we effectively support our Consultation and Confer Policy and uphold our Government to Government relationships with the nine
 Federally Recognized Tribes of Oregon and our Urban Indian Health Program.
+actual target
 KPM #26
 TIMELINESS OF TRANSLATIONS DURING EMERGING PUBLIC HEALTH EVENTS - To allow for equitable access to important public health information during public health events. Meet
 Federal and state legal obligations to provide information in alternative languages and formats, including Title VI of the Civil Rights Act. Compliance with agency policies, including
@@ -933,9 +1009,12 @@ Report Year
 Timeliness of Translations During Emerging Public Health Events
 Actual
 100.25
+0
 Target
+2
 How Are We Doing
 While no incident management teams were stood up during this time, in Public Health programmatic work, there is an increasing emphasis on communicating with our communities in their chosen
 languages.
 Factors Affecting Results
 There were no public health emergencies during this time frame that warranted the formation of an incident management team.
+actual target

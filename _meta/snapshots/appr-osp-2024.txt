@@ -4,24 +4,34 @@ Reporting Year 2024
 Published: 12/23/2024 2:42:53 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Transportation Safety
 - Enhance transportation safety by reducing fatal crashes on state and interstate highways to fewer than 5.06 per 100,000,000 vehicle miles traveled (VMT) where the Oregon State Police (OSP) have primary responsibility.
+2
 Traffic Incident Management
 - Percent of lane blocking crashes cleared within 90 minutes.
+3
 Ignition Interlock Device Compliance - Increase compliance with the requirement of offenders to install Ignition Interlock Devices to reduce crashes and improve transportation safety on Oregon roadways.
+4
 Angler and Hunter Contacts
 - Increase interactions with anglers and hunters.
+5
 Illegal Harvest
 - Improve detection of illegally harvested non-commercial fish and wildlife.
+6
 Crime Reduction
 - Percent of major crime team call-outs resolved within 12 months from date of call-out.
+7
 Crime Reduction
 - Number of Dismantled or Disrupted Drug Trafficking Organizations (DTO's).
+8
 Forensic Analysis
 - Percentage of analytical requests completed within 30 days or less.
+9
 Criminal Justice Information Services (CJIS) Division Turnaround Time
 - Average turnaround time, from the date of receipt of manual and electronic criminal justice fingerprint cards by the CJIS Division, until the criminal justice data is posted into the
 Computerized Criminal History (CCH) Files.
+10
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
 Green
@@ -78,6 +88,7 @@ not
 have primary responsibility.  This reduced the rate of fatal crashes per 1,000,000,000 VMT from 14.33 to 10.85.  2021 calendar year data was also updated with
 revised crash data from ODOT, resulting in a minor adjustment of the rate from 10.30 to 10.76 for the 2022 report year.  Data for this KPM is sourced from ODOT Crash Analysis & Reporting Unit's
 Crash Data Viewer and Initial Fatal Crash Information Viewer online dashboards, which are preliminary and subject to change until official crash data summaries are published.
+actual target
 Factors Affecting Results
 Sworn vacancies in the Patrol Services Division in nearly every patrol office impact our ability to provide visible deterrence, education, and enforcement of violations frequently attributed to collisions.
 Recruiting for new Troopers is trending upward, so we expect improvement in visible patrols and proactive engagement around traffic safety issues.  Within OSP's control, enforcement priorities for
@@ -133,6 +144,7 @@ introduces these concepts to new officers (including all Troopers) early in thei
 Troopers also teach TIM classes to first responders around the state to enhance safe and efficient response to roadway-blocking incidents.  Advanced collision reconstruction technology and growth in
 investigative competencies are lowering on-scene investigation time.  This equipment and training were fully deployed by mid-2023 and a pre/post comparison has shown modest improvement in
 roadway clearance times in multiple outlying patrol offices.
+actual target
 KPM #3
 Ignition Interlock Device Compliance - Increase compliance with the requirement of offenders to install Ignition Interlock Devices to reduce crashes and improve transportation safety on
 Oregon roadways.
@@ -172,6 +184,7 @@ Removing IID requirements from DMV records where courts or drivers failed to not
 Identifying inconsistent communication between various courts and DMV.
 Developing and implementing an acknowledgement form for courts to provide to drivers to ensure they understand IID requirements and communicate key information to IID vendors.
 Educating partners and drivers through presentations, conferences, and meetings.
+actual target
 KPM #4
 Angler and Hunter Contacts
 - Increase interactions with anglers and hunters.
@@ -203,6 +216,7 @@ increase from previous years, exceeding calendar year 2022 contacts numbers by a
 Factors Affecting Results
 The Division has taken steps to enhance its reporting system, which was fully revamped at the start of 2022 to a web-based application. Additionally, a supervisory check piece was added to ensure
 completeness and accuracy.  With these factors in place, results will hopefully stabilize and be near or exceeding expectations in the coming years.
+actual target
 KPM #5
 Illegal Harvest
 - Improve detection of illegally harvested non-commercial fish and wildlife.
@@ -218,6 +232,7 @@ Report Year
 Illegal Harvest
 Actual
 1,317
+612
 1,073
 1,671
 Target
@@ -231,6 +246,7 @@ the target, this is an approximately 56% increase from 2022 numbers.
 Factors Affecting Results
 The Division has taken steps to enhance its reporting system, which was fully revamped at the start of 2022 to a web-based application. Additionally, a supervisory check piece was added to ensure
 completeness and accuracy. With these factors in place, results will hopefully stabilize and be near or exceeding expectations in the coming years.
+actual target
 KPM #6
 Crime Reduction
 - Percent of major crime team call-outs resolved within 12 months from date of call-out.
@@ -267,6 +283,7 @@ Factors Affecting Results
 The complex nature of major crime investigations, the availability of resources in relation to the scope of the investigation, and the geographical location of the investigative team may impact the result
 of this performance measure.  Other contributing factors are attrition to our workforce, and an increased role in Oregon's distressed timber counties.  For instance, in June 2012, the Josephine County
 Sheriff's Office began referring a large portion of all their criminal investigations.  Long term, highly complex cases contributed to narrowly missing the target in 2022.
+actual target
 KPM #7
 Crime Reduction
 - Number of Dismantled or Disrupted Drug Trafficking Organizations (DTO's).
@@ -281,7 +298,17 @@ Report Year
 2024
 Number of Drug Trafficking Organizations Dismantled / Disrupted
 Actual
+73
+29
+13
+39
+44
 Target
+35
+35
+45
+45
+45
 How Are We Doing
 The number of Drug Trafficking Organizations (DTOs) the Oregon State Police (OSP) assisted in dismantling or disrupting rose from 39 in calendar year 2022 (reported in 2023) to 44 in 2023
 (reported in 2024) just 2% short of reaching our target.  The target number of DTOs dismantled or disrupted was increased from 20 in calendar year 2017 to 45 in 2022.
@@ -293,6 +320,7 @@ In October of 2023, the Drug Enforcement Section was reorganized placing more em
 responsible for marijuana crimes were placed on multi-jurisdictional task forces better suited to pursue Drug Trafficking Organizations.
 Drug Task forces investigate street-level, mid-level, and upper-level drug organizations.  Mid to upper-level narcotic investigations, focusing on DTOs, are more complex and longer in duration while
 street level investigations tend to be direct in nature and short-term.  OSP has had a consistent, tenured presence on drug task forces statewide, particularly those larger in size, that have a greater
+actual target
 case volume and are focused on higher level illegal drug activity, which take longer to resolve. Lower KPM numbers in 2020, 2021, and 2022 can be attributed to a focus on marijuana crimes, followed
 by the Covid 19 pandemic that resulted in some Drug Enforcement detectives being reassigned to the Patrol Division, and the passage of Measure 110.
 The Drug Enforcement Section also responded to the Governor's request to assist in the Downtown Portland area to address rising overdose rates and public drug use.  In late 2023 and 2024,
@@ -337,6 +365,7 @@ The Forensic Services Division (FSD) previously requested a resetting of KPM goa
 Factors Affecting Results
 The KPM increase in 2023 was due in part to the filling of vacancies and some of those scientists subsequently completing their training programs. However, since the Forensic KPM is a lagging
 indicator, it will likely not improve as quickly as production metrics while the Division focuses on reducing the backlog. Completing backlogged cases (older than 30 days) decreases the average
+actual target
 pending age, but also negatively skews the KPM.
 Although the sub-discipline of Blood Alcohol saw a substantial KPM increase, the KPM for Toxicology as a whole essentially remained steady. Significant Toxicology resources in 2023 and 2024 were
 allocated toward training new employees, as well as creating a new a drugs-in-blood service line.
@@ -379,9 +408,15 @@ Manual Fingerprint Cards Average Turnaround (Days)
 Actual
 12.60
 1.20
+2
 0.56
 1.88
 Target
+4
+4
+4
+4
+4
 a. Electronic Fingerprint Cards Average Turnaround (Hours)
 Actual
 2.55
@@ -390,6 +425,11 @@ Actual
 0.34
 0.54
 Target
+2
+2
+2
+2
+2
 How Are We Doing
 The Oregon State Police's ability to meet this performance measure depends on heavily staff resources within the Criminal Justice Information Services (CJIS) Division.  Livescan technology and
 automated processing improvements have significantly improved our ability to meet and/or exceed the set Manual Fingerprint Cards Average Turnaround time target of 4-days and the Electronic
@@ -402,6 +442,7 @@ automatically.  101,241, or 99.8% of all automatic submissions were processed un
 (32.18 minutes).
 Factors Affecting Results
 Staffing levels, outliers, and agencies use of livescan technology have a direct effect on our performance results, as does the availability of our infrastructure systems.  All of Oregon's county jail
+actual target
 facilities use livescan technology to submit their arrest fingerprint cards, with a growing number of local police departments also acquiring livescan technology.  All agencies using livescan devices
 submit fingerprints using the automated process.  However, there continue to be instances where manually captured prints are necessary due to either an agency not having a livescan machine or
 circumstances that make a manual print necessary (i.e., nature disaster, power issues, ADA compliance, etc.).  Therefore, OSP will continue to maintain some level of accepted manual processing
@@ -472,6 +513,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Introduction
 Every two years, Oregon State Police (OSP) conducts its Customer Satisfaction Survey. This survey allows the agency to evaluate its performance with key stakeholders and collect the data required
 by the state for reporting its Key Performance Measures (KPM) #12. The KPM reporting addresses six measures with various statements, for which the stakeholders are allotted five options ranging

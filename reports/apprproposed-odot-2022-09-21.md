@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODOT_2022-09
 source_filename: APPRProposed_ODOT_2022-09-21.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 7f80afe9744c26dd96547a22e509fa272a3ac7a9fc6e9d9cfb4c9c19a16fa583
+source_sha256: a60dfc7264a2c49cf0419aa5178e0599528553d701bcc4f96359f4447b4b666d
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,20 +63,33 @@ Reporting Year 2022
 Published: 9/21/2022 11:24:58 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities and Serious Injuries Rate - Traffic Fatalities and Serious Injuries per 100 million vehicles miles traveled (VMT).
+2
 Pavement Condition - Percent of pavement centerline miles rated “fair” or better out of total centerline miles in the state highway system
+3
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+4
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+5
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+6
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+7
 Transit Rides - Average number of transit rides each year per Oregonian
+8
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+9
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+10
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+11
 Disadvantaged Business Enterprise Utilization - Percent of ODOT Awarded Contracts to Oregon Disadvantaged Business Enterprises (DBEs)
+12
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+13
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -309,7 +322,15 @@ Report Year
 2024
 Mobility
 Actual
+520
+210
+322
 Target
+540
+550
+570
+580
+580
 How Are We Doing
 There are two types of delay caused by traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion due to events
 such as traffic incidents, weather, and construction work zones. Much of the demand for transportation is influenced by economic activity, which is beyond public-sector control. However, there are
@@ -397,6 +418,11 @@ Actual
 29.30
 23.70
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 (Do not have final 2021 results at this time) Consistent with national trends, there has been a major decline in transit ridership due to the effects of COVID-19. Complete 2021 data is not yet available
 but ridership was at its lowest in the spring and summer of 2021 and appears to have increased slightly since then. Increasing ridership is an ODOT priority, but it may take several years before it

@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DLCD_2022.pdf
 source_filename: APPR_DLCD_2022.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 45904ef86d179b2e2ef881333d652e216a58147183bb4ec95235af701949a84f
+source_sha256: 5534313c761b763bbe0c765608fd4ca1d2176ca9aab8b908adc90ff0d6fa17a6
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,19 +64,30 @@ Reporting Year 2022
 Published: 2/2/2023 7:23:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT LAND SUPPLY - Percent of cities that have an adequate supply of land for industrial and other employment needs to implement their local economic development plan.
+2
 HOUSING LAND SUPPLY - Percent of cities that have an adequate supply of buildable residential land to meet housing needs.
+3
 PUBLIC FACILITIES PLANS
 - Percent of cities that have updated the local plan to include reasonable cost estimates and funding plans for sewer and water systems.
+5
 TRANSIT SUPPORTIVE LAND USE - Percent of urban areas with a population greater than 25,000 that have adopted transit supportive land use regulations.
+6
 TRANSPORTATION FACILITIES - Percent of urban areas that have updated the local plan to include reasonable cost estimates and funding plans for transportation facilities.
+9
 URBAN GROWTH BOUNDARY EXPANSION
 - Percent of land added to urban growth boundaries that is not farm or forest land.
+10
 GRANT AWARDS - Percent of local grants awarded to local governments within two months after receiving application.
+11
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 BEST PRACTICES - Percent of total best practices met by the Board.
+13
 FARM LAND - Percent of farm land zoned for exclusive farm use in 1987 that retains that zoning.
 Accounts for the conversion of EFU lands resulting from expansion of urban growth boundaries and changes in zoning.
+14
 FOREST LAND - Percent of forest land zoned for forest or mixed farm/forest use in 1987 that remains zoned for those uses. Accounts for the conversion of forest lands resulting from expansion of urban growth boundaries and changes in zoning.
 Performance Summary
 Green
@@ -127,6 +138,7 @@ seven cities passing the population threshold of 10,000 in the prior year to the
 under this KPM.  Of these seven cities, Astoria and Lincoln City are compliant under the department’s employment lands KPM.
 Portland, Warrenton, and Canby are working on updating their EOA with technical assistance from DLCD and expect to adopt new EOAs by June 2023.
 Several cities in Washington County also are currently in the process of adopting EOAs in anticipation of expansion of the semiconductor manufacturing industry.  Hillsboro, North Plains, and
+actual target
 Sherwood are each working on updating their local employment lands supply with DLCD staff assistance.
 Many cities lack staff capacity and consulting resources to prioritize EOA projects among other planning demands, especially given the current emphasis on planning for residential lands to meet
 housing demands. DLCD has proposed a 2023-25 policy option package (POP 207) with technical assistance funds to provide additional assistance to local governments.
@@ -169,6 +181,7 @@ show that 74 percent of the cities had up to date HNAs, rather than 67 percent. 
 not previously subject to the requirement to update HNAs established in ORS 197.296(2)(a)(B) with passage of HB 2003 (2019).
 The most significant factors affecting results is the lack of local government staff capacity and financial resources to complete the work. DLCD has a 2023-25 policy option package (POP 204) to
 continue the $2.5M/year for housing capacity updates, which include housing needs analyses.
+actual target
 KPM #3
 PUBLIC FACILITIES PLANS
 - Percent of cities that have updated the local plan to include reasonable cost estimates and funding plans for sewer and water systems.
@@ -208,6 +221,7 @@ Historically, department’s grant funds cannot cover all qualified and needed l
 are sometimes adopted by resolution by local governments, which does not require a comprehensive plan amendment process and subjects the adopted plan to legal challenge as a land use
 decision. Some cities receive utility services from special districts, private service providers, or regional service providers, and thus have less incentive to complete public facilities plans for the area
 within the city boundaries.
+actual target
 KPM #5
 TRANSIT SUPPORTIVE LAND USE - Percent of urban areas with a population greater than 25,000 that have adopted transit supportive land use regulations.
 Data Collection Period: Jul 01
@@ -243,6 +257,7 @@ difficult challenges. The department expects the 2022 adoption of updated rules 
 land use regulations.
 Factors Affecting Results
 Factors that have improved results in recent years include increased concerns about housing affordability, demographic changes, and the desire to reduce greenhouse gas emissions. Factors that
+actual target
 continue to make progress difficult include limited funding to update plans, the complexity and controversy often associated with planning for transit supportive land uses, and limited public
 understanding of transit and related development regulations. In 2022 the Land Conservation and Devlopment Commission amended the Transportation Planning Rules (Oregon Administrative Rules,
 chapter 660, division 12) as part of its Climate Friendly and Equitable Communities Rulemaking to increase the requirements for local transportation planning in metropolitan areas. These rules will
@@ -283,6 +298,7 @@ The commission recently adopted amendments to the Transportation Planning Rules 
 transportation system plans, thus reducing the pollution that causes global climate disruption. Most cities that are counted under this measure have adopted Transportation System Plans. There has
 not been a much change in the past few years. For the 2022 report, there are 100 cities with a population above 2,500 that have acknowledged TSPs and eight cities with a population above 2,500
 that do not have acknowledged TSPs. The eight cities that have a population above 2,500 that do not have an acknowledged TSP are: Coquille, Gervais, King City, Millersburg, Ontario, Seaside,
+actual target
 Shady Cove, and Sublimity.
 Factors Affecting Results
 The slow rate of completion in recent years is not surprising because there are very few cities that have not already adopted a TSP. Most of the remaining cities are small, with less than 4,000 in
@@ -323,6 +339,7 @@ included a single 2,181-acre expansion by Metro for four cities in the metro pla
 of the resource land that was urbanized in 2021 had been previously designated as urban reserve for the city of Central Point and for Metro but were still zoned for farm, forest, or mixed farm/forest
 use.  In 2014 the legislature approved several significant adjustments to the Metro UGB and reserve designations.  The 55% target was not met in 2021.
 While performance on this measure has varied widely from year to year depending on the number and location of expansions acknowledged, the average over the past 10 years has been 53%
+actual target
 meaning less than 55% of land added to UGBs over the past decade was converted from uses other than farm and forest zoning.
 Factors Affecting Results
 Land use decisions are subject to state statutes, planning goals, and rules design to limit the conversion of agricultural and forest lands to urban use.  Decisions to include EFU, forest, or mixed
@@ -368,6 +385,7 @@ community services division manager and the department’s regional representati
 amount of funding appropriated by the legislature for the biennium.
 The department’s streamlined system allows quick and efficient decisions on all of the grant applications, because the department has already set forth the criteria for review and department staff work
 together as a team to make prompt decisions on all of the applications.
+actual target
 KPM #11
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -452,6 +470,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Generally, survey respondents were equally satisfied with DLCD customer service in 2022 as they were in 2020. Small increases were seen in survey results related to DLCD employees’ ability to
 provide services correctly the first time, and helpfulness of employees. Small decreases were seen in survey results related to DLCD’s timeliness of service, availability of information, and overall
 quality of service. The knowledge and expertise of DLCD employees was rated as good or excellent by 86 percent of survey respondents for both biennia.
@@ -519,6 +538,7 @@ Development Commission (LCDC) defined how it will meet the established criteria.
 Administrative Services and the Legislative Fiscal Office. In September 2022, commissioners completed its best practices scorecard for fiscal year 2022.
 Factors Affecting Results
 Department policies and workflows ensure appropriate commission review and/or oversight of department mission, communication, policymaking, budget development, financial reporting, etc.
+actual target
 KPM #13
 FARM LAND - Percent of farm land zoned for exclusive farm use in 1987 that retains that zoning.
 Accounts for the conversion of EFU lands resulting from expansion of urban growth
@@ -554,6 +574,7 @@ Central Point) which are further discussed under KPM 9, ‘UGB Expansions’.   
 one resource zone for another.  Typically, a resource-to-resource zone change occurs when a landowner proposes a development opportunity that is available in one zone and not the other such as
 property that might qualify for a forest template test dwelling but is zoned as agricultural land.
 From a base of 16.1 million acres of EFU-zoned land in 1987, a total of 42,206 acres have been rezoned from EFU to other urban and rural uses through 2021.
+actual target
 This means that 99.74 percent of land zoned EFU in 1987 was still zoned EFU in 2021.  The 2021 KPM target  was met.  Of note: at the rate of rezoning of EFU lands over the past 34 years, the state
 will have lost 10 percent of its land currently zoned EFU in approximately 1,300 years.
 Factors Affecting Results
@@ -600,6 +621,7 @@ coverted from EFU meaning this does not represent a positive addition to resourc
 This target has been consistently met over time with just over 10,000 acres of forest land being removed from protective forest zoning since implementation of the program.  Prior to implementation of
 land use planning, conversion of nonfederal resource lands in Oregon was vigorous and dispersed. Since implementation, conversion in has been more directed, supporting the retention and
 functionality of resource lands for timber and farm use as well as ecosystem services (habitat, air, and water quality).  In Oregon, net average annual conversion of private resource land (as measured
+actual target
 by groundcover) declined by 54 percent after implementation of land use planning
 [1]
 .  The avoided conversion of resource lands comes with significant environmental benefits including reduced

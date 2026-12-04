@@ -4,18 +4,25 @@ Reporting Year 2021
 Published: 8/26/2021 1:14:34 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PARK VISITATION
 - Visitors per acre of Oregon Parks and Recreation Department property.
+2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
+3
 Grant Programs
 - Percent of Oregon communities that benefit from an OPRD-managed grant program.
+4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
+5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
+6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 COMMISSION BEST PRACTICES
 - Percent of total best practices met by the State Parks and Recreation Commission.
 Performance Summary
@@ -46,7 +53,17 @@ Report Year
 2021
 Visitors Per Acre of Oregon Parks and Recreation Department Property
 Actual
+467
+480
+486
+391
+493
 Target
+450
+500
+510
+450
+450
 How Are We Doing
 FY 2021 results are 493 visitors per acre, a 26.0% increase from the 391 visitors per acre in FY 2020 and above the FY 2021 target of 450. The main contributing factor to this increase is a large
 growth in visitation, with overnight and day use attendance returning to pre-COVID numbers. The Department continues to selectively purchase additional park properties in order to serve an
@@ -54,6 +71,7 @@ increasing population while maintaining a quality visitor experience. Total visi
 Factors Affecting Results
 Typically, factors affecting the numerator (visitor attendance) include weather, economic conditions, perceived attractiveness of the recreational offering, and park closures (for construction, storm
 damage, etc.), with factors affecting the denominator (acreage) including availability of land for acquisition (from willing sellers), and availability of funds for the purchase.
+actual target
 KPM #2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
@@ -92,6 +110,7 @@ The overall numbers of new designations are relatively steady in comparative sta
 cutback in staff and budget during the last fiscal year, the total number of nominations in Oregon increased from 11 for FY 2020 to 19 for FY 2021. Primary drivers for program participation included
 increasing public interest and OPRD grant-funded projects that enabled local governments to identify, document, and list properties in the National Register.
 Efforts over the last several years under the Oregon Historic Preservation Plan and Oregon Heritage Plan focused on reaching out to underrepresented populations to achieve greater geographic and
+actual target
 thematic diversity in the stories represented by our recognized historic places. This effort will continue into the next fiscal year, supported by agency grants to local jurisdictions and office-led efforts.
 The agency recently completed a study for the Oregon Trail, and will complete documents identifying properties associated with African American history and historic properties associated with the
 1930s New Deal federal programs. The agency is also supporting an effort to list four rural, historic movie theaters in Oregon using a grant from the National Park Service. These theaters are often the
@@ -130,6 +149,7 @@ All grant awards approved by the Oregon Parks and Recreation Commission are incl
 Factors Affecting Results
 Factors affecting results include the availability of grant funding, grant program requirements for local match and other local commitments, maximum allowable grant award amounts, number of grant
 applicants, and geographic distribution of grant applicants.
+actual target
 KPM #4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
@@ -163,6 +183,7 @@ growth in park acreage.
 Factors Affecting Results
 Oregon's population continues to increase at a higher rate than other states, impacting the denominator of the calculation. Acquisition of property is affected by the availability of land meeting agency
 criteria, availability of adequate department funds to purchase property, and real estate prices. The COVID-19 pandemic has also limited available funding to purchase new properties.
+actual target
 KPM #5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
@@ -198,6 +219,7 @@ two areas:
 2. Enhancements to meet future needs. The backlog reduction could be impacted by decisions to increase or decrease the focus of resources on the enhancement projects.
 The Department is evaluating the continued emphasis on buying down of the original backlog and ensuring that the priorities are the most current and necessary. Emergent maintenance issues
 continue to arise that require more immediate funding with the Department feeling this list should be evaluated and updated more frequently.
+actual target
 KPM #6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -283,6 +305,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The original data source for the KPM is no longer functioning and OPRD anticipates there won't be a working replacement until FY 2022. OPRD is in the process of identifying appropriate data
 sources including a web-based survey and other sources to capture a wide array of agency customers.
 There will be a gap in the data until the new system starts producing results.
@@ -321,3 +344,4 @@ produce a consensus report. The process for self-evaluation and discussion will 
 The first data was available in November 2007, with the most recent data applying to FY 2021.
 Factors Affecting Results
 Many measures are subjective and require experienced Commissioners to develop reasoned answers. Newly appointed Commissioners can affect results.
+actual target

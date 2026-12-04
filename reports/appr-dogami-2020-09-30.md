@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOGAMI_2020-09-30.pd
 source_filename: APPR_DOGAMI_2020-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 289fb79bc438c41fd9dff3131afd8cf828d6e66364f20904036efc1c52712f7b
+source_sha256: 9b5b9145266ebf5a20934a2e9820aa9ad31e08320cbb8cb5225cc32001698324
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,20 @@ Reporting Year 2020
 Published: 9/30/2020 1:26:27 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 HAZARD AND RISK ASSESSMENT COMPLETION - Percent of population residing in Oregon Urban Growth Boundary Areas (UGBs) that have completed geologic hazard and risk assessments that are suitable to initiate Department of Land
 Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding hazards.
+2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
+3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
+4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
 Performance Summary
@@ -119,7 +125,9 @@ KPM # 1 was legislatively approved during the 2017 Legislative Session and track
 hazard and risk assessments that are suitable to initiate Department of Land Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding
 hazards.
 The agency has completed 108% of the 2020 target.
+Factors Affecting Results
 The completion of hazard and risk assessments are dependent on funding from local, state, and federal resources.
+actual target
 KPM #2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
@@ -148,7 +156,9 @@ TBD
 How Are We Doing
 KPM # 2 was legislatively approved during the 2017 Legislative Session and tracks the completion of high resolution geologic maps in Oregon's nominal inhabited area.
 The agency has completed 98% of the 2020 target.
+Factors Affecting Results
 Creating high resolution geologic maps in nominal inhabited areas are dependent on funding from local, state, and federal resources.
+actual target
 KPM #3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01
@@ -177,7 +187,9 @@ How Are We Doing
 KPM # 3 was legislatively approved during the 2017 Legislative Session and tracks the percentage Oregon with lidar data at USGS quality level 2 or better. The agency gathered this data from July 1,
 2019 through June 30, 2020 and determined the percentage of Oregon with existing lidar data at USGS quality level 2 or better.
 The agency has completed 107% of the 2020 target.
+Factors Affecting Results
 Obtaining lidar data is dependent on funding through local, state, and federal resources.
+actual target
 KPM #4
 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
 Data Collection Period: Jul 01
@@ -208,7 +220,9 @@ mine sites inspected during the first half of the biennium is 50% of the total n
 half and second half of the biennium) is 100% of the total number of permitted mine sites. The 2020 data represents the percentage of the total number of permitted mine sites inspected during the
 first year of the biennium.
 The agency has completed 11% of the 2020 biennium target.
+Factors Affecting Results
 Completing sites inspections is dependent on funding and staffing resources.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -300,6 +314,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Based on 205 survey responses, the agency's customer service performance has improved across all areas in 2020.
 For each category, the agency has obtained:
 89% of the "Helpfulness" target in 2020;
@@ -308,6 +323,7 @@ For each category, the agency has obtained:
 90% of the "Expertise" target in 2020;
 89% of the "Availability" target in 2020; and
 89% of the "Timeliness" target in 2020.
+Factors Affecting Results
 Customer surveys responses were gathered following meetings and in response to an online survey program from geoscience stakeholders. Multiple factors can influence response rates.
 Opportunities to improve customer survey engagement is a continuing focus moving forward.
 KPM #6
@@ -343,5 +359,7 @@ periodically reviews key financial information and audit findings; 10) The Board
 controls; 12) The Board members act in accordance with their roles as public representatives; 13) The Board coordinates with others where responsibilities and interests overlap; 14) The Board
 members identify and attend appropriate training sessions; 15) The Board reviews its management practices to ensure best practices are utilized.
 The agency has completed 100% of the 2020 target.
+Factors Affecting Results
 The Board and Agency have worked diligently to formalize the standard operating policies and procedures in administration, finance, human resources and information technology. In addition, the
 Board has completed the Director's Performance Evaluation for 2020.
+actual target

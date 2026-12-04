@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBD_2017.pdf
 source_filename: APPR_OBD_2017.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 0930080338a1725eebb954b61d50e28b5c85a979a6752046334919891185a91d
+source_sha256: e5bbce387d153577c24958f3cb141424e67cdc0a4cc0a7f880173fc93b0184f3
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2017
 Published: 9/26/2017 10:41:47 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -117,6 +122,7 @@ For FY 2017 we achieved this goal. The Board's strategy is that Licensees should
 determine if the licensees are in compliance, we audit approximately 15% of all licensees to establish a baseline.
 Factors Affecting Results
 Experienced staff work closely with new staff to communicate effectively with licensees regarding their continuing education requirements.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -132,6 +138,10 @@ Report Year
 Average time to Investigate Complaints
 Actual
 8.50
+10
+12
+11
+8
 Target
 3.50
 3.50
@@ -148,6 +158,7 @@ The Board continues to see cases where the complainant has sought treatment from
 to collect patient records, information and interview the licensees involved in providing treatment.  Certain cases that have involved multiple providers along with delays from the attorneys involved,
 can also result in cases stretching on for years, instead of being resolved in a more timely manner. The Board has directed staff to hold licensees more accountable to the statutes and rules in the
 Dental Practice Act regarding cooperation and timely responses to Board requests for documentaion and information on cases.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -162,12 +173,23 @@ Report Year
 2017
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2017 we achieved our goal. The Board's strategy is that the processing of accurate and complete paperwork for the issuance of a new or renewed license, should take place in a reasonable
 period of time to fulfill one of our statutory requirements of those desiring to work in Oregon in a timely fashion.
 Factors Affecting Results
 New staff continues to be trained by long-serving staff to ensure the accurate and timely processing of applications and related paperwork.
+actual target
 KPM #4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness,
@@ -259,6 +281,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 For FY 2017 the surveys we received and complied missed our ratings goals.  In compliance with the Oregon Legislative directive, the Board utilizes a Customer Service Survey as one tool to
 determine the customer satisfaction with the accuracy of carrying out the statutory requirements of the Mission of the Board. Although targets were not met, the overall response is fairly positive,
 and we will continue to encourage people to submit surveys and we always encourage feedback from our stakeholders.
@@ -295,6 +318,7 @@ How Are We Doing
 For FY 2017 we achieved this goal. The Board is in 100% compliance with Best Practices Performance Measurements for Governing Boards and Commissions.
 Factors Affecting Results
 The Board members are engaged and dedicated to their Board responsibilities, duties and obligations.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses
