@@ -1,0 +1,946 @@
+Department of Human Services
+            Annual Performance Progress Report
+
+                    Reporting Year 2026
+
+              Published: 10/1/2026 2:44:40 PM
+ KPM #      Approved Key Performance Measures (KPMs)
+
+1          TIMELY ELIGIBILITY DETERMINATIONS FOR APD LONG TERM SERVICES AND SUPPORTS - ALL - The percentage of older adults and people with disabilities who receive timely LTSS eligibility determinations (Timely is defined as within 45 days
+           of the initial date of request for LTSS)
+2          ACCESSIBILITY OF APD LONG TERM SERVICES AND SUPPORTS - ALL - Percentage of eligible older adults and people with disabilities who receive assistance from paid caregivers
+3          TIMELY APD ABUSE INVESTIGATIONS - The percentage of abuse investigations that are initiated timely
+4          RECURRENCE OF MALTREATMENT (CW) - Of all children who were victims of a substantiated or indicated report of maltreatment during a 12-month target period, what percent were victims of another substantiated or indicated maltreatment
+           allegation within 12 months of their initial report?
+5          TIMELINESS TO PERMANENCY (CW) - Of all children who enter foster care in a target 12-month period, what percent discharged to permanency within 12 months of entering foster care
+7          REDUCTION OF RACE/ETHNICITY DISPARITIES IN LENGTH OF STAY (CW) - Outcome disparity in length of stay (reported in months) for children in substitute care by race/ethnicity
+8          CHILDREN SERVED BY CHILD WELFARE RESIDING IN PARENTAL HOME - The percentage of children served in Child Welfare on an average daily basis (in home and foster care) who were served while residing in their parent’s home
+9          TIMELY ELIGIBILITY DETERMINATION FOR ODDS SERVICES - The percentage of individuals who apply for ODDS services who are determined eligible within 90 days from application
+10         INTELLECTUAL/DEVELOPMENTAL DISABILITY DISPROPORTIONALITY (ODDS) - Percentage of IDD service recipients by race and ethnicity compared to the Oregon population race and ethnicity
+11         SUPPORTED ODDS EMPLOYMENT SERVICES TO MAINTAIN COMPETITIVE INTEGRATED EMPLOYMENT - Number of individuals in competitive integrated employment or individual supported employment
+12         ABUSE/NEGLECT OF ADULTS WITH DEVELOPMENTAL DISABILITIES (ODDS) - The percentage of substantiated abuse/neglect of adults in licensed and endorsed programs
+13         HOUSEHOLDS AT, OR ABOVE, LIVING WAGE FOUR QUARTERS AFTER LEAVING SSP PROGRAM - The median percentage of households leaving Self Sufficiency who are at, or above, a living wage four quarters out
+14         SSP PARTICIPANTS REPORTING HOUSING STABILITY - The percentage of Self Sufficiency participants who report their housing needs are fully met
+15         SSP PARTICIPANTS REPORTING FOOD SECURITY - The percentage of Self Sufficiency participants who report they did not worry about having enough food, or actually run out of food, in the past 12 months
+16         SSP PARTICIPANTS REPORTING GREATER SELF-EFFICACY - The percentage of Self Sufficiency participants who report they feel more confident in their ability to improve their current circumstances because of SSP and other services they were
+           connected to
+17         OVRS CONSUMERS WHO ARE SUCCESSFULLY EMPLOYED AT PROGRAM EXIT - The percentage of Office of Vocational Rehabilitation Services (OVRS) consumers with a goal of employment who are employed at program exit
+18         OVRS CONSUMERS EMPLOYED IN SECOND QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during second quarter following program exit
+19         OVRS CONSUMERS EMPLOYED IN FOURTH QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during fourth quarter following program exit
+20         OVRS MEDIAN QUARTERLY WAGE AT SECOND QUARTER FOLLOWING PROGRAM EXIT - Median quarterly wage at second quarter following OVRS program exit
+21         DHS CUSTOMER SATISFACTION - The percentage of customers rating their satisfaction with DHS above average, or excellent
+23         APPLICATIONS PROCESSED TIMELY - The percentage of NEW eligibility determination requests for SNAP, Medical, LTSS and ERDC services completed timely in accordance with Federal requirements.
+24         RENEWALS PROCESSED TIMELY - The percentage of RENEWAL eligibility determination requests for SNAP, Medical, LTSS and ERDC services that are received timely are processed with no break in benefits.
+25         SNAP APPLICATIONS PROCESSED ACCURATELY - The percentage of eligibility determination requests for SNAP services completed ACCURATELY.
+26         CUSTOMER SATISFACTION WITH ELIGIBILITY SERVICES PROVIDED - The percentage CUSTOMERS receiving eligibility determination services for SNAP, Medical, LTSS and ERDC rating ‘satisfactory’ services and better.
+27         SAFETY IN OREGON'S LICENSED LONGTERM CARE FACILITIES - Percentage of Long Term Care Facilities without Level 3,4 or Immediate Jeopardy (IJ) licensing violations
+                                                                                                                         red
+                                                                                                                         green
+                                                                                                                         yellow
+
+ Performance Summary                                                                                                          Green                                          Yellow                                           Red
+
+                                                                                                                          = Target to -5%                             = Target -5% to -15%                               = Target > -15%
+Summary Stats:                                                                                                                 40%                                            20%                                             40%
+KPM #1     TIMELY ELIGIBILITY DETERMINATIONS FOR APD LONG TERM SERVICES AND SUPPORTS - ALL - The percentage of older adults and people with disabilities who receive timely LTSS
+           eligibility determinations (Timely is defined as within 45 days of the initial date of request for LTSS)
+           Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                               2024                               2025                                2026
+TIMELY ELIGIBILITY DETERMINATIONS FOR APD LONG TERM SERVICES AND SUPPORTS - ALL
+Actual                                                                                                                                                                                                                        0.58%
+Target                                                                                                                                                                                     0.90%                              0.90%
+
+How Are We Doing
+Timely Eligibility Determinations for APD Long Term Services and Supports was approved as a new KPM for APD in 2025. This is the first year of reporting this data.
+
+The 2026 data is calculated from the newly available Long-Term Services and Supports (LTSS) dashboard. The data includes the length of time both financial and functional eligibility determinations
+are made. The data shows that timely eligibility determinations are below expectations. APD will use this initial baseline to identify strategies and actions that will improve our processes and support
+more timely service to the people we serve.
+
+Factors Affecting Results
+Delays in timeliness may result from system issues, disability determinations, medical documentation delays, individual’s inability to complete necessary steps, case complexities and local office
+workloads. Increased applications, higher intake volume coupled with current funding levels at 59% of the workload model also contributes to the strain in timely eligibility determinations.
+
+Untimely eligibility determinations may delay hospital discharges, jeopardize placement in long term care facilities or postpone vital in-home or community-based services to remain safe and stable. It
+is important to note that functional eligibility determinations are made by either Type B Area Agencies on Aging (AAA) or Aging and People with Disabilities office and financial eligibility determinations
+are made by either a AAA staff or Oregon Eligibility Partners (OEP) staff.
+KPM #2     ACCESSIBILITY OF APD LONG TERM SERVICES AND SUPPORTS - ALL - Percentage of eligible older adults and people with disabilities who receive assistance from paid caregivers
+           Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                               2024                              2025                              2026
+ACCESSIBILITY OF APD LONG TERM SERVICES AND SUPPORTS - ALL
+Actual                                                                                                                                                                               0.88%                              0.92%
+Target                                                                                                                                                                               0.90%                              0.90%
+
+How Are We Doing
+APD continues to make progress in ensuring access to paid caregiver services for older adults and people with disabilities. In January 2024, 85.5% of eligible consumers had access to paid
+caregivers. By January 2025, this increased to 87.7%. By February 2026, that number had grown to 91.9% of eligible consumers, now exceeding the 90% target.
+
+Factors Affecting Results
+This KPM shows whether there are sufficient caregivers available across settings to meet the needs of eligible consumers. This measure is also required in the HCBS Access rules. The upward trend
+demonstrates improvement, and the expansion of the provider workforce following the COVID-19 pandemic has been a contributing factor. APD is seeing a significant increase in consumers served
+by In-home Care Agencies (IHCA). Over the last year, the IHCA caseload has grown by 31.6%. This is likely due to both availability of caregivers through IHCAs and the ease for both the consumer
+and the case manager when a consumer receives services through an IHCA.
+
+Workforce recruitment efforts for Homecare Workers and Adult Foster Homes (AFHs) have not dramatically increased access through those service options. APD expects the new rate methodologies
+for AFHs, and Residential Care Facilities to cause a slow growth of those providers’ capacity.
+
+Results are based on February 2026 OFRA actuals in the APD Variance Report.
+
+This measure also supports compliance with federal HCBS access rule requiring timely access to caregiver services.
+KPM #3            TIMELY APD ABUSE INVESTIGATIONS - The percentage of abuse investigations that are initiated timely
+                  Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                               2024                               2025                                2026
+TIMELY APD ABUSE INVESTIGATIONS
+Actual                                                                                                              0.93%                              0.97%                               0.93%                              0.93%
+Target                                                                                                              0.95%                              0.95%                               0.95%                              0.95%
+
+How Are We Doing
+We are slightly below our target of 95%.
+
+Factors Affecting Results
+This measure is a compilation of investigation initiation timeliness data from both Adult Protective Services (APS) and the Nursing Facility Survey Unit (NFSU). Results are calculated by dividing the
+combined total number of timely intakes for both programs and dividing it by the combined total number of intakes for both programs for the given reporting period.
+
+During this reporting period, there were 22,429 investigations completed by APS (compared with 19,027 from the past reporting period, an increase of 17.9%). Of those, 22,093 (98.5%) received a
+timely response. This is a slight decrease from 98.7% during the last reporting period. Despite increases in investigations for the past four reporting periods, APS continues to exceed performance
+expectations in this area.
+
+During this 2026 reporting period, there were 1,717 Nursing Facility Complaint Intakes investigated (compared with 1449 of those from the 2025 reporting period, an 18% increase). In total, 392 (23%)
+received a timely response in accordance with the Centers for Medicare and Medicaid Services (CMS) guidelines. CMS requires NFSU to complete work in a prioritized tiered system. CMS requires
+NFSU to prioritize and complete Tier 1 at 100% prior to completing Tiers 2, 3 and 4 work. Work from Tiers 2,3, and 4 may be concurrent with Tier 1 work, however it must be completed in the priority
+sequence. These standards impact NFSU’s ability to respond timely to lower priority intakes.
+       Tier 1 work includes intakes triaged at immediate jeopardy, a 3-7 business day response, annual recertification surveys, Special Focus Facility monitoring requirements and any additional
+       requirement(s) set by CMS. For this reporting period, 100% of Tier 1 complaints received a timely response.
+Tier 2 work includes non-immediate jeopardy high intakes, requiring up to an 18 business-day response but not to average more than 15 business days. For this reporting period, 28% of Tier 2
+complaints received a timely response.
+Tier 3 work includes non-immediate jeopardy medium which is 45 calendar days. For this reporting period, 24% of Tier 3 complaints received a timely response.
+Tier 4 work includes non-immediate jeopardy low intakes which are tracked and trended and have no timeliness standards. For this reporting period,15% of Tier 4 complaints received a
+response.
+KPM #4     RECURRENCE OF MALTREATMENT (CW) - Of all children who were victims of a substantiated or indicated report of maltreatment during a 12-month target period, what percent were
+           victims of another substantiated or indicated maltreatment allegation within 12 months of their initial report?
+           Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                    2022                               2023                                2024                               2025                               2026
+RECURRENCE OF MALTREATMENT (CW)
+Actual                                                                                                                                                                                   11.60%                              12.80%
+Target                                                                                                                                                                                    9.70%                              9.70%
+
+How Are We Doing
+This is the second year that this measure is being reported as a KPM for Child Welfare, and it is a federal measure. The ongoing cross-program analysis of root cause issues impacting this key
+performance measure showed Oregon has room for improvement in gathering sufficient information for a comprehensive analysis of child safety, which impacts the safety decisions being made, and
+how well the child’s safety can be monitored so they are not subjected to another occurrence of abuse. Child Welfare adopted a Safety Action Plan to systematically address the areas needing
+improvement. Strategies included revising abuse definitions to align with statute more closely and to improve consistency in screening and assessing reports of abuse. Trainings on the revised
+definitions will begin in November 2027. The updated Mandatory Reporter Training was launched in September 2026. Other strategies in the last year were focused on reviewing the Oregon Safety
+Model, updating the training curriculum, retraining all caseworkers and supervisors in the model, and then conducting the statewide Safety Decisions and Planning in-person training, which is also
+starting in September 2026.
+
+Factors Affecting Results
+Oregon statute requires a CPS assessment for all reports of abuse, including for each incident of abuse reported. This means multiple reports of abuse to the same child victim who is disclosing
+ongoing historical abuse by the same person for different incidents get assigned as new assessments. In the data, this will look like the child has experienced re-abuse, however the abuse reported in
+the subsequent reports is historical, prior to Child Welfare involvement.
+KPM #5     TIMELINESS TO PERMANENCY (CW) - Of all children who enter foster care in a target 12-month period, what percent discharged to permanency within 12 months of entering foster care
+           Data Collection Period: Oct 01 - Sep 30
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                              2023                               2024                               2025                              2026
+Timeliness to reunification
+Actual                                                                                                                                                                                  80%                              79.30%
+Target                                                                                                                                                                                  85%                                85%
+Timeliness to guardianship
+Actual                                                                                                                                                                                  49%                              56.60%
+Target                                                                                                                                                                                  85%                                55%
+Timeliness to adoption finalization.
+Actual                                                                                                                                                                                  37%                              40.20%
+Target                                                                                                                                                                                  85%                                40%
+
+How Are We Doing
+In FFY 2025, Oregon decreased its performance by 0.49 percentage points (less than half of a percentage point) compared to FFY 2024. Oregon’s performance of 79.26% of foster children reunifying
+within 12 months of foster care entry is the second-best performance in over 10-years and is only exceeded by the previous year’s slightly better performance of 79.75%. While this does not meet the
+new target goal of 85%, this performance still demonstrates significant improvement overall.
+
+While the actual performance for FFY 2024 did not meet the target measure, the actual performance for this reporting period covering FFY 2025 increased approximately eight percentage points and
+surpassed the target measure.
+
+Previously the Child Welfare KPM related to adoption was KPM #6 “Timely Adoption Once Children Are Legally Free” and that measure’s target was exceeded the final three years before it was
+deactivated. The first year reporting this new KPM’s actual performance for adoption covering FFY 2024 was slightly more than three percentage points lower than the target. The actual performance
+for this reporting period covering FFY 2025 increased by almost four percentage points and met the target measure.
+Factors Affecting Results
+Given that the performance measure of FFY 2025 is only slightly lower than FFY 2024, this change may only reflect natural variation and may not be statistically significant. The same strategies that
+were employed in Oregon in FFY 2024 continued through FFY 2025. These included enhancing reunification efforts by focusing on engagement of families and community in child welfare safety
+planning and case planning. The In Home and Reunification Program also continued to coordinate efforts with the Continuous Quality Improvement (CQI) program, ODHS local branch staff and
+leadership to improve timely completion of case plans, increase the percentage of monthly face-to-face contacts of caseworkers with parents and improve the quality of ongoing safety plans.
+
+There were continued improvements to early case planning and family engagement supports efforts for timely reunification and other alternate permanency plans, such as guardianship. Improvements
+to guardianship processes stemming from the 2023 and 2024 workgroups detailed in the 2025 KPM reporting continue. Some changes were implemented during FFY 2025 and further changes to
+administrative rules, procedures, forms, and training materials to support implementation of additional recommendations will be final September 2026. Additional Central Office/Program Design
+support in planning for and tracking guardianship progress has been provided and will increase later in 2026 when OR-Kids Guardianship Tracking Pages are implemented. The process changes and
+related training, guidance, and case tracking are expected to continue improving Child Welfare staff’s understanding and implementation of guardianship processes so that guardianships can be
+achieved timelier and in ways that best meet the needs of young people in substitute care. The improvements are also resulting in streamlined processes and statewide consistency in implementing
+those processes.
+
+ODHS has less influence in timeliness to adoption for the period prior to a child becoming legally free for adoption as those timelines are impacted by variables for parental progress and by court
+processes, including length of time to achieve termination of parental rights and appeals of court orders. Child Welfare continues improvement efforts outlined in reporting for prior KPM #6, assessing
+and implementing ways to improve concurrent planning during early stages of case planning and tracking progress on adoption processes that can be completed concurrently with the legally freeing
+for adoption processes. Continued implementation of the “Relative Pathway” is also expected to support timeliness to achieve guardianship and adoption when reunification cannot be achieved and
+the guardian or adoptive resource is a relative.
+
+KPM #7     REDUCTION OF RACE/ETHNICITY DISPARITIES IN LENGTH OF STAY (CW) - Outcome disparity in length of stay (reported in months) for children in substitute care by race/ethnicity
+           Data Collection Period: Oct 01 - Sep 30
+
+                                                                                actual    target
+
+  Report Year                                                                 2022                              2023                              2024                              2025                              2026
+a. Non-Hispanic African American
+Actual                                                                        32.17                             34.80                             30.60                             30.40                             29.40
+Target                                                                          20                                18                                18                                18                                18
+b. Non-Hispanic Asian/Pacific Islander
+Actual                                                                        29.54                             36.20                             31.80                             25.90                             22.50
+Target                                                                          18                                18                                18                                18                                18
+c. Non-Hispanic White
+Actual                                                                        27.89                               28                              27.60                               27                              26.20
+Target                                                                          19                                18                                18                                18                                18
+d. Non-Hispanic Native American/Alaskan Native
+Actual                                                                        31.24                             25.50                             26.80                             22.70                             24.90
+Target                                                                          18                                18                                18                                18                                18
+e. Hispanic (any race)
+Actual                                                                        28.04                             30.40                             29.30                             26.80                             25.90
+Target                                                                          18                                18                                18                                18                                18
+
+How Are We Doing
+For reporting year 2026 all populations slightly decreased their average length of stay in months except for Native American/Alaskan Native children who increased by 2.2 months.  While this
+continues to represent a downward trend over the last 6 years, there is still substantial year-to-year variation.  For this reporting period, Asian/Pacific Islander children experienced the largest drop at
+3.4 months.
+Factors Affecting Results
+While the slight downward trend is encouraging, a shorter length of stay alone is not enough. Research shows that length of stay outcomes continue to be shaped by a combination of capacity, family
+needs, and access to community supports.  The strategies and processes listed in other KPMs detail the comprehensive work being done to positively impact measures that could also result in
+shortened length of stay.  Efforts such as the Relative Pathway, Guardianship Tracking Pages, Oregon’s enrollment in the federal A Home For Every Child pilot, improving on the timely completion of
+caseplans, and monitoring key metrics while continuing to recruit resource parents that reflect the population served need to progress in order to reward durable rather than premature permanency.
+ODHS and Child Welfare continue to invest in prevention services and culturally responsive supports with the goal of reducing entries into care and working to ensure that when care is needed,
+children can stay with those they know.
+KPM #8     CHILDREN SERVED BY CHILD WELFARE RESIDING IN PARENTAL HOME - The percentage of children served in Child Welfare on an average daily basis (in home and foster care) who
+           were served while residing in their parent’s home
+           Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                   2022                               2023                               2024                               2025                              2026
+CHILDREN RESIDING AT HOME IN LEAST RESTRICTIVE SETTING
+Actual                                                                         22.50%                             22.20%                            24.30%                             26.10%                             25.90%
+Target                                                                           33%                                33%                               33%                                33%                                33%
+
+How Are We Doing
+The upward movement in the percentage of children served in their parental home continued from fiscal year 2024 into fiscal year 2025, reflecting steady strengthening of Oregon’s Family
+Preservation and reunification efforts. In 2024, the measure rose to 26.1%, marking a notable increase after several years of smaller year-to-year changes. In 2025, the measure held close to that
+progress at 25.9%, demonstrating sustained performance rather than backsliding, as implementation work deepened across the state. Cohorts 1 and 2 maintained their mature practice phase while
+Cohort 3 advanced further into initial implementation, resulting in broader consistency and expanded worker competence in supporting families safely in-home. Taken together, the 2024 and 2025
+results show a stabilization of gains driven by stronger cross-program collaboration, clearer statewide practice expectations, and ongoing improvements in how teams partner with families to keep
+children safely at home.
+
+Factors Affecting Results
+Both years also highlighted persistent challenges that influenced overall progress. Oregon’s ongoing inconsistency in in-home case practice across different regions remained a key obstacle, with
+some areas still developing the confidence, tools, and staffing capacity needed to effectively manage safety within the home environment. Additionally, variability in access to community-based
+supports and differing levels of integration between Child Welfare and Self Sufficiency programs created uneven conditions for fully realizing the intended benefits of in-home work. Despite these
+challenges, the combined results from 2024 and 2025 underscore a sustained upward trajectory driven by stronger cross-program coordination, clearer practice expectations, and deeper engagement
+with families and community partners
+KPM #9     TIMELY ELIGIBILITY DETERMINATION FOR ODDS SERVICES - The percentage of individuals who apply for ODDS services who are determined eligible within 90 days from application
+           Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                     2022                                2023                               2024                                2025                                2026
+SERVICE ELIGIBILITY - ODDS
+Actual                                                                             55%                                64%                                 66%                                 67%                                69%
+Target                                                                             75%                                75%                                 75%                                 75%                                75%
+
+How Are We Doing
+       Data for each quarter is slowly improving, with less fluctuation between quarters, and annual % timely approvals is inching closer to 70%.
+Factors Affecting Results
+
+       At-large, data trends have not shifted significantly over the past five years, despite rule changes for presumptive eligibility, requiring records review for decision ready files every 30 days, and
+       training/policy updates to provide technical assistance and guidance on not delaying eligibility decisions unnecessarily.
+               We continue to see concerning priorities, organization, inefficiencies and decision-making with many CDDP’s that causes unnecessary delays in eligibility determinations with many
+               decisions taking over a year, and some taking 2+ years.
+               Not all CDDP’s are hiring eligibility specialists for all the positions they earn, creating workload issues; some CDDP’s have ES positions doing other work, which is conflicting with eligibility
+               processes and timely decisions
+               The overall statewide goal of 75% of approvals are within 90 days appears unattainable, based on the past 5 years of data trends.
+               At-large, data trends have not shifted significantly over the past five years, despite rule changes for presumptive eligibility, requiring records review for decision ready files every 30 days,
+               and training/policy updates to provide technical assistance and guidance on not delaying eligibility decisions unnecessarily.
+               We continue to see concerning priorities, organization, inefficiencies and decision-making with many CDDP’s that causes unnecessary delays in eligibility determinations with many
+               decisions taking over a year, and some taking 2+ years.
+KPM #10   INTELLECTUAL/DEVELOPMENTAL DISABILITY DISPROPORTIONALITY (ODDS) - Percentage of IDD service recipients by race and ethnicity compared to the Oregon population race
+          and ethnicity
+          Data Collection Period: Jan 01 - Dec 31
+
+                                                                        actual    target
+
+ Report Year                                                           2022                           2023                           2024                           2025                           2026
+INTELLECTUAL/DEVELOPMENTAL DISABILITY DISPROPORTIONALITY (ODDS)
+Actual
+Target                                                                                                                                                                                              1%
+a. American Indian/Alaska Native
+Actual                                                                                                                                                              2.60%                          2.75%
+Target                                                                                                                                                               1%                             1%
+b. Asian
+Actual                                                                                                                                                              0.77%                          0.76%
+Target                                                                                                                                                               1%                             1%
+c. Black
+Actual                                                                                                                                                              2.78%                          2.76%
+Target                                                                                                                                                               1%                             1%
+d. Native Hawaiian and Pacific Islander
+Actual                                                                                                                                                              1.82%                          2.11%
+Target                                                                                                                                                               1%                             1%
+e. White
+Actual                                                                                                                                                              1.05%                          1.03%
+Target                                                                                                                                                               1%                             1%
+f. Hispanic or Latina/o/x/e
+  Report Year                                                                   2022                               2023                               2024                              2025                               2026
+
+Actual                                                                                                                                                                                  0.64%                              0.68%
+Target                                                                                                                                                                                    1%                                1%
+g. More than One Race
+Actual                                                                                                                                                                                  0.56%                              0.70%
+Target                                                                                                                                                                                    1%                                1%
+
+How Are We Doing
+       As time moves forward, more REALD data is being collected and entered into the metric which leads to a clearer picture with fewer unknowns in the data.
+Factors Affecting Results
+       There have been some concerns about whether there should be any actions to categories who show over/under representation in the data. There have also been some thoughts on how to
+       better present the data for a cleaner visualization. The data steward is currently looking into updating the visuals along with looking into the viability of using initial eligibility instead of the entire
+       ODDS population in the metric.
+               ODHS has paused sharing REALD information with OHA recently and there have been questions about the future of REALD data collection.
+KPM #11     SUPPORTED ODDS EMPLOYMENT SERVICES TO MAINTAIN COMPETITIVE INTEGRATED EMPLOYMENT - Number of individuals in competitive integrated employment or individual
+            supported employment
+            Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                               actual     target
+
+  Report Year                                                                 2022                              2023                             2024                              2025                              2026
+SUPPORTED ODDS EMPLOYMENT SERVICES TO MAINTAIN COMPETITIVE INTEGRATED EMPLOYMENT
+Actual                                                                                                          1,871                            1,948                             2,017                             2,125
+Target                                                                                                          1,680                            1,760                             1,840                             2,100
+
+How Are We Doing
+       The competitive integrated employment (CIE) numbers in ODDS have exceeded goals for every period since the goals were updated
+Factors Affecting Results
+       The numbers that are reported only look at people working in CIE with employment supports from ODDS. This undercounts the total number of people working in CIE since it does not include
+       individuals working with natural supports.
+               The majority of individuals who find a job in the community start that process in Vocational Rehabilitation (VR) services and transfer to ODDS for long term employment supports. VR
+               entered into order of section in May 2025 which limits the number of people entering into an employment plan. ODDS has contingency plans for this and has opened job development in
+               its waiver. This has led to some frontloading of individuals who would have been in VR historically to be counted in ODDS CIE. Since it takes about a year for an individual to exit VR with
+               90 days of stable CIE, ODDS may start seeing little to no growth in the future.
+KPM #12      ABUSE/NEGLECT OF ADULTS WITH DEVELOPMENTAL DISABILITIES (ODDS) - The percentage of substantiated abuse/neglect of adults in licensed and endorsed programs
+             Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+ABUSE OF PEOPLE WITH DEVELOPMENTAL DISABILITIES
+Actual                                                                        1.34%                             1.67%                             1.56%                             1.86%                              1.32%
+Target                                                                        1.70%                             1.70%                             1.70%                             1.70%                              1.70%
+
+How Are We Doing
+       Over the entire period since 2019 the general trend has continued slightly downward abuse is very slightly declining for the population. The adult population receiving services in these settings
+       increased 5.3% from 2024 (9291 individuals) to 2025 (9807).  During the same period the number of adults with a substantiated abuse allegation fell from 173 to 129, a 25.4% decrease. Thus,
+       the estimate of abuse for this population declined by 0.55% from the previous year.
+               We have data on the current measure back through 2019 when the measure was 2.49%. Substantiated abuse fell significantly in 2021 as a direct impact of the COVID-19 pandemic and
+               has since then slowly increased back towards the target (1.7%) exceeding it last year for the first time since 2021, but falling below the target again with the 2025 data.
+Factors Affecting Results
+N/A
+KPM #13     HOUSEHOLDS AT, OR ABOVE, LIVING WAGE FOUR QUARTERS AFTER LEAVING SSP PROGRAM - The median percentage of households leaving Self Sufficiency who are at, or
+            above, a living wage four quarters out
+            Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                               2024                              2025                               2026
+HOUSEHOLDS AT, OR ABOVE, LIVING WAGE
+Actual                                                                         44.80%                             61.10%                            75.60%                             72.90%                             67.60%
+Target                                                                           71%                               71%                                71%                                71%                                71%
+
+How Are We Doing
+Guided by the Oregon Department of Human Services (ODHS) Equity North Star [1], the Office of Self-Sufficiency Programs (SSP) works toward a future where all who live in Oregon have the
+resources and support they need to achieve whole well-being for themselves, their families, and their communities—regardless of race, identity, or place.
+
+Our commitment to this vision is reflected in supports and services aiming to improve the economic stability of the communities we serve. Achieving a living wage is essential for maximizing human
+potential. Families whose incomes are near or below the federal poverty level often struggle to afford basic needs such as food, housing, utilities, childcare, and clothing. This measure tracks the
+median percentage of participants who earn at or above living wages four quarters after exiting any Self-Sufficiency program.
+
+This measure is based on data provided by the Oregon Employment Department (OED), which tracks participant earnings one year after exiting all SSP programs. OED’s data excludes people
+employed in the informal economy. Whether earnings reflect a living wage is determined by comparing earnings to the Washington State University Self-Sufficiency Standard for Oregon, which
+outlines income levels required to meet basic needs, with adjustments for family size and geographic location. [2]
+
+The 2026 results reflect participants who left SSP programs in State Fiscal Year 2024 and earnings during the 12-month period following their exit. The most recent data show that 67.6% of
+participants have been earning living wages after exiting SSP programs, falling slightly below the target of 71%. Performance on this measure declined compared with last year’s result of 72.9%.
+
+[1] https://www.oregon.gov/odhs/equity/Documents/odhs-equity-north-star.pdf
+
+[2] The Self-Sufficiency Standard for Oregon 2024, Center for Women’s Welfare, University of Washington. Available online at: http://selfsufficiencystandard.org/oregon
+
+Factors Affecting Results
+The declining portion of households earning a living wage after exiting SSP programs may be attributed to many factors including economic conditions, the status of the labor market, and
+macroeconomic trends such as inflation, interest rates, and capital investment. Other possible factors include the declining value of supports SSP provides as benefit limits continue to not keep up with
+inflation, eroding their capacity to help people overcome challenges they face.
+
+ODHS continues to refine its role within the Oregon Workforce System, fostering stronger partnerships and enhancing service delivery. Through expanded data-sharing agreements, such as those
+with OED regarding Supplemental Nutrition Assistance Program (SNAP) employment plans, the department aims to further integrate services and improve outcomes.
+
+Looking ahead, SSP will continue to focus on building partnerships and responding to community feedback, ensuring that programmatic efforts continue to support families on the path to self-
+sufficiency and living wage employment.
+
+KPM #14        SSP PARTICIPANTS REPORTING HOUSING STABILITY - The percentage of Self Sufficiency participants who report their housing needs are fully met
+               Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                                2024                               2025                               2026
+HOUSING STABILITY
+Actual                                                                           41.60%                             20.10%                               17%                               21.20%                             18.90%
+Target                                                                            25%                                 25%                                25%                                 25%                                25%
+
+How Are We Doing
+Guided by the Oregon Department of Human Services (ODHS) Equity North Star [1], the Office of Self-Sufficiency Programs (SSP) works toward a future where all who live in Oregon have the
+resources and support they need to achieve whole well-being for themselves, their families, and their communities—regardless of race, identity, or place.
+
+Our commitment to this vision is reflected in supports and services aiming to improve the economic stability of the communities we serve. Housing is a key social determinant of health and a
+foundation for successful communities [2]. Affordable and permanent housing improves the quality of life of families by leading to better health, stability, safety, and security. Where a person lives can
+even predict their life expectancy [3]. This measure tracks the percentage of households connecting to Self-Sufficiency programs who report housing stability, meaning they can pay rent/mortgage and
+utilities without difficulty.
+
+In the summer of 2026, SSP conducted a statewide voluntary survey of Supplemental Nutrition Assistance Program (SNAP) participants who applied or reapplied for benefits during the year; the
+sample includes participants in most SSP programs. The survey was accessible in six languages reflecting the most frequently preferred languages among program participants: Arabic, Russian,
+Somali, Spanish, Vietnamese, and English. Over 100,000 invitations were sent; we received 1,151 partial responses, and 4,020 respondents completed the entire survey.
+
+The survey shows a heavy majority face housing instability. Only 18.9% of respondents reported their or their families’ housing needs are fully met and they can pay rent/mortgage and utilities without
+difficulty. The result declined slightly from 2025 but demonstrate a stable trend since 2023. People with disabilities experience disproportionately lower levels of housing security (14%). A breakdown
+of housing stability rates by race/ethnicity is provided below for racial/ethnic identities that appeared frequently enough in our sample to provide meaningful insight; the Other Hispanic or Latino/a/x
+category was the only one that matched the overall average, while the other three results showed lower housing security than the overall sample.
+                                                                                                                                                  Reported
+                                                                                                                                                   Secure
+                                                                                                                             Race/Ethnicity       Housing
+                                                                                                                             American                13%
+                                                                                                                             Indian
+                                                                                                                             Mexican                 15%
+                                                                                                                             African                 10%
+                                                                                                                             American
+                                                                                                                             Other Hispanic          19%
+                                                                                                                             or Latino/a/x
+
+After respondents reported whether they had stable housing, they were asked to report what their living situation was. The most common type of living situation was unsubsidized rental housing at
+28%, with significant portions of respondents reporting they were living with family/friends (17%), living in a home or trailer they owned (14%), or living in subsidized rental housing (14%). A substantial
+portion (11%) of respondents reported experiencing homelessness of one type or another, such as living in cars or recreational vehicles, unsheltered homelessness, or living in a hotel/motel. An
+additional 5% said they were facing eviction or were about to lose their housing.
+
+Asked if there was anything else they’d like to share, many respondents provided additional details about their current or recent living situations, often noting defects or hazards in their homes or the
+high cost of rent. Many also described unstable employment, difficulty accessing safety-net programs, or ongoing struggles to meet basic needs such as food and medical care. A number of
+respondents described experiences of homelessness or crowded living situations. While several expressed hope and gratitude for the assistance they’ve received, others conveyed deep frustration,
+fear, or exhaustion with their circumstances.
+
+[1] https://www.oregon.gov/odhs/equity/Documents/odhs-equity-north-star.pdf
+
+[2] Social Determinants of Health Literature Summaries: Housing Instability. Healthy People 2030, U.S. Department of Health and Human Services Office of Disease Prevention and Health Promotion.
+Accessed September 2025, found at: https://odphp.health.gov/healthypeople/priority-areas/social-determinants-health/literature-summaries/housing-instability
+
+[3] Arias E, Escobedo LA, Kennedy J, Fu C, Cisewski J. U.S. small-area life expectancy estimates project: Methodology and results summary. National Center for Health Statistics. Vital Health Stat
+2(181). 2018. Found at: https://www.cdc.gov/nchs/data/series/sr_02/sr02_181.pdf
+
+Factors Affecting Results
+The results show a generally stable trend after a steep decline following the withdrawal of Pandemic era supports around 2022, which had pushed housing stability to unusually high levels. Housing
+stability levels from 2023 through 2026 remain relatively stable at a lower baseline. One of the biggest factors driving these results is the persistently high cost of housing in Oregon arising from the
+longstanding shortage of affordable housing.
+
+Broader economic factors such as labor-market conditions, inflation, and interest rates also contribute to families’ ability to maintain stable housing. Additional possible influences include the
+accessibility and effectiveness of safety-net programs such as state and federal housing assistance and SSP employment and training supports.
+
+Reported housing stability among people who reported having disabilities declined slightly from the prior year, reflecting ongoing accessibility issues and the higher financial burdens experienced by
+those with disabilities.
+KPM #15     SSP PARTICIPANTS REPORTING FOOD SECURITY - The percentage of Self Sufficiency participants who report they did not worry about having enough food, or actually run out of food,
+            in the past 12 months
+            Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual      target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                               2026
+FOOD SECURITY
+Actual                                                                          33.50%                               18%                              17.40%                             20.10%                             18.80%
+Target                                                                            15%                                15%                                15%                                15%                                15%
+
+How Are We Doing
+Guided by the Oregon Department of Human Services (ODHS) Equity North Star [1], the Office of Self-Sufficiency Programs (SSP) works toward a future where regardless of race, identity, or place,
+all who live in Oregon have the resources and support they need to achieve whole well-being for themselves, their families, and their communities.
+
+Our commitment to this vision is reflected in supports and services aiming to improve the economic stability of the communities we serve. SSP is dedicated to upholding this vision through supports
+and services aimed at improving the economic conditions of the communities we serve. Food security is closely tied to economic mobility, a key social determinant of health. Access to nutritious food
+is essential for babies to reach developmental milestones, support children's learning and growth, reduce the likelihood of chronic disease in adults, and help seniors maintain health and
+independence. This measure tracks the percentage of households engaging with Self-Sufficiency programs who report food security, meaning they never worry about having enough food.
+
+In the summer of 2026, SSP conducted a statewide voluntary survey of Supplemental Nutrition Assistance Program (SNAP) participants who applied or reapplied for benefits during the year; the
+sample includes participants in most SSP programs. The survey was accessible in six languages reflecting the most frequently preferred languages among program participants: Arabic, Russian,
+Somali, Spanish, Vietnamese, and English. Over 100,000 invitations were sent; we received 1,151 partial responses, and 4,020 respondents completed the entire survey.
+
+The survey revealed a heavy majority (81%) of respondents face food insecurity; just over one fifth (18.8%) of respondents reported experiencing food security. This year’s food security rate declined
+slightly from the 20.1% reported last year, continuing a stable trend since 2023, when Pandemic era supports were wound down. Among respondents who reported having any disabilities, fewer
+respondents (13.6%) reported they were food secure. A breakdown of food security rates by race/ethnicity is provided below for racial/ethnic identities that appeared frequently enough in our sample to
+provide meaningful insight; among these categories, the food security levels reported by Mexican respondents came the closest to the overall average.
+
+                                                                                                                                                  Portion
+                                                                                                                                                Reporting
+                                                                                                                                                   Food
+                                                                                                                           Race/Ethnicity        Security
+                                                                                                                           American                13%
+                                                                                                                           Indian
+                                                                                                                           Mexican                 17%
+                                                                                                                           African                 14%
+                                                                                                                           American
+                                                                                                                           Other Hispanic          16%
+                                                                                                                           or Latino/a/x
+
+To contextualize Oregon’s results, it is helpful to compare them against national trends. The United States Department of Agriculture (USDA) tracks food security nationwide and defines food security
+much more expansively, deeming households food secure if they “had access, at all times, to enough food for an active healthy life for all household members”. According to the most recent USDA
+report [2], the portion of American households who were food secure (86%) nearly matched last year’s 87% from the prior year.
+
+[1] https://www.oregon.gov/dhs/DHSNEWS/Documents/ODHS-Equity-North-Star.pdf
+
+[2] Rabbitt, M.P., Reed-Jones, M., Hales, L.J., Suttles, S., & Burke, M.P. (2025). Household food security in the United States in 2024 (Report No. ERR-358). U.S. Department of Agriculture, Economic
+Research Service. Found at: https://www.ers.usda.gov/media/9161/err-358.pdf
+
+Factors Affecting Results
+Rising food prices are likely the biggest factor impacting reported food security rates. After pandemic-era supply‑chain disruptions triggered record increases in the cost of staple foods, prices have
+continued to climb faster than overall inflation. This sustained pressure reflects a combination of ongoing inflation [3], new tariff regimes and trade policy shifts, the continued impacts of the war in
+Ukraine on global grain markets, and worldwide fuel and energy shocks linked to the war in Iran.
+
+In response, SSP continues its efforts to connect underserved populations with available resources. This includes outreach programs to educate communities about SNAP benefits, dispel
+misconceptions, and aid with applications. Collaboration with community partners remains a cornerstone of these efforts, as SSP works with over 15 agencies to expand its outreach and address
+barriers to food access.
+
+[3] U.S. Bureau of Labor Statistics: Food and beverages in the U.S. city average, all urban consumers, not seasonally adjusted. CPI-All Urban Consumers.
+KPM #16     SSP PARTICIPANTS REPORTING GREATER SELF-EFFICACY - The percentage of Self Sufficiency participants who report they feel more confident in their ability to improve their current
+            circumstances because of SSP and other services they were connected to
+            Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                    2022                                2023                               2024                               2025                               2026
+SELF-EFFICACY/HOPE
+Actual                                                                          74.20%                             51.40%                              55.70%                             49.50%                             48.70%
+Target                                                                            70%                                70%                                 70%                                75%                                75%
+
+How Are We Doing
+Guided by the Oregon Department of Human Services (ODHS) Equity North Star [1], the Office of Self-Sufficiency Programs (SSP) works toward a future where all who live in Oregon have the
+resources and support they need to achieve whole well-being for themselves, their families, and their communities—regardless of race, identity, or place.
+
+Our commitment to this vision is reflected in supports and services aiming to improve the economic stability of the communities we serve. Poverty is a complex issue that extends beyond insufficient
+income, encompassing various dimensions of deprivation [2]. Addressing these multiple dimensions is essential to helping individuals move out of poverty and achieve well-being. [3] This measure
+focuses on one aspect of poverty: participants’ perception of control over their own circumstances. Specifically, it tracks reported increases in self-efficacy and hope resulting from engagement with
+SSP and the connections SSP facilitates to other services. Self-efficacy is defined as participants having a sense of control or influence over the events and circumstances that affect them and the
+ability to act on it. Hope is defined as participants’ belief that their current circumstances will improve.
+
+In the summer of 2026, SSP conducted a statewide voluntary survey of Supplemental Nutrition Assistance Program (SNAP) participants who applied or reapplied for benefits during the year; the
+sample includes participants in most SSP programs. The survey was accessible in six languages reflecting the most frequently preferred languages among program participants: Arabic, Russian,
+Somali, Spanish, Vietnamese, and English. Over 100,000 invitations were sent; we received 1,151 partial responses, and 4,020 respondents completed the entire survey.
+
+According to the survey, about half (48.7%) of respondents reported increased confidence in their ability to improve their current circumstances due to their involvement with SSP and the services to
+which they were connected, almost unchanged from the prior year. In addition, 52.4% of respondents indicated a greater sense of hope for their future as a result of their engagement with SSP and
+the connections it facilitated to other services, tracking closely with the result 2024 (53.7%). Individuals with disabilities reported disproportionately low levels of increased confidence (41.9%) and hope
+(46.6%), tracking closely to the prior year’s results for both measures (42.9% reported increased confidence and 46.6% reported increased hope in the previous year). A breakdown by race/ethnicity of
+respondents’ reported increases in confidence and hope is provided below for racial/ethnic identities that appeared frequently enough in our sample to provide meaningful insight. With the exception of
+American Indians, whose confidence results were similar to the overall sample, respondents in the categories below reported higher increases than the overall sample in both hope and confidence as
+a result of interacting with SSP.
+
+                                                                                                                                SSP            SSP
+                                                                                                                             Increased      Increased
+                                                                                                   Race/Ethnicity          Confidence          Hope
+                                                                                              American Indian                   47%            54%
+                                                                                              Mexican                           62%            64%
+                                                                                              African American                  55%            50%
+                                                                                              Other Hispanic or                 63%            67%
+                                                                                              Latino/a/x
+
+Before ending the survey, respondents were asked if there was anything else they’d like to share. As in previous years, the final open-ended responses reveal the depth of hardship many Oregonians
+continue to face. Comments reflected hope, appreciation, frustration, distress, and/or despair, with negative feelings expressed far more frequently than positive ones. Respondents described
+profound challenges meeting basic needs such as food, housing, medical care, and transportation, alongside fears for their families’ futures. Many noted that program rules and benefit calculations
+often feel mismatched with real living costs, creating barriers to becoming or remaining stable. At the same time, respondents expressed gratitude for ODHS supports and for individual staff who
+showed compassion and diligence. Some shared hope that ODHS programs could be strengthened to better meet current needs. Overall, responses conveyed both gratitude for critical assistance and
+a clear desire for programs that are easier to access, more responsive, and better aligned with families’ realities.
+
+[1] https://www.oregon.gov/odhs/equity/Documents/odhs-equity-north-star.pdf
+
+[2] Alkire, S., Kanagaratnam, U., and Suppa, N. (2024). ‘The global Multidimensional Poverty Index (MPI) 2024 country results and methodological note’, OPHI MPI Methodological Note 58, Oxford
+Poverty and Human Development Initiative (OPHI), University of Oxford. Found at: https://ophi.org.uk/sites/default/files/2024-11/OPHI_MPI_MN_58_vs3.pdf
+
+[3] Torgerson, March 2017, “Measuring Community Action Program Impacts on Multi-Dimensional Poverty: Final Report of the Futures Project”, Oregon State University. Found at:
+https://ruralstudies.oregonstate.edu/sites/agscid7/files/rsp_1701.pdf
+
+Factors Affecting Results
+A wide array of economic, social, political, cultural, economic, and psychological factors affect people’s feelings of hope and self-efficacy, including mental health, personal finances, social
+connectedness, and even international relations and geopolitical stability. Increases in self-efficacy and hope as a result of involvement with SSP may have been more difficult to achieve than normal
+because of nationwide downward trends in hope and confidence among Americans. [1]
+
+Gallup’s national estimates continue to show that Americans’ sense of thriving remains well below pre‑pandemic peaks reflecting ongoing financial strain and uncertainty. [1] This decline reflects
+widespread financial strain and uncertainty. Rising prices have continued to erode household budgets, with recent CPI data showing annual increases in the cost of food and other essentials. [2]
+These pressures align with respondents’ descriptions of instability and difficulty meeting basic needs, helping explain why frustration and distress were so common in this year’s open‑ended
+responses.
+
+Other factors that probably contribute to these results include the polarized and hostile character of political discourse in America over the last few years and global conflicts such as the wars in
+Ukraine and Iran. Research suggests that broader political and geopolitical instability contribute to diminished hope and self‑efficacy, and how hostile or polarized political discourse can reduce
+individuals’ sense of agency and increase feelings of hopelessness. [3, 4] Such dynamics likely influenced respondents’ emotional experiences and help contextualize the lower levels of reported
+confidence and hope.
+A possible explanation for why racial/ethnic minority participants noted a bigger impact of SSP participation on their hope and confidence while people with disabilities reported a lower impact could be
+that SSP is more successful at overcoming the forces that drive racial disparities than those that drive disparities connected with living with a disability.
+
+Taken together, these national and global factors form an important backdrop for interpreting our results. Economic strain, social fragmentation, and persistent uncertainty all make it more challenging
+for families to feel confident about improving their circumstances — even when ODHS supports are helping them meet immediate needs.
+
+[1] Witters, Dan. “American Optimism Slumps to Record Low.” Gallup National Health & Well‑Being Index, 10 Feb 2026. Found at: https://news.gallup.com/poll/702125/american-optimism-slumps-
+record-low.aspx
+
+[2] U.S. Bureau of Labor Statistics. “Table 1. Consumer Price Index for All Urban Consumers (CPI‑U): U.S. city average, by expenditure category.” Economic News Release, August 2026. CPI-All
+Urban Consumers. Found at: https://www.bls.gov/news.release/cpi.t01.htm
+
+[3] Julio Torales, Iván Barrios, Michael Liebrenz, Alexander Smith, Tomás Caycho-Rodríguez, Antonio Ventriglio, João Mauricio Castaldelli-Maia, Geopolitical rhetoric as a potential psychological
+stressor: A conceptual review of mechanisms linking political discourse and population mental health, Acta Psychologica, Volume 266, 2026, Found at:
+https://www.sciencedirect.com/science/article/pii/S0001691826007341
+
+[4] Shoib, S., Rathnayake, L. C., Chandradasa, M., Zaidi, I., & Anees, T. (2026). The ripple effect: The mental health crisis in South Asia amidst the US‑Iran conflict. Geopsychiatry, 3, 100092. Found
+at: https://www.sciencedirect.com/science/article/pii/S305071382600046X
+KPM #17     OVRS CONSUMERS WHO ARE SUCCESSFULLY EMPLOYED AT PROGRAM EXIT - The percentage of Office of Vocational Rehabilitation Services (OVRS) consumers with a goal of
+            employment who are employed at program exit
+            Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+OVRS CLOSED - EMPLOYED
+Actual                                                                       52.10%                            57.20%                            54.63%                            45.50%                            40.70%
+Target                                                                         65%                               65%                               65%                               65%                               65%
+
+How Are We Doing
+VR saw a regression on this measure.
+
+Factors Affecting Results
+VR entered a process called Order of Selection in June 2025, due to limited fiscal resources available. That process limits the number of people who are served by creating a waitlist to develop new
+Individualized Plans for Employment (IPEs). As staff had smaller caseloads due to no new customers starting in IPE, they closed significantly more cases that had not been making progress. This has
+a significant impact in reducing this measure. The program anticipates that this measure will increase when caseloads are composed of current, actively participating customers and when applicants
+begin to be released from the waitlist. VR estimates that names will begin to be released from the waitlist in late calendar year 2026 or early 2027.
+KPM #18     OVRS CONSUMERS EMPLOYED IN SECOND QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during second quarter
+            following program exit
+            Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+EMPLOYMENT IN SECOND QUARTER
+Actual                                                                       52.90%                            53.80%                            58.08%                              56%                             53.70%
+Target                                                                         52%                               52%                               52%                               55%                               55%
+
+How Are We Doing
+This measure saw a reduction for this time period.
+
+Factors Affecting Results
+VR has continued to prioritize assisting customers to obtain career opportunities that will be more likely for them to maintain for the long term. Some of the activities that VR has completed to improve
+career opportunities and success include: using a Disability Innovation Fund grant called Inclusive Career Advancement Program (ICAP) that works to improve customers participation and success in
+post-secondary opportunities; new training for staff on conducting career assessment prior to identifying a career goal; and training staff to provide services to customers directly after they have
+initiated their Individualized Plan for Employment.
+KPM #19     OVRS CONSUMERS EMPLOYED IN FOURTH QUARTER FOLLOWING PROGRAM EXIT - The percentage of OVRS clients closed from plan who are employed during fourth quarter
+            following program exit
+            Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+EMPLOYMENT IN FOURTH QUARTER
+Actual                                                                        51.10%                            52.80%                            55.80%                            55.10%                              52%
+Target                                                                         52%                                52%                               52%                               52%                               55%
+
+How Are We Doing
+VR saw a slight regression for this measure.
+
+Factors Affecting Results
+This measure has a significant lag from when services are provided and is significantly impacted by larger economic realities prior to when the data is collected. So, changes in outcomes will have a
+lag from when process improvements occur. VR has initiated several initiatives to improve career opportunities and success that include: using a Disability Innovation Fund grant called Inclusive
+Career Advancement Program (ICAP) that works to improve customers participation and success in post-secondary opportunities; new training for staff on conducting career assessment prior to
+identifying a career goal; and training staff to provide services to customers directly after they have initiated their Individualized Plan for Employment.
+KPM #20      OVRS MEDIAN QUARTERLY WAGE AT SECOND QUARTER FOLLOWING PROGRAM EXIT - Median quarterly wage at second quarter following OVRS program exit
+             Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                             actual    target
+
+ Report Year                                                      2022                               2023                               2024                              2025                               2026
+MEDIAN QUARTERLY WAGE
+Actual                                                          $3,552.00                         $3,477.00                          $3,963.75                          $4,623.00                         $4,723.00
+Target                                                          $3,300.00                         $3,300.00                          $3,300.00                          $3,500.00                         $3,500.00
+
+How Are We Doing
+VR has continued to see improvements in this KPM.
+
+Factors Affecting Results
+VR has continued to see improvements in this KPM.  Additionally, VR continues to prioritize policies and procedures that improve the earnings of customers that exit the program.
+KPM #21        DHS CUSTOMER SATISFACTION - The percentage of customers rating their satisfaction with DHS above average, or excellent
+               Data Collection Period: Jan 01 - Jan 31
+
+                                                                       actual    target
+
+ Report Year                                                          2022                           2023                          2024                           2025                          2026
+Timeliness
+Actual
+Target                                                                 81%                           81%                            81%                           81%                           80%
+Accuracy
+Actual
+Target                                                                 91%                           91%                            91%                           91%                           90%
+Overall
+Actual                                                               89.50%                          76%                          76.50%                        70.90%
+Target                                                                 90%                           90%                            90%                           90%                           90%
+Helpfulness
+Actual                                                                                                                                                          70.90%                         71.90%
+Target                                                                 86%                           86%                            86%                           86%                           86%
+Expertise
+Actual
+Target                                                                 90%                           90%                            90%                           90%                           90%
+Availability of Information
+Actual
+Target                                                                 92%                           92%                            92%                           92%                           92%
+
+How Are We Doing
+NOTE: This KPM will be replaced with data from the newly launched customer service survey to be handled by the Office of Customer Experience (OCE)
+
+Guided by the Oregon Department of Human Services (ODHS) Equity North Star [1], the Office of Self-Sufficiency Programs (SSP) works toward a future where all who live in Oregon have the
+resources and support they need to achieve whole well-being for themselves, their families, and their communities—regardless of race, identity, or place.
+
+The Office of Self-Sufficiency Programs (SSP) is committed to advancing this vision by providing services and supports designed to enhance the economic stability of the communities we
+serve. Historically, SSP program participants’ level of satisfaction with several aspects of the services they received have been tracked under this measure. Since 2025, tracking for this measure has
+been limited to participants’ reports of “how helpful SSP is/has been to the participant and/or their family overall”.
+
+In the summer of 2026, SSP conducted a statewide voluntary survey of Supplemental Nutrition Assistance Program (SNAP) participants who applied or reapplied for benefits during the year; the
+sample includes participants in most SSP programs. The survey was accessible in six languages reflecting the most frequently preferred languages among program participants: Arabic, Russian,
+Somali, Spanish, Vietnamese, and English. Over 100,000 invitations were sent; we received 1,151 partial responses, and 4,020 respondents completed the entire survey.
+
+Over two thirds (71.9%) of participants reported that overall SSP has been “extremely” or “somewhat” helpful; the result tracked last year’s result closely. Individuals with disabilities reported SSP had
+been helpful at a slightly lower rate (67.5%). A breakdown by race/ethnicity of how helpful participants found participating in SSP programs is provided below for racial/ethnic identities that appeared
+frequently enough in our sample to provide meaningful insight; Mexican and Other Hispanic or Latino/a/x respondents were more likely to say SSP was helpful than the overall average, while African
+American and American Indian participants rated SSP as helpful at rates closer to the overall average.
+
+                                                                                                                                 Reporting SSP was
+                                                                                                                                somewhat/extremely
+                                                                                                  Racial/Ethnic Identity                 helpful
+                                                                                               American Indian                            73%
+                                                                                               Mexican                                    79%
+                                                                                               African American                           70%
+                                                                                               Other Hispanic or                          82%
+                                                                                               Latino/a/x
+
+[1] https://www.oregon.gov/odhs/equity/Documents/odhs-equity-north-star.pdf
+
+Factors Affecting Results
+Factors affecting participants’ feelings about the overall helpfulness of SSP programs include the inadequacy of benefit amounts, a theme that consistently emerged in customer feedback this year
+and in years past. Many survey respondents expressed frustration with how low benefit levels are, noting that they fall well short of meeting basic needs. The memory of pandemic-era benefit
+expansions may also contribute to families’ perceptions about the adequacy of benefit amounts. Additionally, the declining value of benefits given high inflation over the last several years likely
+influenced participants’ feelings of how helpful SSP programs are [1]. Inflation undermines the purchasing power of benefits even in the case of benefits that are adjusted for inflation, and low-income
+families are disproportionately impacted [2]. Because families already face tight budgets, even small reductions in purchasing power significantly affect how helpful they perceive ODHS supports to
+be.
+
+Financial strain was a recurring theme in open-ended comments, with participants highlighting that inadequate benefits leave them struggling to maintain housing stability, cover utility bills, and achieve
+overall financial security and well-being. Respondents with dependents, particularly parents, expressed heightened concerns over food affordability and the broader impact of insufficient benefits on
+their families' well-being.
+
+Other factors influencing feelings about the overall helpfulness of SSP programs likely include the accuracy of benefit determinations, whether participants felt they were treated respectfully, the
+availability and responsiveness of ODHS staff, and the level of clarity, accuracy, and timeliness of information received from ODHS about benefits and/or participant obligations.
+
+ODHS is committed to enhancing the customer service experience by improving communication between participants and staff. Clear and consistent information is essential, particularly in
+helping navigating complexity regarding how benefits are calculated and ensuring staff are equipped to and provide helpful guidance to the greatest extent possible. Additionally, fostering more
+responsive and empathetic interactions will be key to building trust and ensuring participants feel heard and supported throughout their engagement with ODHS services. By focusing on these
+customer service improvements, ODHS aims to not only meet participants' immediate needs but also enhance their overall experience with the program.
+
+[1] U.S. Bureau of Labor Statistics: Food and beverages in the U.S. city average, all urban consumers, not seasonally adjusted. CPI-All Urban Consumers.
+
+[2] Acs, Wheaton (2003). Inflation, Public Supports, and Families with Low Incomes, Urban Institute. Found at: https://www.urban.org/research/publication/inflation-public-supports-and-families-low-
+incomes
+KPM #23     APPLICATIONS PROCESSED TIMELY - The percentage of NEW eligibility determination requests for SNAP, Medical, LTSS and ERDC services completed timely in accordance with
+            Federal requirements.
+            Data Collection Period: Jan 01 - Dec 31
+
+                                                                               actual     target
+
+  Report Year                                                                 2022                             2023                              2024                              2025                             2026
+a. SNAP
+Actual                                                                                                                                                                            0.94%                             0.92%
+Target                                                                                                                                                                            0.95%                             0.95%
+b. Medical
+Actual                                                                                                                                                                            0.90%                             0.91%
+Target                                                                                                                                                                            0.95%                             0.95%
+c. LTSS
+Actual                                                                                                                                                                                                              0.32%
+Target                                                                                                                                                                                                              0.95%
+d. ERDC
+Actual                                                                                                                                                                            0.99%                             0.97%
+Target                                                                                                                                                                            0.95%                             0.95%
+
+How Are We Doing
+For January-August 2026, ERDC exceeded the 95% target at 97.40%. SNAP was 92.00% and Medical was 91.40%. Compared with 2025, SNAP declined 1.50 percentage points, Medical increased
+0.20 points, and ERDC declined 0.60 points while remaining above target. LTSS was 32.40%; its 2025 result of 32.80% covers July-December only and should be interpreted cautiously.
+
+Factors Affecting Results
+Application timeliness is affected by workload volume, case complexity, required verification, staffing capacity, and system and workflow conditions. OEP continues to monitor pending work and
+strengthen real-time processing, workload management, and staff supports. The limited 2025 LTSS collection period affects year-over-year comparability for that program.
+KPM #24    RENEWALS PROCESSED TIMELY - The percentage of RENEWAL eligibility determination requests for SNAP, Medical, LTSS and ERDC services that are received timely are processed
+           with no break in benefits.
+           Data Collection Period: Jan 01 - Dec 31
+
+                                                                            actual    target
+
+ Report Year                                                               2022                            2023                            2024                             2025                            2026
+a. SNAP
+Actual                                                                                                                                                                     0.90%
+Target                                                                                                                                                                     0.95%                            0.95%
+b. Medical
+Actual                                                                                                                                                                     0.99%
+Target                                                                                                                                                                     0.95%                            0.95%
+c. LTSS
+Actual
+Target                                                                                                                                                                                                      0.95%
+d. ERDC
+Actual                                                                                                                                                                     0.92%
+Target                                                                                                                                                                     0.95%                            0.95%
+
+How Are We Doing
+Factors Affecting Results
+KPM #25        SNAP APPLICATIONS PROCESSED ACCURATELY - The percentage of eligibility determination requests for SNAP services completed ACCURATELY.
+               Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                               2026
+SNAP APPLICATIONS PROCESSED ACCURATELY
+Actual                                                                                                                                                                                   0.87%                              87.92%
+Target                                                                                                                                                                                   0.94%                              0.94%
+
+How Are We Doing
+Oregon's SNAP application accuracy rate increased significantly over the last five years. While FFY 26 is still in process the most recent Quality Control (QC) data from Apr 2026 shows that the
+Oregon Eligibility Partnership (OEP) reached 87.92% accuracy to date, the highest result in the five-year reporting period. This is an increase of 2.06 percentage points from 2025 and 10.91
+percentage points from 2022. The overall trend is positive; however, the 2026 result remains 6.08 percentage points below the 94% target. Continued improvement is needed to close the remaining
+gap and sustain accurate, timely eligibility decisions for Oregon families.
+
+Factors Affecting Results
+Improvement coincides with OEP's expanded use of targeted quality reviews, root-cause analysis, accuracy-focused training, and coaching resources. Predictive analytics directs post-authorization
+reviews to higher-risk cases, while statewide reporting and dashboards help leaders focus support on recurring errors. Results continue to be affected by the complexity of SNAP eligibility
+determinations, including income verification, household composition, shelter and utility expenses, policy application, documentation, workload pressures, and the time available for staff to complete
+training and receive feedback. Pre-authorization review work is intended to identify and correct errors before benefits are issued.
+KPM #26     CUSTOMER SATISFACTION WITH ELIGIBILITY SERVICES PROVIDED - The percentage CUSTOMERS receiving eligibility determination services for SNAP, Medical, LTSS and ERDC
+            rating ‘satisfactory’ services and better.
+            Data Collection Period: Jan 01 - Jan 01
+
+                                                                              actual    target
+
+  Report Year                                                               2022                             2023                             2024                              2025                             2026
+a. SNAP
+Actual
+Target                                                                                                                                                                                                          0.85%
+b. Medical
+Actual
+Target                                                                                                                                                                                                          0.85%
+c. LTSS
+Actual
+Target                                                                                                                                                                                                          0.85%
+d. ERDC
+Actual
+Target                                                                                                                                                                                                          0.85%
+
+How Are We Doing
+OEP currently does not have customer satisfaction data broken out by program (SNAP, Medical, LTSS, ERDC). The ODHS Data Office is working on an agency wide customer satisfaction survey that
+will incorporate OEP, and the other programs.
+
+Factors Affecting Results
+N/A
+KPM #27      SAFETY IN OREGON'S LICENSED LONGTERM CARE FACILITIES - Percentage of Long Term Care Facilities without Level 3,4 or Immediate Jeopardy (IJ) licensing violations
+             Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                   actual      target
+
+  Report Year                                                                     2022                                2023                               2024                                2025                               2026
+Safety in Oregon’s licensed long term care facilities
+Actual                                                                                                                                                                                       66%                                 83%
+Target                                                                                                                                                                                       90%                                 90%
+
+How Are We Doing
+We are seeing positive movement in the second year of reporting on the Safety in Oregon's licensed Long Term Care Facilities KPM. Overall performance improved by 17% compared to last year's
+results.
+
+The total average across all facility types that had no Level 3,4 or IJ citations = 83%
+
+Total average for all facilities with at least one level 3, 4 or IJ citation = 17%
+
+Current results remain 7% below the desired goal of 90% of facilities with without level 3,4 or IJ citations.
+
+Data by facility type continues to show variation in performance and details are provided below:
+
+· Assisted Living Facilities (ALF): Of the 242 facilities reviewed, 81% had no level 3,4 or IJ citations and 19% had at least one.
+
+· Residential Care Facilities (RCF): Of the 337 facilities reviewed, 87 % had no level 3,4 or IJ citations and 13 % had at least one.
+· Nursing Facilities (NF): Of the 128 facilities, 79% had no level 3,4 or IJ citations and 21% had at least one.
+
+Factors Affecting Results
+In 2025, the Legislature approved this as a new KPM for APD and passed SB 739, adding regulatory tools and staffing to strengthen oversight. An external assessment also identified efficiency
+opportunities. APD expanded its Safety Initiative Plan to include a set of actions that are now showing positive early results.
+
+APD Safety & Regulatory Program implemented several key improvements:
+
+· Launched a coordinated leadership review process for serious incidents.
+
+· Updated and clarified Immediate Jeopardy protocols for facilities.
+
+· Reorganized and expanded the Licensing Complaint unit to improve responsiveness and technical support.
+
+· Increased proactive monitoring of facilities with recurring licensing complaints.
+
+· Improved Adult Protective Services (APS) timeliness in completing investigation reports.
+
+· APD implemented new temporary emergency rules on August 10, 2026, that require onsite inspections of ALFs and RCFs within 90-120 days of initial licensure, including change of ownerships, and
+is anticipating positive impacts with this new requirement.
+
+As APD continues implementing these actions, meeting SB 739 requirements and expanding staffing and oversight capacity, APD expects continued improvement in future results.

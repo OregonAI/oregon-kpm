@@ -1,0 +1,696 @@
+Department of Environmental Quality
+                  Annual Performance Progress Report
+
+                         Reporting Year 2026
+
+                   Published: 10/12/2026 1:46:16 PM
+ KPM #         Approved Key Performance Measures (KPMs)
+
+1             AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions (in tons).
+2             AIR QUALITY CONDITIONS - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+3             AIR QUALITY - AIR TOXICS - Air Toxics Trends in Larger and Smaller Communities.
+4             PERMIT TIMELINESS - ISSUANCE OF NEW PERMITS - Percentage of new air quality permits that are issued within timeliness targets.
+5             PERMIT TIMELINESS - ISSUANCE OF PERMIT MODIFICATIONS - Percentage of air quality permit modifications issued within the target timeliness period.
+6             PERMIT TIMELINESS - CURRENT PERMITS - Percent of air quality permits that are current (not on administration extension).
+7             PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+8             UPDATED PERMITS - Percent of total wastewater permits that are current.
+9             WATER QUALITY CONDITIONS - Percent of monitored stream sites with significantly increasing trends in water quality.
+10            CLEANUP - Properties with known contamination cleaned up.
+11            MATERIALS MANAGEMENT - Waste generation.
+12            MATERIALS MANAGEMENT - Waste recovery.
+13            CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14            ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+15            BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
+
+                                                                                                                                                     red
+                                                                                                                                                     green
+                                                                                                                                                     yellow
+
+ Performance Summary                                                                                                                                      Green                                                     Yellow                                                       Red
+
+                                                                                                                                                     = Target to -5%                                        = Target -5% to -15%                                          = Target > -15%
+Summary Stats:                                                                                                                                            26.67%                                                    13.33%                                                       60%
+KPM #1                AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions (in tons).
+                      Data Collection Period: Jan 01 - Jan 01
+
+* Upward Trend = negative result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                               2024                               2025                                2026
+Quantity of diesel particulate emissions (in tons)
+Actual                                                                                                               1,699
+Target                                                                           2,100                               1,800                              2,100                              2,100                               2,100
+
+How Are We Doing
+NOTE: This KPM is based on information updated every three years. Because DEQ only receives data every three years, there is no new data expected until late 2026
+
+DEQ derives the data for this measure from an assessment of all air pollutants from all sources in the state that EPA compiles every three years called the National Emissions Inventory (NEI). The
+most current report issued in 2023 reflects the emissions inventory in 2020. DEQ will use the 2020 value until the next report in 2026. (2023 calendar year data is expected in 2026 but EPA has
+delayed its release).
+
+Diesel particulate matter is a known human carcinogen. Based on the 2021 U.S. Environmental Protection Agency (EPA) AirToxScreen Assessment, which is the most recent data available, 54
+percent of Oregon's population face exposure to diesel emissions at or above the current state ambient benchmark concentration of 0.1 micrograms per cubic meter.
+
+The measure reflects the anticipated decline in diesel engine emissions over time attributable to following factors:
+
+     1. Natural turnover of older, higher emitting trucks and equipment
+
+     2. Early replacement and retrofitting of older diesel trucks and equipment due to policy and funding programs implemented by the department.
+At last report, diesel engine emissions in Oregon are about 7% below the 2020 target of 1,837 tons per year. This is an improvement from previous years and represents a 28% decrease from 2017.
+
+Factors Affecting Results
+In 2019 the legislature adopted HB 2007 directed at reducing diesel engine emissions through a variety of regulations and incentives. Major elements of the bill include:
+       A requirement that certain medium and heavy-duty diesel trucks registered or titled in Clackamas, Multnomah and Washington counties be 'clean diesel' (defined as model year 2007 or 2010)
+       by 2029.
+       Direction to DEQ to disburse remaining Volkswagen settlement funds through a competitive grant program for replacing or retrofitting older diesel trucks.
+A requirement that clean diesel construction equipment be used on public works projects valued above $20 Million in Clackamas, Multnomah and Washington Counties. The bill will not be fully
+implemented until 2029. The extent to which the legislation reduces diesel engine emissions will be measured through this Key Performance Measure after that time.
+
+Future targets may be impacted by delayed implementation of new statewide on-road medium- and heavy-duty truck rules from 2025 to 2027 (Low Nox Omnibus and Advanced Clean Trucks rules). In
+part due to recent federal actions, Oregon will likely see a smaller than anticipated expansion of the use of zero emission trucks.
+
+EPA adopted stronger national diesel engine standards for medium- and heavy-duty trucks at the end of 2022 which will go into effect beginning with model year 2027. However, recent EPA proposed
+amendments to those standards, if adopted, would mean that new medium- and heavy-duty vehicles would emit more pollutants than expected, starting in 2027.
+
+In 2022, DEQ received $15 million in one-time funding for a pilot grant program to support medium- and heavy-duty zero emission vehicle charging and fueling infrastructure projects (HB 5202 and HB
+4139). Grant awards were announced in March 2023 and projects should be complete by the end of 2027. An additional $3 million in federal Climate Pollution Reduction Grant funds was secured in
+2024 to support additional infrastructure projects. Oregon will receive $21 million out of a shared $102 million federal Charging and Fueling Infrastructure Grant Funds shared by California, Oregon
+and Washington under the West Coast Truck Charging and Fueling Corridor Project will support medium- and heavy-duty vehicle charging and hydrogen fueling stations along I-5 and other key freight
+corridors between the Mexican and Canadian borders.
+
+In 2023 the legislature adopted HB 3409. This bill included a requirement for DEQ to establish an incentive program for medium- and heavy-duty zero emission vehicles with a specific focus on
+vocational applications such as delivery, refuse, freight, utility, and transit. The initial grant funding amount was $3 million. DEQ applied for and received, an additional $14.8 million in federal Climate
+Pollution Reduction Grant funds in 2024 to expand the incentive program.
+
+Oregon DEQ also secured an additional $6 million in federal Climate Pollution Reduction Grant funds to replace older diesel trucks with zero emission vehicles under the existing Oregon Diesel
+Emission Mitigation Grant program.
+
+In total, additional federal Climate Pollution Reduction Grant funding of $23.8 million is expected to support approximately 200 additional medium- and heavy- duty zero emission vehicle deployments
+and approximately 20 new medium- and heavy-duty charging stations. The federal Charging and Fueling Infrastructure Grant funding is expected to support two additional medium- and heavy-duty
+charging stations and one hydrogen fueling station in Oregon.
+
+DEQ convened an Air Toxics Science Advisory Committee that reviewed Oregon’s ambient benchmark concentration (i.e., toxicity reference value) for diesel particulate matter in 2025. If the outcome
+of that process leads to adoption of a lower benchmark concentration by the Environmental Quality Commission in 2026, DEQ expects that Oregon's entire population would face exposure
+concentrations above the new benchmark. Therefore diesel particulate matter metrics may need to be reexamined in the future.
+
+KPM #2          AIR QUALITY CONDITIONS - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+                Data Collection Period: Jan 01 - Jan 01
+
+                                                                                  actual      target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                                2026
+a. National Standards Number of days when air is unhealthy for sensitive groups
+Actual                                                                            137                                 83                                 91                                 81                                 23
+Target                                                                             25                                 20                                 25                                 25                                 25
+b. National Standards Number of days when air is unhealthy for all groups
+Actual                                                                            159                                 68                                109                                 52                                  4
+Target                                                                              6                                  3                                  6                                  6                                  6
+
+How Are We Doing
+Note: 2026 report year is based on data from calendar year 2025.
+
+DEQ strives to fully protect public health for sensitive populations from outdoor air pollution. This measure was developed in 2006 to reflect the annual trend in actual air quality for populations that are
+at risk of developing health impacts from poor air quality.  The majority of the unhealthy for sensitive groups air days are caused by elevated fine particulate levels resulting from wildfires, forestry
+burning, woodstoves and other combustion sources.
+
+Unhealthy for Sensitive Groups:
+
+Oregon’s number of days when air was unhealthy for sensitive groups (based on the criteria pollutants) for the 30 communities in this KPM went down from a combined 81 days in 2024 to 23 days in
+2025. 12 of the 2025 USG days were from wildfire smoke and 11 were from non-wildfire smoke sources. The non-wildfire days went from 25 in 2024 to 11 in 2025.
+
+Unhealthy for All Groups
+
+The measure was developed in 2006 to reflect the annual trend in actual air quality for the general population. This measure indicates that air quality is unhealthy for the general population on some
+days in some places. The majority of the unhealthy air days are caused by elevated fine particulate levels resulting from woodstoves and other combustion sources.
+This KPM uses the total number of days ≥ Unhealthy for 30 communities around the state. In 2025, Oregon recorded 4 days when air was unhealthy, very unhealthy, or hazardous, (0.1
+days/community) down from 52 days in 2024. All 4 unhealthy or worse days in 2025 were from wildfire smoke.
+
+Factors Affecting Results
+The primary factors for the worsening trends in unhealthy air days in the past ten years are wildfire smoke impacts. The non-wildfire USG days are primarily from particulate matter during fall and
+winter stagnation events, from prescribed burning, or from ozone events during the summer. The graph below shows the unhealthy for sensitive groups days from wildfires and the total number of
+unhealthy for sensitive group days.
+
+In 2025, the primary factor for the unhealthy air days was wildfire smoke impacts. While there were fewer wildfire impacts in 2025, the wildfire impacts were also disproportionately located in areas not
+covered by DEQ’s air monitoring network. A more comprehensive air monitoring network would likely have recorded a higher  number of unhealthy air days.
+KPM #3                 AIR QUALITY - AIR TOXICS - Air Toxics Trends in Larger and Smaller Communities.
+                       Data Collection Period: Jan 01 - Jan 01
+
+                                                                                   actual      target
+
+  Report Year                                                                     2022                               2023                                2024                               2025                                2026
+a. Air Toxics Trends in Large Communities
+Actual                                                                              17                                 17                                19.40                                19
+Target                                                                               8                                  6                                   8                                  8                                  8
+b. Air Toxics Trends in Smaller Communities
+Actual                                                                              21                                 34                                19.50                                20
+Target                                                                               8                                  6                                   8                                  8                                  8
+
+How Are We Doing
+NOTE: 2026 report year is based on data from calendar year 2025. At the point of reporting 2025 data was not yet available.
+
+Air toxics are chemicals in the air we breathe that are known or suspected to cause cancer or other detrimental health effects in people. Using current medical studies, DEQ has established threshold
+levels (i.e. air toxic benchmarks) for a variety of airborne toxic chemicals that represent levels of acceptable risk to the public. DEQ's KPM goal is to reduce monitored levels of five representative
+toxics - benzene, acetaldehyde, formaldehyde, arsenic and cadmium - down to the slight risk level of one time above the benchmark for each pollutant. Meeting the air toxics KPM goals would be a
+partial indication of reduced risk to public health from the chemicals tracked. There are many other air toxics that can cause risk to public health. The benchmarks serve as clean air goals rather than
+regulatory standards. They are very protective and based on concentrations at which sensitive members of the population would experience a negligible increase in risk of additional cancers or other
+health effects. The values for this measure are obtained by dividing the average annual monitored concentrations by DEQ benchmark values for each pollutant.
+
+Factors Affecting Results
+Lab staff are responsible for multiple analyses from different programs. Limited resources impact the speed at which samples can be processed and validated.  Once the full set of 2025 data is
+finalized DEQ can update this KPM.
+
+Large Communities: In an urban area like Portland, air toxics are most influenced by emissions from cars and trucks, with additional influence from residential wood burning and, on a neighborhood
+level, emissions from industry and commercial activities. Portland is an ozone maintenance area in which industry has been required to control volatile organic compounds, many of which are also air
+toxics. Weather patterns, such as winter-time stagnation, high summer-time temperatures, and natural events, such as wildfires, are significant factors resulting in elevated air toxics concentrations.
+
+Smaller Communities: Of the five tracked pollutants in La Grande, benzene and formaldehyde pose the most potential risk to public health. Benzene is 4 times the benchmark and formaldehyde is 11
+times the benchmark. Sources of benzene in La Grande are residential wood combustion, cars and trucks, leaks in the gasoline distribution system, fossil fuel combustion for heat and energy,
+industrial emissions, wildfires and background levels that presumably come from other developed areas. Formaldehyde is directedly emitted into the atmosphere from facilities, combustion of fossil
+fuels, wildfires, and it is also formed in the atmosphere via photochemical oxidation of volatile organic compounds.
+
+Sources of the five pollutants in the KPM:
+
+Benzene
+
+Sources of benzene are cars and trucks, leaks in the gasoline distribution system, residential wood combustion, fossil fuel combustion for heat and energy, industrial emissions, wildfires, and
+background levels that presumably come from other developed areas. Decreases in benzene are largely attributable to cleaner vehicle engines with improved fuel economy and federally mandated
+reduction of benzene in gasoline that took effect in 2011 and 2012. However, reductions may be offset by local increases in driving and additional vehicles related to population growth.
+
+Acetaldehyde and formaldehyde are produced by wood and fossil fuel combustion, but the largest quantities of these pollutants are produced through chemical formation in the atmosphere.
+Precursors in the chemical formation process are volatile organic compounds emitted from wood and fossil fuel combustion and vegetation. Acetaldehyde and formaldehyde values have not changed
+significantly since 2004. Pollutants formed through a complex secondary process are more difficult to decrease through emission reduction strategies than pollutants controlled at their primary
+sources.
+
+Arsenic is predominantly from engines burning fossil fuels, natural gas and other petroleum products, and glass and metals industries. Arsenic values have dropped from a high of nine times above
+the benchmark in 2004 to levels fluctuating around four or five times above the benchmark for the last six years in Portland. DEQ expects that arsenic levels in Portland will decrease as the vehicle
+fleet continues to turn over to new and cleaner vehicles and fuel efficiency improves. Arsenic in Portland is also influenced by background concentrations because arsenic is present in local volcanic
+soils that become airborne as dust. Arsenic levels in La Grande have remained at the clean air goal of one time above the benchmark for the past ten years.
+
+Levels of cadmium have ranged from four times above the benchmark in 2005 to levels fluctuating between one and two times above the benchmark since 2010. In 2017, cadmium was below the
+benchmark for the first time since air toxics trend monitoring began in Portland. Between 2012 and 2016, DEQ investigated unidentified sources of cadmium in the Portland area. In 2016, DEQ in
+collaboration with federal moss researchers, identified art glass manufacturers as a significant source of cadmium in Portland. The agency has since adopted rules which controlled cadmium
+emissions from those sources.
+KPM #4        PERMIT TIMELINESS - ISSUANCE OF NEW PERMITS - Percentage of new air quality permits that are issued within timeliness targets.
+              Data Collection Period: Jan 01 - Dec 31
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                               2026
+a. Permit Timeliness - Issuance of new permits (Air Contaminant Discharge Permits)
+Actual                                                                           46%                               55%                                39%                                18%                               12%
+Target                                                                           80%                               80%                                80%                                80%                               80%
+b. Permit Timeliness - Issuance of new permits (Title V Permits)
+Actual                                                                           0%                                 0%                                50%                                0%
+Target                                                                           80%                               80%                                80%                                80%                               80%
+
+How Are We Doing
+Note: The 2026 report is based on 2025 calendar year data.
+
+DEQ requires Air Contaminant Discharge Permits (ACDP) when sources, of any size, construct or modify their facilities. This permit meets the Clean Air Act’s requirement to obtain a permit prior to
+constructing a new source of air pollution. ACDPs also serve as the operating permit for medium-sized point sources and some smaller-sized point sources that emit specified hazardous air
+pollutants.
+
+DEQ also administers the Title V Permit program, as required by the Clean Air Act for major sources emitting traditional "criteria" or hazardous air pollutants. Oregon's largest industrial facilities tend to
+be the source of these emissions.
+
+For reporting year 2026, 12% of new ACDP permits in 2025 were issued on time. This is a decrease from last year’s reported value of 18% from 2024 data.
+
+DEQ received 0 applications for new Title V permits so it has no timeliness data. DEQ sets processing targets for the different types of permits, with a range from 30 days for the simplest permits to
+365 days for the most complex permits.
+
+Factors Affecting Results
+In 2018, the Oregon Secretary of State's performance audit revealed a permit renewal backlog. Auditors identified a number of root causes, including the following primary factors: Pre-application
+guidance and tools available for the regulated community are outdated or not easy to use, competing demands such as compliance inspections, and responding to complaints take away time from
+permit writing. Auditors also noted that position cuts due to revenue shortfalls have led to unmanageable workloads. An additional Secretary of State audit released in 2024 again noted that lack of
+resources presented an obstacle to DEQ fulfilling its mission. It also found that DEQ staffing levels had just returned to 2000 levels.
+
+DEQ agreed with the results of the audit and has been working to address its findings since early 2019.
+
+The relatively low performance on this measure; issuance of new permits within timeliness targets is attributable to several factors.
+
+DEQ permitting staff each balance their time between issuing new permits, ensuring permits are current (i.e., permit renewals) and performing compliance inspections. Additionally, for the majority of
+2024, DEQ dedicated Title V and ACDP permit staff to assist in developing the air quality permitting program in our new Environmental Data Management System called Your DEQ Online. DEQ
+launched the air quality permitting program in Your DEQ Online in November 2024. DEQ continues to work on the system to deliver long-term efficiencies for Oregon business by allowing for online
+permit applications, renewals, electronic payments, tracking of permit status, and communication with DEQ through one single portal.
+
+The legislature approved a fee increase and additional positions for the ACDP program in the 2025-2027 Budget. The fee increase became effective 2026. Once program funding stabilizes DEQ may
+be able to hire for new positions.
+
+In 2023, DEQ requested an 83% fee increase in order to stabilize the Title V program. The Legislative Assembly approved an approximate 43% increase for 2023 and a non-compounding 40%
+increase for 2024. DEQ invoices in the fall and was able to begin building the Title V program back up in the beginning of 2025. The program has been able to fill some vacant positions and begin
+training.
+
+During 2025 and 2026, DEQ undertook projects intended to shorten permitting timelines for new sources and major modifications. A New Permit Team was established which combined processes
+and dedicated 3.8 FTE solely to permit development. During 2026 DEQ engaged in additional initiatives meant to identify process improvements and implement specific efficiencies. The Agency
+expects that 2027 permitting data (reported in 2028) will reflect continual improvement.
+KPM #5       PERMIT TIMELINESS - ISSUANCE OF PERMIT MODIFICATIONS - Percentage of air quality permit modifications issued within the target timeliness period.
+             Data Collection Period: Jan 01 - Dec 31
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                              2023                               2024                               2025                               2026
+a. Permit Timeliness - Issuance of Permit Modifications (Air Contaminant Discharge Permits)
+Actual                                                                           65%                                53%                                68%                                35%                                25%
+Target                                                                           80%                                80%                                80%                                80%                                80%
+b. Permit Timeliness - Issuance of Permit Modifications (Title V Permits)
+Actual                                                                           79%                                57%                                64%                                25%                                22%
+Target                                                                           80%                                80%                                80%                                80%                                80%
+
+How Are We Doing
+Note: The 2026 report is based on 2025 calendar year data.
+
+DEQ requires Air Contaminant Discharge Permits (ACDP) when sources, of any size, construct or modify their facilities. This permit meets the Clean Air Act’s requirement to obtain a permit prior to
+constructing an new source of air pollution. ACDPs also serve as the operating permit for medium-sized point sources and some smaller-sized point sources that emit specified hazardous air
+pollutants.
+
+DEQ also administers the Title V Permit program, as required by the Clean Air Act for major sources emitting traditional "criteria" or hazardous air pollutants. Oregon's largest industrial facilities tend to
+be the source of these emissions.
+
+In 2025, 25% of ACDP sources received their modifications within the expected timeframe, a decrease from the previously reported 35% for 2024, and 22% of TV permit modifications were issued on
+time, also a decrease from last year’s 25%. DEQ sets processing targets for the different types of permits, with a range from 30 days for the simplest permits to 365 days for the most complex permits.
+
+DEQ's goal is that 80% of ACDP and TV modifications are issued within the timelines. A recent performance audit conducted by the Secretary of State identified several key factors contributing to
+DEQ's inability to complete permit activities within timeliness targets. These factors are discussed in the "Factors Affecting Results" section.
+Factors Affecting Results
+In 2018, the Oregon Secretary of State's performance audit revealed a permit renewal backlog. Auditors identified a number of root causes, including the following primary factors: Pre-application
+guidance and tools available for the regulated community are outdated or not easy to use, competing demands such as compliance inspections, and responding to complaints take away time from
+permit writing. Auditors also noted that position cuts due to revenue shortfalls have led to unmanageable workloads. An additional Secretary of State audit released in 2024 again noted that lack of
+resources presented an obstacle to DEQ fulfilling its mission. It also found that DEQ staffing levels had just returned to 2000 levels.
+
+DEQ agreed with the results of the audit and has been working to address its findings since early 2019.
+
+The relatively low performance on this measure; issuance of new permits within timeliness targets is attributable to several factors.
+
+DEQ permitting staff each balance their time between issuing new permits, ensuring permits are current (i.e., permit renewals) and performing compliance inspections. Additionally, for the majority of
+2024, DEQ dedicated Title V and ACDP permit staff to assist in developing the air quality permitting program in our new Environmental Data Management System called Your DEQ Online. DEQ
+launched the air quality permitting program in Your DEQ Online in November 2024. DEQ continues to work on the system to deliver long-term efficiencies for Oregon business by allowing for online
+permit applications, renewals, electronic payments, tracking of permit status, and communication with DEQ through one single portal.
+
+The legislature approved a fee increase and additional positions for the ACDP program in the 2025-2027 Budget. The fee increase became effective 2026. Once program funding stabilizes DEQ may
+be able to hire for new positions.
+
+In 2023, DEQ requested an 83% fee increase in order to stabilize the Title V program. The Legislative Assembly approved an approximate 43% increase for 2023 and a non-compounding 40%
+increase for 2024. DEQ invoices in the fall and was able to begin building the Title V program back up in the beginning of 2025. The program has been able to fill some vacant positions and begin
+training.
+
+During 2025 and 2026, DEQ undertook projects intended to shorten permitting timelines for new sources and major modifications. A New Permit Team was established which combined processes
+and dedicated 3.8 FTE solely to permit development. During 2026 DEQ engaged in additional initiatives meant to identify process improvements and implement specific efficiencies. The Agency
+expects that 2027 permitting data (reported in 2028) will reflect continual improvement.
+KPM #6         PERMIT TIMELINESS - CURRENT PERMITS - Percent of air quality permits that are current (not on administration extension).
+               Data Collection Period: Jan 01 - Dec 31
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                              2023                               2024                               2025                               2026
+a. Permit Timeliness - Current Permits (Air Contaminant Discharge Permits)
+Actual                                                                           90%                                84%                                80%                                71%                                68%
+Target                                                                           80%                                80%                                80%                                80%                                80%
+b. Permit Timeliness - Current Permits (Title V Permits)
+Actual                                                                           69%                                71%                                62%                                45%                                39%
+Target                                                                           80%                                80%                                80%                                80%                                80%
+
+How Are We Doing
+Note: The 2026 report is based on 2025 calendar year data.
+
+DEQ requires Air Contaminant Discharge Permits (ACDP) when sources, of any size, construct or modify their facilities. This permit meets the Clean Air Act’s requirement to obtain a permit prior to
+constructing an new source of air pollution. ACDPs also serve as the operating permit for medium-sized point sources and some smaller-sized point sources that emit specified hazardous air
+pollutants.
+
+DEQ also administers the Title V Permit program, as required by the Clean Air Act for major sources emitting traditional "criteria" or hazardous air pollutants. Oregon's largest industrial facilities tend to
+be the source of these emissions.
+
+In 2025, 68% of ACDP sources and 39% of TV sources were operating under a current permit. The remaining sources were operating under a permit on administrative extension. Sources are allowed
+to operate with an expired permit (i.e., permit on administrative extension) so long as the source submits a permit renewal application before it expires.
+
+DEQ's goal is that 80% of ACDP and TV permits are current. A recent performance audit conducted by the Secretary of State identified several key factors contributing to DEQ's inability to renew
+existing permits in a timely fashion. These factors are discussed in the "Factors Affecting Results" section.
+Factors Affecting Results
+In 2018, the Oregon Secretary of State's performance audit revealed a permit renewal backlog. Auditors identified a number of root causes, including the following primary factors: Pre-application
+guidance and tools available for the regulated community are outdated or not easy to use, competing demands such as compliance inspections, and responding to complaints take away time from
+permit writing. Auditors also noted that position cuts due to revenue shortfalls have led to unmanageable workloads. An additional Secretary of State audit released in 2024 again noted that lack of
+resources presented an obstacle to DEQ fulfilling its mission. It also found that DEQ staffing levels had just returned to 2000 levels.
+
+DEQ agreed with the results of the audit and has been working to address its findings since early 2019.
+
+The relatively low performance on this measure; issuance of new permits within timeliness targets is attributable to several factors.
+
+DEQ permitting staff each balance their time between issuing new permits, ensuring permits are current (i.e., permit renewals) and performing compliance inspections. Because new permits and
+modifications impact business in the state the department prioritizes them over renewals. Typically, if an applicant submits a timely renewal application the facility’s permit will be administratively
+extended until it can be renewed.
+
+Additionally, for the majority of 2024, DEQ dedicated Title V and ACDP permit staff to assist in developing the air quality permitting program in our new Environmental Data Management System called
+Your DEQ Online. DEQ launched the air quality permitting program in Your DEQ Online in November 2024. DEQ continues to work on the system to deliver long-term efficiencies for Oregon business
+by allowing for online permit applications, renewals, electronic payments, tracking of permit status, and communication with DEQ through one single portal.
+
+The legislature approved a fee increase and additional positions for the ACDP program in the 2025-2027 Budget. The fee increase became effective 2026. Once program funding stabilizes DEQ may
+be able to hire for new positions.
+
+In 2023, DEQ requested an 83% fee increase in order to stabilize the Title V program. The Legislative Assembly approved an approximate 43% increase for 2023 and a non-compounding 40%
+increase for 2024. DEQ invoices in the fall and was able to begin building the Title V program back up in the beginning of 2025. The program has been able to fill some vacant positions and begin
+training.
+
+During 2025 and 2026, DEQ undertook projects intended to shorten permitting timelines for new sources and major modifications. A New Permit Team was established which combined processes
+and dedicated 3.8 FTE solely to permit development. During 2026 DEQ engaged in additional initiatives meant to identify process improvements and implement specific efficiencies. The Agency
+expects that 2027 permitting data (reported in 2028) will reflect continual improvement.
+KPM #7             PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+                   Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                              2024                               2025                               2026
+Percentage of individual wastewater discharge permits issued within 270 days
+Actual                                                                           34%                                31%                                19%                                22%
+Target                                                                           50%                                50%                                50%                                50%                                50%
+
+How Are We Doing
+This measure requires data that is not available until late-October of the year following the reporting year period due to a 270 day lag inherent to the metric. The 2026 report, assessing 2025 calendar
+year, will be updated after the applicable data is available and evaluated in October 2026, and available for presentation with the agency's budget before the Joint Committee on Ways and Means.
+
+Factors Affecting Results
+This measure requires data that is not available until late-October of the year following the reporting year period due to a 270 day lag inherent to the metric. The 2026 report, assessing 2025 calendar
+year, will be updated after the applicable data is available and evaluated in October 2026, and available for presentation with the agency's budget before the Joint Committee on Ways and Means.
+KPM #8                   UPDATED PERMITS - Percent of total wastewater permits that are current.
+                         Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                              2025                               2026
+Percent of total wastewater permits that are current
+Actual                                                                           62%                                69%                                70%                                69%                                58%
+Target                                                                           75%                                75%                                75%                                75%                                75%
+
+How Are We Doing
+For the reporting period, which ended December 31, 2025, DEQ had 58 percent of permitted sources assigned to current general and individual permits, which falls short of the 75 percent target.
+Other permitting sources are operating under administratively continued status until applicable permits can be updated and renewed. This metric includes National Permit Discharge Elimination
+System permits (NPDES) and Water Pollution Control Facility (WPCF) permits, both individual and general, but excludes onsite septic system permits.
+
+Ongoing process improvements and programmatic efforts to address the longstanding backlog of individual NPDES permits and the renewal of multiple general permits remain a critical focus for the
+permitting program. DEQ has sustained an approximately 45 percent reduction in the individual NPDES permit backlog over the past several years. Maintaining this level of backlog reduction is a
+significant accomplishment, particularly given the operational disruptions and staffing challenges experienced by the program during the 2025 reporting period.
+
+Over the last five years, DEQ has renewed multiple general permits, including the 100-J Non-Contact Cooling Water (2024), 700-PM Metal Mining (2025), and 1200-C Construction Stormwater (2025).
+DEQ also continued work to renew other general permits, including the 900-J Seafood Processing and WPCF 600 Off-Stream Placer Mining general permits. As part of the 900-J and WPCF 600
+renewal processes, DEQ held a series of informational meetings with interested parties to explain proposed permit requirements and potential changes, answer questions, and gather input to inform
+permit development.
+
+Factors Affecting Results
+During 2025, the permitting program experienced significant disruptions, including continued implementation of DEQ’s electronic data management system, Your DEQ Online, staff turnover and
+vacancies, and the cyberattack that resulted in several months of delays in the permitting process. These challenges required substantial staff time and resources for system implementation and
+recovery, training, workload redistribution, and continuity of essential permitting services. Against this backdrop, maintaining the approximately 45 percent reduction in the individual NPDES permit
+backlog represents meaningful progress. Rather than losing ground, the program sustained prior backlog reductions while continuing to issue and renew permits, advance complex permit actions, and
+respond to new and emerging permitting priorities.
+
+The complexities of technical and legal disputes and permit appeals encountered during permit development continue to affect DEQ's ability to issue permits in a timely manner. Moreover, DEQ’s
+focus on implementing the recommendations for improvements to the individual NPDES program has resulted in prioritization of those permits over issuing other permit types, such as WPCF.
+Permitting program process improvements continue to support the goal of backlog reduction for individual NPDES permits. The program now implements a modernized process for permit
+development which includes review of complex technical subjects and quality assurance. Additionally, DEQ continues to perform a complete data gap analysis for anticipated permit applications and
+renewals according to the 5-year issuance plan for individual NPDES permits. Updates to Your DEQ Online continue to expand the range of permits managed within the system, with all permit types
+expected to be included by 2027.
+
+Changes in water quality standards and criteria for Total Maximum Daily Loads often require additional permitting work, particularly when they affect monitoring requirements. DEQ has updated
+several statewide temperature TMDLs, introducing new waste load allocations and permit limits that must be incorporated during renewals. When updates to water quality assessment integrated
+reports identify new impairments, they must be factored into each NPDES permit renewal. Together, the data gap analysis process and ongoing communication with internal and external parties have
+strengthened DEQ’s ability to anticipate permitting needs based on current and revised standards and TMDLs. These efforts support continued progress toward meeting targets for this performance
+metric.
+KPM #9          WATER QUALITY CONDITIONS - Percent of monitored stream sites with significantly increasing trends in water quality.
+                Data Collection Period: Oct 01 - Sep 30
+
+                                                                                 actual     target
+
+  Report Year                                                                  2022                               2023                              2024                               2025                              2026
+a. Percent of monitored stream sites with significantly improving trends in water quality
+Actual                                                                           8%                               14%                                7%                                 8%                                8%
+Target                                                                          20%                               25%                                20%                               20%                                20%
+b. Percent of monitored stream sites with significantly declining trends in water quality
+Actual                                                                          11%                               11%                                24%                               23%                                22%
+Target                                                                          15%                               10%                                15%                               15%                                15%
+c. Percent of monitored stream sites with good to excellent water quality
+Actual                                                                          49%                               49%                                50%                               49%                                49%
+Target                                                                          60%                               70%                                60%                               60%                                60%
+
+How Are We Doing
+Data analyzed for the 2025 water year indicates that Oregon surface waters met none of the three targets established for KPM 9.
+
+KPM 9A
+
+The percent of monitored sites with a significantly improving trend in water quality stayed at 8% from 2024. This percentage is below the target of 20% for sub-measure 9a, and below the percentage
+noted in 2021 and 2023. The site with the greatest amount of improvement in water quality was located in the Klamath River, downstream of the Big Bend Powerhouse. The average improving trend
+magnitude was higher at sites in fair to very poor status than at sites in good or excellent status indicating that the largest gains in water quality continue to occur at sites most in need of improvement.
+Out of thirteen sites with improving trends during this reporting period, only three (23%) were at sites in good or excellent status.
+
+KPM 9B
+
+The percent of sites with a significantly declining trend in water quality decreased from 23% to 22% between 2024 and 2025. This is the second year in a row where the percent of sites with declining
+water quality decreased, but this is still above the target value of 15% (or lower) that is established for this sub-measure. Dissolved oxygen and BOD sub-index scores continue to be a significant
+contributor to declines in the overall Water Quality Index scores, especially at sites in either the Forest or Agricultural Land Use types. The site with the steepest decline in water quality was in the
+Owyhee River.
+
+KPM 9C
+
+The percentage of monitored stream sites in 2025 with good to excellent water was 49%, falling short of the target of 60%.
+
+Factors Affecting Results
+There are various factors contributing to water quality improvements in some parts of the state, including restoration efforts in many basins and the implementation of agricultural best management
+practices. The site with the largest improvement in water quality in 2025 was located on the Klamath River, downstream of the Big Bend Powerhouse- this increase in water quality is likely related to
+the complete removal of the JC Boyle Dam in late 2024. Specific factors contributing to improved water quality statewide include:  better irrigation practices, reduced livestock influence, and the
+implementation of Total Maximum Daily Load (TMDL) restoration plans. TMDL projects to reduce point and non-point source pollution in basins around Oregon are expected to have significant impact
+on the water quality in the coming years.
+
+Reducing the percent of streams with declining water quality remains difficult. Various factors including natural conditions (drought, sedimentation, fire affected areas), agricultural practices
+(agricultural runoff, lack of riparian vegetation) and inadequate stormwater controls and treatment continue to present challenges in some areas. The site with the steepest decline in water quality this
+year was located in on the Owyhee River. Major flooding in the Owyhee Basin in February 2025 likely contributed to the decline in the nutrient and total solid subindices, which impacted the overall
+water quality index. Central and Southwest Oregon continue to experience drought conditions, which reduces stream flow and can increase stream temperatures. This could account for the decline in
+the overall water quality in the Deschutes Basin. Additionally, over the last several years, water has been drawn down to historically low elevations at multiple reservoirs located on tributaries that are
+connected to the Willamette River. This may cause elevated temperatures and turbidity, which could potentially impact BOD and the overall water quality in the Upper Willamette Basin. Destructive
+wildfires, large winter storms, and major flooding near the Coast Fork in the Upper Willamette Basin over the last several years have been causing surges in runoff, sediment and erosion into
+tributaries connecting into the Willamette River. These factors are likely negatively impacting water quality throughout the basin.
+
+Some of these factors can be easily mitigated while others are long term or natural occurrences. In-stream data indicate that sedimentation and stormwater runoff are contributing to the changes
+observed in sub-measures 9a and 9b. DEQ continues to work with partner agencies and interested parties to make progress in the management of non-point source areas, including agricultural and
+forest lands, particularly in areas where voluntary actions are an important element in achieving water quality improvements.
+KPM #10                         CLEANUP - Properties with known contamination cleaned up.
+                                Data Collection Period: Jan 01 - Jan 01
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                               2025                              2026
+a. Percent of heating oil tank sites cleaned up
+Actual                                                                        86.60%                            87.39%                            87.64%                            87.43%                             87.63%
+Target                                                                          90%                               90%                               90%                               90%                                90%
+b. Percent of regulated underground storage tank sites cleaned up
+Actual                                                                        90.10%                            90.05%                            90.49%                            90.92%                             90.16%
+Target                                                                          95%                               95%                               95%                               95%                                95%
+c. Percent of hazardous substance sites (non-tank) cleaned up
+Actual                                                                        55.19%                            55.70%                            57.09%                            47.53%                             43.15%
+Target                                                                          65%                               75%                               65%                               65%                                65%
+
+How Are We Doing
+This measure tracks the total number of sites cleaned up as a percentage of contaminated sites in DEQ's hazardous substance cleanup and tanks databases. Tank sites include heating oil tanks
+(HOTs) and regulated commercial underground storage tanks (USTs), both of which involve releases of fuel. Hazardous substance sites include a variety of industrial/commercial facilities with known
+releases of metals, chlorinated solvents, PCBs and other hazardous chemicals. The higher the cleanup percentage, the better we are doing.
+
+The targets for HOTs, USTs, and hazardous substance sites were raised in 2020 over previous years. The targets for USTs and hazardous substance sites were raised again in 2021. The target for
+hazardous substance sites was lowered in 2022. Overall percentages for HOT and UST closure remained virtually static last year, with a notable downturn in the closure of hazardous substance sites.
+DEQ did not meet any of the targets. As of Jan 1, 2026, DEQ's HOT program had overseen and/or approved the cleanup of 87.63 percent of reported HOT releases, a slight uptick from the previous
+year, and still slightly below the target of 90 percent. For regulated USTs, DEQ has completed cleanup at 90.16 percent of reported UST releases, approaching the target of 95 percent. The Cleanup
+Program had made no-further-action decisions at 43.15 percent of known hazardous substance sites, which is below this year’s target of 65 percent, and well below results for previous years.
+
+Factors Affecting Results
+
+                                                                                           st
+Note: Data shown in report year 2025 reflects cleanup efforts as of January 1st, 2026.
+
+Each year DEQ identifies additional sites that need cleanup, creating a "moving target" as the total number of sites increases. The increasing overall number of sites also means that each successive
+site cleaned up has a relatively smaller impact on the overall percentage. This number is hard to project into the future because it depends as much or more on economic activity than on agency
+actions. Nevertheless, DEQ generally completes enough cleanups to increase the overall percentage. This is especially true for HOT cleanups, which typically occur during residential property sales.
+
+During the 2024 calendar year the Cleanup Program transitioned from the “ECSI” database to Your DEQ Online. As the data transferred from the historical database to the new database is validated it
+is anticipated that sites that have no-further-action decisions or conditional no-further-action decisions but were not flagged as “NFA” in the new system will be identified and corrected, returning the
+hazardous substance metric back in line with the previous years.
+
+Hazardous substance sites may include a range of contaminants and are often more challenging than petroleum cleanups. State law requires property owners to report and clean up spills of oil or
+hazardous substances that exceed a reportable quantity, as well as any releases from USTs. State law also requires disclosure of HOTs during a property sale and releases exceeding a reportable
+quantity to be reported to DEQ. Many hazardous-substance sites come to DEQ's attention during due-diligence investigations by prospective purchasers, following the discovery of past releases
+(which did not require reporting to DEQ when they occurred). Over the years, contamination from these properties may have migrated significantly in soil, surface water or groundwater, sometimes
+beyond property lines. In contrast, required reporting at UST sites typically leads to quicker and simpler cleanups than at hazardous-substance sites, where contamination may have been present long
+before DEQ became aware of it.
+
+DEQ works collaboratively with responsible parties to clean up contaminated properties in a timely and cost-effective manner. The Cleanup Program uses risk-based guidance to aid cleanup
+decisions, targets hot spots of contamination, uses settlements to fund additional cleanups, and partners with Business Oregon to assist parties in funding investigation and cleanup actions. DEQ's
+Prospective Purchaser Agreement program encourages cleanup and redevelopment by providing liability relief for those wanting to buy contaminated property. In addition, DEQ has promoted Heating
+Oil Tank cleanups by allowing contractors registered with DEQ to certify that cleanups meet Oregon standards.
+KPM #11                                 MATERIALS MANAGEMENT - Waste generation.
+                                        Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = negative result
+
+                                                                                   actual     target
+
+  Report Year                                                           2022                                  2023                                 2024                                  2025                                  2026
+Waste generation
+Actual                                                               5,960,805                             6,494,204                             6,091,756                            5,659,577                             5,752,916
+Target                                                               5,000,000                             4,800,000                             4,500,000                            4,500,000                             4,500,000
+
+How Are We Doing
+Note: reporting year 2026 data is data collected for calendar year 2024.
+
+Waste generation is the total amount of material in the waste stream, whether disposed, recycled, or otherwise recovered.  While waste generation has sometimes been seen as an indicator of the
+overall consumption of materials, it is important to note that it is an incomplete indicator: it does not include industrial and agricultural wastes, nor materials in use and not yet discarded.
+
+Oregon Revised Statute 459A.010 sets goals relative to this metric, declaring that for years 2009-2024, there should be no increase from 2009 levels; and that for years 2025 through 2049, generation
+should be 15 percent below 2012 levels.  That goal, which is separate from the goal in the table above, calculates to 4,093,875 tons of waste generation as of Calendar year 2025 (KPM reporting year
+2027). Oregon has not met these targets, with a generation level of 5.75 million tons in data year 2024 (report year 2026), considerably above that year’s target value of 4.5 million or the statutory goal.
+Waste generation was up in calendar year 2024 compared to 2023. Recovery was up by about 65,000 tons, but disposal was also up about 83,000 tons in calendar year 2024 as compared to
+calendar year 2023.
+
+Factors Affecting Results
+In general, waste generation correlates with economic conditions, as increased income and population lead to more construction and purchase of goods. As both the state’s population and per-
+household income have generally increased over the last several decades, waste generation has increased in turn.  This trend has occasionally been interrupted by major events.  Generation declined
+around the Great Recession of the late 2000’s, and also declined in data year 2022, after a surge due to forest fire related damage in data year 2021.  When fire debris in data year 2021 is excluded
+from consideration, the upward trend in waste generation continued in 2022, dropped slightly in 2023 due to declines both in disposal and recovery, but then increased again in calendar year 2024.
+KPM #12                                  MATERIALS MANAGEMENT - Waste recovery.
+                                         Data Collection Period: Jan 01 - Jan 01
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                               2026
+Percent of waste recovered
+Actual                                                                          42.07%                             36.68%                             39.41%                             36.26%                             36.78%
+Target                                                                            50%                                50%                                50%                                50%                                50%
+
+How Are We Doing
+Note: reporting year 2026 data is data collected for calendar year 2024.
+
+The waste recovery rate is the weight-based percentage of all waste generated which is recycled or otherwise recovered.
+
+Oregon Revised Statutes 459A.010 sets goals for this metric, saying that by 2020, the recovery rate of material from general solid waste should be 52 percent by weight, and by 2025, it should be 55
+percent. The target values in the table above are slightly different but have been approved for KPM use by the Oregon Legislature.
+
+Oregon has not met these goals in recent years.  The rate in calendar year 2024 was 36.8 percent – a slight increase from calendar year 2023 but still well below the goal
+
+Factors Affecting Results
+The recovery rate has sometimes been considered a measure of environmental performance, because recycling and other recovery activities do have environmental benefit when they prevent the
+extraction and processing of virgin material. However, recovery rate is an imperfect indicator.
+
+The two main factors driving the decrease in recovery rates are:
+       Decreased markets for wood waste. In the past, Oregon had large paper mills that were fueled by burning ground wood waste (hogged fuel). Those mills and mills in other states have since
+       closed or have converted to burning natural gas. In 2006, Oregon businesses recycled or recovered for energy 503,967 tons of Oregon wood waste, while disposing of 391,925 tons. In 2023,
+       the year of our most recent waste composition study, wood waste recovery has dropped to 279,238 tons, while disposal has greatly increased to 629,496 tons.
+The decline of newspaper, print magazines, and other printing and writing paper. With people moving more to electronic media for communication and information, the amount of paper used for
+printing newspaper has declined greatly. 20+ years ago, close to half of the weight of materials that people recycled curbside was newspaper, and newspaper had a recycling rate of close to 80
+percent, making it one of the materials with the highest recycling rate. In DEQ’s 2023 commingled recycling composition study, newspaper made up only about 2.6 percent of the material that
+people put in their recycling carts – close to a 90 percent drop from the percentage 20 years ago.
+KPM #13    CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
+           availability of information.
+           Data Collection Period: Jan 01 - Jan 01
+
+                                                                         actual    target
+
+ Report Year                                                            2022                            2023                           2024                           2025                            2026
+a. Expertise
+Actual                                                                   70%                                                           81%                                                            69%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+b. Availability of Information
+Actual                                                                   57%                                                           67%                                                            53%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+c. Helpfulness
+Actual                                                                   72%                                                           79%                                                            67%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+d. Accuracy
+Actual                                                                   67%                                                           73%                                                            61%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+e. Timeliness
+Actual                                                                   63%                                                           68%                                                            57%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+f. Overall
+Actual                                                                   68%                                                           73%                                                            56%
+Target                                                                   95%                            95%                            90%                             90%                            90%
+
+How Are We Doing
+DEQ surveys its permit holders biennially, as required by the 2005 Legislature of all state agencies, and uses the results to inform improvements to overall customer service. The measure
+identifies the percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" in the following service categories: overall service, timeliness, accuracy,
+helpfulness, expertise/knowledge and availability of information. The target is 95 percent of customers rating service as "good" or "excellent" in all categories.
+
+Although ratings in all categories are below the 90 percent target, the 2026 survey yield important information about areas the agency needs to focus on moving forward (as discussed below).
+
+One important note is that DEQ implemented a new methodology this cycle. As opposed to surveying a random sample of permit-holders, the agency sent the survey to all permit holders, as logged in
+our comprehensive Your DEQ Online system. This approached yielded substantially more responses.
+
+Factors Affecting Results
+DEQ's survey results remain consistent over time, with the majority of our customers rating services as good to excellent for all service categories, though ratings fall below of the 90 percent
+goal. DEQ's issues with permit timeliness and the roll-out of Your DEQ Online (YDO) affect our overall customer score.
+
+Some survey respondents continued to express frustration with the new environmental data management system, called Your DEQ Online. That said, it can also be inferred that generally speaking
+Your DEQ Online is helping to improve the customer experience, particularly the timeliness, accuracy and accessibility of information for permittees.
+
+Key themes from an open-ended question where respondents are encouraged to share additional information include:
+
+    1. Website and Portal Difficulties (Primary Theme). The YourDEQ Online / YDO portal was frequently referenced as “complicated” and “non-intuitive.” Many respondents report getting stuck,
+       not knowing which screen to use, not finding documents, or receiving contradictory instructions.
+    2. Positive Staff Interactions (Secondary Theme). Many respondents praise individual DEQ employees for being “helpful,” “knowledgeable,” “responsive,” “friendly,” and “professional.”
+       Respondents differentiate good personnel from systemic administrative or IT issues.
+    3. Response Delays and Staff Accessibility. Respondents discussed difficulty reaching staff, long waits for responses and unreturned calls.
+    4. Complexity and Bureaucracy. Respondents cite overly complicated processes, redundant requirements, too many steps, and excessive administrative burden.
+    5. Permitting Delays. Multiple comments reference permits taking months, years, or being stuck in long “administrative extensions.”
+KPM #14           ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+                  Data Collection Period: Jan 01 - Jan 01
+
+* Upward Trend = negative result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                               2026
+Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent
+Actual                                                                           78%                                                                  89%                                                                  94%
+Target                                                                           90%                               90%                                90%                                90%                               90%
+
+How Are We Doing
+The Regional Solutions Team (RST) conducts a biennial survey to measure customer satisfaction with RST services. The most recent survey was completed from May through July 2026, and the next
+survey will be conducted by the Governor's Office in 2028. There were 287 respondents (compared to 222 in 2022 and 267 in 2024). The survey did not identify the respondents, but they are usually
+local elected leaders, local government staff, regional solutions advisor members, and local/regional economic development practitioners. This survey did not include questions about RST member
+agencies’ performance in the regional solution process. The RST member agencies are Business Oregon, Department of Land Conservation and Development, Department of Transportation, Oregon
+Housing and Community Services, and Department of Environmental Quality.
+
+DEQ supports the Governor’s Regional Solution Program by having dedicate staff assigned to each regional team. DEQ’s RST staff help communities, businesses, developers and local agencies
+navigating DEQ’s policies, funding opportunities, receiving technical assistance, and identifying permitting requirements. Staff continue to serve on committees addressing fire and other disasters
+recover programs prioritizing permit applications as people build back. They also participate in team meetings to address business recruitment/retention issues, permitting complications or
+coordination, emerging technology needs, housing shortages, and city/county capacity needs.
+
+The RST exceeded the target of 90 percent good to excellent ratings. This year The RST received a 94 percent rating. The range of percent favorable ranking for the past four biennial surveys has
+been between 75 and 89. This shows that RST member agencies continue to provide good customer service to local communities, business, and our state and federal agencies partners.
+
+Factors Affecting Results
+There was no quantitative question about DEQ’s or other RST member agencies’ performance as a member of the RST in the survey 2026. DEQ uses the question on the overall quality of services
+provided by Regional Solutions Staff as our key performance measure.
+
+The survey asked respondents to rank RST’s performance as either “excellent, good, fair, poor or “I don’t know.” One of these options was selected by 284 of the respondents. (Three respondents
+skipped the question.)  Two hundred and sixty respondents selected excellent to good performance. Seventeen respondents selected fair to poor performance. Seven respondents selected “I don’t
+know”. Since this measure is supposed to represent opinions of work performed by RST members, DEQ did not include the ranking of “I don’t know” in evaluation of our performance as an RST
+member. This dropped the number of respondents to 284.
+
+During the survey period from 2024 – 2026 Governor Kotek empathized housing, economic growth, behavioral health, and education through her strategic platforms and legislative agenda. While her
+key initiatives weren’t focused on environmental quality, DEQ continued to support permitting needs for housing projects and businesses and upgrading stormwater and wastewater infrastructure.
+KPM #15            BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
+                   Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+Percent of total best practices met by the Environmental Quality Commission
+Actual                                                                         87%
+Target                                                                        100%                               100%                              100%                              100%                              100%
+
+How Are We Doing
+DEQ is in the process of consulting with the Department of Administrative Services on the best practices survey template. New guidance from DAS's Office of Strategic Initiatives and Enterprise
+Accountability do not align with the legacy survey (e.g. director evaluations).
+
+Factors Affecting Results

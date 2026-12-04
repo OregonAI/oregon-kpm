@@ -1,0 +1,306 @@
+Long     Term      Care     Ombudsman
+         Annual PerformanceProgressReport
+
+                ReportingYear2026
+
+           Published:11/2/20268:49:37AM
+ KPM    #    ApprovedKeyPerformance            Measures(KPMs)
+
+1           Averageinitial   responsetime,measured        inbusiness    days,to  LTCO    non-referred  cases.  -
+2           Averagetime,measured         inbusiness   days,  to close LTCO    non-referredcases.    -
+3           Percent   of NFand    ALF/RCF    facilitiesto whichaLong-Term       CareCertifiedOmbudsman         is assigned.   -
+4           Percent   of Adult Foster  Homes    receiving  a visitby a staffmemberorvolunteer        of the LTCO   program    annually. -
+5           Long-TermCare       CertifiedOmbudsman       hours.-
+6           Comparison     ofthenumber     ofdays   allOPG    protected  persons   were  admitted  inpatient to a hospital  inthe  1 yearpriorto   OPG   appointment    with the number    of days  inpatient in thelastreporting   year. Target:  30%   reductionin   hospital days.-
+7           Comparison     ofthenumber     ofER   visits intheyear   priorto  guardianshipfor   all OPG   protected  persons   with the number    of ER  visitsinthe  reporting  year. Target:  99%   reductionin  ER   visits.-
+8           Comparison     ofthenumber     ofnew   crimes  chargedfor    allOPG    protected  persons  inthe  year  prior toguardianship    with the numberof    new   charges  inthereporting    year. Target:  99%   reductionin  criminalcharges     .-
+9           Averagetime     firstaction taken  in response   torequest   for assistancefrom    theRFO    program.   Target:  90%of    requests  for assistancewillbe    responded    to within 2 businessdays,    excluding   weekends    andholidays.   -
+10          Percentage    of RFO   homes   and  facilitiesvisited annually.  -
+11          CustomerService      - Percentof   customers    rating theirsatisfactionwith   the agency's   customer   service  as "good"or"excellent":    overallcustomer     service, timeliness,  accuracy,  helpfulness,   expertise and  availabilityof  information.
+
+                                                                                                                                                 red
+                                                                                                                                                 green
+                                                                                                                                                 yellow
+
+ Performance                 Summary                                                                                                                   Green                                                   Yellow                                                      Red
+
+                                                                                                                                                  = Target  to-5%                                       =Target   -5%  to -15%                                       = Target  > -15%
+Summary     Stats:                                                                                                                                     18.18%                                                     0%                                                     81.82%
+KPM    #1           Average   initialresponse   time,  measured    in business  days,  to LTCO    non-referred   cases.  -
+                    Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  = negative   result
+
+                                                                            actual      target
+
+ Report    Year                                                             2022                             2023                             2024                             2025                             2026
+Average    initialresponse     time, measured     in business    days,  to  LTCO   non-referred    cases.
+Actual                                                                        1                                1                                1                                1                              1.50
+Target                                                                       1.50                            1.50                             1.50                             1.50                               1
+
+How  Are  We  Doing
+This measure    isthe  period  of time elapsed   between   initialreceipt of a complaint   and  the  date of firstaction  forcases   within LTCO’s    purview.  This measure    is specific to the LTCO    program.
+
+       This measure    reflects actual  business   days.
+       This year’s  response   time  of 1.50  business  days   reflects LTCO   program    expectations,  which   are that all complaints,  whether   made   in person   at the facilityor by phone,   be addressed    through  a
+       firstaction as  quickly as  possible  during  business   hours.
+Factors  AffectingResults
+The  1.50 business   days  for a firstaction  isan  increase  from  prior years  1.0 business   days   forthe  initialresponse.  In recent  years,  the case  volume   through   phone  calls has  continued   to rise
+significantly.The  LTCO    program   has  historically assigned   one  of the 10  Deputy   State Long   Term   Care  Ombudsman      staff persons   to cover  complaint   callscoming    ineach   day to our  1-800#  during
+business  hours.  This  long-standing   practice  has  ensured   that LTCO   has  a high  level of expertise  initiallyresponding   to complaint   calls.But  the increased   volume,   combined    with an  increase  in the
+complexity  of complaints,   has  resulted  in slightlylonger  times  in achieving  a firstaction.
+KPM   #2              Average   time,  measured    inbusiness   days,  to close  LTCO   non-referred   cases.  -
+                      Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  = negative   result
+
+                                                                            actual     target
+
+ Report   Year                                                              2022                            2023                             2024                             2025                            2026
+Average    time,  measured    in business    days,  to  close  LTCOnon-referred        cases.
+Actual                                                                       22                               24                               29                              31                               23
+Target                                                                       17                               17                               17                              17                               17
+
+How  Are  We  Doing
+This measure    isthe  period of time  between   intake  date  ofa  case/complaint   and  the  time the  case  isclosed  by  staffor volunteers.   Itisspecific  tothe  LTCO   program.
+
+       The  2022  reporting  year  was  the firstyear  with the current  target of 17  business   days, down   from  a target of 25  business   days.
+       The  measure    of 23 days  this year  fallsoutside  of the current  target but is the best time  frame  since  the 2022   reporting  year.
+Factors  AffectingResults
+The  LTCO   program’s   overall  in-person  visitsto facilities– where   many   cases  can  be  responded    toimmediately    and  closed  more   quickly – ranged   in a 400-600   totalvisits per month   during  this
+reporting year.  Prior to the recent  pandemic,   LTCO’s    staffand  volunteers   averaged   over  1,000  visitsto facilitiesper  month.  The  significant decrease    inin-person   visitscontinues   to have  a direct impact
+on the average   length  of time for cases   worked.  In part, with volunteer  Ombudsmen       not visiting residents  as frequently,  the easier  casework   that often  arises from  visits are not as  frequent. Rather,   a
+larger volume   of cases  coming   to LTCO   are  coming   in via phone  calls and  are  the generally  more   complex   cases  that take  more  time  to work.  Despite  the increase   inthe  proportion  of complex   cases,
+which  has  caused   an increase   inthe  length of time  spent  on individual  cases  since  2021,  LTCO’s   team   has  focused  in the past  year  tocomplete    cases  more  quickly  when   possible  and  appropriate.
+KPM    #3         Percent  of NF  and   ALF/RCF    facilitiesto which  a Long-Term     Care  Certified Ombudsman       isassigned.   -
+                  Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  =  positive result
+
+                                                                            actual      target
+
+ Report    Year                                                             2022                             2023                             2024                             2025                             2026
+Percent   of  NFand    ALF/RCF     facilities to which   a Long-TermCare        Certified  Ombudsman       is assigned.
+Actual                                                                       37%                              35%                              33%                             31%                              27%
+Target                                                                       70%                              70%                              70%                             70%                              50%
+
+How  Are  We  Doing
+One  of the best  reflections of how   LTCO   provides   itsservices  to Oregonians    is through  regular  visitsto single  care facilities,which  only  occurs  when   a volunteer  Certified  Ombudsman      can  be  assigned
+tothe  facilityforregular  visits.LTCO’s    goal continues   to be for a volunteer   Certified Ombudsman       tobe  assigned   to at least 70%   of long-term  care  facilitiesin Oregon.
+
+Prior to 2020,  LTCO   regularly  had  sufficient numbers    of trained and  certified volunteers   forapproximately    60%   coverage.   However,    the COVID    pandemic    considerably   slowed   abilitiesto retain existing
+volunteers  and  recruit new  volunteers.   Recruitment   and  training  efforts have  continued   to expand,  but  overall volunteer  recruitment   and  retention  has  consistently  been  more   difficultsince  the
+pandemic.
+
+Factors  AffectingResults
+The  2025  calendar   year experienced    another   decrease   in the overall number    of volunteers.  At the  time of the data  pull for thisreporting  cycle, LTCO’s    total number   of volunteers  stood   at83  – down
+from 99  in the prior year. In recent  years,  volunteer  recruitment   vs. attritionhad  stabilized, but recruitment   efforts in 2025  resulted  in only 17  new  Ombudsman       volunteers.  The  result is that stillfewer
+facilitieshave  an assigned   Ombudsman       volunteer  regularly  visiting.
+
+Despite  these  factors, the agency   continues   to recommit   itself tosupporting   Oregonians    through   our foundation   of community    volunteers.  At the  time of writing this narrative,  LTCO   was  on  track to
+have  itsbest  volunteer  recruitment   year since  2021.
+KPM   #4        Percent   of Adult Foster  Homes    receiving  a visitby a staff member    or volunteer  of the LTCO    program   annually.  -
+                Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  = positive  result
+
+                                                                           actual      target
+
+ Report   Year                                                             2022                             2023                            2024                             2025                            2026
+Percent   of Adult  Foster   Homes    receiving   a visit by  a staff member    or  volunteer   of the LTCO    program    annually.
+Actual                                                                                                                                                                       23%                              21%
+Target                                                                                                                                                                       25%                              25%
+
+How  Are  We  Doing
+This measure    reflects the number   of licensed  Adult  Foster  Homes   (AFHs)   visited by an  LTCO    staffor volunteer  Ombudsman       atleast once   during the  state fiscalyear.  Such  visits are often check-ins
+with the residents  who  live in the home   to ensure  that they  continue  to be aware   of the LTCO    program   should  they have   any concerns    regarding  their care that can  be  addressed   by  LTCO.   Of the
+approximately   1,550  AFHs   that fallunder  LTCO’s    purview,  21%   of the homes   received   a visitthispast  fiscalyear.
+
+Factors  AffectingResults
+A large majority  of the state-licensed  AFHs    covered  by  LTCO   reside  in the Portland  metro  counties  of Clackamas,    Washington,    and  Multnomah,    with  approximately   900  homes   in these  counties.  With
+only 3 staff primarily covering  these  counties,  and  with LTCO’s    decrease   involunteer   numbers,   a significant focus  for incorporating  visitsto AFHs   is in investigating  actual complaints   and  concerns
+conveyed   to LTCO.   In regions  of the state where   the numbers    of AFHs   are significantly lower, LTCO    more   easily approaches    near  100%   visitationto AFHs   to ensure   residents  inthose  areas  maintain
+awareness    ofLTCO    as a resource.
+
+It’simportant  to note that in this fiscalreporting  year, LTCO    visited nearly the same   number    of AFHs   as the prior reporting  year. However,    there were  approximately    100  additional, newly  licensed
+AFHs   statewide,  which  caused   the percent  of AFHs   visited to decline.
+
+LTCO   would  ideally visitall AFHs   at least once  annually,  but additional  staffwould   be needed   to accomplish    that goal. The  metric’s target  of 25%  continues   to be theoretically  achievable  within  current
+resources  and  will continue  to be the  minimum    forthe  LTCO   program   moving   forward.
+KPM   #5                          Long-Term    Care  Certified  Ombudsman      hours.  -
+                                  Data  Collection  Period:  Jul 01 - Jun  30
+
+*Upward    Trend  = positive  result
+
+                                                                           actual     target
+
+ Report   Year                                                             2022                            2023                             2024                            2025                             2026
+Long-TermCare        Certified  Ombudsman       hours.
+Actual                                                                    12,183                           14,490                          13,473                          13,291                           10,193
+Target                                                                    29,000                           29,000                          29,000                          29,000                           20,000
+
+How  Are  We  Doing
+This total consists of all the hours  LTCO   volunteers   spend  in long-term  care  facilities,recruiting new  volunteers,  and  serving  on  the agency   advisory  committee.
+
+       Note  that the target for thismeasure    increased   from  22,000  prior to 2016  to the current  target of 29,000,  with a planned   decrease   to 20,000  for 2026  given  the impact   the COVID    pandemic   has
+       had  on volunteerism   in the LTCO    role.
+       Prior to the pandemic,   performance    had  ranged   from  a low of 22,984   in2011   toa  high of 29,438  in 2017  when   the program    approached    a high of nearly  200  Certified Ombudsman      volunteers.
+Factors  AffectingResults
+The  past six reporting  years  reflecta patterned   decrease   in volunteer  hours  due  tothe  ongoing  impacts   to the LTCO   volunteer   program   following the  COVID   pandemic.    Over  the past  six years,
+LTCO’s   totalnumber    of volunteers  dropped   considerably.
+
+Each  volunteer  is asked  to visittheir assigned   facilitiesfora total of up to four hours  per week.   However,   with our  overall volunteer  numbers    down  to their lowest  numbers   in over  a decade,  our  total
+number   of hours  continue  to be significantly lower  than  pre-pandemic.
+KPM   #6  Comparison    of the number   of days  all OPG   protected  persons   were  admitted  inpatient to a hospital  inthe  1 year prior to OPG   appointment    with the number   of days  inpatient in the last
+          reporting  year. Target: 30%   reduction  in hospital days.  -
+          Data  Collection  Period: Jul 01  -Jun  30
+
+*Upward    Trend  = negative  result
+
+                                                                          actual      target
+
+ Report   Year                                                            2022                            2023                             2024                            2025                            2026
+Oregon    Public  Guardian    Program    Hospitalizations
+Actual
+Target                                                                                                                                                                                                     30%
+
+How  Are  We  Doing
+OPG   was  unable  to gather  the data  needed   to complete   thisKPM.   OPG   is actively working  with OHA    togain  access  to the shared   hospital digital information  system  needed    tocomplete   this KPM.
+OPG   ishopeful  to have  access   to the information  system   inadvance    ofthe  2027  legislative session  and  willreport the data  once  available.
+
+Factors  AffectingResults
+KPM   #7  Comparison    of the number    ofER   visitsin the year prior to guardianship   for allOPG   protected  persons   with the number    ofER   visitsin the reporting year.  Target: 99%   reduction  in ER  visits.-
+          Data  Collection  Period: Jul 01  -Jun  30
+
+*Upward    Trend  = negative  result
+
+                                                                           actual     target
+
+ Report   Year                                                            2022                            2023                             2024                            2025                            2026
+Oregon    Public  Guardian    Program    ER  visits
+Actual
+Target                                                                                                                                                                                                      99%
+
+How  Are  We  Doing
+OPG   was  unable  to gather  the data  needed   to complete   thisKPM.   OPG   is actively working  with OHA    togain  access  to the shared   hospital digital information  system  needed    tocomplete   this KPM.
+OPG   ishopeful  to have  access   to the information  system   inadvance    ofthe  2027  legislative session  and  willreport the  data once  available.
+Factors  AffectingResults
+KPM    #8 Comparison     of the number    of new  crimes  charged   for all OPG   protected   persons  in the  year prior to guardianship    with the number    of new  charges   in the reporting  year. Target:  99%   reduction
+          in criminal  charges   .-
+          Data  Collection   Period: Jul 01  - Jun  30
+
+*Upward    Trend  =  negative  result
+
+                                                                             actual     target
+
+  Report   Year                                                             2022                              2023                             2024                             2025                             2026
+Oregon    Public   Guardian    Program    Criminal   charges
+Actual                                                                                                                                                                                                           93%
+Target                                                                                                                                                                                                           99%
+
+How  Are  We  Doing
+This data  demonstrates    that OPG    services  are very  effective at stabilizing highly  vulnerable   adults with  complex   behavioral   health needs   that might  otherwise   engage   in unlawful   behavior.
+
+Factors  AffectingResults
+Though   OPG   assumes     the guardianship    role fornumerous     individuals experiencing    extraordinarily  complex   lifechallenges,   including  a relatively high  level of criminally  chargeable   activity before
+entering  OPG   services,  the program    approach   and  staff excel  at connecting   individuals  to available  services  and  stabilizing individuals’ related  behaviors.   Program   actions  include  connecting
+individuals to the  medical  and  social  services  they need,   while then  managing    their daily lives through  these  services   to generally  achieve  stabilization.
+KPM   #9  Average   time  firstaction taken  in response   to request  for assistance   from  the RFO   program.   Target:  90%   ofrequests   for assistance   willbe responded    to within 2 business   days,  excluding
+          weekends    and  holidays.  -
+          Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  = positive  result
+
+                                                                            actual     target
+
+ Report   Year                                                              2022                            2023                             2024                             2025                            2026
+Residential    Facilities Ombudsman        Program    Complaint    Response     Time
+Actual                                                                                                                                                                        93%                              90%
+Target                                                                                                                                                                        90%                              90%
+
+How  Are  We  Doing
+By responding    torequests   for assistance  within  two business   days  90%   of the time,  RFO   has  met this target. However,    thisis a 3%  drop  from  2025.
+
+Factors  AffectingResults
+The  target of two business   days  to respond   is set based  on  the current  staffing levels allotted to the RFO   program.   Despite   double  the number    of covered   facilitiesfrom when   the program    started,
+these staffing levels  have  not increased   since  2013  when   the program    was  established.
+
+Between   2025   and  2026,  RFO   has  seen  a 35%   increase  in the number    of issues  handled,  accounting   for the 3%   decline in our  response   time in the last year.  This  increase  is attributed to change   in
+administrative  rule requiring  RFO   be notified for involuntary  move   out notices  in developmental    disability 24-hour  facilities,more   visibilityofthe RFO   program,   and  strong  partnerships   with agency
+staff,providers  and  case  management      entities.Additional  staff willallow  forfaster  response   times  to residents  inneed   of assistance.
+
+Despite  these  challenges,   factors that contributed  to meeting   the target for this metric  include strong  communication     between    the RFO   team  when   new   requests  come   in, strong relationships   with
+residents, providers   and  case  managers    that allow RFO   to quickly  respond   to people  who  are  contacting  us.
+
+RFO   proposed   a policy option  package    inthe  Agency   Request   Budget   that would  use  Medicaid   dollars with  no additional  general  fund  dollars to increase  staffing capacity  to better meet   Key
+Performance    Measure    expectations.
+KPM    #10                       Percentage    of RFO   homes   and  facilitiesvisited annually.  -
+                                 Data  Collection  Period:  Jul 01  -Jun  30
+
+*Upward    Trend  =  positive result
+
+                                                                            actual      target
+
+ Report    Year                                                             2022                             2023                             2024                             2025                             2026
+Residential    Facilities Ombudsman        Program:    Home/Facility     Visits
+Actual                                                                                                                                                                         17%                              16%
+Target                                                                                                                                                                         30%                              30%
+
+How  Are  We  Doing
+Inthe  lastfiscal year, RFO    visited 16%  of the  facilitiesunder  itspurview.   This is 14%   short of the targeted  goal  of visiting30%   of the  homes   in the RFO   purview   each  year.
+
+Factors  AffectingResults
+The  number   of facilitiesin RFO’s   purview  has  doubled   since  itscreation  without  an  increase  in staffing. Additionally, in the last year, RFO    has seen   a 45%   increase  in the number    of cases  and  the
+cases  are more   complex.   The  number    and  complexity   of cases  are  attributed to changes   in administrative   rule requiring  RFO   notice for involuntary  move   out  notices for DD   24-hour  residential  facilities
+and  more  visibilityof the RFO   program.   We   anticipate  similar administrative   rule changes   in 2026-2027    for DD  foster homes    and  mental  health  residential  facilitieswhich  willfurther increase   the
+number   of cases.  Representing    residents  in involuntary  move   out  hearings  is a key  way  RFO   prevents   homelessness.
+
+Note  in2025,   RFO   reported  visiting 25%   ofthe  homes,   however,   upon   reflection we  realized  that we  double  counted   facilitieswe  visited more  than  once   that year. The  KPM   is the “percentage    of RFO
+homes   and  facilitiesvisited annually”  which   focuses  on  the number    offacilitiesrather  than  the number   of visits.Correctly  counting   the number    of facilitiesvisited in2025   indicates  that RFO   visited 17%
+ofthe  homes   in itspurview   in 2025.
+
+RFO   proposed   a policy  option package    in the Agency   Request    Budget  that uses   Medicaid   dollars with no  additional  general  funds  added   to increase  staffing  capacity  to meet  Key  Performance
+Measure   expectations   given  the  anticipated  continued   increase  in the number    of cases  handled   as  a result of more  RFO   visibilityand  administrative   rule changes   to support  homelessness      prevention.
+
+This 2026   update  is required  to reflect the corrections  in the 2025   APPR   data  after the 2026   APPR    was  already  distributed.
+KPM   #11 Customer   Service - Percent of customers  rating theirsatisfactionwith the agency's customer   serviceas  "good" or "excellent":overallcustomer  service, timeliness, accuracy, helpfulness,
+          expertise and  availabilityofinformation.
+          Data  Collection Period: Jul01 - Jun 30
+
+                                                                    actual     target
+
+ Report  Year                                                       2022                          2023                         2024                          2025                         2026
+
+Accuracy
+Actual                                                               75%                          64%                           76%                          72%                           65%
+Target                                                               90%                          90%                           90%                          90%                           90%
+Helpfulness
+Actual                                                               84%                          70%                           80%                          84%                           69%
+Target                                                               90%                          90%                           90%                          90%                           90%
+Expertise
+Actual                                                               83%                          73%                           82%                          85%                           71%
+Target                                                               90%                          90%                           90%                          90%                           90%
+Overall
+Actual                                                               83%                          66%                           80%                          76%                           68%
+Target                                                               90%                          90%                           90%                          90%                           90%
+Timeliness
+Actual                                                               82%                          74%                           83%                          80%                           73%
+Target                                                               90%                          90%                           90%                          90%                           90%
+Availability of Information
+Actual                                                               77%                          67%                           75%                          71%                           68%
+Target                                                               90%                          90%                           90%                          90%                           90%
+
+How  Are We  Doing
+This measure    tabulates   the results of on-line  responses    to an anonymous      survey.  This year’s  measures    are  68%   for Overall  Experience,   73%   for Timeliness,   65%   for Accuracy,   69%   for Helpfulness,
+71%  for Expertise,   and  68%   forAvailability  of Information.
+
+Note  that this measure    reflects only feedback    provided   regarding  the  LTCO   program.    The  survey  responses    are  being  expanded    to include  the OPG    and  RFO   programs    for our 2027   reporting  year.
+
+Factors  AffectingResults
+This is a difficultmeasure    for the LTCO    program   to gain  measurable    data  reflective of our  work  with the  consumer    who   isour  focus, which   isthe  resident  in a care  facility.The  biggest  challenge   is
+obtaining  feedback   from  potentially  vulnerable   seniors  and  people   with disabilities who  are  residents  of care  settings  and  who  often  do  not have  the  capacity  or access   for responding   to questions   and
+surveys.
+
+Currently  LTCO    has  a survey  attached   to allelectronic  communications      for individuals  to complete.   Thus,  the data  reflected  in thismeasure    is more   a reflection of individuals  who   completed    the
+survey,  but who  are  not the  focus  of LTCO   services,  which   is,again,  the resident  of care  facilities.Non-resident    individuals  interacting  with LTCO    often have   wishes  that can  be  different or
+contradictory  to those  wishes   of the resident,  resulting  inlower  satisfaction  ratings  in working  with  LTCO.

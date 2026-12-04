@@ -1,0 +1,284 @@
+Department of Emergency Management
+Annual Performance Progress Report
+Reporting Year 2026
+Published: 9/29/2026 12:00:21 PM
+KPM #
+Approved Key Performance Measures (KPMs)
+Emergency Information Equity and Accessibility - Percentage of press releases are made available in the top 3 languages spoken in Oregon within 24 hours, Web Content Accessibility Guidelines (WCAG) Compliance score, and public briefings
+delivered with captioning and ASL interpreting.
+Statewide Exercise Participation - Percentage of whole community partners with a role in the Comprehensive Emergency Management Plan (CEMP) in Oregon (public and private) that participate in an annual multidisciplinary/multijurisdictional exercise
+coordinated by ODEM.
+State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency Management maturity model.
+Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
+Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
+Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+Employee Engagement - Percentage of engaged or highly engaged employees per Gallup Q12.
+Audit Accountability - Percentage of corrective actions completed within management’s target date.
+Performance Summary
+Green
+Yellow
+Red
+= Target to -5%
+= Target -5% to -15%
+= Target > -15%
+Summary Stats:
+75%
+0%
+25%
+red
+green
+yellow
+KPM #1
+Emergency Information Equity and Accessibility - Percentage of press releases are made available in the top 3 languages spoken in Oregon within 24 hours, Web Content Accessibility
+Guidelines (WCAG) Compliance score, and public briefings delivered with captioning and ASL interpreting.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Emergency Information Equity and Accessibility
+Actual
+82.50%
+80.40%
+Target
+90%
+80%
+How Are We Doing
+All press releases were made available in the top 5 languages spoken within 24 hours (100%), WCAG score exceeded benchmark by .4% (80.4%), and OEM delivered one public briefing with
+captioning and ASL interpretation provided (100%).
+KPM #2
+Statewide Exercise Participation - Percentage of whole community partners with a role in the Comprehensive Emergency Management Plan (CEMP) in Oregon (public and private) that
+participate in an annual multidisciplinary/multijurisdictional exercise coordinated by ODEM.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Statewide Exercise Participation
+Actual
+39%
+32%
+Target
+85%
+75%
+How Are We Doing
+The participation data collected by the OEM Exercise Program demonstrates strong participation from general State Government coordination structures (ESFs and RSFs); however, OEM is only
+seeing 32% of individual State Agencies and non-governmental CEMP listed agencies – a significant gap in supporting the State of Oregon to educate and test organizations on their expected roles.
+KPM #3
+State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency
+Management maturity model.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+a. State ESF Leads at Level 2 on the EM Maturity Model
+Actual
+91%
+21%
+Target
+75%
+75%
+75%
+b. State ESF Leads at Level 3 on the EM Maturity Model
+Actual
+0%
+29%
+29%
+Target
+0%
+50%
+50%
+c. State SRF Leads at Level 2 on the EM Maturity Model
+Actual
+0%
+20%
+10%
+Target
+0%
+50%
+50%
+How Are We Doing
+A comparison of 2024 and 2025 ESF stage distributions shows minimal year-over-year movement. In 2024, 36% of participating ESF agencies were at Stage 1: Initial, compared with 33% in 2025.
+Stage 2: Repeatable remained steady at 21%, while Stage 3: Defined also remained unchanged at 29%. Stage 4: Managed remained at 4% in both years, and no agencies reached Stage 5:
+Optimized. The share of agencies categorized as Not Met/Working On increased slightly from 11% in 2024 to 13% in 2025. Overall, the results suggest that while a small amount of movement
+occurred, ESF maturity remained largely stable, with persistent gaps in staffing depth, documentation, and sustained operational readiness.
+A comparison of 2024 and 2025 results shows that RSFs remained concentrated in the earliest stages of maturity across both years. In 2024, 80% of participating RSF agencies were at Stage 1:
+Initial and 20% were at Stage 2: Repeatable. In 2025, 70% of responding agencies were at Stage 1, 10% were at Stage 2, and 20% were categorized as Not Meeting/Working On required standards.
+No agencies reached Stage 3: Defined or higher in either year. Because participation doubled from 2024 to 2025, the year-over-year comparison should be interpreted directionally. Even so, the
+results suggest that while OEM now has a more representative picture of RSF capability, most RSFs remain in the early stages of development and broader participation has revealed additional
+foundational gaps.
+KPM #4
+Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Statewide 9-1-1 Reliability and Redundancy
+Actual
+100%
+85%
+95%
+Target
+75%
+90%
+90%
+How Are We Doing
+95% of reports received from all statewide jurisdictions.
+Targeted outreach and education resulted in elevating from not meeting benchmark to exceeding benchmark for this reporting period.
+KPM #5
+Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Maintaining Enhanced State Hazard Mitigation Plan Status
+Actual
+0%
+Target
+75%
+0%
+How Are We Doing
+KPM proposed for deletion due to migration of enhanced status to new programmatic requirements which were determined to be unfeasible for OEM.
+KPM #6
+Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
+helpfulness, expertise and availability of information.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+1. Expertise
+Actual
+93%
+95%
+99.30%
+95%
+Target
+70%
+75%
+80%
+80%
+2. Helpfulness
+Actual
+95%
+95%
+98.70%
+97%
+Target
+70%
+75%
+80%
+80%
+3. Timeliness
+Actual
+93%
+95%
+97.70%
+93%
+Target
+70%
+75%
+80%
+80%
+4. Accuracy
+Actual
+92%
+95%
+96.30%
+93%
+Target
+70%
+75%
+80%
+80%
+5. Availability of Information
+Actual
+92%
+93%
+95.70%
+97%
+Target
+70%
+75%
+80%
+80%
+6. Overall
+Actual
+91%
+95%
+96.40%
+93%
+Target
+70%
+75%
+80%
+80%
+How Are We Doing
+Performance for Q2 2026: 93% of all survey respondents rated OEM customer service availability of information as 'good' or 'excellent', compared to a target of 80%. OEM is currently evaluating
+process improvements to expand depth and breadth of survey respondents as well as ways to improve meaningful use of survey data.
+KPM #7
+Employee Engagement - Percentage of engaged or highly engaged employees per Gallup Q12.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Employee Engagement
+Actual
+43%
+57%
+Target
+50%
+50%
+How Are We Doing
+OEM experienced a significant increase in employee engagement in 2025 with 57% of employees highly engaged, and only 5% actively disengaged. The remaining 38% are in the “not engaged”
+category.
+KPM #8
+Audit Accountability - Percentage of corrective actions completed within management’s target date.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Audit Accountability
+Actual
+86%
+100%
+Target
+75%
+75%
+How Are We Doing
+We are currently at 100% of all audit recommendations within their target date.

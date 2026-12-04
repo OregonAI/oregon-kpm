@@ -1,0 +1,363 @@
+Oregon Liquor and Cannabis Commission
+Annual Performance Progress Report
+Reporting Year 2026
+Published: 10/1/2026 5:06:02 PM
+KPM #
+Approved Key Performance Measures (KPMs)
+Sales to Minors
+- Percentage of licensees who refuse to sell to minor decoys.
+RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
+Licensing Time - Average days from application receipt to license issuance.
+CUSTOMER SERVICE
+- Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+OLCC Rate of Return
+- Net OLCC distribution divided by actual expenses.
+Best Practices - Percent of total best practices met by the Board.
+Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
+Time to license- marijuana
+- Average days to license completed marijuana applications.
+Performance Summary
+Green
+Yellow
+Red
+= Target to -5%
+= Target -5% to -15%
+= Target > -15%
+Summary Stats:
+37.50%
+12.50%
+50%
+red
+green
+yellow
+KPM #1
+Sales to Minors
+- Percentage of licensees who refuse to sell to minor decoys.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percentage of Licensees Who Refuse to Sell to Minor
+Actual
+70%
+74.40%
+78%
+81%
+81%
+Target
+90%
+90%
+90%
+90%
+90%
+How Are We Doing
+Alcohol licensees recorded an 81% pass rate on 993 alcohol minor decoy operations.  This is below the target KPM of a 90% pass rate.
+Factors Affecting Results
+The Oregon Liquor and Cannabis Commission resumed minor decoy operations in FY 2023 after the COVID restrictions were lifted.
+Some of the licensees had to re-hire and train their employees, which resulted in a low perception of no sales. As the rate of inspections increased to full tempo in FY 2024, licensee pass rates
+returned to historical averages around 80%, still below the target pass rate of 90%.
+Licensees participating in the Responsible Vendor Program outperformed non-participant licensees, with a 4.5% improvement in pass-rates for RVP members.
+Minor decoy visits are conducted utilizing established randomization methodology and balancing those with other operational priorities. Minor decoy visits include follow
+‑
+up checks on previous decoy
+sales and managing the number of licensed liquor establishments.
+KPM #2
+RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = negative result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Rate of Second Violation
+Actual
+4%
+7%
+13%
+11%
+Target
+12%
+12%
+12%
+12%
+12%
+How Are We Doing
+OLCC's vendor for the CAMP licensing and case management system shares data in a way that currently prevents OLCC from calculating this statistic.  A Change Order ticket to correct the data
+structure has been in place with the vendor since Arpil 2026 and is still pending.  Until the vendor provides missing tables, OLCC cannot trace all investigations through the past three years to
+establish the rate of second violation.
+This KPM will be updated as soon as Computronix  provides a table with IDs that link investigations and cases and permits many-to-one joins that will enable counts.
+Factors Affecting Results
+KPM #3
+Licensing Time - Average days from application receipt to license issuance.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = negative result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Average Number of Days to Issue (Below Target Is Better)
+Actual
+Target
+How Are We Doing
+FY 2026 mean licensing time statewide was 62 days from receipt of the application, a 12-day reduction from last year’s time-to-license of 74 days. This is below the target of 75 days.
+Factors Affecting Results
+There are many factors affecting the number of days it takes to issue a liquor license; both internal and external.
+Internal factors continue to be identified and streamlined through process improvements and technological solutions. Slight slowing in process times starting in April of 2026 through the end of FY
+2026 is directly related to reduced staffing levels due to vacant positions
+External factors affecting processing times are applicant responsiveness to the process and the license application review by the local governing body (city or county). Statute gives local governments
+up to 90 days (45 days plus an additional 45 day extension if requested) to review a license application within their jurisdiction and provide a recommendation (positive, negative, or neutral). The
+OLCC cannot complete the processing of an application until the local government review is completed.
+KPM #4
+CUSTOMER SERVICE
+- Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
+availability of information.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+Expertise
+Actual
+78%
+75%
+78%
+71%
+77%
+Target
+85%
+85%
+85%
+85%
+85%
+Helpfulness
+Actual
+78%
+80%
+80%
+74%
+77%
+Target
+85%
+85%
+85%
+85%
+85%
+Availability of Information
+Actual
+62%
+58%
+69%
+59%
+65%
+Target
+85%
+85%
+85%
+85%
+85%
+Overall
+Actual
+71%
+67%
+71%
+69%
+71%
+Target
+85%
+85%
+85%
+85%
+85%
+Timeliness
+Actual
+64%
+66%
+66%
+68%
+73%
+Target
+85%
+85%
+85%
+85%
+85%
+Accuracy
+Actual
+72%
+68%
+72%
+68%
+72%
+Target
+85%
+85%
+85%
+85%
+85%
+How Are We Doing
+In fiscal year 2026, the Oregon Liquor and Cannabis Commission (OLCC) customer service survey produced an average rating of 73% across all six survey questions and the six surveyed
+stakeholder groups. This falls short of the agency’s benchmark: 85% of respondents rating service as “excellent” or “good.”
+The surveyed groups include: Cannabis Licensees, Alcohol Licensees, Liquor Agents, Marijuana Worker and Alcohol Server, Permittees, Public.
+Worker and Server Permittees reported the highest satisfaction, averaging 83%, which meets the statewide target. The Cannabis Licensee group had the lowest satisfaction, particularly regarding
+employee knowledge (60%) and timeliness of service (58%). Negative comments reference slow licensing and permitting turnaround and inadequate communication.
+Feedback from Public respondents highlighted concerns about the availability of rare liquor products and transparency in liquor allocation by agents. Positive feedback supported the Chance to
+Purchase process and recognized the helpfulness and professionalism of individual OLCC staff.
+Factors Affecting Results
+Several factors contributed to stakeholder dissatisfaction in 2026.
+Implementation of new licensing software systems affected perceptions of timeliness, information availability, and system usability, especially for alcohol and marijuana licensees. Both groups
+reported difficulty navigating OLCC’s three vendor
+‑
+run systems (CAMP, OPTO, METRC), and OLCC staff noted frustration with limited involvement in software requirement
+‑
+setting prior to
+development.
+Public respondents expressed suspicion about liquor agent practices related to allocating rare products, although many appreciated the Chance to Purchase lottery process. Agents conveyed respect
+for their District Managers but requested clearer communication, more education, and increased contact with OLCC staff.
+Cannabis licensees and some public respondents reported frustration with regulatory burden and inconsistent compliance enforcement practices across the cannabis program.
+Survey response rates were low for random samples of licensees and permittees, while the public survey relied on convenience sampling. This creates a heightened likelihood of selection bias, with
+responses skewed toward highly motivated or dissatisfied individuals. Efforts to increase response rates included multiple email reminders beginning in July, delivered weekly and then bi
+‑
+weekly
+through mid
+‑
+September.
+KPM #5
+OLCC Rate of Return
+- Net OLCC distribution divided by actual expenses.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+OLCC Rate of Return
+Actual
+$2.30
+$2.35
+$2.06
+$1.86
+$1.64
+Target
+$2.50
+$2.50
+$2.25
+$2.25
+$2.25
+How Are We Doing
+In 2026, the Oregon Liquor and Cannabis Commission produced $1.64 of revenue to state and local governments for each dollar spent on the distribution of distilled spirits and the regulation of
+alcohol.  Lower revenue and higher operating costs caused the rate of return for FY 2026 to be lower than 2025 and below the target of $2.25 per dollar spent.
+Factors Affecting Results
+The lower rate of return is from a drop in revenue from liquor sales combined with higher operating costs: those related to the 2025 cost-of-living adjustments for staff and costs from the warehouse
+move and technology investments.
+An increase in cost of goods from 49% to 51% reduced the gross profit also reduced available money for distribution.  This is related to higher fuel costs and OLCC carrying inventory during price
+drops.
+Finally, inflation indexing of agent base compensation to inflation also ensures that agent compensation (the largest ongoing merchandising cost) will continue to grow as a share of revenue.
+The adjusted target of 2.25 may be attainable at some point in the future with a return to sales growth plus increased throughput from retail expansion and the new distribution center.
+KPM #6
+Best Practices - Percent of total best practices met by the Board.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Best Practices: Percent of total best practices met by the Board.
+Actual
+99%
+88.30%
+84%
+98%
+97%
+Target
+100%
+100%
+100%
+100%
+100%
+How Are We Doing
+97 percent of responses over the 15 questions in the Best Practices survey affirmed that commissioners found that the Oregon Liquor and Cannabis Commission was aligned with best practices for
+Boards and Commissions.
+Factors Affecting Results
+The Oregon Liquor and Cannabis Commission has one vacant seat and several members.  Some of the members have not been seated an entire biennium and have not experienced the scope of
+activities and practices covered by this survey.
+All eight commissioners started the survey with four completing all fifteen questions.
+KPM #7
+Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Sales to Minors- Recreational Marijuana
+Actual
+0%
+84%
+90%
+93%
+94%
+Target
+90%
+90%
+90%
+90%
+90%
+How Are We Doing
+Marijuana Licensees recorded a 94.4% pass rate on 180 minor decoy operations during FY 2026.  This is better than the target rate of 90%.
+Factors Affecting Results
+The commission conducted 180 missions, visiting about 24% of locations.  We have about 757 retail cannabis licensees that are eligible for minor decoy sales.  Due to the number of statewide retail
+outlets and frequency of visits, the perception of detection likely contributed to hitting the target pass-rate.  There are about
+24 retail marijuana licensees per Regulatory Specialist. Education is
+required to acquire a temporary worker permit to sell cannabis products, which may improve employee verification of customer ages.
+KPM #8
+Time to license- marijuana
+- Average days to license completed marijuana applications.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = negative result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Time to license- marijuana
+Actual
+Target
+How Are We Doing
+The Oregon Liquor and Cannabis Commission issued 341 new recreational marijuana licenses during the fiscal year 2026 ending June 30, 2026. The average time to complete a license from
+administrative review to issuance was 103 days. This is 53 days fewer than the 156 day average for fiscal 2025.
+Due to the ongoing legislated moratorium on new licensed premises, “new applications” represent changes of ownership and/or locations for licensed premises.
+Factors Affecting Results
+Many factors affect the number of days it takes to issue a recreational marijuana license; some are internal and some external.
+The average period of licensing specialist review to completed licenses is 57 days.  Once an applicant has submitted the completed application that is and ready for review by a license investigator, it
+took 57 days to issue the license.
+The primary internal factors are the recent changes in business processes and implementing the software.  The most significant factor impacting the metric is that business process that marks the
+starting event for a license application has changed.  The start event for counting the days to license had been assignment to a license investigator.  That assignment used to happen after the
+commission received approval for the Land-Use Compatibility Statement from the county containing the applicant’s proposed premises.  Under the new licensing system, assignments happen after an
+application is reviewed by administrative staff through the CAMP software.  Applications are screened for completeness and accuracy before being assigned to investigators.
+External factors influence time to license are related to applicant engagement in the process. The CAMP software requires applicants to submit documentation with their applications before the
+application is considered submitted, however, applicant documentation is often incorrect or incomplete

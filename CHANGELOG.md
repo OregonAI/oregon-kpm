@@ -39,6 +39,18 @@ Repo-curation dates only — official effective dates live in frontmatter.
   manifest byte for byte; without them 194 publication dates and 187 agency names drop out.
 
 ### Added
+- 2026-12-03 — oregon-kpm#91: the publisher began posting 2026 reports (and one 2025 report,
+  `APPR_PSRB_2025`), so the weekly `source-manifest` check had failed on a stale manifest.
+  Re-measured against a full live enumeration (feed sweep included): **84 sources added** (83
+  for reporting year 2026, 1 for 2025; 62 approved, 22 `APPRProposed_`), none removed, none
+  changed. `APPR_OBOP_2022-09-14` is still not rediscovered and is kept with its warning (#89).
+  `unreachable:` gained `APPR_ERB_2026-07-31.pdf` (404 when verified;
+  no replacement found) and lost `APPR_PSRB_2025-09-25.pdf` (404; replaced by the live
+  `APPR_PSRB_2025.pdf`). All 84 were ingested with `src/ingest_kpm.py` (text-layer PDFs; none
+  needed OCR, none failed): corpus 785 -> 869 documents, manifest 789 -> 873 sources, coverage
+  2025 83 -> 84 and a new 2026 group of 83. Derived files regenerated (`_meta/graph.json`,
+  `_meta/series.json`, `STATUS.md`). The issue expected 84 for 2026; the live sweep lists 83.
+  `src/enumerate_kpm.py` now also partitions its search sweep by 2026 (`YEARS` stopped at 2025).
 - 2026-09-10 — `src/link_agency_registry.py` records, per agency, HOW its join to the
   ERF registry was made — `basis: exact` (mechanical name match), `alias`/`successor` (a
   human asserted two names denote one body, sometimes with `reviewed_by`/`reviewed_on`) —

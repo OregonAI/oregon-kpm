@@ -60,7 +60,7 @@ plugins:
   # `agency_registry_slug` is written by src/link_agency_registry.py from
   # _meta/agency-crosswalk.yml, so the crosswalk stays owned here and its result is
   # materialised into every document -- the toolkit reads a resolved slug and never learns
-  # to read a crosswalk. Present on 785 of 785 documents; measured 0 unattributed.
+  # to read a crosswalk. Present on 869 of 869 documents; measured 0 unattributed.
   #
   # NOT `agency`, which is the cover-page name ("Department of Geology and Mineral
   # Industries"), and not `agency_key`, which is this corpus's own collapsed identity
