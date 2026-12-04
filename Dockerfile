@@ -47,6 +47,11 @@ from corpus_toolkit.mcp.framework import CorpusFramework; \
 CorpusFramework(config_mod.load('_meta/corpus.yml')).ensure_index()" \
  && python3 -c "import corpus_toolkit.mcp.server" \
  && corpus-mcp-serve --help >/dev/null
+# Document floor for `GET <path>/healthz` (corpus-toolkit#228): below it the server reports
+# unhealthy and a new image is not rolled out. When a change adds or removes documents on
+# purpose, move the floor in the same PR.
+ENV MIN_DOCS=770
+
 EXPOSE 8000
 
 # --path and --public-hostname both matter behind the tunnel and are easy to omit:
