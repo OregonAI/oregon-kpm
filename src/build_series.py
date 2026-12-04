@@ -132,6 +132,7 @@ STOP = re.compile(r"^(How Are We Doing|About the Targets|Factors Affecting)", re
 NON_VALUE = r"No\s*Data|Not\s*(?:Available|Reported)|N/?A|TBD|Pending|--?|\*"
 VALUE = re.compile(rf"^\$?-?[\d,]+(?:\.\d+)?%?$|^(?:{NON_VALUE})$", re.I)
 LABELS = {"actual", "target"}
+LEGEND = re.compile(r"^actual\s*target$", re.I)
 
 
 def norm_measure(text: str) -> str:
@@ -278,7 +279,7 @@ def parse_block(lines: list[str], raw: list[str] | None = None) -> dict | None:
         j = i + 1
         while j < len(lines) and not SERIES_HEAD.match(lines[j].strip()) \
                 and not YEAR.match(lines[j].strip()) and lines[j].strip():
-            if lines[j].strip().lower() not in LABELS:
+            if lines[j].strip().lower() not in LABELS and not LEGEND.match(lines[j].strip()):
                 d += " " + lines[j].strip()
             j += 1
             if j - i > 3:
@@ -319,6 +320,14 @@ def parse_block(lines: list[str], raw: list[str] | None = None) -> dict | None:
             break
         low = l.lower().rstrip(":")
         head = low.split()[0] if low else ""
+        # THE CHART LEGEND IS NOT AN `Actual` ROW. It reads `actual target` (or `actualtarget`),
+        # begins with the word `actual`, and since oregon-kpm#94 it is no longer stripped from
+        # the text -- it is the source's own line. Where a page prints it between an Actual
+        # run and its Target run it must be skipped, or it opens a phantom run and orphans the
+        # real Target.
+        if LEGEND.match(l):
+            i += 1
+            continue
         if head in LABELS:
             vals = re.findall(rf"\$?-?[\d,]+(?:\.\d+)?%?|{NON_VALUE}", l[len(head):], re.I)
             i += 1
