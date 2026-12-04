@@ -159,3 +159,15 @@ class TestRederiveAll:
                                  hasher=lambda rid: "d" * 64)
         assert result["rederived"] == ["a"] and seen == [pdfs / "a.pdf"]
         assert (snaps / "a.txt").read_text("utf-8") == NEW_TEXT
+
+    def test_the_default_hash_is_the_toolkits_own_even_when_the_pdf_is_elsewhere(self, tmp_path):
+        repo = pytest.importorskip("corpus_toolkit.repo")   # not installed in the unit-tests job
+        snaps, reports, pdfs = tmp_path / "s", tmp_path / "r", tmp_path / "elsewhere"
+        for d in (snaps, reports, pdfs):
+            d.mkdir()
+        (reports / "a.md").write_text(BEFORE, encoding="utf-8")
+        (pdfs / "a.pdf").write_bytes(b"%PDF")
+        ik.rederive_all(snaps, reports, pdf_dir=pdfs, extract=lambda p: (NEW_TEXT, ""))
+        (pdfs / "a.txt").write_text(NEW_TEXT, encoding="utf-8")
+        assert split((reports / "a.md").read_text("utf-8"))[0]["source_sha256"] == \
+            repo.hash_snapshot("a", "pdf", pdfs)

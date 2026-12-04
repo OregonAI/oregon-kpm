@@ -498,7 +498,15 @@ def rederive_one(rid, snapshots, out_dir, extract=None, hasher=None, pdf_dir=Non
     (Path(snapshots) / f"{rid}.txt").write_text(text, encoding="utf-8")
     if hasher is None:
         from corpus_toolkit.repo import hash_snapshot   # lazy, as in main()
-        hasher = lambda r: hash_snapshot(r, "pdf", Path(snapshots))   # noqa: E731
+        def hasher(r):
+            # hash_snapshot wants the source file and the .txt side by side; the PDF may be
+            # in another checkout (pdf_dir), so present both through a scratch directory
+            # rather than re-implementing the toolkit's hashing contract here.
+            import tempfile
+            with tempfile.TemporaryDirectory() as td:
+                (Path(td) / f"{r}.pdf").symlink_to(pdf.resolve())
+                (Path(td) / f"{r}.txt").symlink_to((Path(snapshots) / f"{r}.txt").resolve())
+                return hash_snapshot(r, "pdf", Path(td))
     md_path.write_text(rederive_report(md, text, hasher(rid), missing_anchors(text)),
                        encoding="utf-8")
     return "rederived"
