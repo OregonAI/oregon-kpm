@@ -429,6 +429,15 @@ def extract_text(pdf_path: Path) -> tuple[str, str]:
     return text, (raw_pages[0] if raw_pages else "")
 
 
+# `main()` refuses a fresh ingest under MIN_CHARS ("scanned or broken PDF"); `--rederive`
+# applies the same floor, and refuses a text shorter than MIN_KEEP of what is committed.
+# MIN_KEEP is 0.9, chosen from the data (oregon-kpm#94 review S1): across all 869 reports
+# new/old length is never below 1.0, so nothing legitimate is near it, while the failures it
+# exists for (an unreadable scan, a truncated extraction) land far below. The headroom is for
+# a future rule that strips a counter from every page of a long document, which costs <1%.
+MIN_CHARS = 500
+MIN_KEEP = 0.9
+
 _ANCHOR_NOTE = re.compile(r"missing expected anchors: [^;]*")
 
 
@@ -477,7 +486,11 @@ def rederive_report(md: str, text: str, sha: str, missing: list[str]) -> str:
 def rederive_one(rid, snapshots, out_dir, extract=None, hasher=None, pdf_dir=None) -> str:
     """Re-read one stored PDF and rewrite its snapshot text and report. OFFLINE, always:
     there is no fetch here, no manifest write, and no delete. A report whose PDF is not
-    stored is left exactly as committed and reported as "no-pdf", never removed.
+    stored (for an OCR report: whose `.ocr.pdf` is not stored) is left exactly as committed
+    and reported as "no-pdf", never removed. A re-reading that comes out empty, under
+    MIN_CHARS, or under MIN_KEEP of the committed text is "refused" and writes nothing: the
+    rules only ever restored text (all 869 reports: new/old length 1.0 to 1.36), so a loss
+    of more than a tenth is a failed extraction.
 
     The PDFs are gitignored (`snapshot_policy: hash-only`), so they live wherever a checkout
     that fetched them keeps them: `pdf_dir` says where, defaulting to `snapshots`. The text
@@ -489,12 +502,16 @@ def rederive_one(rid, snapshots, out_dir, extract=None, hasher=None, pdf_dir=Non
     pdf_dir = Path(pdf_dir or snapshots)
     pdf = pdf_dir / f"{rid}.pdf"
     if re.search(r"^text_source: ocr$", md, flags=re.M):
-        ocr = pdf_dir / f"{rid}.ocr.pdf"
-        if ocr.is_file():
-            pdf = ocr
+        # An OCR report's text came from the OCR copy. The original is the scan with no text
+        # layer: re-reading THAT would extract nothing and write an empty report over a full
+        # one. No OCR copy here means nothing to re-derive from, same as no PDF at all.
+        pdf = pdf_dir / f"{rid}.ocr.pdf"
     if not pdf.is_file():
         return "no-pdf"
     text, _first_page = extract(pdf)
+    committed = md.split("\n## Full text\n\n", 1)[-1].strip()
+    if len(text) < MIN_CHARS or len(text) < MIN_KEEP * len(committed):
+        return "refused"
     (Path(snapshots) / f"{rid}.txt").write_text(text, encoding="utf-8")
     if hasher is None:
         from corpus_toolkit.repo import hash_snapshot   # lazy, as in main()
@@ -515,7 +532,7 @@ def rederive_one(rid, snapshots, out_dir, extract=None, hasher=None, pdf_dir=Non
 def rederive_all(snapshots, out_dir, only=None, extract=None, hasher=None,
                  pdf_dir=None) -> dict:
     """rederive_one over every committed report (or just `only`), in id order."""
-    result: dict[str, list[str]] = {"rederived": [], "no-pdf": []}
+    result: dict[str, list[str]] = {"rederived": [], "no-pdf": [], "refused": []}
     for md in sorted(Path(out_dir).glob("*.md")):
         if only and md.stem != only:
             continue
@@ -809,10 +826,13 @@ def main() -> int:
     if args.rederive:
         result = rederive_all(SNAPSHOTS, OUT_DIR, only=args.only, pdf_dir=args.pdf_dir)
         print(f"{len(result['rederived'])} re-derived, {len(result['no-pdf'])} left as "
-              f"committed (no stored PDF).")
+              f"committed (no stored PDF), {len(result['refused'])} refused (re-reading "
+              f"far shorter than the committed text).")
         for rid in result["no-pdf"]:
             print(f"  no stored PDF: {rid}")
-        return 0
+        for rid in result["refused"]:
+            print(f"  refused: {rid}")
+        return 1 if result["refused"] else 0
 
     # Loaded once, kept in full (not just the filtered subset below), so a source's
     # dict here is the SAME object that ends up in manifest_data["sources"] -- mutating
@@ -891,7 +911,7 @@ def main() -> int:
                     ocr_provenance = ocr_notes(s)
                     text_source = "ocr"
 
-            if len(text) < 500:
+            if len(text) < MIN_CHARS:
                 raise ValueError(f"only {len(text)} chars extracted — scanned or broken PDF")
 
             year = find_reporting_year(first_page, text)

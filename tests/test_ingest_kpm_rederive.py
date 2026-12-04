@@ -122,6 +122,72 @@ class TestRederiveOne:
         assert seen == [snaps / "doc.ocr.pdf"]
 
 
+class TestRederiveRefusesToEmptyAReport:
+    """S1 of the #94 review: `--rederive` on an OCR report whose `.ocr.pdf` is not in the PDF
+    folder fell back to the original scan, extracted 0 characters from it, and wrote an empty
+    Full text and an empty .txt. The ratio guard: over all 869 reports new/old length was
+    never below 1.0 (4 identical, 865 grew, up to 1.36), so a re-derivation shorter than 90%
+    of the committed text is a failed extraction, not a rule change."""
+
+    RACING = (FIXDIR / "ocr_report_racing_2022.md").read_text("utf-8")
+
+    @pytest.fixture
+    def tree(self, tmp_path):
+        snaps, reports, pdfs = tmp_path / "snapshots", tmp_path / "reports", tmp_path / "pdfs"
+        for d in (snaps, reports, pdfs):
+            d.mkdir()
+        (reports / "appr-racing-2022.md").write_text(self.RACING, encoding="utf-8")
+        return snaps, reports, pdfs
+
+    @staticmethod
+    def scan_without_text_layer(path):
+        """A real PDF with no text layer, as the original racing scan is: the real extractor
+        (pypdf) returns nothing for it."""
+        from pypdf import PdfWriter
+        w = PdfWriter()
+        w.add_blank_page(width=612, height=792)
+        with open(path, "wb") as fh:
+            w.write(fh)
+
+    def test_an_ocr_report_whose_ocr_copy_is_missing_is_left_as_committed(self, tree):
+        snaps, reports, pdfs = tree
+        self.scan_without_text_layer(pdfs / "appr-racing-2022.pdf")      # original only
+        status = ik.rederive_one("appr-racing-2022", snaps, reports, pdf_dir=pdfs,
+                                 hasher=lambda rid: "0" * 64)
+        assert status == "no-pdf"
+        assert (reports / "appr-racing-2022.md").read_text("utf-8") == self.RACING
+        assert not (snaps / "appr-racing-2022.txt").exists()
+
+    def test_an_empty_extraction_never_overwrites_a_report(self, tree):
+        snaps, reports, pdfs = tree
+        self.scan_without_text_layer(pdfs / "appr-racing-2022.ocr.pdf")  # present, but blank
+        (snaps / "appr-racing-2022.txt").write_text("committed snapshot", encoding="utf-8")
+        status = ik.rederive_one("appr-racing-2022", snaps, reports, pdf_dir=pdfs,
+                                 hasher=lambda rid: "0" * 64)
+        assert status == "refused"
+        assert (reports / "appr-racing-2022.md").read_text("utf-8") == self.RACING
+        assert (snaps / "appr-racing-2022.txt").read_text("utf-8") == "committed snapshot"
+
+    @pytest.mark.parametrize("keep,status", [(0.5, "refused"), (0.89, "refused"),
+                                             (0.91, "rederived"), (1.0, "rederived")])
+    def test_a_text_much_shorter_than_the_committed_text_is_refused(self, tree, keep, status):
+        snaps, reports, pdfs = tree
+        (pdfs / "appr-racing-2022.ocr.pdf").write_bytes(b"%PDF-ocr")
+        old = fulltext(self.RACING).strip()
+        shorter = old[:int(len(old) * keep)]
+        got = ik.rederive_one("appr-racing-2022", snaps, reports, pdf_dir=pdfs,
+                              extract=lambda p: (shorter, ""), hasher=lambda rid: "0" * 64)
+        assert got == status
+        if status == "refused":
+            assert (reports / "appr-racing-2022.md").read_text("utf-8") == self.RACING
+
+    def test_rederive_all_lists_what_it_refused(self, tree):
+        snaps, reports, pdfs = tree
+        self.scan_without_text_layer(pdfs / "appr-racing-2022.ocr.pdf")
+        result = ik.rederive_all(snaps, reports, pdf_dir=pdfs, hasher=lambda rid: "0" * 64)
+        assert result == {"rederived": [], "no-pdf": [], "refused": ["appr-racing-2022"]}
+
+
 class TestRederiveAll:
     def test_every_report_is_visited_and_none_is_deleted(self, tmp_path, monkeypatch):
         snaps, reports = tmp_path / "s", tmp_path / "r"
@@ -132,7 +198,7 @@ class TestRederiveAll:
         (snaps / "b.pdf").write_bytes(b"%PDF")
         result = ik.rederive_all(snaps, reports, extract=lambda p: (NEW_TEXT, ""),
                                  hasher=lambda rid: "c" * 64)
-        assert result == {"rederived": ["a", "b"], "no-pdf": ["c"]}
+        assert result == {"rederived": ["a", "b"], "no-pdf": ["c"], "refused": []}
         assert sorted(p.name for p in reports.glob("*.md")) == ["a.md", "b.md", "c.md"]
         assert (reports / "c.md").read_text("utf-8") == BEFORE
 
@@ -144,7 +210,7 @@ class TestRederiveAll:
             (snaps / f"{rid}.pdf").write_bytes(b"%PDF")
         result = ik.rederive_all(snaps, reports, only="b", extract=lambda p: (NEW_TEXT, ""),
                                  hasher=lambda rid: "c" * 64)
-        assert result == {"rederived": ["b"], "no-pdf": []}
+        assert result == {"rederived": ["b"], "no-pdf": [], "refused": []}
         assert (reports / "a.md").read_text("utf-8") == BEFORE
 
     def test_pdfs_can_live_in_another_checkout_while_text_lands_in_snapshots(self, tmp_path):
