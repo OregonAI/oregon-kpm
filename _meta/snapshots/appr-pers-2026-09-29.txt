@@ -1,0 +1,358 @@
+Public Employees Retirement System
+Annual Performance Progress Report
+Reporting Year 2026
+Published: 9/29/2026 12:48:39 PM
+KPM #
+Approved Key Performance Measures (KPMs)
+TIMELY RETIREMENT PAYMENTS - Percent of initial service retirements paid within 45 days from retirement date.
+TOTAL BENEFIT ADMIN COSTS - Total benefit administration costs per member.
+MEMBER TO STAFF RATIO - Ratio of members to FTE staff.
+ACCURATE BENEFIT CALCULATIONS - Percent of service retirement monthly benefits accurately calculated to within $5 per month.
+LEVEL OF PARTICIPATION - Percent of state employees participating in the deferred compensation program.
+CUSTOMER SERVICE - Percent of member customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+TIMELY BENEFIT ESTIMATES - Percent of benefit estimates processed within 30 days.
+BOARD OF DIRECTORS BEST PRACTICES - Percent of total best practices criteria met by the PERS board.
+Performance Summary
+Green
+Yellow
+Red
+= Target to -5%
+= Target -5% to -15%
+= Target > -15%
+Summary Stats:
+62.50%
+12.50%
+25%
+red
+green
+yellow
+KPM #1
+TIMELY RETIREMENT PAYMENTS - Percent of initial service retirements paid within 45 days from retirement date.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percent of Service Retirements Paid within 45 Days from Retirement Date
+Actual
+45%
+61%
+60%
+63%
+66%
+Target
+80%
+80%
+80%
+80%
+80%
+How Are We Doing
+During FY2026, PERS issued 66% of its pension benefit inceptions within 45 days of the member’s effective retirement date, which was an improvement over the 63% performance rate in FY2025.
+This is the second year in a row with improved performance.
+Factors Affecting Results
+Progress has been made through increased coordination between the teams that contribute to this process. This increased coordination, and focus on increasing efficiency, have led to more members
+being paid within 45 days.
+KPM #2
+TOTAL BENEFIT ADMIN COSTS - Total benefit administration costs per member.
+- Jun 30
+* Upward Trend = negative result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Total Benefit Administration Costs per Member
+Actual
+$190.00
+$214.00
+$215.00
+$218.00
+$228.00
+Target
+$165.00
+$165.00
+$200.00
+$200.00
+$225.00
+How Are We Doing
+For FY2026, PERS’ cost per member is $228, an increase over the $218 in FY2025.  In FY2026, PERS administrative costs increased by 6.6% to $103.9 million, from the $97.4 million in FY2025. The
+overall membership increased by only 1.7% in FY2026, to over 455,000 members, up from 448,000 in FY2025.
+Factors Affecting Results
+FY2026 total administrative costs are up by $6.5 million from FY2025. This represented a 6.6% increase in administrative costs. And with membership numbers increasing by only 1.7%, the resulting
+overall cost per member increased by nearly $10.
+As described in the narrative for KPM #3, part of what drives PERS’ administrative costs is the complexity of the multiple plans under Oregon PERS. This complexity makes it more difficult to
+automate some retirement functions that PERS administers, which increases the reliance on staff-intensive processes. This drives up the cost of administering PERS and thus adds to the cost per
+member measured here. But the main reasons behind the increased administrative expenses over the last couple years are increased project costs and data processing price increases. This includes
+the increase in implementation efforts as part of the modernization project. Major projects have required PERS to hire staff and consultants and conduct extensive work on our programs and systems.
+KPM #3
+MEMBER TO STAFF RATIO - Ratio of members to FTE staff.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Member to Staff Ratio
+Actual
+1,006
+1,005
+1,045
+Target
+1,055
+1,055
+1,000
+1,000
+1,000
+How Are We Doing
+PERS’ member to staff ratio increased to 1,045:1 in FY2026, up from 1,005:1 in FY2025. The staffing for FY26 decreased slightly from FY25, while the membership total increased by 1.7%. Due to a
+large legislative implementation project for SB1049 and the commencement of its modernization project, PERS added more than 66 FTE between FY2020 and FY2024. Despite the large staffing
+increase over the last few years, the staffing decreased in FY2026 to 435.97 FTE, down from 445.4 FTE in FY2025. The resulting Member to Staff ratio has increased again this year and remains
+above the targeted level.
+Factors Affecting Results
+PERS is observed to be the second most complex system in its peer group of similarly sized public retirement systems identified in the CEM Benchmarking, Inc. Benchmarking Analysis each year.
+This complexity is driven by PERS’ service to multiple classes of public employees, including part-time employees, the large number of retirement options, multiple retirement benefit calculations, and
+a number of other benefit add-ons. The complexity has made it difficult to provide enterprise-level, IT-based applications and solutions.
+The 2003 PERS Reform legislation contributed to system complexity and increased staffing by adding two new retirement programs (OPSRP and IAP). PERS grew to an agency of 420 positions in FY
+03-05 when the reform legislation implementation began, and many permanent and limited duration staff were added. While budgeted staffing decreased over the ensuing years, the recent legislative
+changes have again resulted in increased staffing. With the onset of more modernization projects, PERS’ Legislatively Approved Budget for 2025-27 includes staffing for 438 positions (435.97 FTE).
+The Member to Staff Ratio measurement will remain significantly impacted during the course of this large program and its resultant projects.
+KPM #4
+ACCURATE BENEFIT CALCULATIONS - Percent of service retirement monthly benefits accurately calculated to within $5 per month.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percent of service retirement monthly benefits accurately calculated within $5 per month
+Actual
+100%
+98%
+99%
+98%
+100%
+Target
+100%
+100%
+100%
+100%
+100%
+How Are We Doing
+In FY2026, initial service retirement benefit calculations were accurate to within $5 per month for 99.71% of the calculations included in the annual random sample audit. The performance this year
+was an increase from the 98.3% rate achieved in FY2025. There was one error exceeding the $5 threshold, for an error rate of 0.29% in the sample audit.
+Factors Affecting Results
+The PERS Calculations team implemented a more transparent quality assurance review process that includes full engagement of more Operations and Policy Analyst (OPA) and retirement counselor
+staff. There is now additional mutual feedback amongst staff included in the reviews. This has raised the bar in the accuracy rating and improved performance to an even higher level.
+KPM #5
+LEVEL OF PARTICIPATION - Percent of state employees participating in the deferred compensation program.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percent of State Employees Participating in the Deferred Compensation Program
+Actual
+42%
+46%
+46%
+44%
+48%
+Target
+50%
+50%
+50%
+60%
+60%
+How Are We Doing
+State government employee participation in OSGP increased to 47.7% in FY2026, up from 43.6% in FY2025. Participating State employees increased by 3%, but the number of eligible state
+employees increased by only 2%. Increased focus on gaining new enrollees has enabled OSGP to hold a high participation rate, among increasing numbers of eligible state employees.
+Factors Affecting Results
+Because OSGP is voluntary for state employees, to have both a relatively high rate of penetration and increasing average monthly deferrals reflects that the Deferred Compensation program is both
+well-known and represents an important retirement savings tool for many state employees. Despite this, there are other factors that potentially limit the participation rates. There are a large number of
+employees who are eligible to retire now and in the near future. Many of these retirees will withdraw their OSGP accounts or roll them into other retirement accounts and the demographics of their
+replacements (normally younger), will create a challenge for increasing participation rates. To help increase participation, OSGP has sponsored an annual retirement expo each fall, which has resulted
+in increased enrollments. Through outreach and communication plans OSGP also utilizes campaigns to inform state employees about the benefits of OSGP to increase their retirement savings. This
+will help to mitigate the numbers of active participants exiting to retirement.
+KPM #6
+CUSTOMER SERVICE - Percent of member customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
+helpfulness, expertise and availability of information.
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+Helpfulness
+Actual
+85%
+87%
+88%
+87%
+87%
+Target
+95%
+95%
+95%
+95%
+90%
+Overall
+Actual
+85%
+87%
+88%
+87%
+88%
+Target
+95%
+95%
+95%
+95%
+90%
+Availability of Information
+Actual
+80%
+79%
+82%
+83%
+83%
+Target
+95%
+95%
+95%
+95%
+90%
+Timeliness
+Actual
+85%
+85%
+89%
+86%
+86%
+Target
+95%
+95%
+95%
+95%
+92%
+Accuracy
+Actual
+86%
+85%
+89%
+87%
+87%
+Target
+95%
+95%
+95%
+95%
+92%
+Expertise
+Actual
+87%
+88%
+89%
+89%
+89%
+Target
+95%
+95%
+95%
+95%
+92%
+How Are We Doing
+For the FY2026 member survey, PERS received higher or consistent ratings to FY2025 across all categories. There were slight improvements in Accuracy, Expertise, Availability of Information and
+Overall. Members rated PERS between 83% and 89% ‘good’ or ‘excellent’, with 88% of members rating PERS overall service as good or excellent. Members rated PERS highest in Expertise (89%)
+and lowest in Availability of Information (83%).
+In the FY2026 employer survey, the results reflected improved ratings in all categories. Employers rated PERS between 83% and 89% ‘good’ or ‘excellent,’ with 89% of employers rating PERS overall
+service as excellent or good. Employers rated PERS highest in Accuracy (89%) and Overall (89%) and lowest in Availability of Information (83%).
+Factors Affecting Results
+PERS continues to keep customer service and satisfaction as a major focus in its agency strategies and staff efforts. About 20% of member comments received were praise and appreciation for
+PERS benefits, staff and services, while only 12% of the commenters expressed concerns about PERS customer service. Concerns voiced by members include legislative and economic concerns
+(27%), including legislative changes and PERS investments, customer service concerns (12%), including long call wait times, and communication and member education concerns (20%), including
+difficulty finding information on the PERS website and publications/communication not being adequate or clear. Looking ahead, PERS will be aiming to make some customer service gains through
+modernization improvements, while making the website and communications clearer and easier for members to understand.
+For the Employer service ratings, the top areas of concern were training and communication, reporting and technology and customer service. Some of the concerns voiced by employers centered
+around inability to find information quickly, desiring updated features in EDX, and better accuracy and timeliness of responses to inquiries. Future endeavors are aimed at improving employer training
+and expanding the library of instructional videos, while also making advances in technology through the modernization efforts.
+KPM #7
+TIMELY BENEFIT ESTIMATES - Percent of benefit estimates processed within 30 days.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percent of Benefit Estimates Processed within 30 Days
+Actual
+96%
+98%
+97%
+99%
+98%
+Target
+95%
+95%
+95%
+98%
+100%
+How Are We Doing
+For FY2026, PERS provided member benefit estimates within 30 days 98% of the time. This is a slight decrease from the FY2025 performance of 99%. This year’s 98% performance represents a
+continuation of higher performance over the last six years, when PERS bested the 95% targeted level of performance each year (this year’s target was moved up to 100%). This is remarkable
+considering some of the challenges faced over the last few years (SB 1049 implementation and modernization work).
+Factors Affecting Results
+Despite the challenges posed by PERS’ implementation efforts surrounding continued maintenance of features added through SB 1049 and the implementation of modernization, we were able to
+continue a very high level of performance for this measure and approach meeting the increased target this year. Both of these programs are multi-year efforts that have involved hiring additional staff
+and resources, and transitioning some existing staff over between the programs. This has impacted staff available for other PERS functions, including preparing benefit estimates. PERS was able to
+maintain an increased level of production for benefit estimates this year due to several key efforts: team goals, objectives, roles and responsibilities are clearly defined and communicated; the team
+lead actively supports team members to reinforce objectives; and regular cross-trainings strengthen knowledge on the team. All of these factors contribute to improve process and productivity.
+KPM #8
+BOARD OF DIRECTORS BEST PRACTICES - Percent of total best practices criteria met by the PERS board.
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Metric Value
+Actual
+100%
+100%
+100%
+100%
+100%
+Target
+100%
+100%
+100%
+100%
+100%
+How Are We Doing
+The PERS Board completed the self-assessment survey process for the 2025-27 biennium using the online SurveyMonkey.com tool in June of 2026.  Continuing the approach used in previous
+biennia, the Board assessed their 2025-27 performance in three categories: fully meets, meets but needs improvement, or does not meet.  For KPM purposes, the Board concluded that the ‘meets but
+needs improvement’ and the ‘meets’ responses would be rated as a ‘yes,’ or favorable rating for this KPM. The results of the survey showed a majority favorable rating for each of the 15 criteria, and
+will reflect a 100% rating for this measure. There were four criteria that received a single ‘Meets but needs improvement’ vote: The agency’s mission and high-level goals are current and applicable,
+The agency’s policy option packages are aligned with its mission and goals, The Board reviews all proposed budgets and supplemental requests, and The agency adheres to accounting rules and
+other relevant financial controls. There was and will be discussions with the Board to shore up these areas that may need improvement.
+Factors Affecting Results
+The PERS Board recognizes the importance of providing strategic guidance, budget and financial control, customer service emphasis, regular communications with stakeholders, and maintaining
+agency focus on cost effective and efficient operations. This emphasis has resulted in increased attention at the staff level on organizational structure and operational best practices, which takes on
+increasing importance in periods of economic stress. The Board and agency management will continue to support this best practices focus through their activities and discussions at Board and Audit
+Committee meetings. And in response to the current self-evaluation, more attention and effort will be placed on ensuring the PERS Board takes every step to review and remain involved in budget and
+financial discussions, as well as assuring alignment with the agency’s mission and values.

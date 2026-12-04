@@ -1,0 +1,224 @@
+Secretary of State
+Annual Performance Progress Report
+
+        Reporting Year 2026
+
+  Published: 10/1/2026 4:28:52 PM
+ KPM #         Approved Key Performance Measures (KPMs)
+
+1             Electronic Access to Public Information - Percentage of targeted records made available electronically.
+2             Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+3             Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+4             Business registration - Document processing turnaround time from receipt.
+5             Notary - Document processing turnaround time from receipt.
+6             UCC - Document processing turnaround time from receipt.
+7             Campaign Finance Information - Percent of committee filings determined to be sufficient.
+8             Elections Investigations - Percentage of investigations opened - Investigation opened July-June that had a finding made within 120 days
+9             Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+10            Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+
+                                                                                                                                                          red
+                                                                                                                                                          green
+                                                                                                                                                          yellow
+
+ Performance Summary                                                                                                                                            Green                                                      Yellow                                                         Red
+
+                                                                                                                                                           = Target to -5%                                         = Target -5% to -15%                                             = Target > -15%
+Summary Stats:                                                                                                                                                   50%                                                         10%                                                           40%
+KPM #1            Electronic Access to Public Information - Percentage of targeted records made available electronically.
+                  Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                              actual     target
+
+  Report Year                                                                2022                             2023                              2024                             2025                             2026
+Public Information Access- Improve access to public information
+Actual                                                                        99%                              99%                              99%                               99%
+Target                                                                        99%                              99%                              99%                               99%                              99%
+
+How Are We Doing
+This KPM is on Calendar Year and will be updated in January 2027.
+
+Factors Affecting Results
+KPM #2                Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+                      Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                              actual     target
+
+  Report Year                                                                2022                              2023                             2024                              2025                             2026
+DOLLAR SAVINGS PER DOLLAR SPENT- Dollar savings per dollar spent on economy and efficiency
+Actual                                                                       $20.31                           $21.62                           $60.98                            $49.46
+Target                                                                       $12.00                           $12.00                           $12.00                            $12.00                           $20.00
+
+How Are We Doing
+Data incomplete. In discussions with LFO analyst on best reporting process.
+
+Factors Affecting Results
+KPM #3              Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+                    Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                               actual    target
+
+  Report Year                                                                 2022                             2023                              2024                             2025                              2026
+IMPLEMENTED RECOMMENDATIONS- Percentage of recommendations implemented
+Actual                                                                      92.39%                              96%                            90.48%                            90.48%                             96%
+Target                                                                        90%                               90%                              90%                               90%                              95%
+
+How Are We Doing
+In fiscal year 2025, we issued 79 recommendations in our financial and performance audits. We followed up a year later and found 96% of our recommendations had some action taken to
+implement/resolve them with 48% reported to be fully implemented. There were three recommendations from this period that the agency had not started implementation.
+
+Factors Affecting Results
+Many responses from agencies regarding the status of their implementation efforts indicated that recommendations not implemented, or partially implemented, reflected work in progress, significant
+program changes causing the agency to address recommendations in a different way, or funding challenges.
+KPM #4                   Business registration - Document processing turnaround time from receipt.
+                         Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                               2026
+TIMELY DOCUMENT PROCESSING-CORPORATION DIVISION- Business Registration document processing turnaround time from receipt
+Actual                                                                           2.60                              3.10                               1.90                               1.70                              0.60
+Target                                                                           0.60                              0.60                               0.60                               0.60                              0.75
+
+How Are We Doing
+We have met our key performance measure for the first time since the 2018–19 fiscal year. Although our processing times remain slower due to internal system and staffing limitations, providing the
+most current information about businesses continues to be a priority for our customers. We strive to deliver timely service, and while we are currently meeting our goal, we are committed to further
+reducing filing times.
+
+Factors Affecting Results
+Our results were influenced by several key factors, including internal system limitations, staffing shortages, and higher filing volumes.
+KPM #5                      Notary - Document processing turnaround time from receipt.
+                            Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                              actual    target
+
+  Report Year                                                                2022                             2023                             2024                             2025                             2026
+TIMELY DOCUMENT PROCESSING- CORPORATION DIVISION- Notary Public document processing turnaround time from receipt
+Actual                                                                       0.20                             0.30                             0.30                              0.20                             0.01
+Target                                                                       0.20                             0.20                             0.20                              0.20                             0.20
+
+How Are We Doing
+We are exceeding our key performance measure goal for notary.
+
+Factors Affecting Results
+We have expanded our notary team to prioritize filings as well as training and customer service.
+KPM #6                        UCC - Document processing turnaround time from receipt.
+                              Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                               2024                              2025                              2026
+TIMELY DOCUMENT PROCESSING- CORPORATION DIVISION - Uniform Commercial Code document processing turnaround time from receipt
+Actual                                                                          0.80                              0.10                              0.10                              0.10                               0.01
+Target                                                                          0.20                              0.20                              0.20                              0.20                               0.20
+
+How Are We Doing
+By statute, Uniform Commercial Code (UCC) filings must be recorded with the date they are received. These filings our prioritized in order to ensure information is available to the public as well as
+debtors and secured parties.
+
+Factors Affecting Results
+Our online system has restrictions and limits the filings that can be submitted. This means many filings can only be submitted by paper filing and utilize more resources to file.
+KPM #7                Campaign Finance Information - Percent of committee filings determined to be sufficient.
+                      Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                     2022                                2023                                2024                               2025                                2026
+Public Access to Campaign Finance Information
+Actual                                                                           98.80%                              98.57%                             97.94%                              97.91%                              98.82%
+Target                                                                             99%                                 99%                                99%                                 99%                                 99%
+
+How Are We Doing
+This result is consistent with past results.
+
+Factors Affecting Results
+The Elections Division continues to work toward improved accuracy and transparency for voters. This requires the team to identify insufficient filings, even though that works against this KPM reaching
+the benchmark of 99%. The Division has increased training and education efforts in recent years, but with turnover in filers and the large overall volume of filings, there will always be a small portion of
+filers that require additional outreach and support to achieve a sufficient filing. The Division will continue efforts to educate and support filers in filing sufficient reports.
+KPM #8        Elections Investigations - Percentage of investigations opened - Investigation opened July-June that had a finding made within 120 days
+              Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                              2025                              2026
+Elections Investigation Requests - Percentage of investigations opened
+Actual                                                                                                                                                                              17.07%
+Target                                                                                                                                                                                80%                               80%
+
+How Are We Doing
+This KPM is on Calendar Year and will be updated in January 2027.
+
+Factors Affecting Results
+This is a new KPM that started in 2025
+KPM #9         Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+               Data Collection Period: Jul 01 - Jun 30
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                              2023                               2024                              2025                               2026
+a. Representation of Women as a Percentage of the SOS Workforce
+Actual                                                                          59%                                59%                               62%                                59%                               59%
+Target                                                                          62%                                62%                               62%                                62%                               62%
+b. Representation of People of Color as a Percentage of SOS’ Workforce
+Actual                                                                        18.20%                             19.40%                            23.20%                               23%                               24%
+Target                                                                          12%                                12%                               12%                                12%                               15%
+c. Representation of Persons with Disabilities as a Percentage of SOS’ Workforce
+Actual                                                                         4.10%                              4.60%                               5%                                 4%                                3%
+Target                                                                           5%                                 5%                                5%                                 5%                                5%
+
+How Are We Doing
+In the categories of employment of Women and Person with Disabilities, we saw a slight reduction, however we continue to exceed our target of People of Color as a percentage of the SOS
+workforce.
+
+Factors Affecting Results
+Factors contributing to our ability to meet targets include a reduction in the number of FTE from retirements, changes to campaign finance project implantation, and continued transition in division
+leadership and direction.  Factors also impacting these key performance measures include the applicant pool for vacant positions as well as our relatively small workforce and the impact of even minor
+attrition, which significantly fluctuates our representation. An additional factor for consideration is that employees frequently do not identify themselves as having a disability: therefore, our reports do
+not reflect accurate figures for employees with disabilities. The Agency continues to provide education about the importance of self-disclosure and offers opportunities to update this information
+periodically to encourage the most accurate data possible.
+KPM #10    Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise
+           and availability of information.
+           Data Collection Period: Jan 01 - Dec 31
+
+                                                                         actual    target
+
+ Report Year                                                            2022                           2023                           2024                           2025                           2026
+Expertise
+Actual                                                                  91%                            91%                             97%                            79%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+Overall
+Actual                                                                  85%                            90%                             94%                            81%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+Accuracy
+Actual                                                                  88%                            91%                             95%                            85%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+Timeliness
+Actual                                                                  88%                            92%                             97%                            86%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+Helpfulness
+Actual                                                                  87%                            90%                             94%                            79%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+Availability of Information
+Actual                                                                  83%                            87%                             90%                            78%
+Target                                                                  90%                            90%                             90%                            90%                            95%
+
+How Are We Doing
+This KPM is on Calendar Year and will be updated in January 2027.
+
+Factors Affecting Results

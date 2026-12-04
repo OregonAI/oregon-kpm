@@ -39,6 +39,38 @@ Repo-curation dates only — official effective dates live in frontmatter.
   manifest byte for byte; without them 194 publication dates and 187 agency names drop out.
 
 ### Added
+- 2026-12-03 — oregon-kpm#91: the publisher began posting 2026 reports (and one 2025 report,
+  `APPR_PSRB_2025`), so the weekly `source-manifest` check had failed on a stale manifest.
+  Re-measured against a full live enumeration (feed sweep included): **84 sources added** (83
+  for reporting year 2026, 1 for 2025; 62 approved, 22 `APPRProposed_`), none removed, none
+  changed. `APPR_OBOP_2022-09-14` is still not rediscovered and is kept with its warning (#89).
+  `unreachable:` gained `APPR_ERB_2026-07-31.pdf` (404 when verified;
+  no replacement found) and lost `APPR_PSRB_2025-09-25.pdf` (404; replaced by the live
+  `APPR_PSRB_2025.pdf`). All 84 were ingested with `src/ingest_kpm.py` (text-layer PDFs; none
+  needed OCR, none failed): corpus 785 -> 869 documents, manifest 789 -> 873 sources, coverage
+  2025 83 -> 84 and a new 2026 group of 83. Derived files regenerated (`_meta/graph.json`,
+  `_meta/series.json`, `STATUS.md`). The issue expected 84 for 2026; the live sweep lists 83.
+  `src/enumerate_kpm.py` now also partitions its search sweep by 2026 (`YEARS` stopped at 2025).
+  The partition years are now derived from the clock (`sweep_years()`: 2013, 2016 through the
+  current year plus one), `YEAR_TOKEN` accepts 2013-2099, and the manifest's `years_attempted`
+  and `gaps` run to the latest year a report was found, so nothing needs editing each January.
+  **Known defects the 84 new documents share with the existing 785.** They were ingested with
+  the same `src/ingest_kpm.py`, whose cleaning of `## Full text` is not a verbatim mirror. (1)
+  It deletes every line that is only a 1-3 digit number (`is_page_number`), wherever it sits
+  on a page, not just page numbers: bare numeric lines, including table values, are lost
+  (measured by re-running the ingester's own rules on the 84 local PDFs: 2,369 lines in 82 of
+  the 84; across the corpus, 758 of 869 documents have five or more 1-3 digit tokens in their
+  `.layout.txt` snapshot that are absent from the `.txt`). (2) Its page-furniture rule strips
+  some repeated content lines, e.g. the `Data Collection Period:` line (present in the
+  `.layout.txt`, absent from the `.txt` in 81 documents corpus-wide) and some `Factors
+  Affecting Results` headings. The `missing expected anchors: Data Collection Period`
+  `conversion_notes` on `appr-cjfd-2026-10-01`, `appr-lc-2026-09-29`, `appr-ltco-2026`,
+  `appr-omb-2026-07-23`, `appr-pers-2026-09-29` and `apprproposed-ccb-2026-10-02` mean the
+  ingester removed the line, not that the source lacks it. `_meta/series.json` is parsed
+  from the `.layout.txt` sidecar and was spot-checked in review (10 sampled values against the layout
+  text, all matching) as unaffected by (1), but its `data_collection_period` is null for the
+  six documents above because of (2). Issue #94 tracks the fix and a full re-ingest
+  of all 869 documents; the ingester is deliberately not changed in this entry.
 - 2026-09-10 — `src/link_agency_registry.py` records, per agency, HOW its join to the
   ERF registry was made — `basis: exact` (mechanical name match), `alias`/`successor` (a
   human asserted two names denote one body, sometimes with `reviewed_by`/`reviewed_on`) —

@@ -1,0 +1,149 @@
+Legislative Administration
+        Annual Performance Progress Report
+
+                Reporting Year 2026
+
+         Published: 9/29/2026 10:48:08 AM
+ KPM #         Approved Key Performance Measures (KPMs)
+
+1             CUSTOMER SERVICE - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2             IT CUSTOMERS - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3             WEBSITE - The percentage approval rating of website users.
+4             DIVERSITY - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5             TURNOVER - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6             GOLD STAR CERTIFICATE - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
+
+                                                                                                                                                        red
+                                                                                                                                                        green
+                                                                                                                                                        yellow
+
+ Performance Summary                                                                                                                                          Green                                                      Yellow                                                        Red
+
+                                                                                                                                                         = Target to -5%                                         = Target -5% to -15%                                           = Target > -15%
+Summary Stats:                                                                                                                                                66.67%                                                     16.67%                                                      16.67%
+KPM #1   CUSTOMER SERVICE - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness,
+         expertise, information available.
+         Data Collection Period: Jul 01 - Jun 30
+
+                                                                        actual    target
+
+ Report Year                                                           2022                           2023                           2024                           2025                           2026
+Timeliness
+Actual                                                                97.08%                         94.18%                         96.30%                         97.93%                         95.50%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+Expertise
+Actual                                                                98.31%                         92.80%                         97.89%                         99.39%                         97.33%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+Overall
+Actual                                                                96.77%                         93.43%                         96.41%                         97.74%                         97.05%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+Helpfulness
+Actual                                                                96.55%                         95.75%                         97.44%                         98.38%                         98.01%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+Accuracy
+Actual                                                                96.37%                         95.04%                         97.34%                         98.28%                         96.96%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+Availability of Information
+Actual                                                                95.51%                         89.40%                         93.08%                         94.70%                         96.46%
+Target                                                                  90%                            90%                            90%                           90%                            90%
+
+How Are We Doing
+Excellent and good ratings continue to remain above targets.
+
+Factors Affecting Results
+The 2026 legislative session was our post-construction introduction back into the building. While we are all able to operate in the building, some finish work remains indoors, and that has had
+intermittent impact on operations. Despite the additional workload of moving everyone back into the Capitol, the leg admin team did a great job of performing their operational roles
+KPM #2         IT CUSTOMERS - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+               Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual      target
+
+  Report Year                                                                   2022                               2023                               2024                              2025                               2026
+User satisfaction with IT problem resolution
+Actual                                                                           97%                                96%                                                                  98%                                98%
+Target                                                                           97%                                97%                               97%                                97%                                97%
+
+How Are We Doing
+Customer satisfaction with IT problem resolution remains strong. The 2026 result of 98% exceeded the 97% target and continues the high satisfaction reported in 2025.
+
+Factors Affecting Results
+The 2025 reporting year was the first full year of customer satisfaction reporting through the current IT service management system, following a 2024 transition period when survey functionality was
+unavailable.
+
+Survey participation and response volume can influence results. ITAMS will continue monitoring customer feedback and service trends to maintain strong satisfaction and identify improvement
+opportunities.
+KPM #3                       WEBSITE - The percentage approval rating of website users.
+                             Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                               2024                              2025                               2026
+Percentage approval rating of web site users
+Actual                                                                           82%                               84%                                86%                                82%                                82%
+Target                                                                           85%                               85%                                85%                                85%                                90%
+
+How Are We Doing
+The 2026 website approval rating was 82%, below the 90% target but consistent with the five-year range of 82% to 86%. Survey feedback continues to identify opportunities to improve navigation,
+search, and access to legislative information.
+
+Factors Affecting Results
+Results can vary based on legislative activity, user mix, and relatively limited survey response volume.
+
+Upcoming modernization, accessibility, and usability efforts will provide opportunities to improve the public digital experience across OregonLegislature.gov and OLIS. ITAMS will use survey feedback
+and user-experience findings to help guide future improvements.
+KPM #4            DIVERSITY - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+                  Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                               2025                              2026
+Workforce diversity representation
+Actual                                                                         124%                              127%                              137%                              160%                               105%
+Target                                                                         100%                              100%                              100%                              100%                               100%
+
+How Are We Doing
+Our workforce diversity continues to be above the target.
+
+Factors Affecting Results
+Racial/Ethnic data is self-reported by the employee and can be declined, so rates are calculated by the information we have.
+KPM #5             TURNOVER - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+                   Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                              2024                               2025                              2026
+Annual turnover due to voluntary resignation
+Actual                                                                        10.45%                             5.71%                            11.39%                             7.04%                             6.98%
+Target                                                                          20%                               20%                               10%                               10%                               10%
+
+How Are We Doing
+We had a small reduction in our voluntary turnover from last year, keeping us under our target percentage.
+
+Factors Affecting Results
+The size of the agency is relatively small resulting in percentages being significantly impacted by a single employee.
+KPM #6      GOLD STAR CERTIFICATE - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
+            Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                      2022                                2023                               2024                                2025                                2026
+Number of years of last five that Financial Services has received Gold Star Certificate
+Actual                                                                               5                                   5                                   5                                   6
+Target                                                                               6                                   6                                   6                                   6                                   6
+
+How Are We Doing
+Financial Services has met the target for the most recent fiscal year. The 2026 Gold Stars will be issued in January 2027.
+
+Factors Affecting Results
+If the target is not met it takes five years to meet that target. In 2020 the office received five out of six possible Gold Stars and has taken steps to successfully earn all six Gold Stars for the past five
+years.

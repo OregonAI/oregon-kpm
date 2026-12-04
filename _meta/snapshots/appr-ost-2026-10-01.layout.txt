@@ -1,0 +1,402 @@
+State Treasurer
+Annual Performance Progress Report
+
+        Reporting Year 2026
+
+  Published: 10/1/2026 6:34:21 PM
+ KPM #         Approved Key Performance Measures (KPMs)
+
+1             Oregon Public Employees Retirement Fund Net Performance - Historical 20-year Net Performance compared to target returns.
+2A            Oregon Short-Term Fund Expenses - Biennial asset management fee charged against Oregon Short-Term Fund assets for Treasury operations compared to peer group.
+2B            Oregon Short-Term Fund Performance - Annual performance of the Oregon Short-Term Fund compared to benchmark rates.
+3             Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
+4             Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
+5             Percentage of eligible Oregonians with a College Savings Account - The total number of 529 college savings accounts as a percentage of the total eligible population in Oregon compared to the national average.
+6A            Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
+6B            Unclaimed Property Claim Response Time - Average number of days to respond to Unclaimed Property claims as compared to statutory maximum.
+7             Adherence to Board Best Practices - Percent of total best practices met by the Oregon 529 Savings Board and Oregon Retirement Savings Board.
+8             Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+
+                                                                                                                                                         red
+                                                                                                                                                         green
+                                                                                                                                                         yellow
+
+ Performance Summary                                                                                                                                          Green                                                       Yellow                                                        Red
+
+                                                                                                                                                         = Target to -5%                                         = Target -5% to -15%                                            = Target > -15%
+Summary Stats:                                                                                                                                                  60%                                                        10%                                                          30%
+KPM #1          Oregon Public Employees Retirement Fund Net Performance - Historical 20-year Net Performance compared to target returns.
+                Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                               2026
+Oregon Public Employees Retirement Fund Net Performance
+Actual                                                                          8.33%                              8.69%                              7.90%                              7.46%                              7.29%
+Target                                                                          7.76%                              7.76%                              7.66%                              7.60%                              7.55%
+
+How Are We Doing
+The Public Employee Retirement Fund represents the majority of assets managed by the Oregon State Treasury and is the agency’s largest revenue source. Assets are to be managed to meet the
+long- term policy rate of return. Legislative budget investments in program operations should be to improve long-term target returns.
+
+Historical returns are reported by the investment custodian monthly. This information is provided by Treasury staff to the Oregon Investment Council (OIC). The reported 20-year historical performance
+for the OPERF Regular Account from the previous calendar year end is entered for each APPR update. The target is based on the PERS assumed rate of return with a 20-year annualized rate. The
+numbers are based on the rates that were in effect for the last 18 years and the current rate set for the next two years.
+
+To the extent possible, in consideration of market conditions, the goal of this KPM is to exceed the actuarial discount rate approved by the PERS Board, while conforming to the investment standards
+established in ORS 293.721 and 293.726. Net of fees, OPERF’s 20-year average annual investment performance of 7.29% outperformed the current actuarial discount rate of 6.9%, but slightly lagged
+the legislatively adopted target of 7.55% for the twenty-year period ending 12/31/25.
+
+Factors Affecting Results
+Investment results over the two decades ending December 31, 2025 reflect a series of distinct market regimes rather than any single, steady trend. The period opened with developed economies still
+working through the aftermath of the early-2000s technology bust, a recovery that was aided considerably by China's deepening integration into global trade and manufacturing. That expansion gave
+way to the 2008 Global Financial Crisis, the sharpest drawdown of the window, followed by a long recovery. The decade that followed was defined by an unusually persistent U.S. equity bull market,
+with U.S. Information Technology stocks representing much of the gains— a run that continued almost uninterrupted even through the 2020 pandemic shock.
+Interest rates traced their own arc across the period. The U.S. 10-Year Treasury yield started the century at 6.68%, ground steadily lower over the following two decades, and bottomed near 0.55%
+during the depths of the 2020 pandemic response. From there the path reversed sharply: post-pandemic supply chain disruption and the economic shock of Russia's invasion of Ukraine pushed
+inflation to multi-decade highs, and the Federal Reserve responded by lifting the Federal Funds target range above 4% by the end of 2022 — a striking move after nearly ten years spent below 1%.
+The 10-Year yield climbed in step, hovering in the mid-4% range through 2024. That began to unwind in 2025: as labor market softness became the Fed's more pressing concern, it cut rates three
+times over the second half of the year — September, October, and December — taking the target range from 4.25%–4.50% down to 3.50%–3.75% and pulling the 10-Year yield back to roughly 4.18%
+by year-end.
+
+Equities followed a parallel, if more volatile, path. Rising rates helped trigger a sharp 2022 selloff that hit U.S. Technology names especially hard, given how much of the prior decade's gains had
+concentrated there. Recovery began in 2023 and proved durable: 2024 and 2025 each delivered further double-digit gains for the S&P 500, extending the streak to three strong years running, with
+Artificial Intelligence displacing generic "tech" as the organizing narrative for the market. That narrative came with a cost, however — returns grew increasingly dependent on a small cluster of mega-
+cap, AI-linked names known as the “Mag 7”, which by 2025 were driving roughly half the index's total return despite representing a much smaller share of its market capitalization. The year also
+delivered a reminder that concentration cuts both ways: a tariff-driven selloff in spring 2025 briefly rattled markets before giving way to a resilient rebound through year-end.
+
+Taken together, these twenty years illustrate what continues to be the dominant driver of OPERF's investment results: the broader arc of economic and financial conditions, set in large part by
+monetary, fiscal, and regulatory policy at home and abroad, and colored throughout by shifting social, political, and geopolitical currents that shape investor sentiment. Layered on top of that is the
+inherent complexity of running an institutional-scale portfolio with substantial commitments to illiquid private market strategies — a structure that offers real long-term opportunity but also demands
+sustained attention to risk management, and to the resource and staffing constraints that come with overseeing it.
+
+Considering this, and consistent with its fiduciary duty, the OIC has directed OST investment staff to diversify OPERF broadly across asset classes, geographies, and strategies, including a
+substantial, peer-leading allocation to private markets and other alternative investments. That deliberate diversification is built to maximize risk-adjusted returns over the long run, and OPERF's strong
+historical performance — which has meaningfully reduced the contribution burden on Oregon taxpayers and businesses — stands as evidence that the approach has worked.
+KPM #2A       Oregon Short-Term Fund Expenses - Biennial asset management fee charged against Oregon Short-Term Fund assets for Treasury operations compared to peer group.
+              Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                               2026
+Oregon Short-Term Fund Expenses
+Actual                                                                         0.052%                            0.052%                             0.052%                             0.052%                            0.052%
+Target                                                                         0.160%                            0.160%                             0.130%                             0.130%                            0.180%
+
+How Are We Doing
+The Oregon Short Term Fund (OSTF) is managed by the Oregon State Treasury to keep taxpayer dollars safe and to help governments of all sizes to stretch public funds. The OSTF enables
+governments to earn a rate of return (interest) on money between the time when revenue is received and when the money is needed to pay bills. A portion of the earnings is required to pay for fund
+operations at Treasury and is reflected in the net returns earned by the fund. Statute has a fee cap of 0.5 bps per month for this reporting period. This KPM compares the fee collected on OSTF to the
+Lipper Money Market Peer Group Management Fee.
+
+Asset management fees are generally set biennially based on the legislatively approved budget; current fees are set at 0.435 bps per month for this reporting period. The peer group comparison is
+based on the Lipper Money Market Peer Group Management Fee for March 31 at the time of the legislative session. This reflects the median management fee of the peer group over the last twelve
+months. As the target rates are not reset each year from what was approved by the Legislature during session (reflected in the Target row in the table above), there will be a natural time disconnect
+between the actuals and target rates. Standard reporting to the OIC and legislature uses consistent time periods, so any non-KPM reporting would show the current actual expenses compared to the
+peer group median rate for the same time period.
+
+The goal of KPM #2A is to provide investment and banking services that are cost-efficient compared to external sources. The Oregon Short Term Fund consistently provides low-cost investment and
+cash management services to state agencies and local governments. As of June 30, 2026, OSTF had an annual management fee of 0.052% compared to the current Lipper Money Market Peer Group
+Median of 0.182% (and compared to the 0.180% Target established in the 2025 legislative session).
+
+Factors Affecting Results
+The Oregon Short Term Fund is operated not-for-profit and as such provides services at a lower cost than external, for-profit commercial enterprises. As the fee for OSTF is set by statute and the
+Lipper Money Market Peer Group Median remains relatively stable from year to year, we expect the fee differential to remain stable.
+KPM #2B           Oregon Short-Term Fund Performance - Annual performance of the Oregon Short-Term Fund compared to benchmark rates.
+                  Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                    2022                               2023                                2024                               2025                               2026
+Oregon Short-Term Fund Performance
+Actual                                                                          -0.76%                              3.64%                              5.88%                              5.15%                              4.36%
+Target                                                                           0.12%                              0.12%                              2.50%                              2.50%                              4.97%
+
+How Are We Doing
+Investment division staff work to manage the investments of the fund to preserve the principal in the fund, provide liquidity to participants and return yields above what would typically be obtained if the
+state and local governments were purchasing money market investments.
+
+The goal of KPM #2B is to provide investment returns that are cost-efficient compared to external sources. The Oregon Investment Council (OIC) determines the OSTF benchmark. Meeting or beating
+that benchmark, net of fees, is one of the fund's objectives, along with principal preservation and providing liquidity. Official KPM targets are established during legislative session with an estimated
+rate for the next two years. For fiscal year 2026, OSTF's investment performance of 4.36% exceeded its OIC approved 91-Day Treasury Bills benchmark of 3.84% when comparing actual returns to
+the market rates for the same period. The fund was below the 4.97% target established in the 2025 legislative session.
+
+Factors Affecting Results
+Fund investments with original maturities greater than three months are marked-to-market monthly; therefore, interest rate and credit risks affect OSTF investment performance. On February 27, 2026,
+the United States and Israel invaded Iran resulting in extreme volatility across the capital markets, especially in the oil and commodities markets. In addition, Kevin Warsh began his tenure as the
+Chairman of the Federal Reserve in May 2026 which has also fueled volatility in the rates markets. The OSTF paid rate will broadly follow the general direction of the Fed Funds rate.
+KPM #3       Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
+             Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                    2022                                2023                               2024                               2025                                2026
+Local Government Participation in the Oregon Short-Term Fund
+Actual                                                                           0.87%                              1.05%                              2.37%                               1.39%                              1.46%
+Target                                                                             0%                                 0%                                 0%                                  0%                                 0%
+
+How Are We Doing
+Treasury helps governments across the state, including schools and cities and counties, to stretch taxpayer dollars. Between the time that revenue is received and when the money is needed to pay
+expenses, governments can deposit money and earn a rate of return by accessing the Treasury-managed Oregon Short Term Fund (OSTF) through the Local Government Investment Pool. Any
+municipality, political subdivision, or public corporation of this state that by law is made the custodian of, or has control of, any public funds may participate in the pool. Sovereign Tribes are also
+eligible to participate.
+
+The purpose of KPM 3 is to monitor changes in the number of governments that choose to participate in the pool since local and tribal governments can choose among various statutorily authorized
+investment options. Because the pool has been operating for several decades, and because the pool is used to distribute various taxes and revenues, most eligible governments participate.
+Accordingly, Treasury’s target is to see no more than minimal change in the number of governments participating. The KPM is calculated as a year-over-year percentage change in the total number of
+governments participating in the pool.
+
+In 2026, we achieved our target of no more than minimal change with a 1.46% increase in the total number of governments participating in the pool.
+
+Factors Affecting Results
+Several factors impact governments’ investment decisions, including budget size, cash flow needs, moneys available for investment, financial goals and priorities, and risk tolerance. Participation in
+the pool also can be impacted by governments’ satisfaction with Treasury services. Treasury’s strategy is to offer an attractive short-term investment option with a strong emphasis on customer service
+and a competitive rate of return.
+KPM #4        Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
+              Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                    actual     target
+
+  Report Year                                                                      2022                               2023                                2024                                2025                               2026
+Oregon Debt Activity
+Actual                                                                            3.35%                               3.87%                              4.01%                               4.51%                               4.13%
+Target                                                                            4.50%                               4.50%                              5.50%                               5.50%                               5.50%
+
+How Are We Doing
+Tax-exempt general obligation bonds issued during the fiscal year July 1, 2025 to June 30, 2026 had an approximate all-in interest cost under 4.13%.
+
+Debt Management remains proud of the 4.13% KPM, as strategies were employed in each financing to actively minimize the long-term interest cost to the State. Some of these strategies include
+moving bonds up and down the yield curve, where rates were lower and investor demand was high. These strategies resulted in tangible economic savings for the State that is represented in a lower
+interest cost and lower debt service as well as preservation of debt capacity for future issuance.
+
+Factors Affecting Results
+Interest rates are determined by a combination of macroeconomic factors, volatility in the financial markets, interest rate policy by the Federal Reserve, fiscal actions by and policies of the Federal
+Government, exogenous factors (Geo-political risks, pandemics, natural disasters), the State’s underlying credit metrics and ratings and the structure of the State’s Bonds.
+
+Oregon has historically structured its bonds using conservative financing tools such as fixed rate bonds. Further, the State’s financial practices have resulted in high credit ratings. In FY2026,
+municipal bond yields began at relatively elevated levels amid strong economic growth, inflation concern and record issuance. Rates declined materially during the first half of 2026 as Treasury rates
+stabilized, municipal demand strengthened, and substantial investor inflows absorbed the elevated supply of debt.
+
+Treasury's KPM #4 for the Debt Management Division (DMD) is a duration weighted average of the all-in interest cost (yield to maturity of the bonds issued factoring in 1) premium received on
+issuance of higher coupon bonds, the cost of issuing the debt, and the fees paid to underwriters) for all tax-exempt general obligation bonds issued by State agencies for the State capital programs
+and subject to the Bond Bill in effect. For FY 2026, the State issued approximately $940 million in tax-exempt general obligation bonds for State agencies for a consolidated all-in interest cost 4.13%
+and an aggregate average life of 9.89% years.
+KPM #5     Percentage of eligible Oregonians with a College Savings Account - The total number of 529 college savings accounts as a percentage of the total eligible population in Oregon compared to
+           the national average.
+           Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                               2025                               2026
+529 College Savings Account Penetration Rate
+Actual                                                                          12.10%                             12.50%                             12.50%                             12.90%                             12.70%
+Target                                                                          4.10%                              4.10%                                10%                                10%                                10%
+
+How Are We Doing
+The 529 Education Savings Program was established to assist Oregonians in their efforts to pursue education and training after high school. The public policy goal of increasing attendance is met
+most significantly not by account value, but by having an account. Students with an account are 300% more likely to attend college than those without. The KPM measures how well the program is
+doing in its efforts to help eligible Oregonians have an account compared to national averages.
+
+The Education Savings Program consultant prepares a quarterly report for the 529 board that includes the reference data showing the total number of accounts divided by the total eligible population
+compared to the national average. This is reported to the board as the ‘Account Penetration Rate.’ Since the APPR report is due in October of each year, the prior calendar year end results are
+reported. As of 12/31/2025, the penetration rate moved down slightly to 12.7%. As these programs have matured, we observe participants spending down balances as their beneficiaries attend post-
+secondary education, which is the design of the plan. This may keep the penetration rate from dramatic growth given the role of the plan and age the funds are spent down and accounts are closed.
+
+Note: the historic methodology used to respond to this KPM has been to divide the number of Embark and MFS 529 Savings Plan accounts in Oregon by the under-25 population in Oregon. For the
+sake of consistency, we are using that same methodology here. It may be more informative to instead measure the under-18 population to reduce the number of people included who may have
+already spent down their accounts. For reference, the percentage of Oregonians under 18 with an Embark or MFS account was 14.3% as of June 30, 2026.
+
+Factors Affecting Results
+The economy, financial markets, Oregon’s population dynamics, and Oregonians’ confidence in their financial security can affect overall results.
+KPM #6A         Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
+                Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                                2024                               2025                               2026
+Unclaimed Property Disbursements
+Actual                                                                            34%                                 29%                                39%                                 33%                                42%
+Target                                                                            50%                                 50%                                50%                                 50%                                50%
+
+How Are We Doing
+The purpose of KPM #6A is to measure the cumulative rate of return for unclaimed property funds received by Treasury during the current time period, defined in audited financial statements as the
+“rolling 5-year period for property reported between July 1 of the fiscal year not less than 5 years prior and June 30 of the current fiscal year.” For the 2026 APPR reporting period, that translates to
+funds received in FY2022 and associated claims paid during the rolling 5-year period between FY2022 and FY2026.
+
+This measure is an indicator of the program’s success in returning unclaimed property funds received over an extended period of time to the rightful owners, and how that is changing over time based
+on improved processes, staffing, etc. – with an expectation for some natural volatility that is outside the control of the program.
+
+For the current reporting period, the program received more than $92 million in unclaimed property and has so far returned about $39 million of those funds, or 42%. This is a 9% increase from
+FY2025. The last time the program met this KPM was in FY2016. As receipts grow, this target keeps moving farther out of reach mainly because staffing levels do not increase on pace with property
+growth.
+
+Factors Affecting Results
+As the claim period is based on the last five years, there are multiple reporting periods active at a time and impact each other. Our rate is below our target for the following reasons:
+
+Outsourcing call functions. OST outsourced its call services in 2022 to a private contractor, which allowed each staff member more capacity for claims approval. This lead to an immediate
+improvement in the KPM compared to previous years but was not enough to meet the target.
+Modest staffing gains. Historically, the program has been understaffed. OST was able to add 1 FTE dedicated to claims approval in the fall of 2021. Once the person was trained and able to operate
+at full capacity, our overall claims output increased. For example, the overall funds returned to owners grew from $35 million in FY2022 to more than $66 million in FY2026. OST requested additional
+claims processing positions for its 2025-27 budget, which we not approved. We did receive an additional position for foreclosure surplus due to recently passed foreclosure surplus law. These
+positions contributed to the gains made in FY2026 but are not sufficient to meet or exceed the KPM level.
+
+Enhanced use of data to return funds to owners. We added data matching technology and expanded automation to return more funds without relying on claims, a process OST calls Checks
+Without Claims. Checks Without Claims is an annual effort to proactively return funds to their owners without requiring them to file claims and without needing staff to review each claim. Only a portion
+of the properties OST receives qualify for this process, but it’s a worthwhile endeavor. This initiative significantly improved our results: in FY2023, OST ran its first such campaign, returning more than
+$5.4 million to about 18,000 Oregonians. Although the checks were issued in FY2023, they were for property received in FY2022 and contributed to the FY2026 KPM outcome.
+KPM #6B         Unclaimed Property Claim Response Time - Average number of days to respond to Unclaimed Property claims as compared to statutory maximum.
+                Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = negative result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                              2025                               2026
+Unclaimed Property Claims
+Actual                                                                            316                                192                                128                                172                               196
+Target                                                                            120                                120                                120                                120                               120
+
+How Are We Doing
+The Unclaimed Property program aims to respond to claims within 120 days of receipt, as established in ORS 98.402. During FY2026, the average response timeline was around 196 days, which is
+significantly higher than the 120-day standard set in statute and 14% higher than in FY2025. At the beginning of July 2025, nearly 12,000 claims were overdue. By April 2026, that number was still
+nearly 12,000, despite the team working at full capacity. While OST approved more claims than ever in FY2026, it received more claims than it processed, which caused the overall queue and
+approval timeline to stay stagnant for so long. While the team made some progress by the end of FY2026, OST was unable to meet the KPM during FY2026.
+
+The last time the program operated below the 120-day response target was in FY2017.
+
+Factors Affecting Results
+There are a few reasons for our continued delays in approving claims:
+
+Record property received. Property receipts increased rapidly from FY2024 to FY2025, jumping 56% from $138 million to $216 million, compared to our typical annual growth of about 20%. Higher
+receipts lead to more claims, increasing overall demand on the program. OST continues to work toward achieving the 50% KPM target but rising property receipts remain the key constraint. Each
+increase in reported property drives a corresponding increase in claims needed to meet the standard. Without additional staff, the claims unit cannot keep pace with this growth, and the volume of
+incoming property continues to translate into more claims than current capacity allows.
+
+Insufficient staffing levels. Property receipts growth in the last 5 years saw a 262% increase. Claims processing staff levels haven’t kept up – there were 5 claims processing staff in FY2020 and 7
+claims processing staff in FY2026, which is a14% increase. We have pursued multiple strategies to increase productivity. OST outsourced its customer call function in FY2022, which immediately
+expanded staff capacity for processing and approving claims. We also redesigned the claims process to reduce inefficiencies, added data matching technology, and incorporated automation through
+Checks Without Claims. Because claims approval is complex and carries a heightened fraud risk, specialized staff are essential to ensure accuracy, mitigate risk, and improve customer service,
+including approving claims more quickly.
+
+Increased program awareness. Publicity from Checks Without Claims, combined with increased claims approvals and word of mouth, continues to drive more people to file claims. National media
+attention, including coverage for National Unclaimed Property Day and features on Good Morning America—also contributes to higher claim volumes. Each press release or media story generates
+another wave of new claims, which further extends processing timelines.
+
+Increase in garnishments. Another factor that influences approval timelines is garnishments. OST has experienced a huge increase in garnishments from the State and private debt collectors.
+Overall, we saw a 50% increase in the last two years. However, more recently the growth is almost 400% and shows no signs of slowing down. More specifically, in FY2024 we averaged 250
+garnishments per month. As of March 2026, that number rose to more than 900 garnishments per month. Garnishments are unique because they are court-mandated and must be processed within 7
+calendar days of receipt. That means that they will jump at the front of the claims line. When we receive a great deal of garnishments, we are unable to attend to regular claims, which only increases
+the approval timeline for individuals. Garnishments now take up more than 30% of our resources, and we lack dedicated resources to address the growth.
+KPM #7       Adherence to Board Best Practices - Percent of total best practices met by the Oregon 529 Savings Board and Oregon Retirement Savings Board.
+             Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                actual     target
+
+  Report Year                                                                  2022                              2023                               2024                              2025                              2026
+Adherence to Board Best Practices
+Actual                                                                          89%                              100%                              100%                               100%                              100%
+Target                                                                         100%                              100%                              100%                               100%                              100%
+
+How Are We Doing
+As part of a statewide effort, a set of nine board best practices was developed for the Upward Oregon (formerly Oregon Treasury Savings Network) boards -the Oregon 529 Savings Board and the
+Oregon Retirement Savings Board. Each board undertakes a self-evaluation annually, rating each practice on a scale from 1-5.
+
+A score of:
+       1 means we did not meet that best practice
+       2 means we partially met that best practice
+       3 means we mostly met that best practice
+       4 means we met that best practice
+       5 means we exceeded that best practice
+For each item, if the board member average was either 4 (meets best practice) or 5 (exceeds best practice), it would be reported as adhering to the practice. The self-evaluations were created in
+Microsoft Forms and distributed to each board.
+
+The results for 2026 broken down by Board and Best Practice were as follows:
+
+                                                          #   Best Practice                                                                  ORSB      529    Average     Meets
+                                                           1   The Board is updated on a regular basis                                            4.5     4.6       4.6        Yes
+
+                                                           2   The Board's mission and high-level goals                                           4.5     4.8       4.7        Yes
+                                                               are current and applicable
+                                                           3   The Board reviews the Quarterly Data Performance Report                            4.5     4.8       4.7        Yes
+
+                                                           4   The Board is informed of rule and policy-making activities                         4.5     4.8       4.7        Yes
+
+                                                           5   The Board is presented the plans' annual audit                                     4.3     4.6       4.5        Yes
+
+                                                           6   The Board reviews key investment information                                       4.7     4.8       4.7        Yes
+
+                                                           7   The Board members attend appropriate training sessions                             4.3     4.6       4.5        Yes
+
+                                                           8   The Board reviews best practices                                                   4.3     4.6       4.5        Yes
+
+                                                           9   Board meeting materials are available one week prior                               4.7     4.8       4.7        Yes
+                                                               to the meeting
+                                                               Average of All Best Practices Responses                                            4.5     4.7       4.6        Yes
+
+                                                               9 of 9 Best Practices Met for 2026 Reporting Period =                                                          100%
+
+The target for this KPM was set at 100% as a best practices goal, and under the circumstances described in the next section, the results with 100% of Best Practices met for this KPM were positive.
+Program staff will utilize the individual trends of the Best Practices results to refine efforts in the upcoming reporting period to further improve the underlying averages of Best Practices met.
+
+Factors Affecting Results
+The most notable change in 2026 was holding both the 529 Savings Board and Oregon Retirement Savings Board meetings concurrently. This allowed for more engagement between the boards who
+are both tasked with overseeing savings programs that serve Oregonians.
+
+To increase participation in the survey we administered it to the Board members in August this year in-person.
+KPM #8    Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
+          expertise and availability of information.
+          Data Collection Period: Jan 01 - Dec 31
+
+                                                                              actual    target
+
+  Report Year                                                               2022                             2023                             2024                             2025                             2026
+Accuracy
+Actual                                                                                                      88.40%
+Target                                                                                                       100%                                                                                               100%
+Timeliness
+Actual                                                                                                      74.80%
+Target                                                                                                       100%                                                                                               100%
+Availability of Information
+Actual                                                                                                      82.70%
+Target                                                                                                       100%                                                                                               100%
+Expertise
+Actual                                                                                                      77.20%
+Target                                                                                                       100%                                                                                               100%
+Helpfulness
+Actual                                                                                                      75.40%
+Target                                                                                                       100%                                                                                               100%
+Overall
+Actual                                                                                                      82.10%
+Target                                                                                                       100%                                                                                               100%
+
+How Are We Doing
+The goal of KPM 8 is to maintain a high level of customer satisfaction. Targets have been established at the 100% level in all categories. While this may not be possible, the target offers stretch goals
+for the agency.
+
+Treasury is preparing to administer the customer satisfaction survey for the 2026 reporting period, and this section will be updated upon completion and submitted in this report before December 31,
+2026 as required.
+
+Note: Historically, this KPM followed a biennial survey cycle conducted in even-numbered years. Due to pandemic-related delays, the Customer Service survey scheduled for the 2020 Annual
+Performance Progress Report (APPR) was deferred to 2021, leading to a temporary shift to an odd-numbered year reporting cadence. In 2025, it was determined that reverting to reporting in even-
+numbered years better aligns with the transition of new Treasury administrations in odd-numbered years. This change gives them the necessary time to get situated and provide direction on this KPM.
+Treasury received approval to restore the original even-numbered year schedule; consequently, no KPM data was reported for the 2025 APPR, and we are resuming the pre-pandemic reporting
+cadence in the 2026 APPR.
+
+Factors Affecting Results
+OST utilizes these surveys in the strategic planning process and reinforces with employees the need to provide excellent customer service.

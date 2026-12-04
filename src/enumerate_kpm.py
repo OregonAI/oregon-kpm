@@ -63,6 +63,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import datetime
 import http.client
 import json
 import re
@@ -96,10 +97,28 @@ SOCRATA_ARCHIVE_SOURCE = ("https://web.archive.org/web/20250829023009/"
 LIBRARY = "/lfo/APPR/"
 INDEX_PAGE = "https://www.oregonlegislature.gov/lfo/Pages/KPM.aspx"
 
-# The reporting years the corpus attempts. 2013 is included because the KPM page lists it;
-# 2014 and 2015 are NOT listed there and are expected to come back empty. An empty year is
-# recorded as a gap with a reason, never dropped.
-YEARS = [2013] + list(range(2016, 2026))
+def today() -> datetime.date:
+    """The clock, a function so tests can set it."""
+    return datetime.date.today()
+
+
+def sweep_years() -> list[int]:
+    """The reporting years the search sweep partitions by: always the current calendar year
+    and the next. Reports for a reporting year are published during it, and a "proposed"
+    report can carry the next year (oregon-kpm#91: a fixed list stopped at 2025 and hid the
+    2026 reports). 2013 is included because the KPM page lists it; 2014 and 2015 are NOT
+    listed there. A year with no reports costs one empty search page."""
+    return [2013] + list(range(2016, today().year + 2))
+
+
+def manifest_years(by_year: dict) -> list[int]:
+    """The years the manifest's coverage block reports as attempted, and the only ones that
+    can be a gap: 2013 and 2016 through the latest year a report was actually found for.
+    Derived from the findings, not the clock, so the committed manifest does not go stale on
+    1 January; a year that has no report yet is not a gap."""
+    found = [int(y) for y in by_year if str(y).isdigit()]
+    return [2013] + list(range(2016, max(found) + 1)) if found else [2013]
+
 
 QUERY_TERMS = ["APPR", "Annual Performance Progress Report", "Key Performance Measure"]
 
@@ -176,7 +195,7 @@ def sweep_rss() -> set[str]:
     found: set[str] = set()
     # Bare terms, plus each term partitioned by year. The partition is what keeps a
     # saturating query from hiding results — see the module docstring.
-    queries = list(QUERY_TERMS) + [f"{t} {y}" for t in QUERY_TERMS for y in YEARS]
+    queries = list(QUERY_TERMS) + [f"{t} {y}" for t in QUERY_TERMS for y in sweep_years()]
     for q in queries:
         before = len(found)
         for start in range(1, MAX_START + 1, PAGE):
@@ -301,7 +320,7 @@ PATTERNS = [
 # 88 carry exactly one plausible year token, 1 carries two, 13 carry none. Accept only the
 # unambiguous 88 — `Updated 2016 APPR_CFB_2017-16-02.pdf` names two years and guessing
 # between them would silently file a report under the wrong one.
-YEAR_TOKEN = re.compile(r"(20(?:1[3-9]|2[0-6]))")
+YEAR_TOKEN = re.compile(r"(20(?:1[3-9]|[2-9]\d))")
 
 
 def parse_name(filename: str) -> dict:
@@ -529,7 +548,8 @@ def build(skip_sweep: bool = False, manifest_path: Path = MANIFEST) -> dict:
 
     by_year = collections.Counter(str(s["reporting_year"]) for s in sources)
     unparsed = [s["filename"] for s in sources if not s["agency_code"] or not s["reporting_year"]]
-    gaps = [f"{y}: no report found by either source" for y in YEARS if not by_year.get(str(y))]
+    gaps = [f"{y}: no report found by either source"
+            for y in manifest_years(by_year) if not by_year.get(str(y))]
 
     return {
         "note": (
@@ -575,7 +595,7 @@ def build(skip_sweep: bool = False, manifest_path: Path = MANIFEST) -> dict:
         "library": "https://www.oregonlegislature.gov" + LIBRARY,
         "recheck": "annual",
         "coverage": {
-            "years_attempted": [str(y) for y in YEARS],
+            "years_attempted": [str(y) for y in manifest_years(by_year)],
             "by_year": dict(sorted(by_year.items())),
             "in_scope": "Annual Performance Progress Reports (APPR and APPRProposed)",
             "out_of_scope": "KPM guidance and system documentation under "

@@ -39,6 +39,7 @@ coverage:
   - '2023'
   - '2024'
   - '2025'
+  - '2026'
   by_year:
     '2016': 68
     '2017': 76
@@ -49,7 +50,8 @@ coverage:
     '2022': 79
     '2023': 81
     '2024': 83
-    '2025': 83
+    '2025': 84
+    '2026': 83
     None: 14
   in_scope: Annual Performance Progress Reports (APPR and APPRProposed)
   out_of_scope: KPM guidance and system documentation under /lfo/KPM Document Library
@@ -270,6 +272,10 @@ unreachable:
   url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ERB_2016-12-19%20-%20v2.pdf
   http: 404
   content_type: '-'
+- filename: APPR_ERB_2026-07-31.pdf
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ERB_2026-07-31.pdf
+  http: 404
+  content_type: '-'
 - filename: APPR_Energy_DOE_2016-10-27.pdf
   url: https://www.oregonlegislature.gov/lfo/APPR/APPR_Energy_DOE_2016-10-27.pdf
   http: 404
@@ -328,10 +334,6 @@ unreachable:
   content_type: '-'
 - filename: APPR_OYA_(with proposed changes).pdf
   url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OYA_%28with%20proposed%20changes%29.pdf
-  http: 404
-  content_type: '-'
-- filename: APPR_PSRB_2025-09-25.pdf
-  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PSRB_2025-09-25.pdf
   http: 404
   content_type: '-'
 - filename: APPR_PUC_2016.pdf
@@ -12667,6 +12669,22 @@ sources:
   sha256: ffb5304dc6b1396be63e78d9106befc68edb213aa92909d10f0879086e1fd04e
   why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
     Measures.
+- id: APPR_PSRB_2025
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PSRB_2025.pdf
+  format: pdf
+  filename: APPR_PSRB_2025.pdf
+  doc_type: performance_report
+  agency_code: PSRB
+  agency: null
+  reporting_year: '2025'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1383495
+  recheck: annual
+  sha256: add90cd6a6a864e43bf6dc4ebcbfd4ae348dff815f132efaae325bc1ec8f1404
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
 - id: APPR_PUC_2025-10-01
   url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PUC_2025-10-01.pdf
   format: pdf
@@ -12745,6 +12763,1334 @@ sources:
   bytes: 1751315
   recheck: annual
   sha256: 3f90485afc1b36554324b9823c08e1ee47cc68fbd7cc2e2881845aa76260e4e3
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_BLPCT_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BLPCT_2026-09-30.pdf
+  format: pdf
+  filename: APPR_BLPCT_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: BLPCT
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 923557
+  recheck: annual
+  sha256: 5c11d8458fd35948e01ea96e0ca73ab572f7be8573b3b330d64abf046c17513c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_BLSW_2026
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BLSW_2026.pdf
+  format: pdf
+  filename: APPRProposed_BLSW_2026.pdf
+  doc_type: performance_report
+  agency_code: BLSW
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 632753
+  recheck: annual
+  sha256: 04aea2347363b49519f57862555b02710f925409089582cb18f2a258494e45a4
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_BOA_2026-10-02
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BOA_2026-10-02.pdf
+  format: pdf
+  filename: APPRProposed_BOA_2026-10-02.pdf
+  doc_type: performance_report
+  agency_code: BOA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 988689
+  recheck: annual
+  sha256: 08dc39f119823e892685573fec09f364486580d9ab59b7ff78ea315d6b7673d2
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_BOLI_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BOLI_2026-10-01.pdf
+  format: pdf
+  filename: APPR_BOLI_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: BOLI
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 2163000
+  recheck: annual
+  sha256: 5e1eea83e94f5de36bd4ffbe18f6e3ed11023eb2552f249942f57253bb821387
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_BOP_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BOP_2026-09-30.pdf
+  format: pdf
+  filename: APPR_BOP_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: BOP
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 908274
+  recheck: annual
+  sha256: 8f324a9e94b44e5076ee1d86cb5eb625f656ae8aaedd0dbca7673789eea86dee
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_BPPPS_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BPPPS_2026-09-29.pdf
+  format: pdf
+  filename: APPR_BPPPS_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: BPPPS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1360510
+  recheck: annual
+  sha256: f0f22906441f62be0ecdf634951bc7e067e3f8b0fbb709762cf43ab710b4c87c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_BSPA_2026-10-09
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BSPA_2026-10-09.pdf
+  format: pdf
+  filename: APPR_BSPA_2026-10-09.pdf
+  doc_type: performance_report
+  agency_code: BSPA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 964017
+  recheck: annual
+  sha256: 61547f304589c62bdd717b90ca25f71cd6a1a86c035f322eda789a2637d5f757
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_CCB_2026-10-02
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_CCB_2026-10-02.pdf
+  format: pdf
+  filename: APPRProposed_CCB_2026-10-02.pdf
+  doc_type: performance_report
+  agency_code: CCB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1504610
+  recheck: annual
+  sha256: 1719f01058e33d9cf198ce9c6664b8be24e124de0d0f9a914cb78490a418143c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_CJFD_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_CJFD_2026-10-01.pdf
+  format: pdf
+  filename: APPR_CJFD_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: CJFD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 991983
+  recheck: annual
+  sha256: eb76bd646a41ec312cf46c569021931ba3efb7dd792dafdb1080e1aae9397017
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_CRGC_2026-05-27
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_CRGC_2026-05-27.pdf
+  format: pdf
+  filename: APPR_CRGC_2026-05-27.pdf
+  doc_type: performance_report
+  agency_code: CRGC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 914318
+  recheck: annual
+  sha256: a43d79233f85015a693d75b7db881507c78a2d37261300ac357c311a04ca51ac
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DA_2026-10-12
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DA_2026-10-12.pdf
+  format: pdf
+  filename: APPR_DA_2026-10-12.pdf
+  doc_type: performance_report
+  agency_code: DA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 758631
+  recheck: annual
+  sha256: 72820ac61e6ff1c23faeb7b148062dba79f2091cfb812ec6aceb8d7846c87f3c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_DAS_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DAS_2026-10-01.pdf
+  format: pdf
+  filename: APPRProposed_DAS_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DAS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1994362
+  recheck: annual
+  sha256: bfba8b7b97b916db82c3d070571ae4900a306df60bfc67c19dc4e69dabc33982
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DCBS_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DCBS_2026-10-01.pdf
+  format: pdf
+  filename: APPR_DCBS_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DCBS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1915425
+  recheck: annual
+  sha256: 2a54cac0d12ef0d04eb31be700385f0e4db33095bb1eab7077b4c984813621f7
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_DELC_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DELC_2026-10-01.pdf
+  format: pdf
+  filename: APPRProposed_DELC_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DELC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1390877
+  recheck: annual
+  sha256: f187083b481044a4335c2a507772b8c145ec92e0179c06c5fee52339b1745bd7
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DEQ_2026-10-12
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DEQ_2026-10-12.pdf
+  format: pdf
+  filename: APPR_DEQ_2026-10-12.pdf
+  doc_type: performance_report
+  agency_code: DEQ
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 2476315
+  recheck: annual
+  sha256: e5d8cb348c040ea96245b1bcd002613adc345ce628c038a99458dca67b546c90
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DHS_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DHS_2026-10-01.pdf
+  format: pdf
+  filename: APPR_DHS_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DHS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 4221423
+  recheck: annual
+  sha256: 0713d060855867b9c83a4ade25bd5996b79125254274f7ecb5c6b9bfb923f6c9
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_DLCD_2026-09-28
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DLCD_2026-09-28.pdf
+  format: pdf
+  filename: APPRProposed_DLCD_2026-09-28.pdf
+  doc_type: performance_report
+  agency_code: DLCD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1373423
+  recheck: annual
+  sha256: 9790a6bf6d791d821cb2e87c5da027638534415a7719367a444d9a2bbd49bd8e
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_DOC_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOC_2026-09-30.pdf
+  format: pdf
+  filename: APPRProposed_DOC_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: DOC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 2021042
+  recheck: annual
+  sha256: e84a4542956b86b24c96d1295626071cbae342d5af2fb4e9c562f2f358653fcb
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DOGAMI_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOGAMI_2026-10-01.pdf
+  format: pdf
+  filename: APPR_DOGAMI_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DOGAMI
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1333880
+  recheck: annual
+  sha256: 3c9273fb36a9c6dc5ca81d4f2f414e65168347b0d7f1d6fad1d2b9ed04982596
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DOJ_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOJ_2026-10-01.pdf
+  format: pdf
+  filename: APPR_DOJ_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DOJ
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1911315
+  recheck: annual
+  sha256: b6fad5afe060f8c0417327f315d24f3018a2862962d0adf4b7427adb194e44f9
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DOR_2026-09-28
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOR_2026-09-28.pdf
+  format: pdf
+  filename: APPR_DOR_2026-09-28.pdf
+  doc_type: performance_report
+  agency_code: DOR
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1768047
+  recheck: annual
+  sha256: ff1ada3e39d896608b481d75ca0abd7cf739b1fa70308e775b94194e26c417b6
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_DPSST_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DPSST_2026-10-01.pdf
+  format: pdf
+  filename: APPRProposed_DPSST_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DPSST
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1169230
+  recheck: annual
+  sha256: 3f408a92509471bf0ab148b7815c6e3ae2ee875f3a88811bd94315900691d485
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DSFM_2026-09-25
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DSFM_2026-09-25.pdf
+  format: pdf
+  filename: APPR_DSFM_2026-09-25.pdf
+  doc_type: performance_report
+  agency_code: DSFM
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 751112
+  recheck: annual
+  sha256: a45d35da706ca2d3e08bbf64231999c3db37c040e134831006f19e8c775e26f2
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_DSL_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DSL_2026-10-01.pdf
+  format: pdf
+  filename: APPR_DSL_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: DSL
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1672935
+  recheck: annual
+  sha256: 9b1d9d471e93d6f00794e85b619b5852c85ef2fa6ce71f72cca86fadc626afbd
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_GOV_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_GOV_2026-10-01.pdf
+  format: pdf
+  filename: APPR_GOV_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: GOV
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 857075
+  recheck: annual
+  sha256: 5a4980e4fd24b9dbe0d4d23d4801dceb00b797ca7065c1484e10f3c1eb69fcd7
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_HCSD_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_HCSD_2026-10-01.pdf
+  format: pdf
+  filename: APPR_HCSD_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: HCSD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1801300
+  recheck: annual
+  sha256: ec38d30bd8f631054663adeb5281acc061f1dda3fc7fc542c4c95b8f0624c457
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_HECC_2026-10-06
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_HECC_2026-10-06.pdf
+  format: pdf
+  filename: APPR_HECC_2026-10-06.pdf
+  doc_type: performance_report
+  agency_code: HECC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 4642023
+  recheck: annual
+  sha256: 6aa3058aca2f8fceca2b893bfaeae8f5f48f61291660b7a09f1fa2c15e31594f
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LAC_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LAC_2026-09-29.pdf
+  format: pdf
+  filename: APPR_LAC_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: LAC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1117586
+  recheck: annual
+  sha256: e7b5606cb369c70c2a6811e7f6a5272304695b15429845b5eedfca2210392bb1
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LC_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LC_2026-09-29.pdf
+  format: pdf
+  filename: APPR_LC_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: LC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1215699
+  recheck: annual
+  sha256: 2ac4c9d5f113600f15287ee8780d99bf8f623206f3018e37935f083121f80e02
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LCIS_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LCIS_2026-10-01.pdf
+  format: pdf
+  filename: APPR_LCIS_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: LCIS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 695399
+  recheck: annual
+  sha256: ef8bcc2d82741a23be3e9739ff4fb99c45c21e92fda5b2fcc28c8fb48577112a
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LEO_2026-10-02
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEO_2026-10-02.pdf
+  format: pdf
+  filename: APPR_LEO_2026-10-02.pdf
+  doc_type: performance_report
+  agency_code: LEO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 415216
+  recheck: annual
+  sha256: faece73be1fa7ffd997ccb97977d394fee8ad50fd42bed48474ad74efcf85b10
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LFO_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LFO_2026-09-30.pdf
+  format: pdf
+  filename: APPR_LFO_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: LFO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 522522
+  recheck: annual
+  sha256: dce9ca60c64fbb81b5ae17477a8c7f58d068a3c69facd64633a93d20f06b5d7e
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LPRO_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LPRO_2026-09-29.pdf
+  format: pdf
+  filename: APPR_LPRO_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: LPRO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 956203
+  recheck: annual
+  sha256: efe6a2dcbd79fc45e775305f4dbc9e92b8693ed8f539e3c85cfaa62474cbdb6a
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LRO_2026-09-22
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LRO_2026-09-22.pdf
+  format: pdf
+  filename: APPR_LRO_2026-09-22.pdf
+  doc_type: performance_report
+  agency_code: LRO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 506597
+  recheck: annual
+  sha256: 4be686da9a12b019c6c9e98174c8c0e173110d573d0ae1a10741a1eb75dbebda
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_LTCO_2026
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LTCO_2026.pdf
+  format: pdf
+  filename: APPR_LTCO_2026.pdf
+  doc_type: performance_report
+  agency_code: LTCO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 657671
+  recheck: annual
+  sha256: 8c36893ea968dcbf4b7a49caa1c7dc7e3da72e27092f11c4e7549933fa775eb2
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_LUBA_2026-10-05
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LUBA_2026-10-05.pdf
+  format: pdf
+  filename: APPRProposed_LUBA_2026-10-05.pdf
+  doc_type: performance_report
+  agency_code: LUBA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 774083
+  recheck: annual
+  sha256: a0e00bf414d43dbafc39d267152e0832efa5b1369ed0db8524f5f60330dfef4c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OACO_2026-10-08
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OACO_2026-10-08.pdf
+  format: pdf
+  filename: APPR_OACO_2026-10-08.pdf
+  doc_type: performance_report
+  agency_code: OACO
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 685804
+  recheck: annual
+  sha256: 99d46dba6b37f2c6a1aa6cdfda6b8ec5feb29649f021729c55f36de9ce306c69
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OBCE_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBCE_2026-09-29.pdf
+  format: pdf
+  filename: APPR_OBCE_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: OBCE
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1639032
+  recheck: annual
+  sha256: 688ff58634f7dbe114e171dcbc8a3f017ab3b89aea87f0da0b42cf632e1015bb
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OBD_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBD_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OBD_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OBD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 934522
+  recheck: annual
+  sha256: a89cd9cc5673f86c457e46897b1edc9756250a78d50367c20e16045045791c07
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OBDD_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBDD_2026-10-01.pdf
+  format: pdf
+  filename: APPRProposed_OBDD_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OBDD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1796792
+  recheck: annual
+  sha256: c3c9bd12c627083efa32a4206c77f0b395b795915c4b771d8a297c472665cafd
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OBMI_2026-07-22
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBMI_2026-07-22.pdf
+  format: pdf
+  filename: APPRProposed_OBMI_2026-07-22.pdf
+  doc_type: performance_report
+  agency_code: OBMI
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 992228
+  recheck: annual
+  sha256: 6025e061bbc1eac42e1f2a8ff6b15b13dc7daf1ad35f90ed174f8bcee792e42f
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OBNM_2026-10-15
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBNM_2026-10-15.pdf
+  format: pdf
+  filename: APPRProposed_OBNM_2026-10-15.pdf
+  doc_type: performance_report
+  agency_code: OBNM
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 713426
+  recheck: annual
+  sha256: c6882229733c88cb93b2ea73458a2c7add267a0e8b583b99d399b938f7c0038a
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OBOP_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBOP_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OBOP_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OBOP
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1123892
+  recheck: annual
+  sha256: 5b0390ca2a1f9e883572f49f2696a37d8000370504b8e4b43487ad465cb7da41
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OBTP_2026-10-15
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBTP_2026-10-15.pdf
+  format: pdf
+  filename: APPR_OBTP_2026-10-15.pdf
+  doc_type: performance_report
+  agency_code: OBTP
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1625656
+  recheck: annual
+  sha256: 84d6f8d46b399c39be34cf897c8bc76badd05fcc916d2ad86fd621296b54aa65
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OCB_2026-09-16
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OCB_2026-09-16.pdf
+  format: pdf
+  filename: APPR_OCB_2026-09-16.pdf
+  doc_type: performance_report
+  agency_code: OCB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1005694
+  recheck: annual
+  sha256: 7ab5a1b251351bc767d975fa06d207ee4f517ff9e82ab6a5fff71071859322fc
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OCJC_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OCJC_2026-09-29.pdf
+  format: pdf
+  filename: APPR_OCJC_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: OCJC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 693073
+  recheck: annual
+  sha256: 68330fff0decfb65f862e1a7c21277e2206482c109b3626ba15af8c962de9aea
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_ODA_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODA_2026-09-30.pdf
+  format: pdf
+  filename: APPRProposed_ODA_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: ODA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1507318
+  recheck: annual
+  sha256: 47e06f1af394cfd65c13569a935c01822e99763bfed48ba6362a6779b4599c3a
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ODAV_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODAV_2026-10-01.pdf
+  format: pdf
+  filename: APPR_ODAV_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: ODAV
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1404762
+  recheck: annual
+  sha256: 6843c55ac40ec8fb5b1f0027d513531f910dff6e6c901ceaf0a38a7e746a11f5
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_ODE_2026-09-28
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODE_2026-09-28.pdf
+  format: pdf
+  filename: APPRProposed_ODE_2026-09-28.pdf
+  doc_type: performance_report
+  agency_code: ODE
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1275934
+  recheck: annual
+  sha256: 575a3344e88b0d33d63182806a87b1c23d8e6e4d650e2c12d38072f567ca2e77
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ODEM_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODEM_2026-09-29.pdf
+  format: pdf
+  filename: APPR_ODEM_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: ODEM
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1365811
+  recheck: annual
+  sha256: 29ebd0f9ee91a7f31f736bc1617c0096830a141ded505130ce113ba9b6b3a068
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_ODF_2026-09-16
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODF_2026-09-16.pdf
+  format: pdf
+  filename: APPRProposed_ODF_2026-09-16.pdf
+  doc_type: performance_report
+  agency_code: ODF
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 2048111
+  recheck: annual
+  sha256: 60d7f9acc4e80c9536d87e680ee3b06c237b67e915fffe31f56cc9ba08aa3390
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ODFW_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODFW_2026-10-01.pdf
+  format: pdf
+  filename: APPR_ODFW_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: ODFW
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1466081
+  recheck: annual
+  sha256: 90878abc42eb3bcbf6d7f363715bf2eb10f3f95c1f225ae6c248fc21efea7471
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ODOE_2026-09-28
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODOE_2026-09-28.pdf
+  format: pdf
+  filename: APPR_ODOE_2026-09-28.pdf
+  doc_type: performance_report
+  agency_code: ODOE
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1314134
+  recheck: annual
+  sha256: c1dfa3afbb21cb8d9865c74b876c2524c69bc7956813b506aaf6c727392e2f05
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_ODOT_2026-09-15
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODOT_2026-09-15.pdf
+  format: pdf
+  filename: APPRProposed_ODOT_2026-09-15.pdf
+  doc_type: performance_report
+  agency_code: ODOT
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1592926
+  recheck: annual
+  sha256: 1c42ad7a4ac8ede940f9fac40414c13bcf81253257e555cd8eda6242b214d25b
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ODVA_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ODVA_2026-10-01.pdf
+  format: pdf
+  filename: APPR_ODVA_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: ODVA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1483344
+  recheck: annual
+  sha256: 97a2698f675f225630df789e5b95bc60a60febcf8a2ef9b48e9997692c5dff25
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OED_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OED_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OED_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OED
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 2526812
+  recheck: annual
+  sha256: 2cdb784a866c707b3f43f088d375471fdee2e7bb29cdd947c03410894d4f5b69
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OGEC_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OGEC_2026-10-01.pdf
+  format: pdf
+  filename: APPR_OGEC_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OGEC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1042998
+  recheck: annual
+  sha256: 01ee1f2ca111ce9cf18e38c3687bed6efdce0e7e333eb645bd11b81473b3a7d4
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OHA_2026-10-06
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OHA_2026-10-06.pdf
+  format: pdf
+  filename: APPRProposed_OHA_2026-10-06.pdf
+  doc_type: performance_report
+  agency_code: OHA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 3432401
+  recheck: annual
+  sha256: adb06d52df55e3d8501d80aa78650b32894bde42570e26996b7914fb5249d5de
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OJD_2026-09-22
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OJD_2026-09-22.pdf
+  format: pdf
+  filename: APPRProposed_OJD_2026-09-22.pdf
+  doc_type: performance_report
+  agency_code: OJD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1693498
+  recheck: annual
+  sha256: 7cff9e6fd622ff1504daad5e74cc2c10210c71b62cfef6ee13b5114a85c44fa5
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OLCC_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OLCC_2026-10-01.pdf
+  format: pdf
+  filename: APPR_OLCC_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OLCC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1284026
+  recheck: annual
+  sha256: e858f610d5d7bac7c0d60da236c980fadf2823529c107c9683e443718742d0dd
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OMB_2026-07-23
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMB_2026-07-23.pdf
+  format: pdf
+  filename: APPR_OMB_2026-07-23.pdf
+  doc_type: performance_report
+  agency_code: OMB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1043278
+  recheck: annual
+  sha256: cf7d3f3aabcb490b8ff0c8c363abb3cbe09d807c4950ed2e886566ae75241a3d
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OMCB_2026-10-26
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OMCB_2026-10-26.pdf
+  format: pdf
+  filename: APPRProposed_OMCB_2026-10-26.pdf
+  doc_type: performance_report
+  agency_code: OMCB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 914652
+  recheck: annual
+  sha256: 0adbcb86630d6d319329f28a792c2ef3673a7cec70d5231594583d80397d5c3a
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OMD_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMD_2026-10-01.pdf
+  format: pdf
+  filename: APPR_OMD_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OMD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1477676
+  recheck: annual
+  sha256: 3579d3c4f8bda43d46667b0b04f8cea3ee8881b09f670363aac387e4c49e3c93
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OPRA_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OPRA_2026-10-01.pdf
+  format: pdf
+  filename: APPR_OPRA_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OPRA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 636371
+  recheck: annual
+  sha256: ef112c56321fae4fc44d25276b8e7ccf5c0c1aea04e89daea35440709f97e498
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OPRD_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OPRD_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OPRD_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OPRD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1298353
+  recheck: annual
+  sha256: cc54cee1b2b6649d6d5bf10a3abf9559767bd263a585a704b4452ddf53990fd0
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_ORC_2026-09-24
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ORC_2026-09-24.pdf
+  format: pdf
+  filename: APPR_ORC_2026-09-24.pdf
+  doc_type: performance_report
+  agency_code: ORC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1078350
+  recheck: annual
+  sha256: 081ffb35449e44a32e2ab3f6faf77beafd6e77b58d061e0fd25771ac3a33b4fa
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_OSBN_2026-07-31
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OSBN_2026-07-31.pdf
+  format: pdf
+  filename: APPRProposed_OSBN_2026-07-31.pdf
+  doc_type: performance_report
+  agency_code: OSBN
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 846783
+  recheck: annual
+  sha256: 3787ae3221a6d32e0689910345c1b306e431bd11dc0c1261a0723eb5a819ed06
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OSL_2026-09-10
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OSL_2026-09-10.pdf
+  format: pdf
+  filename: APPR_OSL_2026-09-10.pdf
+  doc_type: performance_report
+  agency_code: OSL
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1555857
+  recheck: annual
+  sha256: 1fb038df32313ab6edc31912c1a46e5e7e451ec8748dc34ba1a1d8620190b913
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OSMB_2026-09-14
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OSMB_2026-09-14.pdf
+  format: pdf
+  filename: APPR_OSMB_2026-09-14.pdf
+  doc_type: performance_report
+  agency_code: OSMB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1225917
+  recheck: annual
+  sha256: db9112ca136c639ecfc54ce85f584ec33a3553901388c82c21875f1cc77207ab
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OSP_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OSP_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OSP_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OSP
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1518846
+  recheck: annual
+  sha256: cbfbbd02991c91bbafccfc66d4c514b87eee8b286dd71c23000f2c09fdcb36ae
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OST_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OST_2026-10-01.pdf
+  format: pdf
+  filename: APPR_OST_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: OST
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1744979
+  recheck: annual
+  sha256: 4e55a9f361c22f0e3bcd36f79dbfb80cb9a7dbfa90ba83fbd9a4c785fe31f30c
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OTLB_2026-07-31
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OTLB_2026-07-31.pdf
+  format: pdf
+  filename: APPR_OTLB_2026-07-31.pdf
+  doc_type: performance_report
+  agency_code: OTLB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 829941
+  recheck: annual
+  sha256: 57970cbfc29495a8553d435da00b7bc7b470a2a705f0b96822454a03ab54d41d
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OVMEB_2026-10-19
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2026-10-19.pdf
+  format: pdf
+  filename: APPR_OVMEB_2026-10-19.pdf
+  doc_type: performance_report
+  agency_code: OVMEB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1102769
+  recheck: annual
+  sha256: e96b5a35a94abe7a1fc3d55a5215ac1af1d091b0c2e2db98a8d0d676fd7db6b1
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OWEB_2026-08-19
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OWEB_2026-08-19.pdf
+  format: pdf
+  filename: APPR_OWEB_2026-08-19.pdf
+  doc_type: performance_report
+  agency_code: OWEB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 2231064
+  recheck: annual
+  sha256: f66e3b68a4ec7850452968d8fad26707833ba8e9fe56fe79dc88b92233af66cb
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_OYA_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OYA_2026-09-30.pdf
+  format: pdf
+  filename: APPR_OYA_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: OYA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 3684170
+  recheck: annual
+  sha256: 0fe6c38c07c84424c3abe029ab61844a0491f60e2f0356ae14db7c800dc8cfef
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_PDC_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_PDC_2026-09-30.pdf
+  format: pdf
+  filename: APPRProposed_PDC_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: PDC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 983050
+  recheck: annual
+  sha256: 2c9e8ffdcefd062097ba6756dc023ab20cbb62e627be55134bd7f00c03f02df4
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_PERS_2026-09-29
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PERS_2026-09-29.pdf
+  format: pdf
+  filename: APPR_PERS_2026-09-29.pdf
+  doc_type: performance_report
+  agency_code: PERS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1380916
+  recheck: annual
+  sha256: fcde16c57dcee641668fe6542c6f80d8c350c9a573b69c7a91fe68dc894a18eb
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_PSRB_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PSRB_2026-09-30.pdf
+  format: pdf
+  filename: APPR_PSRB_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: PSRB
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1361366
+  recheck: annual
+  sha256: 745329081ffa66d197376e7be349738f64a537c2803b33ed66a9254026cd3eb2
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPRProposed_PUC_2026-09-30
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_PUC_2026-09-30.pdf
+  format: pdf
+  filename: APPRProposed_PUC_2026-09-30.pdf
+  doc_type: performance_report
+  agency_code: PUC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: proposed
+  date_published: null
+  bytes: 1958505
+  recheck: annual
+  sha256: feb7da13540900e41e4efd0e8a154852d9f6d8816b65f7d41e9108c6e8f0a358
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_REA_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_REA_2026-10-01.pdf
+  format: pdf
+  filename: APPR_REA_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: REA
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1038125
+  recheck: annual
+  sha256: c2b2e0c395b83ccafc8ca39bcf2e364603d4adc2a2606f7fcf3eebc61cdfecd5
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_SOS_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_SOS_2026-10-01.pdf
+  format: pdf
+  filename: APPR_SOS_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: SOS
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 1799450
+  recheck: annual
+  sha256: ebb890e17fde69cf8be9b75a202f71a504c7052b37a0009e8dd95c144fd272c9
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_TSPC_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_TSPC_2026-10-01.pdf
+  format: pdf
+  filename: APPR_TSPC_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: TSPC
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 870956
+  recheck: annual
+  sha256: 0f5d1912c451c172502a32aa6d80070e9e50f365b667de8790dd63eb861adbde
+  why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
+    Measures.
+- id: APPR_WRD_2026-10-01
+  url: https://www.oregonlegislature.gov/lfo/APPR/APPR_WRD_2026-10-01.pdf
+  format: pdf
+  filename: APPR_WRD_2026-10-01.pdf
+  doc_type: performance_report
+  agency_code: WRD
+  agency: null
+  reporting_year: '2026'
+  year_source: filename
+  measure_status: approved
+  date_published: null
+  bytes: 2128024
+  recheck: annual
+  sha256: 8dbd4fc5044378aa491893ce2a35d738bb91bc08ca124004ff5f8391f54d957c
   why_relevant: Agency-reported targets, actuals and assessments against legislatively approved Key Performance
     Measures.
 - id: APPR-PUC

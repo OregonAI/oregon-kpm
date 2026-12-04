@@ -1,0 +1,480 @@
+Water Resources Department
+           Annual Performance Progress Report
+
+                  Reporting Year 2026
+
+            Published: 10/1/2026 12:00:57 PM
+ KPM #        Approved Key Performance Measures (KPMs)
+
+1            FLOW RESTORATION - Percent of watersheds that need flow restoration for fish that had a significant quantity of water put instream through WRD administered programs.
+2            PROTECTION OF INSTREAM WATER RIGHTS - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders issued to protect senior water rights.
+3            MONITOR COMPLIANCE - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
+4            STREAM FLOW GAGING - Percent change from 2001 in the number of WRD operated or assisted gauging stations.
+5            ASSESSING GROUND WATER RESOURCES - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
+6            EQUIP CITIZENS WITH INFORMATION - Number of times water management related data was accessed through the WRD's Internet site.
+7            NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
+8            PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS - Percent of water management and conservation plans that received a preliminary review within 90 days of plan submittal.
+9            PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING - Percent of water right applications that receive an initial review within 45 days of application filing.
+10           PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING - Percent of transfer final orders issued within 120 days of application filing.
+11           INCREASE WATER USE REPORTING - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
+12           CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+13           PROMOTE EFFICIENCY IN TEMPORARY TRANSFER APPLICATION PROCESSING - Percent of temporary transfer applications issued within 120 days of application filing.
+
+                                                                                                                                                   red
+                                                                                                                                                   green
+                                                                                                                                                   yellow
+
+ Performance Summary                                                                                                                                     Green                                                    Yellow                                                      Red
+
+                                                                                                                                                    = Target to -5%                                       = Target -5% to -15%                                         = Target > -15%
+Summary Stats:                                                                                                                                          46.15%                                                    23.08%                                                    30.77%
+KPM #1      FLOW RESTORATION - Percent of watersheds that need flow restoration for fish that had a significant quantity of water put instream through WRD administered programs.
+            Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                      2022                               2023                                2024                                2025                               2026
+Percent of Watersheds That Had Flows Added Where Needed for Fish
+Actual                                                                             26%                                 26%                                 26%                                25%                                 25%
+Target                                                                             32%                                 32%                                 32%                                32%                                 32%
+
+How Are We Doing
+During the 2026 reporting period, 84 of the 342 targeted high-priority watersheds had flows added for fish, resulting in a performance rate of 25 percent for this key performance measure. The annual
+performance rate can vary widely as the amount of water placed instream fluctuates from year-to-year based on water user interest in leasing water instream and the location of those water rights
+proposed for instream lease, as well as the number and location of new instream water right application filings made by state agencies under ORS 537.336.
+
+For this reporting period, the Department issued instream water right certificates protecting an approximate total of 9.11 cubic feet per second (cfs) of water instream. This annual total is comprised of
+the following: 1) instream transfers at 3.78 cfs; 2) allocations of conserved water at 4.04 cfs; and 3) converted hydroelectric rights at 1.29 cfs.
+
+Since this KPM was created in 2002, the Department has permanently protected an approximate total of 1,545.52 cfs of water instream. This cumulative total is comprised of the following: 1) instream
+transfers at 422.75 cfs; 2) allocations of conserved water at 256.08 cfs; and 3) converted hydroelectric rights at 866.69 cfs.
+
+The Department has also protected another approximate total of 3,596.36 cfs of water instream under temporary authorizations that were either newly approved in 2025, or previously approved and
+still active in 2025. This total consists of the following: 1) temporary instream leases at 3,541.37 cfs, most of which (3,021.52 cfs) comes from leases involving hydroelectric power generation water
+rights; 2) time-limited instream transfers at 8.77 cfs; and 3) conserved water reserved instream for future out of stream use but managed as an instream water right at 46.22 cfs, of which approximately
+0.04 cfs was approved and reserved instream in 2025. It should be noted that data related to time-limited instream transfers is presented in a slightly different manner this year to clarify that although
+these may be long-term instream protections, they are still temporary in nature and should not be included as part of the permanent instream protection figures.
+
+Factors Affecting Results
+Streamflow restoration efforts depend on the voluntary actions of water right holders to place water instream and other state agencies to file new applications for instream water rights. Success on this
+measure relies on the hard work of conservation partners, our sister-agencies, our staff, and an increased interest in dedicating water instream among water users. Streamflow restoration benefits
+from well-established, active conservation partners, as demonstrated by the 40 percent of Oregon's flow restoration transactions involving a third party such as The Freshwater Trust, Deschutes River
+Conservancy, or Trout Unlimited. The remaining 60 percent of flow restoration activities occur directly between the water right holder or sister-agency and the Department.
+KPM #2     PROTECTION OF INSTREAM WATER RIGHTS - Ratio of regulatory orders issued to protect senior water rights when the senior water right is an instream right to all regulatory orders
+           issued to protect senior water rights.
+           Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                      2022                               2023                                2024                                2025                                2026
+PROTECTION OF INSTREAM WATER RIGHTS
+Actual                                                                             50%                                 23%                                 34%                                 34%                                66%
+Target                                                                             50%                                 50%                                 50%                                 50%                                50%
+
+How Are We Doing
+In calendar year 2025, watermasters reported a total of 6,721 regulatory actions to protect senior water rights. Regulatory actions are actions by staff that cause a change in water use behavior to
+achieve compliance with water law. Regulatory actions to protect senior water rights are actions taken to ensure a senior water right holder has water available for use at their point of diversion or the
+stream reach associated with instream water right. Of the 6,721 regulatory actions taken in 2025 to protect senior water rights, 4,414 or 66 percent were conducted to regulate for instream water rights.
+Reported regulatory actions taken to protect senior instream water rights rose from 2,941 in 2023 to 3,041 in 2024 and 4,414 in 2025. While the 2025 target was met, it is important to note that the
+need for regulation is dependent on water supply conditions, including precipitation. Whether regulation is done on behalf of an instream water right or for out of stream water use depends on which is
+the senior user. Watermasters and assistant watermasters are responsible for monitoring and protecting instream water rights. These staff members are also assisted by regional hydrographic
+technicians who conduct numerous streamflow measurements in support of instream water right monitoring. Watermasters report monitoring activities and regulatory actions taken each calendar year
+for each stream into the Field Activity Database (FAD) for ongoing tracking and enforcement purposes.
+
+Factors Affecting Results
+This KPM is specific to a regulation on behalf of instream water rights. In many parts of the state, instream water rights are often junior to other surface water rights. Many streamflows with instream
+water rights are met naturally throughout the season and do not require regulation on their behalf. In years with well-timed precipitation and high stream flows, the total number of streams regulated
+decreases. In years with lower stream flows the total number of streams regulated is likely to increase because of the greater demand and less water supply for all beneficial uses. The number of
+streams regulated varies with the amount and timing of rainfall and snowmelt run off, temperatures, as well as the availability of staff resources. In addition, actions taken by field staff help to address
+unauthorized uses of water benefit instream needs even if not fully reflected by this particular metric.
+Efforts in Southwest Oregon to identify suitable measurement locations for all the instream water rights in the region contributed to the increase of this KPM. The effort significantly increased the
+number of instream water rights monitored and resulted in some new regulation on behalf of instream water rights. Of the 669 instream water rights monitored, 374 were in the Southwest. Favorable
+2025 water supply conditions in the Southwest region meant that watermasters did less regulation for senior water rights – distributing by priority date, compliance checks, enforcement, etc. As such
+they were able to prioritize this instream water right monitoring push.
+
+The Department also determined that our past calculations counted all regulatory actions as those to protect senior water rights, when not all regulation is for a call by a senior water user or senior
+instream water right. In past years, this has resulted in the reported value being less than the actual percentage (i.e., the agency performed better than previously reported). The impact of the pre-2025
+approach has been minor to moderate, ranging from a 1- 4 percent difference in recent years. However, with recent compliance efforts on backflow prevention devices and static water level
+measurement and reporting conditions, the old approach significantly underrepresents regulatory orders to protect instream water rights. This is because the approach would count all actions as
+actions to protect senior users other than instream water rights. These new initiatives and other regulatory orders/actions not protecting a senior water right (ISWR or other) are considered in KPM #3
+(MONITOR COMPLIANCE - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations).
+KPM #3        MONITOR COMPLIANCE - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
+              Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                                2024                               2025                               2026
+Percent of Total Regulatory Actions That Found Water Rights Holders in Compliance with Water Rights and Regulations
+Actual                                                                            96%                                 97%                                99%                                 96%                                93%
+Target                                                                            99%                                 99%                                99%                                 99%                                99%
+
+How Are We Doing
+In 2025, staff reported 10,032 regulatory actions. Field staff also reported 33,455 compliance checks across the state to determine if water right holders were complying with the law or a regulatory
+action. Of the 33,455 compliance checks, 93 percent of the time water use was consistent with existing regulatory orders or Oregon water laws. When non-compliance is observed, staff take actions to
+gain compliance, often by closing the head gate and posting it with a yellow tag or by communicating with the water user. In other instances, non-compliance may result in issuance of a Notice of
+Violation (NOV) or Notice of Assessment. With approximately 90,500 water rights statewide and several hundred thousand exempt use wells, plus an unknown number of unauthorized uses, it is not
+possible for Department staff to fully assess the compliance of every use within the state each year. The reduction in the number is partially a reflection of the Department conducting compliance
+checks in areas that have not been methodically checked in the past (backflow prevention devices and static water level measurements), resulting in new findings of non-compliance that had not been
+observed in the past.
+
+Factors Affecting Results
+As the Field Services Division has grown in recent years due to legislative investments, the ability to address reported issues and complaints in a timely fashion has improved. The investments have
+allowed the Department to be more forward-looking and proactively investigate water use via staff-initiated investigations. In 2025, staff followed up on 265 community-based complaints and initiated
+1,902 investigations. This number of community-based complaints is a slight increase from 242 complaints in 2024 after a few years of decreases in complaints (377 in 2023, 508 in 2022, and 1,120 in
+2021). The increase in number of staff-initiated investigations is substantial, more than doubling from the 727 investigations in 2024. This increase in staff-initiated investigations and compliance
+checks is to be expected as the agency bounced back from a temporary decrease in capacity due to promotions, departures from the Department, and staff being out on extended leave.
+
+In addition to a return in staff capacity, the increase in compliance checks to 33,455 in 2025 from 29,605 in 2024 and 29,304 in 2023 and decrease in the compliance rate can be attributed to two
+special compliance projects initiated in 2025.
+
+The first was an effort to ensure compliance with backflow prevention equipment in the Lower Umatilla Basin Groundwater Area (LUBGWMA). Oregon law requires a party that uses chemigation (the
+injection of chemicals into an irrigation system) be responsible for the installation and maintenance of the backflow prevention equipment. The Department has not had the resources to conduct
+outreach and inspect for compliance but prioritized this work in the LUBGWMA as part of a coordinated agency effort to address the nitrate contamination. The Department sent out over 2,000 letters
+to water right holders, held an open house, and conducted over 750 field inspections at 660 sites throughout the LUBGWMA. Out of the 660 wells visited, 175 were actively using chemicals in the
+irrigation systems, therefore requiring a backflow device. At the beginning of the irrigation season, almost none of the inspected irrigation systems had all the components installed to meet the
+requirement, and by the end of September, over 99% of these sites were fully in compliance. Most irrigators voluntarily installed backflow prevention devices when notified they were not in compliance.
+There were 21 cases that required additional enforcement actions to gain compliance. This demonstrates the value of active outreach and inspection to avoid backflow of fertilizers and other
+chemicals that would contaminate Oregon’s aquifers and streams. This example also demonstrates how there may be a decrease in the percent of total regulatory actions that found water rights
+holders in compliance with water rights and regulations in 2025, but it does not represent the final outcome of whether compliance was reached.
+
+The second new initiative was a statewide effort to increase compliance with the requirement to measure and report static water levels (SWL) as a condition of most groundwater permits and water
+rights issued since the late 1990s. This requirement collects important information to help the Department define, monitor and manage groundwater resources. In an era of increased water scarcity,
+water level data are vital to understanding local groundwater conditions and trends. NOVs were sent to those water right holders who did not report any SWL as required in 2025. As part of the
+regulatory actions, 605 NOVs were issued in calendar year 2025. This included 500 NOVs for failure to report any static water level measurements in 2025 as required as a permit or water right
+condition. Water right holders can come into compliance by reporting the required SWL(s) in 2026.
+
+The formation of the Enforcement Section (ES) in 2022 resulted in the streamlining of enforcement processes. The section continues to assist in enforcement efficiencies to include better track
+enforcement referrals leading to issuance of orders and regulatory notices. In addition to the above NOV totals, the ES assisted field staff with the issuance of 29 measurement device notices and
+issued 17 notices of assessment for civil penalties totaling $103,922.61. The Department may not collect all of these assessments as some may be reduced as part of stipulated settlement
+agreements, or they remain part of ongoing casework. All penalties collected go to the state general fund.
+KPM #4           STREAM FLOW GAGING - Percent change from 2001 in the number of WRD operated or assisted gauging stations.
+                 Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                              2023                               2024                              2025                               2026
+Percent Change from 2001 in Number of OWRD-Operated or Assisted Gaging Stations
+Actual                                                                          14%                                17%                               17%                                18%                                19%
+Target                                                                          25%                                25%                               25%                                25%                                23%
+
+How Are We Doing
+During the reporting period, the Department added five gages and discontinued one gage. The Department operated a total of 256 gages during this period, a 19 percent increase over the 2001
+benchmark (215 gaging stations) but remains under the targeted 23 percent goal or approximately 269 gages. The Department continues to participate in the shared statewide gaging network which
+increases the capacity of the Department and other water partners to monitor data from measurement gages beyond what our agency is responsible for maintaining.
+
+Factors Affecting Results
+Continuing to increase the size of the gaging network requires the Department to have ongoing and consistent funding for sufficient equipment, hydrographers, and field staff to provide ongoing station
+operation and maintenance, and quality assurance and quality control of the data gathered from the statewide gage network. New and existing gages supported basin studies and state-wide
+investigations. More than 150 gages have been upgraded in the last three years with modern transmission hardware, the collection of elevation validation data has improved data quality at over 85
+gages, and data collection accuracy and efficiency at gages has been improved through the development and deployment of electronic field sheets. As these new forms are adopted broadly, we hope
+greater efficiency will create capacity to expand the network.
+KPM #5       ASSESSING GROUND WATER RESOURCES - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
+             Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                    2022                               2023                               2024                              2025                               2026
+Percent Change from 2001 in Number of Wells Routinely Monitored to Assess Groundwater Resources
+Actual                                                                           12%                                20%                                20%                                24%                                29%
+Target                                                                           10%                                10%                                15%                                15%                                20%
+
+How Are We Doing
+During the current reporting cycle, Department staff routinely monitored 450 wells in the State Observation Well Network, compared to 434 in the 2025 report. This represents a 29% increase in the
+number of wells from 2001, well above the target of 20%. Wells in the Observation Well Network produce long standing and high-quality aquifer water level data across the state that the Department
+uses to monitor and manage groundwater supplies.
+
+Although not included in the metric, the Department also measures or receives data from 3,472 additional “observation wells.” The data is used to regularly monitor groundwater levels for special
+projects, monitor groundwater administrative areas, provide measurements to satisfy groundwater permit conditions, and support groundwater level data collection for background and special project
+area monitoring. These additional observation wells include 935 wells which were measured 1,733 times by Department staff. Of those wells, 172 are equipped with automated data-logging pressure
+transducers that collect water level data several times per day and produce high-frequency time-series data sets. The Department also receives data from licensed professionals who collected 2,848
+water level measurements from another 2,398 wells as required by conditions on water rights. The Department archives and provides these and other groundwater related data via the Groundwater
+Information System database and web interface, providing this information directly to public soon after it is measured or received.
+
+Factors Affecting Results
+The percentage of monitored wells has increased as the Department added new wells to the State Observation Well Network while replacing others that had previously been removed from the
+network. Since 2013, the Legislature has included dedicated funding for observation wells in the Department's budget, though the total budget has varied from biennium to biennium. The funding is
+used for a combination of drilling new wells and gaining access to existing wells by paying for measurement tubes and other related alterations. Apart from the 32 new observation wells added by the
+Department in the last 13 years, State Observation Wells are largely owned by private and other public entities. This can impact long-term access to wells, as the Department must rely on private well
+owners for continued participation in the network and the ongoing reliability and maintenance provided by those outside parties. When the Department loses access to an observation well, the
+Department tries to find or drill a suitable replacement well in the same general area targeting the same aquifer, but this process takes time, staff and fiscal resources. As a result, the number and
+location of State Observation Wells vary from year to year.
+
+In addition to increasing the number of monitored wells in the State Observation Well Network, the Department successfully expanded reporting of water level measurements required by water right
+conditions that were made at the time of water right certification. Improvements in the online water level reporting system, combined with efforts to increase compliance with permit conditions to
+measure and report static water levels (see KPM #3), further motivated water level reporting on an additional 400 wells compared with last year for an improvement of over 20%.
+KPM #6        EQUIP CITIZENS WITH INFORMATION - Number of times water management related data was accessed through the WRD's Internet site.
+              Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                               2024                                2025                               2026
+Number of Times Water Management-Related Data Were Accessed Through the Internet (in millions)
+Actual                                                                            4.75                                5.38                               7.25                               11.49                              19.65
+Target                                                                            4.50                                4.50                               4.75                                 5                                   5
+
+How Are We Doing
+In the 2026 reporting period, the Department exceeded the established goal of 5 million website hits and recorded 19.65 million hits on public facing web applications that serve agency reports and
+data. Additionally, this represents nearly 70 percent growth compared to the previous year’s activity on our agency site. New applications that have been added to the Department’s website in recent
+years have not been included in this reported 19.65 million hits, so it is expected actual site traffic has increased beyond the report here.
+
+Factors Affecting Results
+This year represents another year of increasing initiatives, rulemakings, and an increase in workloads associated with funding and legislation from the 2024 and 2025 sessions. As a result, additional
+information and data have been made publicly available and posted to the agency website, in efforts to increase public awareness and education on the Department’s work may account for some of
+the increased site activity. Additionally, for several years, the agency has incorporated usage of branded shortlinks (e.g. owrd.info/email-signup) and QR codes to drive visitors to the website for more
+information on a variety of topics. The portal for researching water right data through the Water Rights Information System (WRIS) remains the site’s most visited page, and agency expects this to
+continue rising as the Department continues to promote compliance with water right conditions.
+KPM #7     NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
+           Data Collection Period: Jan 01 - Dec 31
+
+* Upward Trend = positive result
+
+                                                                                   actual     target
+
+  Report Year                                                                     2022                               2023                               2024                               2025                                2026
+Number of Significant Diversions with Measurement Devices Installed
+Actual                                                                           1,113                               1,115                              1,123                              1,124                               1,139
+Target                                                                           1,265                               1,265                              1,265                              1,265                               1,265
+
+How Are We Doing
+In 2000, 2,385 Significant Point of Diversion (SigPODs) were identified as strategic points for measurement. Working directly with landowners, in 2025, the Department verified 1,139 of those
+SigPODs had measuring devices installed. Fifteen additional devices were installed in 2025 through the coordinated efforts of watermasters and assistant watermasters. In addition to the
+measurement devices installed on SigPODs, staff have identified another 715 significant diversions that are currently not in use. This number changes as a water user may go several years without
+using water and then irrigate for a season to reportedly protect the water right from forfeiture. Initiating use would require the installation of a measuring device. Approximately 531 of the original 2,385
+significant diversions that are diverting water still need measuring devices installed.
+
+Factors Affecting Results
+The timing of data submittal and the data entry by staff may result in small changes from year-to-year on previously reported numbers, not reflected in these reports. This KPM does not account for
+other measuring devices installed on points of diversion that are not deemed significant because of other Department actions. The Department focuses measuring device installation where there is
+noncompliance, complaints, suspicion of unauthorized use, or opportunity for more effective water management and use of staff time, or in the case of groundwater, where the Department is
+conducting scientific research and measurement is needed. An example of this is recent efforts working with water users to install measurement devices on all points of diversion on Willow Creek,
+Butter Creek, and John Day mainstem in north central and eastern Oregon either by voluntary user action or requirement from the Department.
+
+The Department must respond to suspicions of and complaints from the public related to unauthorized water use, as well as ongoing drought and subsequent regulation which all increase regulatory
+workloads on staff and fiscal resources which limits progress on this KPM. The installation of measuring devices typically occurs outside the actual target irrigation season and is weather dependent,
+particularly in freezing conditions. Targeted outreach and education are a continuous need to help landowners with measuring device installations. Success with measuring device installation is
+directly related to time spent by Department field staff, primarily watermasters and assistant watermasters, working with landowners and consultants along with having available grant funds from the
+Water Measurement Cost Share to incentivize voluntary installation of measurement devices.
+KPM #8     PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS - Percent of water management and conservation plans that received a preliminary review
+           within 90 days of plan submittal.
+           Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                              2026
+Percent of Water Management and Conservation Plans That Received a Review within 90 Days of Submittal
+Actual                                                                          100%                              100%                               100%                               100%                              100%
+Target                                                                          100%                              100%                               100%                               100%                              100%
+
+How Are We Doing
+Water Management and Conservation Plans (WMCPs) are guides for the development and implementation of water management and conservation programs and policies to ensure sustainable use of
+water resources for municipal and agricultural water users; most municipalities over a certain size and many irrigation districts and other agricultural users are required to develop and update a
+WMCP. For this reporting period, the Department received 18 WMCPs and 100 percent were reviewed within the 90-day performance goal. This continues a sustained level of performance achieved
+since 2014, when staff first reached a 100 percent success rate for this KPM.
+
+The Department saw a decrease in the number of plans received in comparison to the last four years but closer to the average of years prior to the 2021 fiscal year. In addition, the Department
+continues to see improved compliance with required two- and five-year progress reports. WMCP updates from both municipalities and agricultural districts continue to improve in quality, demonstrating
+increased efficiency in managing water supplies, better preparation for emergencies (water curtailment plans), and efforts to plan for stable, long-term water supplies consistent with their
+comprehensive plans.
+
+Factors Affecting Results
+Achieving the 100 percent performance target during this reporting period was the result of having two full-time employees staffing the program while strategically prioritizing the 90-day plan reviews.
+
+Ongoing outreach, regular communication with municipalities, and improved coordination among Department programs have also contributed significantly to meeting performance objectives. The
+Department continues to collaborate with key partners to develop and disseminate guidance materials, tools, and educational resources that support the preparation of WMCPs. This includes a
+recurring feature, “The Conservation Corner,” published in partnership with the League of Oregon Cities, which highlights conservation practices, funding opportunities, and strategies for emergency
+water preparedness.
+
+The Department has guidebooks available on its website (www.oregon.gov/owrd) along with conservation fact sheets and guidance on preparing a water curtailment plan. Staff regularly communicate
+with and assist entities that are in the process of developing a new or updated WMCP.
+
+These actions demonstrate the Department’s continued efforts to improve water management and conservation in the state.
+KPM #9      PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING - Percent of water right applications that receive an initial review within 45 days of application filing.
+            Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                    actual     target
+
+  Report Year                                                                     2022                                2023                               2024                                2025                                2026
+Percent of Water Right Applications That Receive an Initial Review within 45 Days of Application Filing
+Actual                                                                             18%                                54%                                 35%                                 43%                                58%
+Target                                                                             55%                                55%                                 55%                                 55%                                55%
+
+How Are We Doing
+The Department issued an Initial Review within 45 days of application filing for 58 percent of applicable water right applications within the reporting period. This is a 34 percent improvement over the
+previous period and exceeds the 55 percent target.
+
+Factors Affecting Results
+The Department issued 118 initial reviews during the reporting period, including 46 groundwater applications, 10 storage applications, and 62 surface water applications, which included 45 instream
+water right applications. Timely initial reviews were issued on 8 (80 percent) of storage and 60 (97 percent) of surface water applications, respectively. Groundwater applications require an additional
+groundwater availability assessment as part of the initial review process. Due to this added complexity, zero percent of groundwater applications received an initial review within 45 days of application
+filing. Relatedly, the two storage applications that did not receive timely initial reviews were paired with groundwater applications and could not be processed until the corresponding groundwater
+applications were also ready to be processed.
+
+In 2025, the Legislature passed several pieces of legislation that streamlined water right application processes. The Department also undertook a large rulemaking effort to incorporate these new laws,
+as well as other rule improvements aimed at more efficient processing. Several of the streamlining efforts provided by the legislation went into effect on April 1, 2026, and the Department is already
+seeing benefits for both staff and applicants from process improvements and the Department expects additional efficiencies to be reflected in upcoming reporting periods.
+KPM #10         PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING - Percent of transfer final orders issued within 120 days of application filing.
+                Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                   actual      target
+
+  Report Year                                                                     2022                                2023                               2024                                2025                               2026
+Percent of Transfer Final Orders Issued within 120 Days of Filing
+Actual                                                                             26%                                25%                                 12%                                11%                                 22%
+Target                                                                             40%                                40%                                 40%                                40%                                 40%
+
+How Are We Doing
+With a total of 226 transfer final orders issued during the reporting period, approximately 50, or 22 percent, were issued within 120 days of the transfer application being filed. The Department’s
+performance for this measure improved by 100 percent over the previous reporting period, though the Department is still falling short of the target. Although further improvement is needed on this
+performance measure, reaching 22 percent performance represents a significant improvement compared to the level of performance reached during the 2024 and 2025 reporting periods (12 and 11
+percent, respectively). In addition to improved performance on this measure, the Department continues to reduce the water right transfer backlog. The number of pending applications at the end of the
+previous reporting period was 446, compared to 383 pending applications at the end of this reporting period. The Department’s goal is to reduce the number of pending applications to 250 or less, at
+which point staff are expected to be better able to begin processing new applications as soon as they are filed. The Department expects activity with water right transfers to increase over time as users
+seek changes and more flexibility with their rights.
+
+Factors Affecting Results
+The transfer application processing team consists of six caseworker positions, one of which is currently vacant, and one senior level Program Advisor position to provide caseworker training and
+guidance and conduct quality assurance reviews on final transfer documents.
+
+Historically, processing of temporary transfer applications, district temporary transfer applications, and drought transfer applications could be done more quickly than standard permanent transfer
+applications, instream transfers, and groundwater registration modifications. This was because the temporary approvals only required issuance of the final order, while the permanent approvals
+required the issuance of 3 formal documents: initial review (IR), proposed final order (PFO), and final orders (FO). The process and waiting times for permanent transfers built into and required by past
+rules and statutes totaled 105 days, which didn’t factor in any additional time necessary for evaluating an application, awaiting the completion of injury reviews from the watermaster and Department
+hydrogeologists, preparing the required documents (IR, PFO, public notice, and FO), completing data entry and other administrative processing tasks, or awaiting responses from the applicant.
+Therefore, it is difficult for staff to meet this KPM when processing standard permanent transfer applications. In addition, there is continued utilization of the District Temporary Transfer Pilot Project,
+which does not require processing of the transfers by Salem staff and significantly reduced the number of easy-to-process temporary district transfer applications.
+
+In 2025, however, the Legislature passed several pieces of legislation that streamlined the water right transfer processes. The Department also undertook a large rulemaking effort to incorporate these
+new laws, as well as other rule improvements aimed at more efficient processing. While some transfer streamlining efforts provided by the legislation went into effect on January 1, 2026, most of the
+process changes didn’t become effective until April 1, 2026. In addition, the Department has been working with a contractor to conduct a Lean/Six-Sigma review of Transfer Program processes. As
+part of this effort, the Transfers team identified several focus areas with the potential to have the greatest impact on reducing processing timelines and will be working to implement those changes.
+
+Benefits from the transfer process improvements are beginning to be seen, although the Department anticipates more gains over the next reporting period, including reduced processing times in the
+future and continued improvement on this performance measure.
+KPM #11       INCREASE WATER USE REPORTING - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
+              Data Collection Period: Oct 01 - Sep 30
+
+* Upward Trend = positive result
+
+                                                                                  actual     target
+
+  Report Year                                                                   2022                               2023                               2024                               2025                               2026
+Percent of water users with an annual water-use reporting requirement that have submitted reports to the Dept.
+Actual                                                                           79%                                73%                                78%                               78%                                79%
+Target                                                                           85%                                85%                                85%                               85%                                85%
+
+How Are We Doing
+During this reporting period, 79 percent of water users with an annual water use reporting requirement reported their water use to the Department.
+
+Factors Affecting Results
+The increase in reporting in 2025 was likely influenced by three key efforts. First, staff prioritized proactive outreach to water users holding the largest number of water rights and those who had not
+reported their use in previous years. Second, staff updated customer service tools, including handouts and reading materials on the Water Use Reporting program website. Finally, staff made
+significant efforts in winter of 2025 to update contact information for reporters.
+KPM #12    CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy,
+           helpfulness, expertise, and availability of information.
+           Data Collection Period: Jul 01 - Jun 30
+
+                                                                         actual    target
+
+ Report Year                                                            2022                           2023                           2024                            2025                           2026
+Timeliness
+Actual                                                                   43%                                                           47%                                                           46%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+Expertise
+Actual                                                                   71%                                                           70%                                                           70%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+Helpfulness
+Actual                                                                   69%                                                           73%                                                           73%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+Accuracy
+Actual                                                                   61%                                                           66%                                                           59%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+Availability of Information
+Actual                                                                   59%                                                           69%                                                           57%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+Overall
+Actual                                                                   60%                                                           67%                                                           54%
+Target                                                                   90%                            90%                            90%                            90%                            90%
+
+How Are We Doing
+This customer service survey is currently conducted every even year with recipients of final orders for the Water Right Services Division. According to the survey results, customer satisfaction stayed
+consistent or decreased by only one percentage point in three of the six categories between 2024 and 2026 and decreased for the other categories. Overall satisfaction decreased, with 54 percent of
+respondents rating their satisfaction with the agency’s customer service as “good” or “excellent” in the 2026 survey period compared to 67 percent in the 2024 survey period. Customer satisfaction
+remained steady across reporting periods at 70 and 73 percent for the staff expertise and helpfulness categories, respectively. There was a slight decrease observed for the current survey period for
+timeliness, where 46 percent of respondents rated their experience in this area as “good” or “excellent” as compared to 47 percent in the prior survey period. There was a decrease in customer
+respondents rating their satisfaction with the Department's availability of information and ability to deliver a service correctly the first time (accuracy) as “good” or “excellent”, with 57 and 59 percent
+satisfaction ratings, respectively, compared to 69 and 66 percent in the previous survey periods.
+
+Survey respondents were further requested to identify if they ultimately received the decision or response they were requesting. 80 percent of the respondents affirmed they did receive a favorable
+response.
+
+Some aspects of customer satisfaction are moving in the right direction, but there is clear opportunity for improvement. The Department will be increasing our focus on improving customer experience.
+
+Factors Affecting Results
+It is important to note that the response rate to the customer service survey, less than 10 percent, was significantly lower than previous reporting periods, which typically ranged between 25-30
+percent, so the sample size for this reporting period is much smaller than previous years. It is not clear to the Department what has caused this reduced response rate, but we are evaluating
+opportunities to increase participation, including the timing of when customer service surveys are sent out and expanding the survey to include customers served by all parts of the Department,
+including participants in policy efforts, those who interact with field staff, grant recipients, and well inspectors and certified water right examiners who are licensed by the Department.
+
+Some respondents expressed dissatisfaction with processing times and responsiveness, and some expressed a desire to know if an application would be approved or denied before going through the
+review process. Others voiced dissatisfaction with some policies being applied to the review process, including a lack of consideration between large and small water uses, hydraulic connection
+findings between surface and groundwater, or reviews from other state agencies. Some comments expressed a desire for more digital processes such as online application submittal and online
+payment portal. Some comments, both positive and negative, were about other OWRD services (such as public records responses and enforcement orders) beyond water right transactions.
+
+While customer service metrics did not improve in any categories, the metrics for Timeliness, Expertise, and Helpfulness stayed relatively consistent across reporting periods. This is likely due to the
+fact that the Department has been able to stabilize staffing levels and minimize staff turnover in the Water Right Services Division. This helps build the overall knowledge base for the Division and
+enhances staff ability to be responsive to inquiries as they arise. In addition, keeping staffing levels stable allows the Division to continue delivering on timely customer service. In the last several
+years, the Division established expectations for all staff regarding production metrics and providing timely responses to customer inquiries.
+
+Over the two years, processes and policies related to water right transactions have changed significantly. In addition to modest process updates in 2024, both the legislature and the Department
+undertook multiple modernization projects that overhauled virtually every water right transaction process. House bills 3544 and 3342 were passed in 2025 and the Department undertook a rulemaking
+at the end of 2025, into 2026, that amended 18 divisions. The goal of the rulemaking process was to (1) implement recent legislation; (2) implement other policy and process improvements relating to
+water rights transactions to streamline and align processes; and (3) incorporate general cleanup of rule divisions. These process changes went into effect on either January 1, 2026, April 1, 2026, or
+October 1, 2026. While all of these updates are intended to make processes more efficient, transparent, and predictable for applicants, these changes were developed and became effective over a
+very short period of time, thus truncating implementation horizons. Due to the high volume and fast pace, the steep learning curve has likely resulted in temporary slowdowns as the Department works
+to update systems and train staff. This could be a factor contributing to the observed declines in metrics related to staff accuracy, availability of information, and overall customer service.
+
+The Department anticipates that the declining customer service metrics are a temporary result of the changing policies and processes. As staff continue to implement these new changes, we are also
+working to update and develop new customer service materials to better help the public navigate Department services and programs, including frequently asked questions and informational videos.
+We anticipate that these efforts will help us improve customer service outcomes in the future.
+KPM #13      PROMOTE EFFICIENCY IN TEMPORARY TRANSFER APPLICATION PROCESSING - Percent of temporary transfer applications issued within 120 days of application filing.
+             Data Collection Period: Jul 01 - Jun 30
+
+* Upward Trend = positive result
+
+                                                                                 actual     target
+
+  Report Year                                                                   2022                               2023                              2024                               2025                               2026
+PROMOTE EFFICIENCY IN TEMPORARY TRANSFER APPLICATION PROCESSING -
+Actual                                                                                                                                                                                                                     95%
+Target                                                                                                                                                                                                                     75%
+
+How Are We Doing
+This is a newly adopted KPM for the Department, and the first report for this measure. Of the applicable 20 temporary transfer applications received, 19 had final orders issued within the 120-day
+deadline. This equates to the Department achieving the performance target 95 percent.
+
+The Department’s performance for this reporting period demonstrates a vast improvement as compared to performance prior to establishment of this KPM during the 2025 legislative session. At that
+time, rough calculations indicated that only 54 percent of temporary transfers were processed in under 100 days and approximately 21 percent of temporary transfers had a processing time of more
+than 200 days.
+
+Factors Affecting Results
+During fall 2025, the Department developed processing expectations and guidelines for staff, as well as monitoring tools and assistance plans to help track progress on meeting this KPM. Regular
+monitoring of the temporary transfer workload, strategic coordination across divisions within the agency, and staff prioritization of temporary transfer applications allowed the agency to exceed the
+target during this first reporting period.

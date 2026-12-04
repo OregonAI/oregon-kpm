@@ -1,0 +1,718 @@
+Bureau of Labor and Industries
+Annual Performance Progress Report
+Reporting Year 2026
+Published: 10/1/2026 1:27:13 PM
+KPM #
+Approved Key Performance Measures (KPMs)
+CUSTOMER SERVICE
+- Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+Timely Completion of Civil Rights Investigations - This measure reflects the timeliness and thoroughness of civil rights investigations at 180 days, 240 days, and one year.
+Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+Wage and Hour Division
+- Percentage of Wage Security Fund claims processed within fewer than 30 days.
+Apprenticeship and Training Division - Number of apprentices receiving journey level certificates.
+Apprenticeship and Training Division - Number of newly registered apprentices.
+Minority Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+ATD - Compliance Reviews - Measuring compliance review completion rate helps ensure all reviews are done and identify potential risks of non-compliance. Every program is required to have a compliance review completed every 3 years, so 33% per
+year ensures the Division is maintaining its compliance requirements.
+Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+Technical Assistance - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+Prevailing Wage Rate Pre-determinations
+- Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
+CRD - Initial Contact - Measures the percentage of initial public inquiries responded to by the Civil Rights Division within two business days.
+CRD - Complaints Drafted & Initial Interviews - This measure tracks the efficiency of the Civil Rights Division in converting initial complaints into formal documents. It reflects the speed at which potential cases move form initial contact to official
+investigation.
+This measures the timeliness of the Civil Rights Division in scheduling and conducting initial interviews with complainants. It reflects how quickly they can gather information and begin assessing potential cases.
+WHD - Prevailing Wage Investigations - Monitoring the number of days between receipt of case and when the investigation is complete shows Wage and Hour Division efficiency.
+Performance Summary
+Green
+Yellow
+Red
+= Target to -5%
+= Target -5% to -15%
+= Target > -15%
+Summary Stats:
+42.86%
+28.57%
+28.57%
+red
+green
+yellow
+KPM #1
+CUSTOMER SERVICE
+- Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
+availability of information.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+a. Overall
+Actual
+Target
+b. Accuracy
+Actual
+Target
+c. Availability of Information
+Actual
+Target
+d. Expertise
+Actual
+Target
+e. Helpfulness
+Actual
+Target
+f. Timeliness
+Actual
+Target
+How Are We Doing
+Customer satisfaction has remained steady between 2025 and 2026 after seeing a sizeable improvement after the Bureau implemented a more accurate reflection of customer experience across a
+much wider sample of agency customers. In previous years, the Bureau did not incorporate participants of the investigatory process and focused mainly on divisions such as Employer Assistance.
+2026 shows gains from 2024 to 2025 have held steady. The Bureau is still below it’s expected targets, and similar challenges as previous years are still apparent, with timeliness being a major
+negative factor in lower scores, reflecting ongoing delays and service backlogs.
+Factors Affecting Results
+Similar environmental and structural factors remain when looking at this sampling of customers, as this is reflective of customers who have interacted with the Bureau’s services over the last calendar
+year. In regard to the investigatory process, this is captured at the case closure stage, which would mean the customer has been potentially interacting with the Bureau for multiple months before
+submitting the survey. The Bureau expects increases staffing and process improvements to have a positive impact on customer satisfaction, but those results will not be fully reflected until the 2027 or
+2028 Customer Service Survey cycle. In addition, as we survey every customer with a closed case, the Bureau expects a lower baseline response from customers that did not receive the outcome that
+was expected when they initially engaged with the Bureau. This may require an adjustment to methodology, or an analysis on the target customer service score.
+KPM #2
+Timely Completion of Civil Rights Investigations - This measure reflects the timeliness and thoroughness of civil rights investigations at 180 days, 240 days, and one year.
+Data Collection Period: Jun 30
+- Jul 01
+Report Year
+2022
+2023
+2024
+2025
+2026
+a. Completion of investigations within 180 days
+Actual
+39%
+26%
+42%
+Target
+45%
+45%
+45%
+b. Completion of investigations within 240 days
+Actual
+49%
+68%
+51%
+Target
+65%
+65%
+65%
+c. Completion of investigations within 1 year
+Actual
+100%
+100%
+100%
+Target
+100%
+100%
+100%
+How Are We Doing
+For the early closures, we improved noticeably in FY 2026 compared to FY 2025 and even showed a modest improvement compared to FY 2024. However, those improvements were offset by a
+reduction in the percentage of medium-range closures. In essence, we pushed cases out of the middle to either resolve the case sooner or later.
+Factors Affecting Results
+One of the key factors affecting these results is likely the fact that we have successfully shortened the typical time involved in what complainants would view as adverse decisions, so that they
+generally received the news of a dismissal (whether based on resources or based on the merits of the case) earlier than they did in the previous fiscal year. This is so complainants are not waiting in
+excess of 6 months to hear their case has been dismissed and can find an alternate path to pursue their case while the facts are still relatively recent. On the other hand, achieving that result appears
+to have come at the expense of a delay in many of the moderately complex cases, so that we are taking even longer on those cases requiring more analysis and consideration (whether we make a
+substantial evidence determination or conclude such substantial evidence does not exist. However, it is worth nothing that the number of cases taking the full 12 months to resolve has decreased
+somewhat, so that
+within
+the “240 days to 1 year” category the median has likely moved earlier.
+KPM #3
+Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Timely Processing of Wage and Hour Complaints: Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+Actual
+57%
+71%
+79%
+52%
+45%
+Target
+85%
+85%
+85%
+85%
+85%
+How Are We Doing
+The Wage and Hour Division did not meet the overall performance target for this composite KPM in FY 2026. The Division saw a decrease in the timely processing of complaints from 52% in FY 2025
+to 45% in FY 2026.
+Factors Affecting Results
+Wage and Hour has experienced a significant and sustained surge in both claims and complaints this year. There may be many factors contributing to this increase, but we attribute this increase
+primarily due to the wage threshold triage ending. Every month of 2026 so far has brought in markedly more cases than the same period the year prior, illustrating a trend that is not only persistent but
+accelerating:
+Wage and Hour Claims and Complaints Received Month by
+Month
+Month
+2026 Cases
+2025 Cases
+% Increase
+January
+26%
+February
+61%
+March
+35%
+April
+70%
+May
+31%
+June
+54%
+July
+49%
+August
+37%
+As the intake and screening teams made progress on the backlog of cases at that stage, this means that the largest share of the backlog is now with compliance specialists in the form of cases
+awaiting assignment for investigation. While we hired 5 new compliance specialists and 2 supervisors in November and December 2025 and 6.5 new compliance specialists in August 2026, these
+staff are still either in the initial training/onboarding period or have less than 1 year of experience in this role. This limits the number of cases the two cohorts are able to process per month. As these
+staff are fully trained and gain experience, we anticipate that performance and efficiency will slowly improve over time. The initial cohort of 5 compliance specialists are now carrying full caseloads. The
+second cohort of 6.5 compliance specialists will take on full caseloads in early 2027. Some of the other factors that contribute to long investigation timelines are the complexity of the cases and that
+much of the investigative workflow still requires manual processes to upload/download information from the case management system. Finally, the Division prioritizes certain types of cases, including
+child labor investigations and Wage Security Fund claims (see KPM #4). By prioritizing certain types of cases, it delays some of the older cases from being assigned to an investigator. With the
+increased investment in training staff for the Division and case management system modernization, we will continue to more quickly and effectively train investigators and shift investigative processes
+to a more streamlined and integrated workflow which will increase efficiency and productivity.
+KPM #4
+Wage and Hour Division
+- Percentage of Wage Security Fund claims processed within fewer than 30 days.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+WHD: Percentage of Wage Security Fund Claims Processed within 30 Days
+Actual
+Target
+How Are We Doing
+The Wage and Hour Division received 4,198 wage claims in FY 2026, which is an increase from 3,637 wage claims in FY 2025, including claims eligible for payment from the Wage Security Fund
+(either due to an employer’s closure or as a result of a final order or judgment). For context, the Division received 4,307 wage claims in FY 2024. The Wage and Hour Division exceeded the goal of
+processing Wage Security Fund claims within 30 days 94% of the time. This showed a 33% increase in efficiency compared to the previous year and a 35% increase in efficiency compared to FY
+2024.
+Factors Affecting Results
+The drop in wage claims from FY2024 to FY 2025 may be attributed to the triage that was implemented in October 2024. That is, the press coverage around the income threshold likely discouraged a
+significant number of complainants from filing a case at all in FY 2025. The increase in FY 2026 is in line with the trend from prior years and is likely due to the fact that income threshold triage was
+discontinued on October 1, 2025. The increase in efficiency in processing Wage Security Fund claims is likely the result of an intentional and focused effort to identify and prioritize assignment and
+investigation of these cases. The focused effort on prioritizing Wage Security Fund cases, along with other priority cases (e.g., child labor, minimum wage, expression of milk) has meant that the
+overall efficiency in processing of wage claims decreased.
+KPM #5
+Apprenticeship and Training Division - Number of apprentices receiving journey level certificates.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Apprenticeship and Training Division: Number of Apprentices Receiving Journey Level Certificates
+Actual
+1,854
+2,572
+2,181
+1,688
+1,862
+Target
+1,200
+1,200
+1,800
+1,800
+2,000
+How Are We Doing
+The number of journey-level certificates issued increased in 2026 to 1,862, up from 1,688 in 2025. Although this figure remains slightly below the established target of 2,000, the year-over-year
+improvement indicates gradual stabilization following previous declines.
+Factors Affecting Results
+The modest increase in completions may be attributed to improved work stability across several trades as post-pandemic cohorts advance through their respective programs. Building Trades
+occupations, which comprise the majority of Oregon’s apprentices, continue to experience extended completion timelines due to earlier disruptions in work hours, particularly within licensed
+occupations. Simultaneously, new apprenticeship programs in emerging sectors, including health care and advanced manufacturing, are expanding and are expected to contribute to credentials
+issued growth as these cohorts progress.
+New journeyworkers in FY 2026 started in different registration years depending on the occupational group. New journeyworkers in construction trades typically started in FY2021 and FY2022.
+Completions in Healthcare and Other occupations generally reflect registrations that occurred in FY2025 and FY2026.
+Major Occupational Group
+FY2019-FY2020
+FY2021-FY2022
+FY2023-FY2024
+FY2025-FY2026
+Construction and Extraction Occupations
+100*
+Healthcare Support Occupations
+Installation, Maintenance, and Repair Occupations
+Other Occupations
+* A substantial number of the registered in FY25 and completing in FY26 (including 62 steamfitters registered in July 2024) were transfers who originally started in a prior Fiscal Year. The
+administrative data system records the new contract date, which tends to distort the “time to complete” in unadjusted data if there are many transfers.
+When looking at construction apprentices who were registered in FY2021 and FY2022 about 1 in 8 are still active in their program. Retention Rates for those Fiscal Years (Completions + Still Active)
+are higher for white male apprentices than for other demographic groups.
+Construction Apprentices (SOC Major Group 470000) registered FY21 and FY22
+Demographic Group
+% Complete
+% Still Active 9/30/2026
+% Retained (Complete or Still
+Active 9/30/2026)
+BIPOC Female or Nonbinary
+26.9%
+15.2%
+42.1%
+White Female or Nonbinary
+37.7%
+14.2%
+51.9%
+BIPOC Male
+40.0%
+10.4%
+50.4%
+White Male
+48.3%
+12.8%
+61.0%
+Total
+44.8%
+12.3%
+57.1%
+KPM #6
+Apprenticeship and Training Division - Number of newly registered apprentices.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+ATD: Number of Newly Registered Apprentices
+Actual
+4,261
+4,077
+3,730
+3,900
+2,556
+Target
+3,200
+3,200
+4,200
+4,200
+4,200
+How Are We Doing
+The number of newly registered apprentices decreased substantially in FY2026, totaling 2,526 compared to an adjusted 3,470 in FY2025. This figure falls significantly short of the current target of
+4,200 and represents the strongest decline observed over the five-year period.
+Factors Affecting Results
+For the time period of 2022 to 2026, this might appear to be a steady decline in new apprentice registrations, but this is better understood within a broader context in which 2022 was a peak year for
+the total number of registered apprentices, as seen in this table of “Active apprentices on 1 July, by group” that covers the time period of 2003 to 2026.
+Active registered apprentices on 1 July, by occupation group, Oregon, 2003–2026
+Year
+Construction &
+extraction
+Installation,
+maintenance &
+repair
+Production
+Other
+All groups
+2003
+4,404
+5,473
+2004
+4,348
+5,338
+2005
+4,724
+5,653
+2006
+5,449
+6,530
+2007
+5,935
+1,032
+7,157
+2008
+6,353
+1,170
+7,724
+2009
+5,455
+1,144
+6,800
+2010
+4,368
+5,504
+2011
+3,774
+4,784
+2012
+3,672
+4,606
+2013
+3,833
+4,834
+2014
+4,806
+5,814
+2015
+5,198
+1,054
+6,297
+2016*
+5,893
+1,125
+7,060
+2017
+6,841
+1,173
+8,063
+2018
+7,766
+1,206
+9,050
+2019
+8,592
+1,261
+9,977
+2020
+8,810
+1,297
+10,237
+2021
+8,704
+1,235
+10,076
+2022
+8,927
+1,349
+10,485
+2023
+8,684
+1,354
+10,320
+2024
+8,257
+1,465
+10,080
+2025
+7,868
+1,363
+9,533
+2026†
+7,202
+1,313
+8,835
+* 2016: 41 steamfitter and HVAC apprentices at a single committee carry the unclassified code. They are reassigned here from Other to installation, maintenance and repair. Unadjusted values are
+1,084 and 41.
+Series start: figures begin in 2003, the first year the occupational coding is clean. Construction & extraction is SOC 47; installation, maintenance & repair is SOC 49; production is SOC 51; Other is all
+remaining occupations.
+Source: Oregon Apprenticeship Tracking System
+Also, apprenticeship registrations continue to be closely influenced by conditions in the construction industry, where more than 80 percent of Oregon’s apprentices are employed. Construction project
+cancellations and delays, lower employer demand, and uncertainty in long-term capital planning have all contributed to reduced demand for new apprentices among apprenticeship committees.
+Additionally, elevated unemployment levels among active apprentices and journey workers have necessitated some programs to delay or limit new registrations due to uncertainty in the economic
+outlook.
+The combination of increased completions (shown in KPM #5) and declining registrations (in KPM #6) reduces the total number of active apprentices in the system, which follows the general pattern of
+Oregon construction jobs as measured by BLS Current Employment Statistics, All Employees (Construction in Oregon (FRED ORCONS), July of each year, seasonally adjusted, thousands; note that
+FRED values can be revised).
+Year
+Construction &
+extraction apprentices
+(1 July)
+Oregon construction
+jobs, July (thousands,
+SA)
+2022
+8,927
+116.0
+2023
+8,684
+118.1
+2024
+8,257
+117.2
+2025
+7,868
+112.6
+2026
+7,202
+113.0
+*The number of apprentices registered in FY2025 is adjusted to remove 430 transfers from the 3,900 previously reported. On 15 July 2024 the joint committee operating under master agreement 1071
+closed its Steamfitter/Limited Energy-Class B standard and moved the 434 apprentices under it into its Steamfitter standard without the license.
+KPM #7
+Minority Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+ATD: Percentage of Minority Apprentices
+Actual
+25%
+30.88%
+28%
+26%
+25%
+Target
+25%
+25%
+25%
+25%
+25%
+How Are We Doing
+Minority participation among newly registered apprentices was 24.7 percent in 2026 (rounded to 25% for reporting), slightly below the prior year and just under the target of 25 percent. Although this
+represents a modest decline, participation levels remain broadly aligned with statewide demographic patterns and continue to reflect steady engagement from diverse communities in the Oregon
+registered apprenticeship system.
+Factors Affecting Results
+Pre-apprenticeship programs continue their work as primary drivers of access for underrepresented populations. These programs strengthen equitable entry pathways and support diverse candidate
+pipelines through structured, program-level partnerships. The slight reduction in minority participation corresponds with lower overall apprentice registration numbers in 2026, which naturally affects
+proportional representation.
+As national guidance continues to evolve, the Division remains focused on supporting equitable access, strengthening relationships with apprenticeship sponsors, expanding pre-apprenticeship
+program access and ensuring Oregon’s apprenticeship system continues to advance diversity and opportunity across all sectors.
+KPM #8
+ATD - Compliance Reviews - Measuring compliance review completion rate helps ensure all reviews are done and identify potential risks of non-compliance. Every program is required to
+have a compliance review completed every 3 years, so 33% per year ensures the Division is maintaining its compliance requirements.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Compliance review completion rate
+Actual
+76%
+40%
+Target
+33%
+33%
+How Are We Doing
+The Division achieved a compliance review completion rate of 40 percent in 2026, exceeding the annual target of 33 percent. Although lower than the extraordinary rate reported last year, this year’s
+performance reflects the Division’s return to a standard review cycle following the successful completion of 100 percent of all required compliance reviews. Additionally, the Division continued to
+conduct secondary reviews for committees identified as out of compliance during their prior compliance report, reinforcing a strong oversight posture.
+Factors Affecting Results
+The reduction in percentage compared to the prior year is attributable to the Division’s strategic focus on eliminating the multi-year backlog, which required an extraordinary level of effort and resulted
+in a one-time surge in completed reviews. With the backlog cleared, the 2026 cycle reflects routine annual workload rather than accelerated review activity.
+This success was made possible through the dedicated efforts of the limited-duration Compliance Specialists, whose legislatively authorized positions concluded on June 30, 2026. Their contributions
+were instrumental in restoring the Division to full compliance with federal review requirements, strengthening processes, and enabling staff to prioritize both primary and secondary reviews effectively.
+The operational improvements established during this period continue to benefit the Division, ensuring reliable compliance review performance going forward.
+KPM #9
+Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+Actual
+Target
+How Are We Doing
+APU has undergone structural review of their processes and this KPM is reflective of a change in processes. Under the previous reporting metric, APU scheduled a projected hearing date at time of
+referral, but the projected hearing date was subject to change following assignment to an Administrative Prosecutor. Since most cases assigned to APU are not assigned to an Administrative
+Prosecutor within 30 days of referral given APU’s backlog, the projected hearing date never became a scheduled hearing date within 30 days of referral because an Administrative Prosecutor has a
+professional obligation to review the case and file a charging document as warranted by the law and evidence before any hearing can be scheduled in the Administrative Forum, and this process takes
+more than 30 days to complete.
+Factors Affecting Results
+APU had a backlog of 126 unassigned cases as of January 27, 2026. As of October 1, 2026, that backlog has decreased to 86 cases. As presently constituted, most cases are not assigned to an
+Administrative Prosecutor upon assignment to APU. Given the backlog, newly assigned cases to APU generally await assignment to an Administrative Prosecutor until earlier unassigned cases have
+been assigned. When that assignment occurs, the assigned Administrative Prosecutor will review the case, draft a charging document as warranted by the law and evidence, file that charging
+document with the internal Forum, and serve the Respondent(s) with the charging document, which collectively trigger the statutory right to a hearing under the Administrative Procedures Act. Cases
+cannot be scheduled for hearing until this process is complete. Previously, APU was scheduling a projected hearing date at time of referral but have found this is not an efficient practice as it would
+generate multiple changes in hearing dates and not accurately reflect the calendar of hearing events throughout the year. While the time-period for scheduling hearings will vary based on case
+complexity and internal staffing and capacity issues, they cannot be scheduled for hearing within 30 days of assignment to APU since the charging document that is required for hearing has not yet
+been drafted.
+KPM #10
+Technical Assistance - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+TA: Percentage of calls responded to within two business days.
+Actual
+99%
+98%
+98%
+99%
+99%
+Target
+95%
+95%
+95%
+95%
+95%
+How Are We Doing
+The Employer Assistance Division fielded 11,637 calls and emails in FY 2026, responding to all but 65 of these contacts (.6%) by the following business day.
+Factors Affecting Results
+The Employer Assistance Division prioritizes technical assistance requests and, more often than not, takes calls to the Division’s direct line in real time. Unforeseen leaves have impacted the
+Division's capacity as a small team; however, a somewhat lower contact volume over FY 2025 (14,909) has mitigated the impact on Oregon employers seeking information, training, and other
+compliance resources.
+KPM #11
+Prevailing Wage Rate Pre-determinations
+- Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Wage and Hour Division: Percentage of PWR Predeterminations Processed within 15 days
+Actual
+89.30
+Target
+How Are We Doing
+The Wage and Hour Division experienced a slight decline in the timeliness of responses to requests for Prevailing Wage Rate (PWR) coverage determinations in FY 2026 compared to FY 2025. In FY
+2025, the Division responded to these requests within 15 days 98% of the time, whereas in FY 2026 the Division met this timeframe 96.4% of the time.
+Factors Affecting Results
+The Division received a 27% increase in determination requests, rising from 122 in FY 2025 to 156 in FY 2026. Although the Division has made a sustained effort over the past year to provide timely
+responses, the complexity of incoming requests has increased substantially. The complexity of these requests has grown due to several factors, including new and intricate funding sources, multi-
+ownership arrangements, and projects involving co-located commercial and residential space. This has necessitated additional time and resources for internal review, including more frequent
+consultation with legal counsel that relies on timelines the Bureau does not control.
+Additionally, requests for hearings on coverage determinations have increased by 133% since FY 2025,
+necessitating the allocation of agency resources to the contested case process in addition to completing the coverage determinations themselves.
+KPM #12
+CRD - Initial Contact - Measures the percentage of initial public inquiries responded to by the Civil Rights Division within two business days.
+Data Collection Period: Jul 01
+- Jun 30
+* Upward Trend = positive result
+Report Year
+2022
+2023
+2024
+2025
+2026
+Percent of responses to initial contact within (less than or equal to) 2 business days.
+Actual
+99%
+99%
+Target
+85%
+85%
+How Are We Doing
+We continue to out-perform this metric, with rapid responses to initial inquiries.
+Factors Affecting Results
+Our systems are set up well to ensure near-immediate response to initial inquiries, most of which involve standard issues and are therefore relatively simple not only to answer quickly but also to
+resolve them.
+KPM #13
+CRD - Complaints Drafted & Initial Interviews - This measure tracks the efficiency of the Civil Rights Division in converting initial complaints into formal documents. It reflects the speed at
+which potential cases move form initial contact to official investigation.
+This measures the timeliness of the Civil Rights Division in scheduling and conducting initial interviews with
+complainants. It reflects how quickly they can gather information and begin assessing potential cases.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+a. Percent of intake interviews conducted within 30 days of assignment
+Actual
+85%
+63%
+Target
+75%
+80%
+b. Percent of complaints drafted within 7 days of intake interview.
+Actual
+68%
+81%
+Target
+65%
+80%
+How Are We Doing
+We have seen a decrease in the percentage of interviews scheduled within 30 days of assignment, but that is actually a distortion because since half-way through the fiscal year we instituted a new
+process to more efficiently reduce the intake backlog by assigning Intake Investigators two months at a time, allowing them to “batch” certain interactions, such as standard email queries.
+Complainants do not necessarily know an assignment has even been made until they are contacted by the Intake Investigator. The net effect of the change in process is actually that complainants are
+getting draft complaints slightly earlier than they otherwise would. And the reduction in this indicator is a direct result of the fact that half of the complaints are assigned from the backlog a month earlier
+than they otherwise would have been.
+Once the complainant is contacted and they province whatever additional information is needed, the Intake Investigators are fully meeting the increased goal of getting the draft complaints to the in a
+week or less.
+Factors Affecting Results
+The primary factor affecting the result is the artificial effect created by two-month assignment cycles during the backlog. The primary factor that has allowed us to achieve the indicators (with that
+adjustment) is that our processes are designed to facilitate both efficient and timely processing of intakes once they are in the hands of the intake investigator.
+KPM #14
+WHD - Prevailing Wage Investigations - Monitoring the number of days between receipt of case and when the investigation is complete shows Wage and Hour Division efficiency.
+Data Collection Period: Jul 01
+- Jun 30
+Report Year
+2022
+2023
+2024
+2025
+2026
+a. 60 days
+Actual
+28%
+25%
+Target
+25%
+25%
+b. 90 days
+Actual
+37%
+31%
+Target
+50%
+50%
+c. 120 days
+Actual
+44%
+33%
+Target
+75%
+75%
+d. 180 days
+Actual
+100%
+100%
+Target
+100%
+100%
+How Are We Doing
+The Wage and Hour Division met its performance target of completing 25% of Prevailing Wage Rate (PWR) investigations within 60 days; however, it did not achieve its targets for completing 50% of
+investigations within 90 days or 75% within 120 days. Prevailing wage investigations are inherently complex, often requiring comprehensive, agency wide audits of payroll records, certified reports,
+worker interviews, and contractor practices. These investigations are resource intensive and necessitate significant time to ensure accuracy, compliance, and due process.
+Factors Affecting Results
+Several factors, such as staffing shortages resulting from promotions, combined with significant statutory changes, including the expansion of coverage to offsite fabrication work, have exacerbated
+underlying resource constraints and directly affect the timely completion of prevailing wage investigations. The primary determinants of timely PWR case completion continue to be the availability of
+trained investigative staff and the complexity of the cases themselves, which is further heightened by the number of parties typically involved in a prevailing wage case.
+Prevailing wage investigations are inherently complex and often require exhaustive review of voluminous payroll records from multiple contractors and subcontractors working on public works projects.
+These audits frequently span long time periods and involve detailed verification of each hour worked per employee across various classifications of labor. In some cases, investigations also
+necessitate litigation to resolve contested issues. The level of cooperation from contractors, subcontractors, and sureties significantly influences the pace of investigative progress, as delays in
+obtaining complete and accurate documentation impede timely case resolution. Moreover, locating and ensuring payment to all affected workers across multiple project sites can extend the closure
+timeline, as generally cases are not closed until each worker has received all assessed unpaid wages and liquidated damages.
+More broadly, the Division continues to see a general upward trend in wage claims and complaints, further compounding workload pressures. In FY 2025, PWR received 113 claims and complaints, a
+55% increase since FY 2021. In addition, changing laws and staffing transitions due to promotions have intensified these challenges, making timely completion of PWR investigations increasingly
+difficult despite continued efforts to improve efficiency and maintain high-quality compliance oversight.

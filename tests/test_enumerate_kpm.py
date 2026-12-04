@@ -17,6 +17,7 @@ recorded" means without touching the real corpus manifest on disk.
 """
 from __future__ import annotations
 
+import datetime
 import sys
 from pathlib import Path
 
@@ -238,3 +239,55 @@ class TestUnrediscoveredBaselineIsCheckedBeforeItIsDropped:
             return 503, "", 0
         self._run(monkeypatch, tmp_path, probe)
         assert ek.FAILED and self.GONE_URL in ek.FAILED[0]
+
+
+class TestSweepYearsFollowTheClock:
+    """oregon-kpm#91: the publisher added 2026 reports and the year-partitioned search sweep
+    (what keeps a saturating query from hiding results) stopped at 2025. A fixed upper bound
+    goes stale again every January, so it is derived from the clock."""
+
+    @staticmethod
+    def _queried_years(monkeypatch, today):
+        queried: list[str] = []
+
+        def fake_get(url, timeout=45):
+            queried.append(url)
+            return b"<rss></rss>"          # no rows: each query ends at its first page
+        monkeypatch.setattr(ek, "get", fake_get)
+        monkeypatch.setattr(ek.time, "sleep", lambda *_a: None)
+        monkeypatch.setattr(ek, "today", lambda: today)
+        ek.sweep_rss()
+        return {y for y in range(2013, 2040) if any(f"APPR%20{y}" in u for u in queried)}
+
+    def test_in_2027_the_sweep_queries_2027_and_the_year_after(self, monkeypatch):
+        years = self._queried_years(monkeypatch, datetime.date(2027, 1, 15))
+        assert {2027, 2028} <= years
+
+    def test_at_the_committed_manifests_date_the_sweep_keeps_every_year_it_had(
+            self, monkeypatch):
+        years = self._queried_years(monkeypatch, datetime.date(2026, 12, 3))
+        assert years >= {2013} | set(range(2016, 2027))
+
+    def test_a_2027_filename_parses_to_its_year(self):
+        assert ek.parse_name("Annual Report 2027 final.pdf")["reporting_year"] == "2027"
+
+
+class TestManifestYearsDoNotDependOnTheClock:
+    """The coverage block is derived from what was found, so the committed manifest does
+    not go stale on 1 January: a year no report exists for yet is not a gap."""
+
+    def test_years_run_to_the_latest_reported_year(self):
+        by_year = {"2016": 3, "2018": 2, "2026": 1, "None": 4}
+        assert ek.manifest_years(by_year) == [2013] + list(range(2016, 2027))
+
+    def test_without_reports_only_2013_is_attempted(self):
+        assert ek.manifest_years({}) == [2013]
+
+
+class TestTestsNeverTouchTheRealSweepCache:
+    """oregon-kpm#91: the unit tests call build() with a fake sweep, which wrote a one-URL
+    `_meta/.cache/swept-urls.txt` over the real 40-minute sweep, so a later `--skip-sweep`
+    (including `--check --skip-sweep`) silently ran against one URL."""
+
+    def test_the_sweep_cache_path_is_not_the_repo_one_during_tests(self):
+        assert ek.SWEEP_CACHE != ek.ROOT / "_meta" / ".cache" / "swept-urls.txt"
