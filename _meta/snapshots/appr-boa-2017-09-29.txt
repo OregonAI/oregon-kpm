@@ -4,10 +4,15 @@ Reporting Year 2017
 Published: 9/29/2017 11:33:20 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION - Percent of customers rating satisfaction with agency services as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 Number of days from date of Complaints Committee recommendation to date of preliminary Board determination -
+3
 Number of days from date of letter advising parties that an investigation has begun to completion of investigative report -
+5
 Percentage of complaints wherein letters advising the parties of whether or not an investigation will be initiated are mailed within five business days of the receipt of the complaint -
+7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -114,6 +119,7 @@ Target
 95%
 90%
 How Are We Doing
+actual target
 This KPM meets or exceeds targets all across the board, and saw really significant improvement in FY 2017.  Since initiation of this measure in 2003, the Board of Accountancy (Board) saw a
 steady increase in "good" and "excellent" responses through 2011.  During that period, the Board mostly exceeded targets set at 90%, with some under performance relative to availability of
 information. Data was not collected for FY 2012 during an Executive Director change.  The data collected from FY 2013 onward reflects a far broader scope of agency performance and is
@@ -150,14 +156,24 @@ Report Year
 2017
 Number of days from Complaints Committee recommendation to determination by Board
 Actual
+31
+28
+31
 20.30
+24
 Target
+35
+30
+30
+30
+25
 How Are We Doing
 The Board has significantly improved on this measure due to introduction of new process efficiencies that eliminate in some cases any delays from the complaints committee process and allow the
 Board to resolve some cases directly.   Since this KPM was at its core designed to reflect one aspect influencing speed of Board resolution of a case, the streamlining of the Board’s process by
 eliminating complaints committee consideration of some cases is appropriately reflected in this measure.
 Factors Affecting Results
 The process improvement that focuses complaints committee resources only on cases needing specific subject area expertise is allowing cases not in that category to be resolved faster.
+actual target
 KPM #3
 Number of days from date of letter advising parties that an investigation has begun to completion of investigative report -
 Data Collection Period: Jul 01
@@ -171,14 +187,24 @@ Report Year
 2017
 Number of days taken to complete investigative report
 Actual
+236
+350
+367
 440.40
+590
 Target
+170
+155
+155
+155
+155
 How Are We Doing
 Numeric performance on this measure has again dropped significantly for the send fiscal year in a row.  As before, this actually reflects a positive development in that the Board is finally able to
 resolve some of its oldest cases, some of which were on hold due to litigation and other reasons for years.  When these old cases are resolved (which is a good thing), that triggers a downward
 trend in the numeric outcomes for this measure.
 Factors Affecting Results
 The downward trend in this measure reflects the Board staff focusing on resolving its oldest cases, which triggers a downward trend in the numeric outcomes for this measure.
+actual target
 KPM #5
 Percentage of complaints wherein letters advising the parties of whether or not an investigation will be initiated are mailed within five business days of the receipt of the complaint -
 Data Collection Period: Jul 01
@@ -209,6 +235,7 @@ better documentation for a case before parties are notified.  Performance theref
 Factors Affecting Results
 With the agency focus on overall case backlog reduction, improvements in this particular measure have not been the main focus of the agency, but should be tackled as part of overall process
 improvements in the future.
+actual target
 KPM #7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -223,8 +250,19 @@ Report Year
 2017
 Metric Value
 Actual
+100
+100
+100
+100
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Board is meeting all targets on this standardized measure for boards and commissions since FY 2013, after practices that prevented full compliance in prior fiscal years were changed.
 Factors Affecting Results
 The Board is committed to best practices and the Executive Director monitors this measure for full compliance.
+actual target

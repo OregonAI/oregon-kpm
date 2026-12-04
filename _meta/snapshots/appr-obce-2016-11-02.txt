@@ -4,13 +4,20 @@ Reporting Year 2016
 Published: 11/2/2016 4:07:05 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average number of days to resolve a complaint. -
+2
 Percent of sexual misconduct/boundary complaints resolved in 180 days -
+3
 The Percentage of new complaints that are assessed, investigated, and presented to the board for an initial decision within a target number of days. -
+4
 Percentage of chiropractic physicians meeting the annual continuing education requirements. -
+5
 The Percentage of licenses issued within a target number of days once all application components (that are the responsibility of the applicant) have been received. -
+6
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+7
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -39,7 +46,17 @@ Report Year
 2016
 Average number of days to resolve a complaint.
 Actual
+153
+223
+263
+310
+194
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 Our average for this KPM in 2015 was 310 days, with .45% of the then DC population accounting for 28% of the closed cases (9 DCs:27 cases). The total number of closed cases was 94. Those 27
 cases were open for a total of 19,432 days, averaging 719 days/case.  In contrast, the remaining 71% of cases were open for a total of 9,740 days, averaging 145 days/case - an average well
@@ -51,6 +68,7 @@ days and well below last years' measurements.
 Factors Affecting Results
 Several longstanding investigations and cases - some that had been open since 2010 - were resolved and closed during the 2015 reporting year and some carried over and were resolved within
 this reporting year.  Increasing complexity of cases - sexual boundary issues, legal complexity, involvement of opposing counsel, and cases on appeal - effect this measure's outcome greatly.
+actual target
 KPM #2
 Percent of sexual misconduct/boundary complaints resolved in 180 days -
 Data Collection Period: Sep 01
@@ -81,6 +99,7 @@ Factors Affecting Results
 This category can be very challenging as the investigations are often long and complicated involving sensitive topics with sensitive witnesses, multiple licensing and law enforcement agencies, as
 well as opposing counsel, and a long appeals process.  A major factor that affects these results is the small number of cases that qualify as sexual boundary cases that are investigated and closed
 every year.  That number can vary drastically.
+actual target
 KPM #3
 The Percentage of new complaints that are assessed, investigated, and presented to the board for an initial decision within a target number of days. -
 Data Collection Period: Sep 01
@@ -111,6 +130,7 @@ Factors Affecting Results
 The only factor that is different about these cases than cases within prior reporting periods is that 7 of the 10 cases over target involve complex recordkeeping/chart note violations.  These types of
 cases involve voluminous amounts of medical records to request from licensees, to review when finally obtained, and to present to the board in a concise manner.  Our Healthcare Investigator, who
 is a retired DC, is indispensable during the investigation and review of these records.
+actual target
 KPM #4
 Percentage of chiropractic physicians meeting the annual continuing education requirements. -
 Data Collection Period: Sep 01
@@ -142,6 +162,7 @@ No data was available for our 2015 reporting period for this KPM due to office s
 Factors Affecting Results
 Internal staffing issues can greatly affect data collection and reporting of this KPM.  As can be seen, we improved our staffing issue over last year and improved our educational push regarding CE
 requirements at the beginning of 2016.
+actual target
 KPM #5
 The Percentage of licenses issued within a target number of days once all application components (that are the responsibility of the applicant) have been received. -
 Data Collection Period: Sep 01
@@ -171,6 +192,7 @@ We have met this target measure. 39 licenses were processed in this reporting pe
 completion within 5 days.
 Factors Affecting Results
 Open positions and staff vacation or sick days greatly affect this measure and the processing of license applications.  We continue cross training staff members for these purposes.
+actual target
 KPM #6
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -262,6 +284,7 @@ Target
 75%
 75%
 How Are We Doing
+actual target
 The 75% target is a combination of "Excellent" and "Good" responses as opposed to "Fair" and "Poor." Beginning in reporting year 2014, we expanded response possibilities from "Excellent,"
 "Good," "Fair," and "Poor" to "Excellent," "Above Average," "Average," and "Below Average." The reported outcomes, exceeding the 75% target in all questions, are based on a combination of
 "Excellent," "Above Average," and "Average" responses rather than the previous combination of "Excellent" and "Good."  Even if we only reported combinations of "Excellent" and "Above Average,"
@@ -300,3 +323,4 @@ Five of seven board members responded with a 100% assessment score. One respondi
 key financial information and audit findings) and #11 (The agency adheres to accounting rules and other relevant financial controls).  For sake of this reporting, I am accepting those marks as
 affirmative responses and have reached out to the board member to clarify their questions. One of our newest board members didn't respond due to the members' newness in the reporting year.
 Factors Affecting Results
+actual target

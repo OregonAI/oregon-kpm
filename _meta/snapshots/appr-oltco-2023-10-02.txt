@@ -18,6 +18,7 @@ Performance Summary                                                             
 = Target to -5%                                  = Target -5% to -15%                                   = Target > -15%
 Summary Stats:                                                                                                                          25%                                               12.50%                                              62.50%
 KPM #1         Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                        2019                          2020                         2021                          2022                         2023
@@ -37,6 +38,7 @@ Going forward, it is unrealistic that the LTCO program will ever receive a 98% r
 complaints received are situations that can be resolved by the LTCO program. Rather, it is more important to report on all complaints addressed by LTCO and its volunteers so as to better reflect all
 situations confronting Oregonians living in long term care facilities.
 KPM #2            Average initial response time, measured in business days, to LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                        2019                         2020                          2021                      2022                        2023
@@ -55,6 +57,7 @@ complaint to a volunteer Certified Ombudsman who is assigned to a facility from 
 This measure has hovered at or just above 1.00 since the measurement switched to business days from calendar days three years ago. This response rate reflects the expectations of the program’s
 timely response to concerns expressed on behalf of Oregonians living in care facilities.
 KPM #3              Average time, measured in business days, to close LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual    target
 Report Year                                                        2019                          2020                          2021                         2022                          2023
@@ -75,6 +78,7 @@ volunteer Ombudsmen not visiting residents as frequently, the easier casework th
 in via phone calls, and are the generally more complex cases that take more time to work. It is our belief that the proportion of complex cases has increased, which has caused an increase in the
 length of time spent on individual cases.
 KPM #4          Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                          2019                          2020                          2021                          2022                          2023
@@ -94,6 +98,7 @@ Since the start of the COVID-19 pandemic, it has been difficult to train new vol
 over recent years has resulted in newer volunteers who generally do not cover the same number of facilities as seasoned volunteers.
 Despite those factors, the agency continues to recommit itself to supporting Oregonians through our foundation of community volunteers.
 KPM #5                         Long-Term Care Certified Ombudsman hours. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                       2019                          2020                         2021                         2022                         2023
@@ -112,6 +117,7 @@ Under normal circumstances, each volunteer is asked to visit their assigned faci
 in over a decade, and with the ongoing hesitation to visit facilities within our overall volunteer ombudsmen team, our total number of hours continue to be significantly lower than pre-pandemic.
 Fortunately, as indicated by the year-to-year trend, we are seeing an increase in volunteer participation again.
 KPM #6         Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                        2019                          2020                          2021                       2022                         2023
@@ -128,6 +134,7 @@ the health and cognitive condition effecting the clients served are the primary 
 as OPG clients have suffered a greater number of negative health outcomes; both due to direct illness from the virus as well as a multitude of secondary consequences caused by the pandemic,
 including a reduction in the number of available placement options and caregivers to serve complex clients.
 KPM #7            Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                       2019                         2020                        2021                         2022                         2023
@@ -151,6 +158,7 @@ the previous year. OPG also continued to receive a high volume of referrals this
 reduction in the number of cases able to be processed in the next reporting year.
 KPM #8 Customer   Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01 - Jun 30
 actual    target
 Report Year                                                       2019                         2020                         2021                         2022                          2023
 Accuracy

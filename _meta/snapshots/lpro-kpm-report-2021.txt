@@ -27,6 +27,13 @@ l
 90 91 91 7�
 ::16 ·111
 73 70
+60
+50
+40
+30
+20
+10
+0
 17 18
 Report Year
 Overall
@@ -38,6 +45,7 @@ Target
 c. Accuracy
 Actual
 Target
+19
 d. Helpfulness
 Actual
 Target
@@ -50,6 +58,7 @@ Actual
 Target
 How Are We Doing
 S8-16 I
+79
 17 18
 "' "'
 98 "
@@ -57,10 +66,12 @@ S8-16 I
 95 1
 � - ■ ia
 19 20 21
+78
 >-0
 94 9�i "
 u 8,.
 9.0
+76
 96 97.5i
 -5
 17 18 19 20 21 17 18 19 20 21
@@ -95,10 +106,13 @@ u 8,.
 94 92 6:i
 17 18 19 20 21
 C
+0
 �
 E
 e e £lil e I �
 76.92 78o"t
+71
+55
 17 18 19 20 21
 2019
 90%

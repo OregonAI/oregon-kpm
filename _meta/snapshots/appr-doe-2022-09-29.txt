@@ -4,14 +4,21 @@ Reporting Year 2022
 Published: 9/29/2022 11:59:05 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 ZERO EMISSION VEHICLE ADOPTION IN OREGON
 - Total ZEV registrations in the light-duty vehicle sector
+3
 APPLICATION PROCESSING - Percent of Energy Facility Siting applications reviewed and approved within administrative or statutory deadlines.
+4
 ENERGY USE BY STATE BUILDINGS - Electrical and fossil fuel energy use in state owned buildings by use type and building area.
+5
 GREENHOUSE GAS CONTENT OF OREGON'S ELECTRICITY AND STATIONARY FUEL - Carbon intensity of emissions in Oregon's electricity and stationary fuels.
+6
 TRANSPORTATION FUELS USED IN OREGON - Percentage of petroleum vs non-petroleum fuels used for on road transportation in Oregon
+7
 HOME ENERGY SCORING
 - Percent of Oregon population receiving a state authorized home energy score.
 Performance Summary
@@ -337,8 +344,14 @@ Actual
 56.500
 52.100
 54.300
+44
 34.500
 Target
+51
+51
+51
+51
+51
 How Are We Doing
 Results.
 In 2021, the average Energy Use Index for State-owned office buildings was 34.5 kBTU per square foot, below the EUI target. Because the target is a metric of energy use, achieving an EUI
@@ -654,10 +667,13 @@ commercialization of technology, new policy, and energy prices will all affect t
 fuel use will decline at a rate of about 0.2 percent per year, primarily due to improvements in building and appliance energy efficiency, while the commercial and industrial sector GHG emissions from
 fuel use will increase because of economic growth, low fossil fuel prices, and increased manufacturing.
 Stationary fuel emissions can be reduced through:
+1
 .
 Implementation of energy efficiency and conservation measures to reduce fuel demand.
+2
 .
 Electrification of stationary fuel appliances and applications.
+3
 .
 Adoption of lower carbon alternative fuels to reduce the carbon intensity (carbon emissions per unit of fuel) of the consumed stationary fuels.
 ODOE drives energy efficiency and conservation in Oregon through statewide technical assistance programs for building and industrial energy efficiency, as well as supporting utility energy efficiency

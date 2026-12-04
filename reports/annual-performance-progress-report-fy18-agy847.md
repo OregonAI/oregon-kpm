@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/Annual%20Performance%20Pr
 source_filename: Annual Performance Progress Report FY18 - Agy847.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 461767e846331bf73c4f8437ac71c1ed7af69a3eedf8f9b46ffbaaf2e3f53c0a
+source_sha256: efc6da87dbf52c92552b17853894c941b168b84b842e9f47ecb8c3d13d927250
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,26 @@ Reporting Year 2018
 Published: 8/9/2018 8:07:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 LICENSE APPROPRIATELY
 - Percentage of Board-Issued license denials that were upheld upon appeal.
+2
 DISCIPLINE APPROPRIATELY
 - Percentage of disciplinary actions not overturned by appeal.
+4
 MONITOR LICENSEES WITH BOARD ORDERS AND CORRECTIVE ACTION AGREEMENTS
 - Percentage of licensees with Board Orders or Corrective Action Agreements who have a new complaint within 3 years.
+6
 RENEW LICENSES EFFICIENTLY
 - Average number of calendar days to process and mail a license renewal.
+7
 ASSESS CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating satisfaction with the agency's customer service as "good" or "excellent" for: overall customer service, timeliness, accuracy, helpfulness, expertise,
 information availability.
+8
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
+9
 LICENSE EFFICIENTLY
 - Average number of calendar days from receipt of completed license application to issuance of license.
 Performance Summary
@@ -124,6 +131,7 @@ This measure is associated with our strategic plan goal of improving access to q
 Factors Affecting Results
 The Board provides extensive due process to all applicants to ensure appropriate outcomes.  The target is set at 100% based on past history and the expectation that there will continue to be no
 successful appeals of our licensure decisions.  The higher the percentage, the better we are doing at licensing appropriately.
+actual target
 KPM #2
 DISCIPLINE APPROPRIATELY
 - Percentage of disciplinary actions not overturned by appeal.
@@ -162,6 +170,7 @@ rather remanded the procedural matter back to the Board for an additional hearin
 end of fiscal year 2018.
 In fiscal year 2018, 55 orders and agreements were issued which were reportable to the National Practitioner Databank.  One of the orders has been appealed.
 Since the Board has not been reversed on the merits of any case since 2008, the Board considers its disciplinary actions to be appropriate and has addressed deficiencies in process as they are
+actual target
 identified.
 This measure is associated with our strategic plan goal of ensuring that Board members have sufficient information to take appropriate action based on the facts of the case.
 Factors Affecting Results
@@ -206,6 +215,7 @@ This measure is associated with our strategic plan goal of remediating licensees
 Factors Affecting Results
 There are relatively few licensees with Board orders or Corrective Action Agreements.  Thus, results are significantly impacted by one or two cases.  The lower the percentage, the better the Board
 is doing at remediating licensees.
+actual target
 KPM #6
 RENEW LICENSES EFFICIENTLY
 - Average number of calendar days to process and mail a license renewal.
@@ -226,6 +236,11 @@ Actual
 10.91
 4.42
 Target
+15
+15
+15
+15
+10
 How Are We Doing
 This measure demonstrates our efficiency in renewing health care professional's licenses and the customer service we provide to the citizens of Oregon.  We process renewal applications efficiently
 and consistently with public safety.
@@ -239,6 +254,7 @@ While operating efficiently is our goal, rushing licensure renewal, and possibly
 essential to ensuring the licensee meets state requirements and will continue to practice safely.
 Since the launch of online license renewal in October 2009, the time to process a renewal significantly decreased until 2016.  In between fiscal years 2016 through 2018, the agency experienced a
 higher than normal rate of staff turnover.  Despite the vacancies, license renewals has been greatly improved by utilizing advanced technology to streamline the licensing process.  The average
+actual target
 number of calendar days to renew a license improved from 10.91 days in fiscal year 2017 to 4.42 days in fiscal year 2018.
 Based on legislative direction, the target changed to 10 days beginning in fiscal year 2018.
 KPM #7
@@ -332,6 +348,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 This measure demonstrates our customer's opinions on their level of satisfaction with the services we provide.  We manage a continuous survey process that utilizes SurveyMonkey, an Internet
 survey tool, and postcards.  All survey data collected, both electronically and by postcards, is 100% anonymous.
 The agency’s Management Council monitors the survey results on a continuous basis and we use the feedback from our customers to improve our systems and processes. Our success is
@@ -377,6 +394,7 @@ The Board has been able to meet the target since the measure was implemented in 
 Factors Affecting Results
 For consistency with the other health regulatory boards, the target changed to 100% beginning in fiscal year 2018.  However, it should be noted that if the Oregon Medical Board were to have a
 dissenting Board member, we would not meet this target.  The higher the percentage, the better the Board is doing at fulfilling governance best practices.
+actual target
 KPM #9
 LICENSE EFFICIENTLY
 - Average number of calendar days from receipt of completed license application to issuance of license.
@@ -397,6 +415,11 @@ Actual
 0.16
 0.09
 Target
+5
+5
+5
+5
+1
 How Are We Doing
 This measure demonstrates our efficiency in licensing health care professionals and the customer service we provide to the citizens of Oregon.  We process applications efficiently and consistently
 with public safety.  We perform careful background checks on all applicants for licensure.  The measure reflects the time to licensure within direct control of the agency - the number of days to
@@ -408,3 +431,4 @@ While operating efficiency is our goal, rushing licensure for applicants, and po
 essential to making sure the applicant meets state requirements for providing medical care.
 The target of five days was established in 2009 based on the agency weekly license approval schedule.  The agency currently approves licenses more frequently.  The target changed to one day
 beginning with fiscal year 2018.  Given information available, the agency is processing licenses faster than other state's medical licensing boards.
+actual target

@@ -4,11 +4,16 @@ Reporting Year 2020
 Published: 10/1/2020 4:03:29 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMAIL CUSTOMER SERVICE - Percent of emails responded to within 3 days.
+2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
+3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
+4
 PHONE CUSTOMER SERVICE - Percent of phone calls responded to that are not abandoned.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -63,6 +68,7 @@ Until mid-March 2020, when state government offices were effectively “closed�
 no longer available after March of 2020 due to technology issues. At the beginning of the pandemic, these staff determined to provide excellent service while telecommuting via Outlook and
 eLicensing. The numbers of pending emails reflect a common trend for summers in educator licensing: an upward trend in volume of inquiries received and an increase in the time a communication
 remains pending. But in both systems, without the call center phone system, the assigned staff is much more able to provide excellent and timely service, even as the daily pending volume rose.
+actual target
 In addition to electronic communications, these staff are responsible for daily mail processing (US Post Office, electronic transcript entry, correspondence from schools and applicants). Without the call
 center, these documents are generally available in an applicant’s eLicensing file within a few minutes of being received. During the pandemic, mail is collected from the Salem post office one day per
 week. Since the implementation of eLicensing the overall volume of documents processed by staff has been reduced.
@@ -101,6 +107,7 @@ Factors Affecting Results
 The agency has been developing its business case for a new eLicensing system while simultaneously working with the current system vendor to address issues remaining from the Spring 2019
 system rollout. One of the license evaluators, as well as the Director of Licensure, have been required to spend a substantial portion of their work time in the last year engaged in these projects. This
 has reduced the time available for these employees in license application processing, therefore slightly affecting the processing times.
+actual target
 KPM #3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
@@ -140,6 +147,7 @@ By November of 2020, TSPC will again have four (4) full-time investigators on st
 duration investigation assistant. The average case load per investigator continues to decline in correlation with increased personnel resources available to TSPC. At this time in 2019, TSPC
 reports an average case load per investigator of 49 pending cases. As of August 2020, the average case load per TSPC investigator is down to 43 pending cases. TSPC Professional Practices
 continues to examine internal procedures and policies in an effort to increase efficiencies without compromising the integrity of the TSPC investigation process.
+actual target
 KPM #4
 PHONE CUSTOMER SERVICE - Percent of phone calls responded to that are not abandoned.
 Data Collection Period: Jan 01
@@ -170,6 +178,7 @@ COVID pandemic and has remained closed throughout the remainder of 2020.
 Factors Affecting Results
 As reported in KPM 2 (email response time), the shutdown of the call center has not been a hardship to the agency’s customers, and has been of benefit to the reduction of TSPC’s multiple-year,
 infamous backlog.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness,
@@ -209,3 +218,4 @@ Sharepoint 2016 platform and receives fewer remarks about the usability of the s
 center, but there is no data to corroborate that hypothesis.
 Agency staff is currently developing an improved methodology for seeking input from customers on customer service provided across the agency's units. The updated methodology should increase
 the response rate to surveys as well as the validitiy of the data received.
+actual target

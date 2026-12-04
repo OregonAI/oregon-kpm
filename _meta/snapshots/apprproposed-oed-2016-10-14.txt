@@ -4,26 +4,39 @@ Reporting Year 2016
 Published: 10/14/2016 7:34:02 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ENTERED EMPLOYMENT
 - % of job seekers who got a job with a new employer after registering with the Employment Department.
+2
 EMPLOYMENT RETENTION
 - % of Job Seekers who were in employment two quarters after registering with the Employment Department.
+3
 COST PER PLACEMENT - Total cost of Workforce Operations (B&ES) program divided by the total number of job seekers entered into employment after receiving services.
+4
 FIRST PAYMENT TIMELINESS - % of initial unemployment insurance payments made within 21 days of eligibility.
+5
 NON-MONETARY DETERMINATIONS TIMELINESS
 - % of claims that are adjudicated within 21 days of issue detection
+6
 COST PER CLAIM
 - Total cost of UI programs divided by the total number of initial claims for UI benefits filed.
+7
 UNEMPLOYMENT INSURANCE APPEALS TIMELINESS - % of cases requesting a hearing that are heard or are otherwise resolved within 30 days of the date of request.
+8
 NON-UNEMPLOYMENT INSURANCE APPEALS TIMELINESS
 - Percentage of orders issued within the standards established by the user agencies.
+9
 AVERAGE DAYS TO ISSUE AN ORDER
 - Average number of days to issue an order following the close of record.
+10
 COST PER REFERRAL TO OAH
 - Total cost of OAH programs divided by the total number of referrals.
+11
 HIGHER AUTHORITY APPEALS TIMELINESS - % of cases requesting an appeal that receive a decision within 45 days of the date of request.
+12
 TIMELINESS OF NEW STATUS DETERMINATIONS
 - % of new status determinations completed within 90 days of the end of the liable quarter.
+13
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
@@ -84,6 +97,7 @@ unemployed generally require more staff assistance during each visit. Our busine
 The Employment Department, along with its partners in WorkSource Oregon, will continue to provide reemployment services to job seekers. We will continue our current effort to customize business
 services to assist employers in filling current job openings with well-qualified Oregonians, while supporting the Oregon Workforce Investment Board strategic plan to focus services toward specific
 industry sectors and targeted populations.
+actual target
 KPM #2
 EMPLOYMENT RETENTION
 - % of Job Seekers who were in employment two quarters after registering with the Employment Department.
@@ -118,6 +132,7 @@ Factors Affecting Results
 A good alignment between employer needs and the interests and skills of job seekers improves job retention. This measure shows that workers obtaining employment after receiving workforce
 services remain employed, indicating a good match was made between employers and new hires.
 The Employment Department will continue to review and improve services to job seekers and employers, in collaboration with our WorkSource Oregon partners.
+actual target
 KPM #3
 COST PER PLACEMENT - Total cost of Workforce Operations (B&ES) program divided by the total number of job seekers entered into employment after receiving services.
 Data Collection Period: Jul 01
@@ -155,6 +170,7 @@ unemployed generally have greater barriers to employment, the Employment Departm
 to provide additional assistance and time needed to help job seekers find work. This service model also aligns with the expectations of our federal funders that workforce programs provide a higher
 level of intensive, customized service to individuals, which often requires more resources, thus increasing the cost for customer service. The current combination of these factors has a
 compounding, negative affect on how this measure reflects performance.
+actual target
 The Employment Department will continue to work with state and local partners to effectively address the labor needs of Oregon businesses, and to connect job seekers to available employment
 opportunities. Customized services to employers are proving to be effective and will improve feedback to tailor job seeker services to meet local demand. Initial analysis indicates that the
 Employment Department's customized business recruitments are producing higher levels of employer satisfaction.
@@ -192,6 +208,7 @@ performance.
 Several process changes have been implemented and more are underway that will minimize some current processing delays. Improved training for newly hired staff will allow employees to become
 productive more quickly. While in the long term the technology used to process unemployment insurance claims must be updated in order to provide timely and accurate services, these shorter term
 changes and increased performance management will enable payment timeliness to increase.
+actual target
 KPM #5
 NON-MONETARY DETERMINATIONS TIMELINESS
 - % of claims that are adjudicated within 21 days of issue detection
@@ -231,6 +248,7 @@ processing.
 The Employment Department's technology is also negatively impacting performance. As new steps are added to processes, they add more manual work. Importantly, the limits on what can be
 automated make it difficult to make improvements.  The reality of declining federal revenue has caused the Department to reduce costs including reducing staffing levels which also have a negative
 impact on performance.
+actual target
 In sum, there are long term pressures of added requirements to the program while funding has decreased. During the recession the impact on performance was mitigated by an influx of federal
 revenue, and commensurate increase in staffing levels. Now that revenue is declining, some of those long term pressures are more obvious. Technology, while the sole cause of declining
 performance, is a contributing factor and something that constrains the Department's ability to make process improvements.
@@ -272,6 +290,7 @@ than expenses, especially since some expenses remain (fixed costs). The number o
 automate manual processes. Efforts to decrease benefit overpayments and better identify and recover overpayments creates additional work that tends to increase the cost of administering claims.
 The Employment Department has already taken steps to reduce costs, including consolidating separate UI Contact Center locations and combining related business units. To improve efficiencies,
 the Employment Department must automate claim processes by modernizing the technical and business environments to increase staff efficiency. Ongoing efforts focused on service delivery
+actual target
 efficiency are expected to decrease infrastructure costs while maintaining service levels. The Employment Department is focused on increasing "self-service" options for the public to further
 decrease costs. Lean Six Sigma efforts continue to identify efficiencies and efforts to increase communication with our customers through electronic means are expected to decrease costs and
 improve customer service.
@@ -312,6 +331,7 @@ Factors Affecting Results
 Due to an increase in referrals from other agencies, some Administrative Law Judges who primarily conduct Unemployment Insurance hearings were cross-trained to conduct hearings in program
 areas experiencing increased referrals. Despite the shift in work assignments, the Office of Administrative Hearings continues to exceed the target set by the U.S. Department of Labor. The Office of
 Administrative Hearings will continue to monitor referrals and continue to utilize cross-trained staff to ensure that hearings are timely scheduled.
+actual target
 KPM #8
 NON-UNEMPLOYMENT INSURANCE APPEALS TIMELINESS
 - Percentage of orders issued within the standards established by the user agencies.
@@ -345,6 +365,7 @@ HOW WE COMPARE: During SFY 2016 the Office of Administrative Hearings achieved t
 Factors Affecting Results
 The Office of Administrative Hearings has implemented a new electronic case management system for the majority of program areas that allows electronic issuance of orders and permits managers
 to closely monitor the timeliness of orders.
+actual target
 KPM #9
 AVERAGE DAYS TO ISSUE AN ORDER
 - Average number of days to issue an order following the close of record.
@@ -361,6 +382,8 @@ Actual
 6.31
 4.93
 4.10
+0
+0
 Target
 6.60
 6.60
@@ -377,6 +400,7 @@ HOW WE COMPARE: Average days to issue an order was 4.1 days compared to 4.93 day
 Factors Affecting Results
 Implementation of a new case management system in several program areas resulted in fewer manual processing steps, thereby reducing delays in issuing orders. The Office of Administrative
 Hearings will continue to monitor programs and look for efficiencies with improved technology.
+actual target
 KPM #10
 COST PER REFERRAL TO OAH
 - Total cost of OAH programs divided by the total number of referrals.
@@ -412,6 +436,7 @@ conducted by the Office of Administrative Hearings, thus a decline in UI referra
 salaries and benefits of existing staff, cross-training, and technology costs associated with implementing case management for DMV cases.
 The Office of Administrative Hearings will continue to monitor programs and look for efficiencies in scheduling and technology.  OAH will continue to utilize cross-trained staff to maximize the efficient
 use of staff in response to fluctuations in referral rates within particular program areas.
+actual target
 KPM #11
 HIGHER AUTHORITY APPEALS TIMELINESS - % of cases requesting an appeal that receive a decision within 45 days of the date of request.
 Data Collection Period: Jul 01
@@ -446,6 +471,7 @@ During SFY 2015, the Employoment Appeals Board was challenged by staff reduction
 reorganizing staff and changing assignments. As a result, a higher percentage of appeal timeliness was achieved in SFY 2016.
 The Employment Appeals Board will continue to work with the Employment Department and Office of Administrative Hearings to improve identified defects and inefficiencies in the adjudication and
 appeals processes.
+actual target
 KPM #12
 TIMELINESS OF NEW STATUS DETERMINATIONS
 - % of new status determinations completed within 90 days of the end of the liable quarter.
@@ -480,6 +506,7 @@ Factors Affecting Results
 The processes used to administer the UI Tax system depend on an aging technical infrastructure and manual processes. To maintain and improve timeliness the Employment Department must
 develop and implement an automated reporting system to monitor progress to allow for better management of the registration process. The Employment Department will conintue outreach to
 employers and their representatives to reduce the number of registrations that are filed late and monitor timeliness.
+actual target
 KPM #13
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -571,6 +598,7 @@ Target
 95.50%
 0%
 How Are We Doing
+actual target
 PERFORMANCE: Data represents survey responses from unemployment insurance claimants, other job seekers, and employers. Performance in overall service quality during SFY 2016 was 79%
 compared to 74% for SFY 2015, yet below the target of 95.5%. During SFY 2015, the Employment Department implemented a new online survey distribution process for sampling all customer
 groups, so earlier results are not comparable to results from SFY 2016 and SFY 2015. The current survey process provides broader coverage, greater anonymity, and a much larger number of

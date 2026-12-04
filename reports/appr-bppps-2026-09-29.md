@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BPPPS_2026-09-29.pdf
 source_filename: APPR_BPPPS_2026-09-29.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 181c00cdc1911f331569ba1c9728a5f0aa1bf80888c29722f9d947895cf59f6d
+source_sha256: ea38871373adcf7bf646814dd56259ca65fc760861d3b48e1da7c0fbe1a246ca
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,22 @@ Reporting Year 2026
 Published: 9/29/2026 2:25:31 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PAROLE RECIDIVISM - Percentage of Matrix Inmates (offenders whose crime(s) were committed before November 1, 1989), Dangerous Offenders (sentenced by the court as a dangerous offender pursuant to ORS 161.725 and ORS 161.735), and
 Aggravated Murderers convicted of a new felony within three years of initial release. (Subset of OBM #64)
+2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before the offender's release date from prison.
+3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
+4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
+5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
+6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from parole or post-prison supervision.
+7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -122,6 +130,7 @@ Board has proposed to replace this KPM.
 The Board recidivism rate on individuals who are convicted of a new felony within 3 years of release is 8%, less than target of less than 15%.
 Factors Affecting Results
 The Board has proposed that this KPM be replaced by a definition that includes all individuals released on authority of the Board.
+actual target
 KPM #2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before
 the offender's release date from prison.
@@ -148,6 +157,7 @@ How Are We Doing
 The Board generates release orders prior to the individuals release from incarceration date in 98.62% of cases, exceeding our target of 95%.
 Factors Affecting Results
 Some releases are done immediately and without notice, otherwise, staff is trained and able to process releases quickly.
+actual target
 KPM #3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
 Data Collection Period: Jul 01
@@ -174,6 +184,7 @@ The Board notifies registered victims 30 days prior to Board hearings 100% of th
 Factors Affecting Results
 The Board's victim specialist uses a proprietary system for tracking victims. The Board is switching to VISOR this year in 2026.
 Staff monitor closely and use automated reminders to ensure notifications are sent promptly.
+actual target
 KPM #4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
 Data Collection Period: Jul 01
@@ -202,6 +213,7 @@ are other supervision violations.
 Factors Affecting Results
 Staff has designated back-ups and collaboration with DOC has enabled coverage to ensure warrants are issued quickly. Processes and procedures are consistently reviewed and revised to make
 sure that the Board is proceeding efficiently and quickly.
+actual target
 KPM #5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
 Data Collection Period: Jul 01
@@ -228,6 +240,7 @@ How Are We Doing
 Factors Affecting Results
 The Board uses data-based research to apply sanctions. By using structured sanctions and working closely with community corrections agencies, the Board is able to limit revocations to those who
 are a safety threat or have committed serious or violent offenses.
+actual target
 KPM #6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from
 parole or post-prison supervision.
@@ -255,6 +268,7 @@ An Order of Expiration is issued by the Board within 5 days of discharge in 80.4
 Factors Affecting Results
 Because the Board is a small agency with little relief factor, any leave of absence significantly impacts operations and requires other team members to take on additional workload. This constraint has
 contributed to challenges in fully meeting this KPM.
+actual target
 KPM #7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
 Data Collection Period: Jul 01
@@ -280,6 +294,7 @@ How Are We Doing
 The Board completes administrative review responses (the mechanism for an individual to object to a Board decision) 94% of the time, exceeding the target of 70%. This exceeds last year's 92%.
 Factors Affecting Results
 The Board has multiple Board Members conduct administrative reviews and has been sufficiently staffed to have responses completed within 60 days.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
 expertise, and availability of information.
@@ -352,6 +367,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The Board's level of customer service exceeds the targets in all areas except timeliness.
 Factors Affecting Results
 The Board added and trained 9 new staff members this year. Due to the small size of the agency, any vacancies, job coverage or training takes staff away from their regular duties.

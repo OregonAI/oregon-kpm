@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_WRD_2018-09-
 source_filename: APPRProposed_WRD_2018-09-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: ec45b53c1eb1efe14ce22645eb19b4f6af544066e50e5852cb3beae05a730f5b
+source_sha256: 19a692ec6cc89d7609760f46b72260df31b7a99f0314b430b98d7c2c75b8c4bb
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,32 +63,46 @@ Reporting Year 2018
 Published: 9/27/2018 12:58:28 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 FLOW RESTORATION
 - Percent of watersheds that need flow restoration for fish that had a significant quantity of water put instream through WRD administered programs.
+2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of the streams regulated to protect instream water rights to all streams regulated.
+3
 MONITOR COMPLIANCE
 - Percent of total regulatory actions that found water right holders in compliance with water rights and regulations.
+4
 STREAM FLOW GAGING
 - Percent change from 2001 in the number of WRD operated or assisted gauging stations.
+5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
+6
 EQUIP CITIZENS WITH INFORMATION
 - Percent of water management related datasets collected by WRD that are available to the public on the internet.
+7
 EQUIP CITIZENS WITH INFORMATION
 - Number of times water management related data was accessed through the WRD's Internet site.
+8
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
+9
 PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS
 - Percent of water management and conservation plans that received a preliminary review within 90 days of plan submittal.
+10
 PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING
 - Percent of water right applications that receive an initial review within 45 days of application filing.
+11
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
 - Percent of transfer final orders issued within 120 days of application filing.
+12
 PROMOTE EFFICIENCY IN FIELD STAFF REGULATORY ACTIVITIES
 - Number of places where water is legally taken out of stream and used (points of diversion) per FTE of field staff.
+13
 INCREASE WATER USE REPORTING
 - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
+14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
@@ -152,6 +166,7 @@ from the hard work of our conservation partners, efforts of both our programmati
 users. Streamflow restoration benefits from well-established, active conservation partners. Approximately 53 percent of Oregon's flow restoration transactions involve a third party such as the
 Oregon Fresh Water Trust, Deschutes River Conservancy, or Trout Unlimited. The remaining 47 percent of flow restoration activities occur directly between the water right holder and the
 Department.
+actual target
 KPM #2
 PROTECTION OF INSTREAM WATER RIGHTS
 - Ratio of the streams regulated to protect instream water rights to all streams regulated.
@@ -190,6 +205,7 @@ resources.  The KPM is specific to regulation for instream water rights.
 The Department is proposing to delete this KPM and replace it with a new measure.  Staff have determined that the method for calculating the results and the corresponding target need to be
 modified. Under the current method of calculating this KPM, the number of regulations for instream water rights, by category of regulation, is divided by the number of total streams regulated.
 Regulation includes both monitoring of the stream for regulation and actually shutting off other users to meet the instream right.  Regulation for instream water rights resides in more than one
+actual target
 category of regulation, which results in duplicative counting. In addition, the method for calculating this KPM does not compare the same information, resulting in improper calculation of the ratio.
 This results in a higher reported percent for this KPM, although trends and year-to-year variation are still captured.
 The Department proposes to replace this KPM with the following: Number of regulatory orders issued to protect instream water rights.  Before regulating for an instream water right, the Department
@@ -238,6 +254,7 @@ the total number of streams regulated is very likely to go down.  Field presence
 ultimately educate individuals about water laws.  Increased litigation reduces the time some watermasters spend in the field.
 For this KPM, a regulatory action includes any action that causes a change in use, a change in maintenance, or a field inspection that confirms no change is needed to comply with the water right,
 statute, or order of the Department.  Watermasters enter data annually into a Surface Water Summary database that includes each stream regulated, the number of regulatory actions taken,
+actual target
 starting and ending dates of regulation, earliest priority date regulated, and the primary reason for regulation.  Informational reports are presented to the Water Resources Commission with detailed
 information by watermaster district and stream.  Copies of these reports are made available on the agency website under Commission Staff Reports.  The Department is working on modernizing the
 database and increasing the data tracked to improve reporting, which may result in a request for a KPM change in the future. The data do not currently include groundwater regulatory actions.
@@ -275,6 +292,7 @@ Factors Affecting Results
 The Department faces challenges in ensuring that it has a sufficient number of hydrographers and hydrographic technicians to provide quality assurance of the data and to maintain the statewide
 gage network.  Since 2013, the Legislature has provided funding for the installation of additional stream gages, however, this funding resource was reduced by 20 percent during the 2017
 Legislative Session.
+actual target
 KPM #5
 ASSESSING GROUND WATER RESOURCES
 - Percent change from 2001 in the number of wells routinely monitored to assess ground water resources.
@@ -315,6 +333,7 @@ related data to the public via the
 Groundwater Information System
 database and web interface.
 Factors Affecting Results
+actual target
 Since 2013, the Legislature has included funding for dedicated observation wells in the Department's budget, though the observation well funds were reduced 2017. With the exception of the 22
 new observation wells drilled by the Department since 2013, the state observation wells monitored by the Department were installed by private and other public entities. Long-term access to wells is
 commonly an issue, as the Department must rely on well owners for access to the wells. As property changes hands, some owners discontinue their participation in the network, or wells fall into
@@ -356,6 +375,7 @@ All but one of the datasets included in KPM 6 have been made available. The Depa
 the public (except the one); (2) the list of data and data applications are ever evolving, meaning that having a static list is less meaningful (the goal is always moving); and (3) the KPM does not
 address whether we have made improvements to existing databases that make them more user friendly.  The agency is not proposing a new KPM at this time because we are undertaking a
 Strategic Planning process.  Once that is completed, the agency will be looking at new metrics that align with the identified agency priorities.
+actual target
 KPM #7
 EQUIP CITIZENS WITH INFORMATION
 - Number of times water management related data was accessed through the WRD's Internet site.
@@ -379,6 +399,7 @@ Target
 2.25
 2.25
 2.75
+3
 TBD
 How Are We Doing
 We continue to increase the number of hits on our website with the applications selected for monitoring.  For the 2018 reporting period, containing data from July 1, 2017 to June 30, 2018, the
@@ -388,6 +409,7 @@ The Department collects information from computer system logs to determine the n
 availability, water rights, and the document vault.  Every attempt is made to identify and count each unique transaction; for example, web bot hits and page navigation hits are removed. There have
 been a number of new web applications that have been released, but are not monitored in this KPM to ensure continuity and parity with historical information.  The Department launched an updated
 website in September 2018, which may affect results in future years as users get accustomed to the new format.
+actual target
 KPM #8
 NUMBER OF SIGNIFICANT DIVERSIONS WITH MEASUREMENT DEVICES INSTALLED
 - To fully implement the Water Resources Commission's 2000 Water Measurement Strategy
@@ -402,6 +424,7 @@ Report Year
 2020
 Number of Significant Diversions with Measurement Devices Installed
 Actual
+995
 1,037
 1,059
 No Data
@@ -426,6 +449,7 @@ directly related to time spent by Department field staff, primarily watermasters
 monitored by this KPM, the number of devices installed under this KPM will decline reflecting the fewer staff working on it.  This KPM does not account for all of the measuring devices installed
 annually as a result of Department actions, as the significant points of diversion are a subset.  The Department is working on a new plan for increasing water use measurement, which may result in
 proposed changes to this KPM in the future to more broadly reflect the work of the agency on water use measurement.
+actual target
 KPM #9
 PROMOTE EFFICIENCY IN WATER MANAGEMENT AND CONSERVATION PLAN REVIEWS
 - Percent of water management and conservation plans that received a preliminary review within
@@ -467,6 +491,7 @@ plans.  Tools and information to assist in the preparation of agricultural and m
 released an updated version of the Municipal Water Management and Conservation Plan Guidebook in March 2015 to provide better direction and guidance on elements that are consistently
 problematic or deficient in submitted plans.  In 2017, the Department began a water conservation awards program to recognize achievements in water conservation, including efforts undertaken as
 part of implementation of water management and conservation plans.  In 2018, the Department began a rulemaking to address some of the challenges faced by smaller water suppliers in
+actual target
 developing water management and conservation plans.  These recent efforts demonstrate the Department’s continued efforts to improve water management and conservation in the state.
 KPM #10
 PROMOTE EFFICIENCY IN WATER RIGHT APPLICATION PROCESSING
@@ -511,6 +536,7 @@ prior
 to the initial review to determine if the proposed well(s) will have an adverse impact on
 surface water.  The low value in the KPM for groundwater applications largely reflects the demands of other programs on the Groundwater Section, including 1) staff turnover, 2) steep learning
 curves for newer staff, 3) extensive involvement in legal challenges, particularly as a result of regulation in the Klamath Basin, 4) the increasing complexity of application reviews, including evaluation
+actual target
 of mitigation proposals, and 5) special projects (Mosier Well Repair Program, Harney Basin Study, etc.).
 KPM #11
 PROMOTE EFFICIENCY IN TRANSFER APPLICATION PROCESSING
@@ -549,6 +575,7 @@ friendly.  This resulted in fewer application deficiencies, which increases the 
 during the 2018 reporting period has resulted in delays in processing applications within 120 days.  As those positions are filled, the KPM percentage should increase.  Other factors affecting the
 KPM percentage during the 2018 reporting period are that the timelines for completion of Watermaster and Groundwater transfer reviews have lengthened due to workload challenges in those
 sections.
+actual target
 KPM #12
 PROMOTE EFFICIENCY IN FIELD STAFF REGULATORY ACTIVITIES
 - Number of places where water is legally taken out of stream and used (points of diversion) per FTE of field staff.
@@ -587,6 +614,7 @@ Factors Affecting Results
 The number of water rights administered per FTE increases when new water rights are issued, or in some instances, when water right transfers are completed. These increases drive up the number
 of POD's associated with each field staff FTE.  Conversely, if additional staffing capacity is added, the much needed field resources help lower this ratio.  The reporting cycle is the water year
 (October 1, 2017 to September 30, 2018).
+actual target
 KPM #13
 INCREASE WATER USE REPORTING
 - the percent of water users with an annual water-use reporting requirement that have submitted their reports to the Department.
@@ -622,6 +650,7 @@ required reports.  In 2008, the Program Coordinator position was re-authorized a
 again eliminated.  The percent of reports received subsequently ranged from 17 to 27 percent during the 2009-2012 water years.  Re-establishing the position in 2013 has allowed customers to
 receive reminders, technical assistance, and prompt customer service responses, which has again driven up the rate of compliance.  Agency staff continues to evaluate and improve the online
 reporting program and user interface, which helps customers who are trying to submit or use the data and may help the Department achieve additional increases in compliance.
+actual target
 KPM #14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent” in overall customer service, timeliness, accuracy,
@@ -713,6 +742,7 @@ Target
 85%
 TBD
 How Are We Doing
+actual target
 The Department saw improvements across all categories since the prior survey, with expertise seeing the largest increase.  The Department attributes this increase to a reduction in staff turnover,
 which was in part due to an increase in retirements.  The Department is also implementing a training program and onboarding program for staff, which will help new staff learn responsibilities more
 quickly.  Timeliness continues to be the greatest challenge for the agency, with 64 percent of respondents ranking this as good or excellent.  Some comments suggested that the Department needs

@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BLPCT_2025-09-30.pdf
 source_filename: APPR_BLPCT_2025-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 43f8d99fa065b0c96d1ed1e029409250c6427df0e8619a9578a5bef84420c932
+source_sha256: ff28288c0ac088be7d0af8651eeefd86c99bb08a023c96d5500f8470f7ac282b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,12 +64,16 @@ Reporting Year 2025
 Published: 9/30/2025 11:40:49 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 -
 Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Board Best Practices
 - Percent of total best practices met by the Board.
+3
 Timely Investigations - Percent of complaints presented to the Board within 180 days of receipt of complaint.
+4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Performance Summary
 Green
@@ -303,7 +307,17 @@ Report Year
 2025
 Efficient Application Processing
 Actual
+3
+2
+1
+2
+2
 Target
+15
+15
+5
+5
+5
 How Are We Doing
 The Board has surpassed its goal to take an average of no more than five calendar days to approve a completed licensure application.  The 2025 report, which reflects applications processed during
 the 2024 calendar year, shows an average of two days.  This is the same result as the 2024 report.

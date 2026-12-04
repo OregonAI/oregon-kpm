@@ -18,6 +18,7 @@ red
 green
 yellow
 KPM #1 LICENSE APPROPRIATELY - Number of Board-Issued license denials overturned upon appeal.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 Report Year 2022 2023 2024 2025 2026
 LICENSE APPROPRIATELY
@@ -35,6 +36,7 @@ Orders and Agreements Overturned on appeal     0 0 0 0 0
 Appeals Pending at Close of Fiscal Year 0 0 0 0 0
 In 2024, the Oregon Secretary of State Audits Division issued a report on equity in the OMB's disciplinary processes. The auditors did not find any evidence of inequity, but they recommended the
 OMB implement sanctioning guidelines and/or a sanction matrix to help reduce the risk of inconsistent and inequitable case decisions. In response, the OMB developed The OMB Disciplinary
+actual target
 Guidelines. The guidelines promote consistency in the Oregon Medical Board’s (OMB) case resolutions for failure to qualify for licensure. The guidelines are for reference only and are not binding on
 the OMB. The individual facts and unique circumstances of each case inform the ﬁnal outcome.
 This measure is associated with our strategic plan goal of efficiently managing licensure and renewal of licensure.
@@ -42,6 +44,7 @@ Factors Affecting Results
 The Board provides extensive due process to all applicants to ensure appropriate outcomes. The target is set at zero based on past history and the expectation that there will continue to be no
 successful appeals of our licensure decisions. The lower the results, the more successful we are at meeting this performance measure.
 KPM #2 DISCIPLINE APPROPRIATELY - Number of disciplinary actions overturned on appeal.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 Report Year 2022 2023 2024 2025 2026
 DISCIPLINE APPROPRIATELY
@@ -59,6 +62,7 @@ Orders and Agreements Upheld on appeal 2 1 1 0 0
 Orders and Agreements Overturned on appeal 0 0 0 0 0
 Orders and Agreements Withdrawn or Closed without Opinion/Judgement   1 1 0 0 0
 Appeals Pending at Close of Fiscal Year 3 1 0 0 0
+actual target
 In 2024, the Oregon Secretary of State Audits Division issued a report on equity in the OMB's disciplinary processes. The auditors did not find any evidence of inequity, but they recommended the
 OMB implement sanctioning guidelines and/or a sanction matrix to help reduce the risk of inconsistent and inequitable case decisions. In response, the OMB developed The OMB Disciplinary
 Guidelines. The guidelines promote consistency in the Oregon Medical Board’s (OMB) case resolutions for violations of the Medical Practice Act (ORS chapter 677) and other state and federal laws
@@ -70,6 +74,7 @@ The Board provides extensive due process to all applicants and licensees to ensu
 be no successful appeals of our disciplinary decisions. The lower the results, the more successful we are at meeting this performance measure.
 KPM #3 MONITOR LICENSEES WITH BOARD ORDERS AND CORRECTIVE ACTION AGREEMENTS - Percentage of licensees with Board Orders or Corrective Action Agreements who have a
 new Notice of Proposed Disciplinary Action within 5 years.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 Report Year 2022 2023 2024 2025 2026
 MONITOR LICENSEES WITH BOARD ORDERS AND CORRECTIVE ACTION AGREEMENTS
@@ -87,7 +92,9 @@ For fiscal year 2023, this measure replaced a similar previous measure, changing
 of Proposed Disciplinary Action to better measure recidivism. A Notice of Proposed Disciplinary Action is a legal document issued by the Board after a complaint is investigated when the Board
 believes a violation of the Medical Practice Act has occurred. The need for this subsequent disciplinary action, even if unrelated to prior disciplinary action, is considered recidivism. Data is not
 available for fiscal years prior to 2024.
+actual target
 KPM #4 RENEW LICENSES EFFICIENTLY - Average number of calendar days to process and mail a license renewal.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 Report Year 2022 2023 2024 2025 2026
 Average number of calendar days to process and mail a license renewal
@@ -103,8 +110,10 @@ The Board has exceeded the target since 2008. This measure is associated with ou
 Factors Affecting Results
 While operational efficiency is our goal, rushing licensure renewal--potentially compromising patient safety--is not. Preparing a thorough check of all information provided by renewing licensees is
 essential to ensuring the licensee meets state requirements and will continue to practice safely.
+actual target
 KPM #5 ASSESS CUSTOMER SATISFACTION WITH AGENCY SERVICES - Percent of customers rating satisfaction with the agency's customer service as "good" or "excellent" for: overall
 customer service, timeliness, accuracy, helpfulness, expertise, information availability.
+Data Collection Period: Jul 01 - Jun 30
 Report Year 2022 2023 2024 2025 2026
 Helpfulness
 Actual 89% 99% 99% 96% 98%
@@ -125,6 +134,7 @@ Accuracy
 Actual 87% 95% 96% 97% 98%
 Target 90% 90% 90% 90% 90%
 How Are We Doing
+actual target
 This measure demonstrates our applicants and licensees' level of satisfaction with the services we provide. We manage a continuous survey process that utilizes SurveyMonkey, an Internet survey
 tool. All survey data collected is 100% anonymous.
 The agency’s Management Council monitors the survey results on a continuous basis, and we use the feedback from our customers to improve our systems and processes. Our success is
@@ -135,6 +145,7 @@ We provide a survey to each new licensee, each licensee who renewed their licens
 for reporting purposes. Equal weighting is given to each response. Results for each individual group are retained by the agency and used at a management and team level.
 The higher the percentage, the higher our customers’ satisfaction with our services.
 KPM #6 BOARD BEST PRACTICES - Percent of total best practices met by the Board.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 Report Year 2022 2023 2024 2025 2026
 Percent of total best practices met by the Board
@@ -149,7 +160,9 @@ The Board has been able to meet the target since the measure was implemented in 
 Factors Affecting Results
 For consistency with the other health regulatory boards, the target changed to 100% beginning in fiscal year 2018. However, it should be noted that if the Oregon Medical Board were to have a
 dissenting Board member, we would not meet this target. The higher the percentage, the better the Board is doing at fulfilling governance best practices.
+actual target
 KPM #7 LICENSE EFFICIENTLY - Average number of calendar days from receipt of completed license application to issuance of license.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 Report Year 2022 2023 2024 2025 2026
 Average number of days to process an application for medical licensure
@@ -164,3 +177,4 @@ licensure.
 Factors Affecting Results
 While operating efficiency is our goal, rushing licensure for applicants, and possibly compromising patient safety, is not. Preparing a thorough check of all credentials provided by applicants is
 essential to making sure the applicant meets state requirements for providing medical care.
+actual target

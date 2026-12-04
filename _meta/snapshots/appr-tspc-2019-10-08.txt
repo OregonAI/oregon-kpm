@@ -4,11 +4,16 @@ Reporting Year 2019
 Published: 10/8/2019 10:14:03 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMAIL CUSTOMER SERVICE - Percent of emails responded to within 3 days.
+2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
+3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
+4
 PHONE CUSTOMER SERVICE - Percent of phone calls responded to that are not abandoned.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -65,6 +70,7 @@ the most common questions receive via electronic communications. As indicated in
 caused an increase in these inquiries. The loss of two limited duration Public Service Representatives at the end of the 2017-2019 biennium also contributed to a larger than expected electronic
 communications backlog.
 Email and Message queues are monitored by agency management and staff are appropriately directed to respond to the oldest communications first.
+actual target
 KPM #2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
 Data Collection Period: Jan 01
@@ -102,6 +108,7 @@ Program Completion Report was added in early July, meaning that applications for
 background check processing were resolved in early August, and production began to stabilize.
 Evaluators report that even though applicants are directed to a list of required items that must accompany each license type after submission, applicants wait to receive notice from TSPC about
 what else must be submitted. Nearly half of applications processed by evaluators require additional information from the applicant, even ten or more weeks after submission.
+actual target
 KPM #3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
@@ -136,12 +143,15 @@ Factors Affecting Results
 From January 2019, through June 2019, TSPC staffed three (3) full-time investigators and one (1) limited duration investigator to work cases. The limited duration investigator position was
 scheduled to end June 30, 2019. Because TSPC needed to clear the case load of the limited duration investigator prior to his departure, the limited duration investigator was tasked solely with
 working his caseload to completion before his departure. He was assigned no new or additional investigations during this time. The impact of his departure was multiple:
+1
 .
 The limited duration investigator was brought to TSPC in 2015 specifically to assist in reducing the backlog of pending TSPC investigations. By the nature of the position, his caseload
 consisted of cases which have been awaiting investigation longer than most. From January through June, the number of cases completed by the limited duration investigator increased and,
 because these were older cases being completed, the average completion rate of TSPC cases completed in 6 months was affected.
+2
 .
 With the limited duration investigator not receiving new cases from January through June of 2019, TSPC’s remaining three full-time investigators were the only investigators receiving new
+actual target
 investigations. The increase to their caseloads during this period was substantial, with multiple TSPC investigators carrying caseloads at or near 100 cases. High caseloads per investigator
 has negative impacts upon the completion rates of TSPC investigations.
 Since July of 2019, TSPC has been able move forward with expanded resources through the provisions of Senate Bill 155. TSPC has already increased the number of full time investigator’s on staff
@@ -180,6 +190,7 @@ access to account information required to answer phone calls and the call center
 prepare for the loss of the last Limited Duration PSR on June 30, the agency reduced the phone hours to 7:30 to 11am and 3 to 5pm. This gave staff time to execute other duties such as electronic
 communications responses and document entry. In July and August, issues with the OpenScape Call Center software upgrade also prevented staff from taking calls. The agency’s phone availability
 remains at the reduced hours.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy,
@@ -215,3 +226,4 @@ With the implementation of eLicensing Version 2.0 in April 2019, educators submi
 KPM. The database administrator (NIC USA) has not given agency staff the ability to customize messages sent at the time a license is issued. Prior to launch, a new link was included with the notice
 that a license was issued with an invitation to complete the survey. Of approximately 1700 licenses issued each month, the agency would receive approximately 250 responses to the survey, for a
 15% response rate. The agency is exploring additional ways to measure overall customer service satisfaction, with emphasis on the agency as a whole rather than only on applicants and licensees.
+actual target

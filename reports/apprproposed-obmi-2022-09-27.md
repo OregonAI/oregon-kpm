@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OBMI_2022-09
 source_filename: APPRProposed_OBMI_2022-09-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: ace85e3ccf5578f4e507ee002ee22085852ee15f9d3ec23f86ccc802ef7d35bd
+source_sha256: 2c04fd309ff49348c3cca1f12e89b37e30894b9d5c8b28e89a53178e9ec332fa
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2022
 Published: 9/27/2022 11:42:31 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY LICENSURE
 - Percent of initial and renewal license and limited permit applications from qualified applicants that are processed within 5 business days.
+2
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 DISCIPLINE RESOLUTION
 - Percentage and number of complaints resolved by means other than from formal administrative hearings within a year.
+5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Proposal
@@ -125,6 +130,7 @@ For initial license applications, we must submit fingerprints to the Oregon Stat
 fingerprints (electronically) to the OSP. The OSP turn-around time for results can take an average of fourteen days and during these past two years, turn around time was a month or more in many
 cases. We accomodated by passing an Administrative rule that provided an expedited process. Results are delivered electronically through a web-based program. For initial licenses, the Board's
 application process effectively begins not when we receive the application, but when we receive the background check from the OSP.
+actual target
 KPM #2
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
@@ -150,6 +156,7 @@ Target
 How Are We Doing
 The OBMI went live with a new database in 2021 that is increasing our productivity and decreasing our licensure process time. All licensure procedures are completed without paper and fully on line.
 Factors Affecting Results
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -223,6 +230,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 As of January 1, 2021, OBMI instituted a new and completely online Self-Service Portal. While this new system is working very efficiently, there were a few IT problems that have caused some
 applicants delays and application issues; however all of those problems have been resolved. We have detailed information on our website on how to navigate the Portal and all renewal applicants are
 sent multiple automated renewal email reminders.
@@ -255,6 +263,7 @@ How Are We Doing
 99% of all complaint/disciplinary cases have been resolved through negotiation. Two cases were appealed. One was settled through an Administrative Law Judge hearing and the other was resolved
 through negotiation.
 Factors Affecting Results
+actual target
 KPM #5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -279,3 +288,4 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target

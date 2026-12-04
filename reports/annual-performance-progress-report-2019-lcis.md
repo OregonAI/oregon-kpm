@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/Annual%20Performance%20Pr
 source_filename: Annual Performance Progress Report - 2019 (LCIS).pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: acda3ea0b099efd81f36aa3d830e60c28ed39ab441947999f5a28c53271e3405
+source_sha256: 2ff6cf8feedfe595fdf264d3885c0ae608e0e1810d02b5b1c5c8a6c910d40b68
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,8 +64,10 @@ Reporting Year 2019
 Published: 9/27/2019 11:09:02 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION
 - Percentage of respondents to customer satisfaction survey who rank the Commission on Indian Services overall performance very good to excellent.
+2
 Best Practices Percentage of total best practices met by the Legislative Commission on Indian Services -
 Performance Summary
 Green

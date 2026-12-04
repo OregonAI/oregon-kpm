@@ -4,7 +4,9 @@ Reporting Year 2016
 Published: 9/12/2016 10:35:00 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agencys customer service as good or excellent: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 GRANT ADMINISTRATION -
 Percentage of CJC administered grant programs that meet or exceed 75% or more of the grant requirements (i.e. individuals served, services delivered, etc) contained in their grant applications.
 Green

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMCB_2017.pdf
 source_filename: APPR_OMCB_2017.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 9f1baa4f000795fab75be6646a04da3cdf74c2d5d4768f97c14b4c4a6339c91c
+source_sha256: 7a072803414d1045e303765a44e2c11d3bebe244044b57ca1411e819cbe440f6
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,16 @@ Reporting Year 2017
 Published: 10/2/2017 12:19:39 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -118,6 +122,7 @@ and most varied license type, have proven somewhat challenging in receiving requ
 been working to streamline the process and assist the often volunteer cemetery staff in complying with the records requests.
 Also, as noted above, due to needing to staff other priorities related to investigations and related inspections, we were short-staffed for standard inspections.  These drivers have passed and
 inspections will return to full capacity.  We are also implementing strategies to close the inspection gap, to make up lost ground in our per year inspection rate.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -148,6 +153,7 @@ On target.
 Factors Affecting Results
 Board staff has been focused on maintaining the progress on this metric, and further solidify the changes made to operations and procedures that were determined to have been negatively
 impacting our ability to bring case reports to the board within the metric period.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -239,6 +245,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Data not yet available.
 Factors Affecting Results
 The Board has previously identified the need to change the collection mechanism for the customer service survey, which has increasingly seen lower and lower response rates, thereby undermining
@@ -277,3 +284,4 @@ On target.
 Factors Affecting Results
 The board reviews the best practice criteria at every meeting so as to have an on-going awareness of the criteria and board performance; this also allows the board to take corrective action if
 needed, or otherwise serve as a reminder at every meeting as to what should be considered and monitored to assure effective board practice.
+actual target

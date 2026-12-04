@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMCB_2020.pdf
 source_filename: APPR_OMCB_2020.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 896de5de0a158224da672cd4a5615ed13b8a5faa6682ae1971bc326c30ebee92
+source_sha256: 0e444455dcfce883575134d89903b5ece142a0d4148a0c3d2d02122cc09d198b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2020
 Published: 10/2/2020 8:55:12 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Performance Summary
 Green
@@ -124,6 +129,7 @@ negatively and significantly impacted our agency's operations, especially inspec
 ability to physically inspect other licensed facilities.
 In recent months, our agency has adjusted to the limitations created by the pandemic by implementing protocols for conducting virtual inspections that will allow us to continue to work and strive
 towards meeting our statutory mandate, while fully complying with all of the state-wide restrictions.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -156,6 +162,7 @@ expected to remain at 100%.
 Factors Affecting Results
 There has been a recent increase in licensing actions, which may impact these results in the future. Our Investigator is also responsible for conducting background investigations for certain license
 applications. This increase in demand may cause the time available for case investigations to be reduced.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
@@ -247,6 +254,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Although we are unable to provide data for the period of January 1, 2019 through December 31, 2019 - for reasons described below - we have updated our customer service survey and have a
 specific strategic plan for implementation. The updated customer service survey is now available on our website and the survey link is currently included in all staff's signature lines. The next step is to
 provide an opportunity for individuals who have filed a complaint to complete the survey as well as licensees whose facilities have been recently inspected. We will also publicize the existence of the
@@ -286,6 +294,7 @@ be effectively addressing any questions and/or issues/concerns that Board Member
 Factors Affecting Results
 By reviewing the Best Practices Self-Assessment Evaluation during each board meeting, all questions/issues/concerns are being properly and sufficiently addressed in a timely manner to ensure that
 all Board Members can clearly understand and identify the agency's expectations and determine if these expectations are being met.
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Data Collection Period: Jan 01
@@ -315,3 +324,4 @@ Between January 1, 2019 and January 1, 2020, OMCB opened 57 cases. From these, e
 Factors Affecting Results
 The eight cases that were not closed within nine months are cases currently in the midst of the Notice and Order process. Due process, outside the control of our agency, can sometimes delay the
 closure of some cases.
+actual target

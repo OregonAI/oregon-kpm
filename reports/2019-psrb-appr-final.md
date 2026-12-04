@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/2019%20PSRB%20APPR%20Fina
 source_filename: 2019 PSRB APPR Final.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: cd985440aaa78dddc83e4adf91e7dfffb7e6226fa769656a3684bd27cb69c00d
+source_sha256: 80f5c73baaa61915b493fc66fc18b06c10a6d634a1ed16f30fc4a097b8c644fd
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2019
 Published: 10/2/2019 4:35:56 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECIDIVISM RATE
 - Percentage of clients on conditional release per year convicted of a new felony or misdemeanor.
+2
 TIMELINESS OF HEARINGS
 - Percentage of hearings scheduled within statutory timeframes.
+3
 MAINTENANCE OF RELEASED CLIENTS
 - Percentage of conditional releases maintained in community per month.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary

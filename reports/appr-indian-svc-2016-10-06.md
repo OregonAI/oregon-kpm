@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_INDIAN%20SVC_2016-10
 source_filename: APPR_INDIAN SVC_2016-10-06.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 76ef93e1029e5ddc73bfa605904ddfe446b0a15e837d3eee4f6a9fc9ff722931
+source_sha256: a5cfe540d4cfbb6355aef27103d91f7a7d84d8e2492a8dc16d26c8d14dcdc70a
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,8 +64,10 @@ Reporting Year 2016
 Published: 10/6/2016 9:47:51 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION
 - Percentage of respondents to customer satisfaction survey who rank the Commission on Indian Services overall performance very good to excellent.
+2
 Best Practices Percentage of total best practices met by the Legislative Commission on Indian Services -
 Green
 Yellow

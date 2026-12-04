@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMCB_2021.pdf
 source_filename: APPR_OMCB_2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8b3917b139f24706779374cdf17587c61003b11724bd9a1ac3f5ada9d89c3865
+source_sha256: 00f7ee17917a481f13618103090ae2a2cfd3e0c49ebb76f2cef591a6faa18784
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2021
 Published: 10/1/2021 1:39:01 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Performance Summary
 Green
@@ -121,6 +126,7 @@ increased significantly: 61% from last year – 31% for 2020 to 92% for 2021.
 During 2020, our agency implemented protocols for conducting virtual inspections, which allowed our inspectors to continue to work and strive towards meeting our statutory mandate, while fully
 complying with all of the statewide and public health restrictions.
 This transition from on-site inspections to virtual ones allowed our agency to make significant progress towards satisfying the requirement for facility inspections.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -150,6 +156,7 @@ How Are We Doing
 For the reporting period of July 1, 2020 through June 30, 2021, our agency opened 31 cases. All investigative reports were completed within 6 months of each complaint, resulting in a rate of 100%.
 Factors Affecting Results
 Our agency has maintained a 100% report rate for the last 7 years.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
@@ -223,6 +230,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 For last year's reporting period, our agency was unable to provide any data since we had recently transitioned to a different website management system, which unfortunately deactivated our customer
 service survey. During this reporting period (specifically, September 2020), our agency posted an updated web-based customer survey. A link to the survey is located on the home page of our
 agency's website & is also included in all staff's signature lines.
@@ -269,6 +277,7 @@ include DAS Shared Financial Services, the Board Officers, and the agency's Exec
 and become more familiar with the financial documents that are provided during the year. Once the training session has concluded and the Board Officers are more knowledgeable about the
 documents, the Board Officers will work with the Executive Director to determine how these financial documents will be presented during future board meetings to ensure that all Board Members are
 aware of the agency's financials and eventually understand them better.
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Data Collection Period: Jan 01
@@ -296,3 +305,4 @@ investigations has significantly reduced the time available for assisting with c
 with the State Office of Emergency Management as well as performing the essential duties/responsibilities of the currently vacant Indigent Disposition Program (IDP) Administrator. Both of these
 significant roles have negatively impacted the ability to close certain cases within the designated period of time. It is also important to mention that our agency's counsel is working with us on some of
 the open cases that require additional legal advisement and expertise.
+actual target

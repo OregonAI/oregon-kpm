@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_RACING_2016-10-28.pd
 source_filename: APPR_RACING_2016-10-28.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b92aa6bc0308e8655bc7ac6520a0dbe1b9bfccb71f3f395ea6fd188dba90c62b
+source_sha256: 3a89f354738082713f120f70d36d5532e6405458e192576f9480a2462c37a534
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,9 +63,13 @@ Reporting Year 2016
 Published: 10/28/2016 9:45:15 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of horses euthanized by the Oregon Racing Commission veterinarian due to catastrophic injury occuring during racing per every 1,000 starters.
+2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
+3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -115,6 +119,7 @@ Oregon is below the national average on the number of horses euthanized per 1,00
 Factors Affecting Results
 There are a variety of factors that can influence catastrophic race horse injuries. These factors include: conditions of the race horse, training methodology, race track surface, medications, racing
 shoes and racing accidents.
+actual target
 KPM #2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
 Data Collection Period: Jun 30
@@ -127,7 +132,17 @@ Report Year
 2016
 ORC KPM #2
 Actual
+100
+100
+100
+100
+50
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The ORC Licensing Office is issuing licenses at the benchmark level.
 Factors Affecting Results
@@ -135,6 +150,7 @@ The staffing model has changed from 3 to 2 full time employees providing licensi
 Workload for staff changes depending on the racing schedule and applicants with extensive backgrounds take, understandably, more time.
 Additionally, efficiencies were made in allocation of staff time that allowed additional, dedicated staff hours for assisting with license processing.  Also, cross-training of staff has occurred to provide
 better coverage for our licensees.
+actual target
 KPM #3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
 availability of information.
@@ -225,6 +241,7 @@ Target
 75%
 75%
 How Are We Doing
+actual target
 Due to changes in our processes, we are now exceeding our target.  Our primary success continues to be hinged upon collaboration with our stakeholders.  We constantly reach-out to, and work
 with, the Oregon Horsemen’s Benevolent and Protective Association, Inc. (OHBPA), Oregon Thoroughbred Owners and Breeders Association (OTOBA), Oregon Quarter Horse Racing Association
 (OQHRA) and the Advanced Deposit Wagering (ADW) companies in our efforts.  Those efforts include setting policy through our administrative rules process. Cross-training of staff for better
@@ -259,3 +276,4 @@ How Are We Doing
 All best practices for fiscal year 2015 were met.
 Factors Affecting Results
 The best practices are now a part of the Commissioners’ oversight of the staff and Commission’s work.
+actual target

@@ -4,19 +4,25 @@ Reporting Year 2026
 Published: 10/1/2026 6:34:21 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon Public Employees Retirement Fund Net Performance - Historical 20-year Net Performance compared to target returns.
 2A
 Oregon Short-Term Fund Expenses - Biennial asset management fee charged against Oregon Short-Term Fund assets for Treasury operations compared to peer group.
 2B
 Oregon Short-Term Fund Performance - Annual performance of the Oregon Short-Term Fund compared to benchmark rates.
+3
 Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
+4
 Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
+5
 Percentage of eligible Oregonians with a College Savings Account - The total number of 529 college savings accounts as a percentage of the total eligible population in Oregon compared to the national average.
 6A
 Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
 6B
 Unclaimed Property Claim Response Time - Average number of days to respond to Unclaimed Property claims as compared to statutory maximum.
+7
 Adherence to Board Best Practices - Percent of total best practices met by the Oregon 529 Savings Board and Oregon Retirement Savings Board.
+8
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -71,6 +77,7 @@ Investment results over the two decades ending December 31, 2025 reflect a serie
 working through the aftermath of the early-2000s technology bust, a recovery that was aided considerably by China's deepening integration into global trade and manufacturing. That expansion gave
 way to the 2008 Global Financial Crisis, the sharpest drawdown of the window, followed by a long recovery. The decade that followed was defined by an unusually persistent U.S. equity bull market,
 with U.S. Information Technology stocks representing much of the gains— a run that continued almost uninterrupted even through the 2020 pandemic shock.
+actual target
 Interest rates traced their own arc across the period. The U.S. 10-Year Treasury yield started the century at 6.68%, ground steadily lower over the following two decades, and bottomed near 0.55%
 during the depths of the 2020 pandemic response. From there the path reversed sharply: post-pandemic supply chain disruption and the economic shock of Russia's invasion of Ukraine pushed
 inflation to multi-decade highs, and the Federal Reserve responded by lifting the Federal Funds target range above 4% by the end of 2022 — a striking move after nearly ten years spent below 1%.
@@ -127,6 +134,7 @@ The goal of KPM #2A is to provide investment and banking services that are cost-
 cash management services to state agencies and local governments. As of June 30, 2026, OSTF had an annual management fee of 0.052% compared to the current Lipper Money Market Peer Group
 Median of 0.182% (and compared to the 0.180% Target established in the 2025 legislative session).
 Factors Affecting Results
+actual target
 The Oregon Short Term Fund is operated not-for-profit and as such provides services at a lower cost than external, for-profit commercial enterprises. As the fee for OSTF is set by statute and the
 Lipper Money Market Peer Group Median remains relatively stable from year to year, we expect the fee differential to remain stable.
 KPM #2B
@@ -164,6 +172,7 @@ Factors Affecting Results
 Fund investments with original maturities greater than three months are marked-to-market monthly; therefore, interest rate and credit risks affect OSTF investment performance. On February 27, 2026,
 the United States and Israel invaded Iran resulting in extreme volatility across the capital markets, especially in the oil and commodities markets. In addition, Kevin Warsh began his tenure as the
 Chairman of the Federal Reserve in May 2026 which has also fueled volatility in the rates markets. The OSTF paid rate will broadly follow the general direction of the Fed Funds rate.
+actual target
 KPM #3
 Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
 Data Collection Period: Jul 01
@@ -202,6 +211,7 @@ Factors Affecting Results
 Several factors impact governments’ investment decisions, including budget size, cash flow needs, moneys available for investment, financial goals and priorities, and risk tolerance. Participation in
 the pool also can be impacted by governments’ satisfaction with Treasury services. Treasury’s strategy is to offer an attractive short-term investment option with a strong emphasis on customer service
 and a competitive rate of return.
+actual target
 KPM #4
 Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
 Data Collection Period: Jul 01
@@ -239,6 +249,7 @@ municipal bond yields began at relatively elevated levels amid strong economic g
 stabilized, municipal demand strengthened, and substantial investor inflows absorbed the elevated supply of debt.
 Treasury's KPM #4 for the Debt Management Division (DMD) is a duration weighted average of the all-in interest cost (yield to maturity of the bonds issued factoring in 1) premium received on
 issuance of higher coupon bonds, the cost of issuing the debt, and the fees paid to underwriters) for all tax-exempt general obligation bonds issued by State agencies for the State capital programs
+actual target
 and subject to the Bond Bill in effect. For FY 2026, the State issued approximately $940 million in tax-exempt general obligation bonds for State agencies for a consolidated all-in interest cost 4.13%
 and an aggregate average life of 9.89% years.
 KPM #5
@@ -279,6 +290,7 @@ sake of consistency, we are using that same methodology here. It may be more inf
 already spent down their accounts. For reference, the percentage of Oregonians under 18 with an Embark or MFS account was 14.3% as of June 30, 2026.
 Factors Affecting Results
 The economy, financial markets, Oregon’s population dynamics, and Oregonians’ confidence in their financial security can affect overall results.
+actual target
 KPM #6A
 Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
 Data Collection Period: Jul 01
@@ -317,6 +329,7 @@ As the claim period is based on the last five years, there are multiple reportin
 Outsourcing call functions.
 OST outsourced its call services in 2022 to a private contractor, which allowed each staff member more capacity for claims approval. This lead to an immediate
 improvement in the KPM compared to previous years but was not enough to meet the target.
+actual target
 Modest staffing gains.
 Historically, the program has been understaffed. OST was able to add 1 FTE dedicated to claims approval in the fall of 2021. Once the person was trained and able to operate
 at full capacity, our overall claims output increased. For example, the overall funds returned to owners grew from $35 million in FY2022 to more than $66 million in FY2026. OST requested additional
@@ -340,7 +353,17 @@ Report Year
 2026
 Unclaimed Property Claims
 Actual
+316
+192
+128
+172
+196
 Target
+120
+120
+120
+120
+120
 How Are We Doing
 The Unclaimed Property program aims to respond to claims within 120 days of receipt, as established in ORS 98.402. During FY2026, the average response timeline was around 196 days, which is
 significantly higher than the 120-day standard set in statute and 14% higher than in FY2025. At the beginning of July 2025, nearly 12,000 claims were overdue. By April 2026, that number was still
@@ -356,6 +379,7 @@ increase in reported property drives a corresponding increase in claims needed t
 incoming property continues to translate into more claims than current capacity allows.
 Insufficient staffing levels.
 Property receipts growth in the last 5 years saw a 262% increase. Claims processing staff levels haven’t kept up – there were 5 claims processing staff in FY2020 and 7
+actual target
 claims processing staff in FY2026, which is a14% increase. We have pursued multiple strategies to increase productivity. OST outsourced its customer call function in FY2022, which immediately
 expanded staff capacity for processing and approving claims. We also redesigned the claims process to reduce inefficiencies, added data matching technology, and incorporated automation through
 Checks Without Claims. Because claims approval is complex and carries a heightened fraud risk, specialized staff are essential to ensure accuracy, mitigate risk, and improve customer service,
@@ -409,49 +433,60 @@ The results for 2026 broken down by Board and Best Practice were as follows:
  #
 Best Practice
 ORSB
+529
 Average
 Meets
+actual target
+1
 The Board is updated on a regular basis
 4.5
 4.6
 4.6
 Yes
+2
 The Board's mission and high-level goals
 are current and applicable
 4.5
 4.8
 4.7
 Yes
+3
 The Board reviews the Quarterly Data Performance Report
 4.5
 4.8
 4.7
 Yes
+4
 The Board is informed of rule and policy-making activities
 4.5
 4.8
 4.7
 Yes
+5
 The Board is presented the plans' annual audit
 4.3
 4.6
 4.5
 Yes
+6
 The Board reviews key investment information
 4.7
 4.8
 4.7
 Yes
+7
 The Board members attend appropriate training sessions
 4.3
 4.6
 4.5
 Yes
+8
 The Board reviews best practices
 4.3
 4.6
 4.5
 Yes
+9
 Board meeting materials are available one week prior
 to the meeting
 4.7
@@ -520,6 +555,7 @@ Target
 100%
 100%
 How Are We Doing
+actual target
 The goal of KPM 8 is to maintain a high level of customer satisfaction. Targets have been established at the 100% level in all categories. While this may not be possible, the target offers stretch goals
 for the agency.
 Treasury is preparing to administer the customer satisfaction survey for the 2026 reporting period, and this section will be updated upon completion and submitted in this report before December 31,

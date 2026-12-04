@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/BOLI%202016%20APPR.pdf
 source_filename: BOLI 2016 APPR.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: f87d35b9f4990d70aec24bb7b68b365145b695cdd2e3684cfae67bfa976b2b9d
+source_sha256: 14a9136bed12a3804a8f156420a24abf4bc13560fbec9985190f1cc4cd16cd0b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,30 @@ Reporting Year 2016
 Published: 8/9/2016 10:19:22 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Timely Processing of Civil Rights Complaints
 - Percentage of target met for timely: intake, completion of perfected charge, initial interview and investigation (composite measure).
+3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
+4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
+5
 WHD - Percentage of PWR investigations completed within 90 days.
+6
 ATD - Number of apprentices receiving journey level certificates.
+7
 ATD - Number of newly registered apprentices.
+8
 Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
+9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
+10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
+11
 Prevailing Wage Rate Pre-determinations
 - Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
 Green
@@ -105,43 +116,84 @@ Metric
 2016
 Overall
 Actual
+100
+100
+95
+89
+91
 Target
+100
+100
+100
+100
+100
 Accuracy
 Actual
 No Data
 No Data
 No Data
 No Data
+95
 Target
+100
+100
+100
+100
+100
 Availability of Information
 Actual
 No Data
 No Data
 No Data
 No Data
+89
 Target
+100
+100
+100
+100
+100
 Expertise
 Actual
 No Data
 No Data
 No Data
 No Data
+94
 Target
+100
+100
+100
+100
+100
 Helpfulness
 Actual
 No Data
 No Data
 No Data
 No Data
+90
 Target
+100
+100
+100
+100
+100
 Timeliness
 Actual
 No Data
 No Data
 No Data
 No Data
+94
 Target
+100
+100
+100
+100
+100
 How Are We Doing
+actual target
 The Technical Assistance for Employers program consistently receives high ratings from customers.
 Factors Affecting Results
 Negative comments from survey participants include dissatisfaction with new laws, not being able to receive legal advice from Technical Assistance, paying for training, and the rulemaking process.
@@ -178,6 +230,7 @@ Increased staff in the CRD's Intake Unit greatly improved its performance for fi
 to draft charges more efficiently and with greater accuracy. The division met or exceeded its KPM for both FY 2015 and FY 2016.
 Significant staff turnover in the division's investigative staff contributed to the performance dip in its case completion KPM. The division is committed to increasing performance in this area for 2017-
 19.
+actual target
 KPM #3
 Timely Processing of Wage and Hour Complaints - Percentage of target met for timely: intake and jurisdiction determination; demand letter, investigation: Composite measure.
 Data Collection Period: Jul 01
@@ -209,6 +262,7 @@ Factors Affecting Results
 The single most critical factor in the division's wage claim performance is the availability of trained staff to process and investigate wage claims. In order to resolve wage claims efficiently and
 expediently, the division requires adequate compliance resources to retain compliance staff and maintain service levels. Over the last few years, the division has received an average of 1,600 wage
 claims per year and has recovered an average of $1.7 million in back wages per year.
+actual target
 KPM #4
 WHD
 - Percentage of WSF claims processed within fewer than 30 days.
@@ -226,7 +280,13 @@ Actual
 86.80
 86.70
 89.70
+87
 Target
+75
+75
+75
+75
+80
 How Are We Doing
 The division was successful in exceeding its goal of processing 80% of Wage Security Fund claims within 30 days in FY 2015-2016 by processing 87% of claims received in this period of time; 94%
 of Wage Security Fund claims were procesed within 45 days.
@@ -234,6 +294,7 @@ Factors Affecting Results
 Workload is difficult to predict since it is based on the rate and scale of business closures, and it is often difficult to obtain needed documentation from businesses that have abruptly closed or
 declared bankruptcy. In addition, investigators who process and investigate Wage Security Fund claims are also responsible for investigating other types of cliams so that the volume of these other
 claims in the system and investigator caseloads affect the division's Wage Security Fund claim processing performance.
+actual target
 KPM #5
 WHD - Percentage of PWR investigations completed within 90 days.
 Data Collection Period: Jul 01
@@ -250,13 +311,20 @@ Actual
 53.50
 57.50
 47.20
+54
 Target
+55
+64
+64
+64
+65
 How Are We Doing
 While the scope and complexity of prevailing wage investigations makes it difficult for the division to meets its goal of completing 64% of such cases within 90 days, more than half of the
 investigations are completed within the targeted period.
 Factors Affecting Results
 Prevailing wage investigations typically involve a lengthy examination of payroll records for work performed by contractors on public works projects. The time required to obtain such documents,
 carefully review them, and resolve any wage issues discovered during the investigation contributes to the division's difficulty in meeting its goal of completing 64% of its investigations within 90 days.
+actual target
 KPM #6
 ATD - Number of apprentices receiving journey level certificates.
 Data Collection Period: Jul 01
@@ -271,6 +339,9 @@ Apprenticeship and Training Division: Number of Apprentices Receiving Journey Le
 Actual
 1,272
 1,189
+860
+805
+973
 Target
 1,160
 1,280
@@ -290,6 +361,7 @@ increase, as anticipated, resulting from the gradual increase in the number of n
 new registrations over the past 30 months and the increasing availability of work hours for apprentices, ATD expects another incremental increase  in the number of apprentices receiving journey
 level certificates in FY 2017,  but does not believe that completions will reach the target level of 1,2000 individuals receiving journey certificates until 2017, when  a substantial number of
 apprentices who registered with programs during the economic recovery compete or should be close to completing their programs.
+actual target
 KPM #7
 ATD - Number of newly registered apprentices.
 Data Collection Period: Jul 01
@@ -323,6 +395,7 @@ ATD registered 2,997 new apprentices in FY 2016, exceeding its target of 2,200. 
 continue to grow for at least another year although new registrations in this industry may stagnate to some degree as the large number of recently registered apprentices make their way through
 their programs. ATD hopes to offset any deterioration in construction industry registrations with an increase in new apprentices from the manufacturing sector resulting from its efforts in
 collaboration with the Employment Department and the broader state workforce system.
+actual target
 KPM #8
 Apprenticeship Participation - Percentage of new apprenticeship participants who are minorities.
 Data Collection Period: Jul 01
@@ -353,6 +426,7 @@ Factors Affecting Results
 Much of the increase in this area represents natural demographic changes and the result of staff efforts to provide technical assistance to apprenticeship programs on strategies for recruiting and
 retaining minorities. ATD expects to expend greater effort on working with programs to retain ethnic minorities in their program through completion while shifting some resources to providing
 technical assistance to apprenticeship committees to increase the participation rate of women in registered programs.
+actual target
 KPM #9
 Administrative Prosecution Unit (APU) - Percentage of cases scheduled for hearing within 30 days of assignment to APU.
 Data Collection Period: Jul 01
@@ -368,15 +442,20 @@ Actual
 No Data
 No Data
 No Data
+85
+98
 Target
 TBD
 TBD
 TBD
+75
+75
 How Are We Doing
 The Administrative Prosecution Unit (APU) is generally able to meet its performance target.
 Factors Affecting Results
 The main factor that can affect the unit's ability to meet its KPM is the overall caseload of the unit. Case docketing meetings are most efficient when all of the agency's prosecutors can be present to
 discuss work management and calendaring. When the overall caseload is particularly high, prosecutors may not be available, and the timely docketing of cases is more difficult.
+actual target
 KPM #10
 TA - Percentage of employer technical assistance calls or emails returned no later than the next business day.
 Data Collection Period: Jul 01
@@ -407,6 +486,7 @@ Factors Affecting Results
 Due to the volume of employer inquiries, Technical Assistance staff do not have sufficient time to focus on other activities. The projects that generate revenue, such as writing handbooks,
 developing new training materials, and conducting seminars, often are delayed due to the immediate need to respond to employer questions. The addition of a limited duration Training and
 Development Specialist for Oregon Sick Time ensured employer calls were answered the same day.
+actual target
 KPM #11
 Prevailing Wage Rate Pre-determinations
 - Response time for requests by public agencies concerning potential coverage of projects under state Prevailing Wage laws.
@@ -420,10 +500,20 @@ Metric
 2016
 Wage and Hour Division: Percentage of PWR Predeterminations Processed within 15 days
 Actual
+100
+100
+100
+100
 97.10
 Target
+75
+92
+92
+92
+92
 How Are We Doing
 The division has prioritized its processing of prevailing wage determination requests. As a result, the division has consistently exceeded its target of issuing determinations within 15 days, issuing
 determinations nearly 100% of the time within this period.
 Factors Affecting Results
 Maintaining a sufficient number of experienced staff persons with knowledge of the prevailing wage regulations has enabled the division to efficiently and expeditiously issue project determinations.
+actual target

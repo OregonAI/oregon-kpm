@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LTCO_2026.pdf
 source_filename: APPR_LTCO_2026.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: db7ceff500229b4507ebd9c2fc62401462486e24410b8a6ca718eb432ca611ff
+source_sha256: 8c36893ea968dcbf4b7a49caa1c7dc7e3da72e27092f11c4e7549933fa775eb2
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -80,6 +80,7 @@ Performance Summary                                                             
 = Target to -5%                                 = Target -5% to -15%                                    = Target > -15%
 Summary Stats:                                                                                                                         18.18%                                                0%                                                   81.82%
 KPM #1            Average initial response time, measured in business days, to LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                       2022                         2023                         2024                         2025                         2026
@@ -97,6 +98,7 @@ significantly. The LTCO program has historically assigned one of the 10 Deputy S
 business hours. This long-standing practice has ensured that LTCO has a high level of expertise initially responding to complaint calls. But the increased volume, combined with an increase in the
 complexity of complaints, has resulted in slightly longer times in achieving a first action.
 KPM #2              Average time, measured in business days, to close LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                        2022                          2023                         2024                          2025                         2026
@@ -114,6 +116,7 @@ on the average length of time for cases worked. In part, with volunteer Ombudsme
 larger volume of cases coming to LTCO are coming in via phone calls and are the generally more complex cases that take more time to work. Despite the increase in the proportion of complex cases,
 which has caused an increase in the length of time spent on individual cases since 2021, LTCO’s team has focused in the past year to complete cases more quickly when possible and appropriate.
 KPM #3          Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual     target
 Report Year                                                         2022                          2023                          2024                          2025                          2026
@@ -133,6 +136,7 @@ facilities have an assigned Ombudsman volunteer regularly visiting.
 Despite these factors, the agency continues to recommit itself to supporting Oregonians through our foundation of community volunteers. At the time of writing this narrative, LTCO was on track to
 have its best volunteer recruitment year since 2021.
 KPM #4         Percent of Adult Foster Homes receiving a visit by a staff member or volunteer of the LTCO program annually. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                        2022                         2023                         2024                          2025                         2026
@@ -153,6 +157,7 @@ AFHs statewide, which caused the percent of AFHs visited to decline.
 LTCO would ideally visit all AFHs at least once annually, but additional staff would be needed to accomplish that goal. The metric’s target of 25% continues to be theoretically achievable within current
 resources and will continue to be the minimum for the LTCO program moving forward.
 KPM #5                         Long-Term Care Certified Ombudsman hours. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                        2022                          2023                          2024                         2025                          2026
@@ -171,6 +176,7 @@ Each volunteer is asked to visit their assigned facilities for a total of up to 
 number of hours continue to be significantly lower than pre-pandemic.
 KPM #6 Comparison   of the number of days all OPG protected persons were admitted inpatient to a hospital in the 1 year prior to OPG appointment with the number of days inpatient in the last
 reporting year. Target: 30% reduction in hospital days. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual    target
 Report Year                                                      2022                        2023                         2024                         2025                        2026
@@ -182,6 +188,7 @@ OPG was unable to gather the data needed to complete this KPM. OPG is actively w
 OPG is hopeful to have access to the information system in advance of the 2027 legislative session and will report the data once available.
 Factors Affecting Results
 KPM #7 Comparison of the number of ER visits in the year prior to guardianship for all OPG protected persons with the number of ER visits in the reporting year. Target: 99% reduction in ER visits. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                      2022                         2023                         2024                         2025                         2026
@@ -194,6 +201,7 @@ OPG is hopeful to have access to the information system in advance of the 2027 l
 Factors Affecting Results
 KPM #8 Comparison    of the number of new crimes charged for all OPG protected persons in the year prior to guardianship with the number of new charges in the reporting year. Target: 99% reduction
 in criminal charges . -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual    target
 Report Year                                                       2022                         2023                         2024                         2025                         2026
@@ -208,6 +216,7 @@ entering OPG services, the program approach and staff excel at connecting indivi
 individuals to the medical and social services they need, while then managing their daily lives through these services to generally achieve stabilization.
 KPM #9 Average time first action taken in response to request for assistance from the RFO program. Target: 90% of requests for assistance will be responded to within 2 business days, excluding
 weekends and holidays. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                       2022                         2023                         2024                         2025                         2026
@@ -227,6 +236,7 @@ residents, providers and case managers that allow RFO to quickly respond to peop
 RFO proposed a policy option package in the Agency Request Budget that would use Medicaid dollars with no additional general fund dollars to increase staffing capacity to better meet Key
 Performance Measure expectations.
 KPM #10                       Percentage of RFO homes and facilities visited annually. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                         2022                         2023                          2024                         2025                          2026
@@ -248,6 +258,7 @@ Measure expectations given the anticipated continued increase in the number of c
 This 2026 update is required to reflect the corrections in the 2025 APPR data after the 2026 APPR was already distributed.
 KPM #11 Customer   Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01 - Jun 30
 actual    target
 Report Year                                                       2022                         2023                         2024                         2025                         2026
 Accuracy

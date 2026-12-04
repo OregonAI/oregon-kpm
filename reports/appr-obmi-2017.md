@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBMI_2017.pdf
 source_filename: APPR_OBMI_2017.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 666200495a43b14ed4ce779751fd274fca6022f4d33745d403388e950d2dde3c
+source_sha256: 00655ae0017c0275eb3b99381d94925689a442a3ad352965bb6680c02cfaf61c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2017
 Published: 9/29/2017 3:58:09 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+3
 TIMELY LICENSURE
 - Percent of initial and renewal license and limited permit applications from qualified applicants that are processed within 5 business days.
+4
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+6
 DISCIPLINE RESOLUTION
 - Percentage and number of complaints resolved by means other than from formal administrative hearings within a year.
+7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -118,6 +123,7 @@ During the 2017 legislative session, this KPM was amended.  Before 2017, the KPM
 applications are processed within five days.
 Some of the renewals that were not completed within five days due to an ongoing malfunction with the online renewal system, which keeps online renewals stuck in the queue for several days, with
 licensing staff unable to identify and pull the renewal.  This agency is working with several other licensing boards to transition to a new database which would correct this problem.
+actual target
 KPM #4
 AUTOMATION
 - Percent of license and limited permit applications from qualified applicants that are processed using an automated procedure.
@@ -151,6 +157,7 @@ Factors Affecting Results
 Limited permits account for about ten percent of total licenses, and must be processed through the mail for renewal.  That is because OBMI audits continuing education for all limited permit
 renewals, and documentation of CE completion must be attached to each permit renewal application.  In the future, when this agency gets an updated database, it should be possible to have a
 function that allows CE documentation to be attached electronically to online renewals, which will reduce or eliminate the need for most mail-in renewals.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -242,6 +249,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 We work to maintain positive customer relations by answering every phone call and e-mail inquiry with a timely and clear response.
 Factors Affecting Results
 KPM #6
@@ -272,6 +280,7 @@ Target
 How Are We Doing
 2107 actual percentage represents one administrative appeal (not resolved yet) among 20 formal disciplinary actions levied by the Board on cases opened since 1-1-17.
 Factors Affecting Results
+actual target
 KPM #7
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -300,3 +309,4 @@ Target
 How Are We Doing
 Due to time constraints, have not been able to get the Board to review best practices yet this year.  Intention is to discuss and review at the next board meeting.
 Factors Affecting Results
+actual target

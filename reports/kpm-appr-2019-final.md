@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/KPM%20APPR%202019_final.p
 source_filename: KPM APPR 2019_final.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 68ea96f86fb9a5517cddceb3a19827a19bad55197d163cfc8da30e84a2f7245b
+source_sha256: 7a32ab56c50b2f799275691dd92b520a71edb69dc1d4d83d60631729c4131701
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -111,9 +111,21 @@ Factors Affecting Results
 Aside from suspended returns, other factors within the agency’s control that impact return processing are:
 Business edits/rules on processing returns—the agency has over 200 rules that: incorporate statutory limits, correct math errors, matchagainst third-party information, and allows the agency to request additional documentation. Some rules are system processed (matherrors), while others require a manual review. Annually, business rules are improved to close known gaps and stop fewer legitimate returns.The fraud module in the agency's tax processing system uses analytics to identify potentially fraudulent refunds. The attributes forfraudulent returns have become so similar to legitimate returns that it’s difficult to differentiate between the two. Each year, the agencyreviews fraud triggers to address known gaps and to make improvements. There will always be a need for manual review to combat fraud,but we are working to better identify those that the system can sort through.Early season refund hold—the agency does not issue refunds prior to February 15. This allows the agency time to load informationsubmitted by employers (due January 31) and match it to the information reported by the taxpayer on their tax return.The number of seasonal staff hired to open mail, key paper returns, process correspondence, etc.
 Factors outside agency control:
+5
 16 17 18
+16
 Year
 15 16 17 18 190
+2
+4
+6
+8
+10
+12
+14
+16
+18
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 4/15
 Taxpayers may choose their filing method. Electronically filed returns are typically more accurate and take less time to process than other filingmethods. E-file is an option, but there is no individual mandate. For more details on e-filed returns, see KPM #2.
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 5/15
@@ -139,6 +151,16 @@ Promotion—like the IRS, the agency discusses e-file in our publications and on
 84 86 87 88 89
 Year
 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 6/15
 KPM #3 Employee Training Per Year (percent receiving 20 hours per year). -
 Data Collection Period: Jul 01 - Jun 30
@@ -153,9 +175,22 @@ This measure allows the agency to prioritize supporting employees to keep pace w
 Factors Affecting Results
 In the previous four years, the majority of agency staff were required to complete training on our new core system. This training requirement wascritical to successfully implementing the system, so, funding for training was included in the project budget. Now that this project is complete, theagency's performance dropped to 37 percent.
 In an effort to ensure employee access to appropriate professional training, the agency purchased licenses for unlimited training on a number oftopics. This maximized available training dollars. The agency also worked with local training providers to offer popular trainings at a discountedprice. In addition, the agency focused on capturing training records in iLearn and encouraged employees and managers to create professionalgrowth goals involving training to enhance knowledge, skills, and/or abilities.
+84
 74 75
+64
+37
 Year
 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 7/15
 KPM #4Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good"; or "excellent" based onoverall experience, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Data Collection Period: Jul 01 - Jun 30
@@ -184,6 +219,36 @@ The data was collected from a survey. Taxpayers took the survey by telephone or 
 Factors Affecting Results
 The agency standardized the data collection processes for this measure. As a result, sample sized jumped from 1,875 in 2016 to more than23,000 in 2019. The agency also created a cross-agency customer service review group to support implementing improvements identified throughthis enhanced data collection process. The agency believes there is a relationship between timely processing of returns and satisfaction. Despitenot meeting the target in number of days to process a refund, customer satisfaction has increased. The agency believes this is attributable to:
 Improvements made by the cross-agency workgroup.The agency increased the number of phone representatives available during processing season through opening the Fossil office andconverting several positions to phone representatives in the main call center.Addition of new, separate, telephone lines for tax professionals and for corporations.Staff encouraging taxpayers to take the survey, increasing the sample size.
+29
+13
+65
+81
+90
+32
+20
+66
+80
+89
+39
+18
+75
+86
+94
+34
+15
+68
+81
+90
+44
+24
+71
+83
+92
+44
+19
+77
+86
+94
 Overall
 Availability of Information
 Helpfulness
@@ -192,6 +257,17 @@ Accuracy
 Expertise
 Year
 15 16 17 18 19 15 16 17 18 19 15 16 17 18 19 15 16 17 18 19 15 16 17 18 19 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 8/15
 The season returned to more normal than the past few years (no system roll-out, kicker credit, etc.).
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 9/15
@@ -213,6 +289,16 @@ While these three components are all important indicators of customer service pe
 79 81
 Year
 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 10/15
 KPM #6Appraisal Program Equity and Uniformity - We will measure the degree to which county appraisal program equity and uniformity isachieved by determining the percentage of study areas statewide with real market values that are within accepted appraisal standards.
 Data Collection Period: Jul 01 - Jun 30
@@ -230,6 +316,17 @@ The agency considers this an effective outcome measure because the primary goal 
 97 95 95 96 95
 Year
 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 11/15
 KPM #7Appraisal Value Uniformity - We will demonstrate our ability to deliver high quality business results by measuring appraisal equity anduniformity for DOR industrial accounts.
 Data Collection Period: Jul 01 - Jun 30
@@ -246,8 +343,19 @@ The agency is required to appraise Oregon’s highly complex industrial properti
 Some properties have valuation issues including omitted property, taxpayer reporting errors (duplicates, age of assets, failure to report), andreclassification of assets. These issues create a greater separation between the value determined via our mass appraisal process and the valuedetermined via our site-specific appraisal process, resulting in higher COD and greater deviation between RMV and the roll value.
 In 2017, the agency refined its business strategy and set a goal to appraise industrial sites on an eight-year cycle. Once our first regular appraisalcycle is complete, a more consistent COD trend should emerge. Through the implementation of our eight-year appraisal cycle, we shouldcontinue to see a reduction in the deviation between roll values and RMV; however, this cycle won’t be complete for another four years. Lookingahead, the agency anticipates proposing a more informative outcome measure for this program.
 28 29
+18
+20
+15
 Year
 15 16 17 18 190
+5
+10
+15
+20
+25
+30
+35
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 12/15
 KPM #8Direct Enforcement Dollars Cost of Funds - We will demonstrate our efficiency and effectiveness at funding services that preserve andenhance the quality of life for all citizens by measuring the cost of funds (COF) for every direct enforcement dollar received by ouragency.
 Data Collection Period: Jul 01 - Jun 30
@@ -276,6 +384,7 @@ Year
 0.25
 0.3
 0.35
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 13/15
 KPM #9Collection Dollars Cost of Funds - We will demonstrate our efficiency and effectiveness at funding services that preserve and enhancethe quality of life for all citizens by measuring the cost of funds (COF) for every dollar collected by our agency.
 Data Collection Period: Jul 01 - Jun 30
@@ -304,6 +413,7 @@ Year
 0.1
 0.12
 0.14
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 14/15
 KPM #10Cost of Assessments - We will demonstrate our efficiency and effectiveness of our suspense, audit and filing enforcement functions bymeasuring the cost of every audit and filing enforcement dollar assessed.
 Data Collection Period: Jul 01 - Jun 30
@@ -329,6 +439,7 @@ Year
 0.15
 0.2
 0.25
+actualtarget
 https://kpm.dasapp.oregon.gov/Reporting/View/2803?NoMenu=False 15/15
 KPM #11 Employee Engagement - Index of employees considered actively engaged by a standardized survey.
 Data Collection Period: Jul 01 - Jun 30
@@ -344,3 +455,13 @@ At the request of the legislature, the Oregon Secretary of State (SOS) conducted
 63 59 56 55
 0 Year
 15 16 17 18 190
+10
+20
+30
+40
+50
+60
+70
+80
+90
+actualtarget

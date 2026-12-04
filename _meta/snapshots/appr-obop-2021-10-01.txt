@@ -4,11 +4,17 @@ Reporting Year 2021
 Published: 10/1/2021 12:46:26 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of inspected pharmacies that are in compliance annually. -
+2
 Percentage of individual and facility licenses that are issued within 30 days. -
+3
 Percent of pharmacies inspected every two years. -
+4
 Average number of days to complete an investigation from complaint to board presentation. -
+5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness, Expertise, and Availability of Information.
+6
 Board Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -59,6 +65,7 @@ spring 2021. Compliance staff' focus was on responding to COVID-19 questions and
 in 2021.
 KPM #3 relates to this measure and was changed to reflect the percent of pharmacies inspected every two years rather than annually effective 7/1/2021.    KPM #1 and #3 relate to one another, as
 one is dependent on the number of inspections and the other relates to compliance upon inspection.
+actual target
 KPM #2
 Percentage of individual and facility licenses that are issued within 30 days. -
 Data Collection Period: Jan 01
@@ -88,6 +95,7 @@ agents for the distribution of vaccines also affected the normal processing time
 Applications that required Compliance Department and Board review were also impacted by the COVID-19 public health emergency.  Much of the focus of the Compliance staff in 2020 was answering
 questions and following up with individuals to ensure the health, safety and welfare of patients, as well as pharmacy staff during the public health emergency.  This delayed the review and approval of
 applications when required.  Additionally, the Compliance staff is seeing that case complexity is changing, which causes increased time for investigations and Board review, which has contributed to
+actual target
 the increase in days to issuance or denial depending on the Board's decision.
 KPM #3
 Percent of pharmacies inspected every two years. -
@@ -107,6 +115,7 @@ How Are We Doing
 This measure was changed from annual to every two-year inspections effective 7/1/2021.  Results for this measure will be reported in 2022 for calendar year 2021.
 Factors Affecting Results
 N/A
+actual target
 KPM #4
 Average number of days to complete an investigation from complaint to board presentation. -
 Data Collection Period: Jan 01
@@ -120,7 +129,17 @@ Report Year
 2021
 Number of days to process complete investigation from complaint to Board presentation.
 Actual
+93
+106
+103
+102
+141
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The total number of investigatory cases from January 1, 2020 - December 31, 2020 was 696, which is a decrease of 80 from 2019. This number is inclusive of all cases, which include those initiated
 from inspection results, licensee and registrant application cases, drug diversion and theft cases, impairment cases, unprofessional conduct cases and all consumer complaints. Cases are triaged to
@@ -129,6 +148,7 @@ increase of 39 days from 2019.
 Factors Affecting Results
 Onboard training of new staff, continuous quality process improvements, new regulations to enforce, resources prioritized to COVID-19 responses, and patient safety assessment case triaging all
 contributed to the 2020 results for this measure.
+actual target
 KPM #5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy,
 Helpfulness, Expertise, and Availability of Information.
@@ -219,6 +239,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Our overall average of 87.5% is a decrease of .2% from 2019.  The percentage results provided, represent the respondents who responded with a rating of either Excellent or Good.   Those that
 responded “Don’t Know” or “N/A” were not factored into these ratings.
 Factors Affecting Results
@@ -257,3 +278,4 @@ Factors Affecting Results
 This year, seven out of nine members participated in providing feedback for this measure, two positions are vacant. There was a dissenting response on one question by one member making it
 impossible to achieve the 100% target.  The opportunity to regularly orient the Board to best practices and answer questions is very useful.  The Board has been able to meet the target most years
 since the measure was implemented in 2007.
+actual target

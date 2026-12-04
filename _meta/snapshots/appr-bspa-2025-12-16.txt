@@ -4,12 +4,17 @@ Reporting Year 2025
 Published: 12/16/2025 4:02:56 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percentage of customers rating their satisfaction with the agency's customer service as "good"; or "excellent":
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 Percentage of individual speech-language pathology assistants (SLPAs) and their supervising speech-language pathologists (SLPs) that passed the SLPA audit.
 -
+3
 Percentage of School District and Education Service Districts that passed the speech-language pathology assistant (SLPA) audit. -
+4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
+5
 Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -105,6 +110,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 BSPA conducts its customer service survey with an online survey connected to the website and sent out with all reply emails. A link connects the person with a survey form created via Google Forms.
 The survey results are from 7/1/24 to 6/1/25 and there were 35 responses. Efficiencies in the licensing database contribute to the increase in positive survey results. The agency has received many
 positive comments along with the survey results.
@@ -133,6 +139,7 @@ compliance with Oregon Administrative Rules related to SLPA supervision.
 Factors Affecting Results
 New KPM, will be conducting the audit differently in 2025 than in the past. Previous SLPA audits selected entire school districts and would have a percentage of compliance with our rules. However
 the rules place the responsibility of proper supervision and documentation on the SLP supervisor and SLPA, so our audits will address individuals instead of school districts.
+actual target
 KPM #3
 Percentage of School District and Education Service Districts that passed the speech-language pathology assistant (SLPA) audit. -
 Data Collection Period: Jan 01
@@ -155,6 +162,7 @@ Factors Affecting Results
 New KPM, will be conducting the audit differently in 2025 than in the past. Previous SLPA audits selected entire school districts and would have a percentage of compliance with our rules. As we
 separate out our audit of individual supervision, we can focus the district audit on issues such as unlicensed practice, policies, improper remote supervision, and lack of documentation in regards to
 parental notification for SLPA services and telepractice.
+actual target
 KPM #4
 Timely Resolution of Complaints - Percent of investigations presented to the Board within 180 days from the date of the complaint.
 Data Collection Period: Jan 01
@@ -184,6 +192,7 @@ Got behind due to investigator position vacancy for several months, so did not m
 Factors Affecting Results
 Investigator accepted promotion to another board, position was open several months with Executive Director filling in and also ill. Hired new investigator January, 2025 and as of October, 2025 we are
 back on track. In addition, we had to cancel our August, 2024 meeting due to lack of quorum.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Board.
@@ -224,3 +233,4 @@ constituted board meeting and with the approval of legal counsel; Recognize that
 board specifically authorizes them to do so.
 Factors Affecting Results
 Continue as in the past.
+actual target

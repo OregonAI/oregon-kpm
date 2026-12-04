@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODA_2018-10-
 source_filename: APPRProposed_ODA_2018-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: fc51a8d178c17c52964244a6383b2d91a6ee94dfed071d03afe3da231df6ced3
+source_sha256: ba0a7b0469d5e588566075900df5a1479721450425c19dfdd3b467c407646d35
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,21 @@ Reporting Year 2018
 Published: 10/1/2018 4:16:40 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of runways in good or better condition. -
+2
 Percent of runways meeting or exceeding approach surface standards. -
+3
 Number of public use airport inspections conducted. -
+4
 Percentage of total Federal Funds obligated or spent. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+6
 Percent of aircraft registered -
+7
 Percent of pilots registered -
+8
 Percent of total best practices met by the board. -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -122,6 +130,7 @@ Factors Affecting Results
 Weather conditions, availability of matching funds for local municipalities and construction scheduling are all factors that may potentially affect results in any given period. Over time heavy emphasis
 on crack sealing instead of surface treatments has had the effect of decreasing overall pavement condition as recently shown in the 2012 index (for additional detail see ODA 2012 PMP Study). A
 complete PMP study was done in 2012 and ODA has incorporated recommendations that will enhance pavement preservation.
+actual target
 KPM #2
 Percent of runways meeting or exceeding approach surface standards. -
 Data Collection Period: Jan 01
@@ -153,6 +162,7 @@ runways meeting or exceeding approach surface standards.
 Factors Affecting Results
 House Bill 2075 Fuel Tax Increase has provided funds to remove obstructions during the current biennium. There are additional obstruction removal projects underway slated for completion by the
 end of 2018 and in 2019.  After the completion of these projects the department expects to see an increase in runways meeting or exceeding approach standards.
+actual target
 KPM #3
 Number of public use airport inspections conducted. -
 Data Collection Period: Jan 01
@@ -166,9 +176,16 @@ Report Year
 2020
 Airport Inspections
 Actual
+136
+136
+137
 No Data
 No Data
 Target
+140
+138
+139
+140
 TBD
 How Are We Doing
 ODA completed 137 of 139 inspections. The target is the number of airports that have received inspections the past year in comparison with the total possible inspections. ODA conducts 97 FAA
@@ -176,6 +193,7 @@ sponsored inspections over a three year period. One third of the inspections are
 number of inspections is 139.
 Factors Affecting Results
 Only two instead of four inspections were conducted at Owyhee Reservoir due to remote location inaccessible by auto.
+actual target
 KPM #4
 Percentage of total Federal Funds obligated or spent. -
 Data Collection Period: Jan 01
@@ -206,6 +224,7 @@ coordination of the transfer of NPE funds between other airports to minimize the
 Factors Affecting Results
 In the future we may see a loss in federal funds that stay in Oregon if Connect Oregon grants are not avaialble for aviation projects.   There may be non-state owned airports that are unable to
 make their grant match.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
@@ -296,6 +315,7 @@ Target
 91%
 TBD
 How Are We Doing
+actual target
 In spite of a very small staff, the agency has been steadily repositioning itself as an essential part of Oregon’s aviation industry and renewing our commitment to serve the aviation communities. In
 2018 the agency received one of its highest score in expertise.  The agency strives to improve our scores in all areas of customer service.
 Factors Affecting Results
@@ -333,6 +353,7 @@ Factors Affecting Results
 The increase in percent of Aircraft Registered is due to stronger collection efforts and collaboration with the Department of Revenue to collect delinquent aircraft registration revenue.  The agency
 is continually looking for ways to improve our collection process.  The agency's accountant, fiscal analyst and aircraft registration specialist have worked together to make improvements to the
 agency's collection policy and it has shown with our increase in collections each year for the past five years and a 3% increase in the past year which exceeds our target for the first time.
+actual target
 KPM #7
 Percent of pilots registered -
 Data Collection Period: Jul 01
@@ -360,6 +381,7 @@ TBD
 How Are We Doing
 This KPM is proposed to be deleted.
 Factors Affecting Results
+actual target
 KPM #8
 Percent of total best practices met by the board. -
 Data Collection Period: Sep 25
@@ -392,3 +414,4 @@ Factors Affecting Results
 Board members were asked to participate in a Survey Monkey Survey that asked 15 yes or no questions addressing the Director and the Aviation Board Best Practices.  These questons were
 based on LFO and DAS best board practices recommendations that cover the board's involvment with key communications, finances, budget, training ect.  At the time of the survey 6 out of 7 of the
 aviation board seats were filled.
+actual target

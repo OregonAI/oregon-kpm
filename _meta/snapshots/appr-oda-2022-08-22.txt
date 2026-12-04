@@ -4,30 +4,43 @@ Reporting Year 2022
 Published: 8/22/2022 4:11:28 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -70,6 +83,8 @@ Target
 95%
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -95,6 +110,8 @@ Target
 90%
 90%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
@@ -119,6 +136,8 @@ Target
 99%
 90%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
@@ -143,6 +162,8 @@ Target
 90%
 50%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -167,6 +188,8 @@ Target
 50%
 50%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
@@ -197,6 +220,7 @@ The Oregon Department of Agriculture (ODA) regulates the sale, use, and distribu
 operators, applicators, and dealers; conducts routine compliance monitoring; and conducts complaint-driven investigations to determine compliance with ORS 634, Pesticide Control Law. These
 activities reduce the potential for misuse of pesticide products that may result in adverse health or environmental harm or damage. Having actuals below target indicates greater compliance with
 pesticide rules, reducing enforcement actions, and indicating that education and outreach programs have effectively informed the regulated public of requirements.
+Factors Affecting Results
 Factors that may affect annual results include new state or federal pesticide laws and regulations, state and federal support
 for education and outreach or compliance monitoring to prevent misuse, increased public awareness or concern regarding pesticide use practices, increased focus on pesticide use activities,
 increased focus by the regulated community to follow requirements and trends previously documented.
@@ -204,6 +228,7 @@ During the first half of the 2022 fiscal year, ODA increased focus and emphasis 
 issued. Thus, one reason for an increase in the percentage may be more enforcement actions issued from "backlog" cases. Furthermore, the Program has been coordinating with other enforcement
 agencies and stakeholders to help identify efficiency improvements to address enforcement responses in a more timely manner; while at the same time still achieving regulatory goals and
 environmental outcomes. This efficiency improvement work is ongoing.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -230,6 +255,8 @@ Target
 80%
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -256,6 +283,8 @@ $35,000,000.00
 $10,000,000.00
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
+actual target
 KPM #9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based
@@ -271,9 +300,20 @@ Report Year
 2022
 Ag Employment
 Actual
+77
+65
+178
+93
 Target
+160
+160
+160
+160
+160
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -300,8 +340,10 @@ Target
 95%
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
 The Program's routine inspections prevent or help resolve problems while they are small.  Routine inspections are conducted every ten months to evaluate each facility under different weather
 conditions throughout the year.  Program staff use a progressive compliance approach and assist permit holders with practical solutions to problems whenever possible.
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -316,8 +358,19 @@ Report Year
 2022
 Metric Value
 Actual
+0
+2
+10
+0
 Target
+11
+11
+7
+5
+5
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -367,11 +420,13 @@ Target
 8%
 How Are We Doing
 The reporting period for this KPM aligns with the calendar year and will be updated once the data is available.
+Factors Affecting Results
 Landscape conditions on agricultural lands, especially streamside conditions, significantly influence water quality. ODA has worked with partners to add a strategic approach to our partnerships,
 education, and regulatory work, focusing on streamside conditions. Through Coordinated Streamside Management, ODA works with partners to identify small watersheds for focused outreach,
 regulatory work, technical and financial assistance, and long-term monitoring. ODA assesses ag lands and, based on opportunities for improvement, pursues voluntary and regulatory measures to
 achieve compliance with water quality rules and the attainment of water quality goals. ODA continues to expand this work to add small watersheds and believes that the long-term improvements in
 streamside vegetation management, erosion prevention, and manure management that result from these efforts will have a positive long-term effect on water quality.
+actual target
 KPM #13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -457,3 +512,5 @@ Target
 95%
 90%
 How Are We Doing
+actual target
+Factors Affecting Results

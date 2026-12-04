@@ -4,13 +4,21 @@ Reporting Year 2025
 Published: 9/30/2025 7:30:55 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Boating fatalities per 100,000 registered boats. - Measures the rate of boating fatalities in Oregon per 100,000 registered boats.
+2
 Boater Compliancy - Measures the percentage of boaters found to be in compliance with boating laws during contact, including required safety equipment, education, registration, and applicable permits.
+3
 Ratio of matching funds from other sources to Marine Board funds. - Measures the ratio of matching funds secured from other sources for every dollar of Marine Board funding.
+4
 Number of boat Inspections for aquatic invasive species with actual inspections. -
+5
 Title Production Service Level - Percentage of title applications completed or sent deficiency notice within 60 days of application.
+6
 Percent of total best practices met by the Board. - Measures the extent to which the Board adheres to established best management practices related to governance, oversight, planning, and accountability.
+7
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Technical Assistance for Improved Boating Access - Measures the number of times technical assistance is provided to help local, state, federal, and Tribal entities overcome barriers to completing public boating access improvements.
 Performance Summary
 Green
@@ -56,6 +64,7 @@ nonmotorized boating fatalities continue to increase due to availability of low 
 Factors Affecting Results
 The number of motorized registered boats continues to decrease (8.6% over last 5 years) primarily due to lack of registration enforcement. However, the number of nonmotorized boats that are not
 registered continues to increase  which is not captured in the denominator on the calculation, skewing the overall statistical comparison to historical fatalities per 100,000 registered boaters.
+actual target
 KPM #2
 Boater Compliancy - Measures the percentage of boaters found to be in compliance with boating laws during contact, including required safety equipment, education, registration, and
 applicable permits.
@@ -81,6 +90,7 @@ Factors Affecting Results
 Education and outreach efforts across the state continue to resonate with new boaters and waterway users alike. The Boating Safety Advocate program continues to build momentum and methods
 that are inclusive and engaging. As the agency faces a 30% reductions in law enforcement funding in 2025, the compliance rate may be impacted ultimately leading to increase in incidents and
 fatalities, however this will be counter acted by outreach effort.
+actual target
 KPM #3
 Ratio of matching funds from other sources to Marine Board funds. - Measures the ratio of matching funds secured from other sources for every dollar of Marine Board funding.
 Data Collection Period: Jul 01
@@ -111,6 +121,7 @@ boating access improvements.  This is leveraging nearly $2.50 for every $1.00 aw
 Factors Affecting Results
 The grant programs are competitive and applicants struggle to find matching resources.  There appears to be a combination of increased competition and reduced matching resources through other
 state or federal grant programs, private business grants or other local community donations which impacts a grant applicants ability to provide significant match.
+actual target
 KPM #4
 Number of boat Inspections for aquatic invasive species with actual inspections. -
 Data Collection Period: Jan 01
@@ -138,6 +149,7 @@ Target
 How Are We Doing
 The above number is as of 9/21/2025 includes 7 full decontamination for mussel fouled vessels, 2 ballast flushed for suspect golden mussels, 234 hand decontamination due to other biofouling.
 Factors Affecting Results
+actual target
 KPM #5
 Title Production Service Level - Percentage of title applications completed or sent deficiency notice within 60 days of application.
 Data Collection Period: Jun 01
@@ -162,6 +174,7 @@ workload off our PSR2 employees. This allows them to spend more time on data ent
 our titles, which removes another task from our PSR2 employees. This will result in further efficiencies in the titling process. We are currently understaffed at the PSR4 position, but adding another
 position for the 2025-2027 biennium will rectify this issue. Having an additional person to answer phone calls and process titles will be a big help to reducing our title processing time. I expect we will
 exceed our goal for the 25-26 fiscal year.
+actual target
 KPM #6
 Percent of total best practices met by the Board. - Measures the extent to which the Board adheres to established best management practices related to governance, oversight, planning, and
 accountability.
@@ -191,6 +204,7 @@ How Are We Doing
 The Board is doing good and recently added two new members in July.
 Factors Affecting Results
 The Board decided to move the Directors review to December instead of July. This resulted in a lower grade than previous results.
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -281,6 +295,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 We made some process improvements which is reflected slightly in the data.  In our budget we requested a POP for one additional customer service representative in the Registrations unit and this
 was approved.
 Factors Affecting Results
@@ -299,7 +314,9 @@ Report Year
 2025
 Technical Assistance for Improved Boating Access
 Actual
+76
 Target
+70
 How Are We Doing
 OSMB Facilities Program staff provided technical assistance for both motorized and nonmotorized boating access projects including review consultant design concepts,  participate as technical
 resource during master planning,  complete topographic and bathymetric survey and design,  completed site feasibility or damage assessments, contracted for hydraulic, geotechnical, and structural
@@ -310,3 +327,4 @@ the Waterway Access program.  Changes in water managment and flow is increasing 
 flooding and wildfires have an impact on our limited staff resources.  Last year we responded to City and County emergency requests to assess flood damage at nine boating access sites and provide
 guidance and recommendations for repairs.   There are numerous requests that are deferred for sometimes more than a year and some boating access site owners will apply for grant funding for
 consultant services.
+actual target

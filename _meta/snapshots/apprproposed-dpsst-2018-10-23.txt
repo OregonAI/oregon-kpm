@@ -4,14 +4,22 @@ Reporting Year 2018
 Published: 10/23/2018 12:58:42 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average increase in Police Officer Trainee test scores based on assessments at entry and completion of Police Basic Training. -
+2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
+5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
+6
 Number of proceedings initiated to revoke the certification or license of a private security provider due to a violation of the Board’s established moral fitness standards.
 -
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
+9
 Average increase in the Center for Policing Excellence test scores based on assessments at entry and completion of Supervisory Leadership Academy and Organizational Leadership Management Academy
 -
 Proposal
@@ -33,6 +41,7 @@ green
 yellow
 KPM #1
 Average increase in Police Officer Trainee test scores based on assessments at entry and completion of Police Basic Training. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -61,8 +70,10 @@ Factors Affecting Results
 Factors affecting these results include students' various backgrounds, educational levels, and years of related experience prior to participating in the Basic Police Course. Even considering multiple
 potential factors, the Basic Police Course does demonstrate a significant impact on the level of knowledge of the students. Students' increased performance on knowledge-based tests, as well as
 performance while attending the course is regularly assessed with results demonstrating improvement consistently.
+actual target
 KPM #2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -93,8 +104,10 @@ consists of five Regional Training Coordinators for Statewide delivery of Crimin
 two vacant positions.  Regional Training is in the final stages of hiring the last position of training coordinator for the Southwest Region with an estimated time of hiring in January, 2019.  DPSST has
 evaluated the program and discovered areas of improvement in our delivery of training, training topics and communications with constituents.   DPSST has created specific strategies to address
 each of these deficiencies and we are confident in future performance.
+actual target
 KPM #3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -122,8 +135,10 @@ well above the established target of 90%.
 Factors Affecting Results
 The regional fire training program has experienced a number of personnel changes over the past several months. Still the section continues to provide high-level entry-level, specialized, leadership
 and maintenance training while developing and implementing training strategies that maximize resources and continue to meet local and state training requirements.
+actual target
 KPM #4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -156,8 +171,10 @@ As stated above, the DPSST and the Board take its enforcement of professional st
 committee and the Board. Staff ensure that denial/suspension/revocation cases have a well-developed record of the conduct involved and clearly outlines the particular standards for which conduct
 is to be measured. A process has been developed to allow any affected public or private safety professional to provide mitigation for consideration. This further ensures a fair and thorough process
 and relevant decision making within the framework of laws and administrative rules.
+actual target
 KPM #5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -187,9 +204,11 @@ Factors Affecting Results
 Factors affecting these results include students' various backgrounds, educational levels, and years of related experience prior to participating in the Basic Corrections Local Course. Even
 considering multiple potential factors, the Basic Corrections Local Course does demonstrate a significant impact on the level of knowledge of students. Students' increased performance on
 knowledge-based tests, as well as performance while attending the course is regularly assessed with results demonstrating improvement consistently.
+actual target
 KPM #6
 Number of proceedings initiated to revoke the certification or license of a private security provider due to a violation of the Board’s established moral fitness standards.
 -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -221,8 +240,10 @@ Factors Affecting Results
 standards for the industry after certification/licensure is issued), it is understood that meeting this target will be difficult, if not impossible. This number highlights the effectiveness of the Board's
 established moral fitness standards for Oregon's private security providers, and the DPSST's ability to enforce these established standards. Both of which contribute to the professionalism and
 public trust and confidence in Oregon's private security providers.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2016
@@ -309,6 +330,7 @@ TBD
 100%
 TBD
 How Are We Doing
+actual target
 The DPSST exceeded the target in the areas of timeliness and accuracy, falling just short of the targets in expertise, helpfulness, availability of information and overall satisfaction. Obviously
 meeting the target in each of these categories would be ideal, it should be noted that over 80% of the survey respondents rated the DPSST's performance in each of the requisite areas as
 "excellent" or "good".
@@ -320,6 +342,7 @@ KPM #9
 Average increase in the Center for Policing Excellence test scores based on assessments at entry and completion of Supervisory Leadership Academy and Organizational Leadership
 Management Academy
 -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -350,3 +373,4 @@ addressing future challenges).
 Factors Affecting Results
 Factors affecting these results include students' various backgrounds, educational levels, and years of related experience prior to participating in the SLA or OLMA courses. Nevertheless, results
 indicate positive improvements in all students following training.
+actual target

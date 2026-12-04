@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/SOS%20KPMs%20October%2020
 source_filename: SOS KPMs October 2019.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: cc2513cfa27d94c3a7130e09d2e901e147b2770ab767cbe4d0d4a3e879779c71
+source_sha256: 154613cc84e2a534b061bbbbd3ed363efe22dce4a54fff5e7a104dd0ed1669a4
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,23 @@ Reporting Year 2019
 Published: 9/24/2019 4:18:14 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Electronic Access to Public Information - Percentage of targeted records made available electronically.
+3
 Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+4
 Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+5
 Business registration - Document processing turnaround time from receipt.
+6
 Notary - Document processing turnaround time from receipt.
+7
 UCC - Document processing turnaround time from receipt.
+8
 Campaign Finance Information - Percent of committee filings determined to be sufficient.
+9
 Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+10
 Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
 Green
@@ -110,9 +119,13 @@ Target
 98%
 98%
 98%
+How Are We Doing
 Reporting period is January to December. KPM's will be updated when data is collected in December.
+Factors Affecting Results
+actual target
 KPM #3
 Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -134,8 +147,12 @@ $12.00
 $12.00
 $12.00
 $12.00
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #4
 Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -157,8 +174,12 @@ Target
 90%
 90%
 90%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 Business registration - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -180,8 +201,12 @@ Target
 0.60
 0.60
 0.60
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #6
 Notary - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -198,12 +223,17 @@ Actual
 0.09
 0.05
 Target
+1
 0.60
 0.60
 0.20
 0.20
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #7
 UCC - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -225,8 +255,12 @@ Target
 0.30
 0.20
 0.20
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #8
 Campaign Finance Information - Percent of committee filings determined to be sufficient.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -248,8 +282,12 @@ Target
 99%
 99%
 99%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #9
 Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2015
@@ -297,9 +335,12 @@ Target
 5%
 5%
 5%
+How Are We Doing
 The Agency increased both Women and POC numbers over the last year and maintained the PWD percentage.
+Factors Affecting Results
 Factors contributing to our ability to meet Agency targets are driven in part by the applicant pool for vacant positions as well as our relatively small workforce and significant impact of even minor
 attrition, which varies our representation.  We have increased our recruiting efforts to reach these diverse populations in an effort to increase their representation in our applicant pools.
+actual target
 KPM #10
 Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise
 and availability of information.
@@ -389,4 +430,7 @@ Target
 85%
 90%
 90%
+How Are We Doing
+actual target
 Reporting period is January to December. KPM's will be updated when data is collected in December.
+Factors Affecting Results

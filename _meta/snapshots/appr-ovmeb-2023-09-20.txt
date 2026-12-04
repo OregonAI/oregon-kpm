@@ -4,11 +4,15 @@ Reporting Year 2023
 Published: 9/20/2023 1:36:26 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 Best Practices - Percent of best practices met by the Board.
+5
 Facility Inspections - Percent of registered veterinary facilities inspected within three years of last inspection.
 Performance Summary
 Green
@@ -40,7 +44,15 @@ Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
 82.15
 121.48
+169
+264
+269
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 OVMEB has not met this KPM.
 Factors Affecting Results
@@ -48,6 +60,7 @@ Since 2019 there has been a consistent wave of animal adoptions and purchases. W
 There has also been a deline in licensed providers nationally. As a result, the OVMEB has been inundated with a consistent near a doubling of complaints year by year.
 Our Policy Option Package within our 2023-25 Agency Request Budget included a new investigator to help work through and maintain the heavy volume of complaints. That person has been hired, is
 continuing their training schedule. This will help reduce the time it will take to investigate and close cases.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -138,6 +151,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 OVMEB has no current data from 2023 to report.
 Factors Affecting Results
 OVMEB has relaunched our agency online survey and will post results before the end of the year.
@@ -168,6 +182,7 @@ OVMEB has no data to present currently.
 Factors Affecting Results
 OVMEB collects best practices results at the October Board Meeting.
 We will do so again in 2023 and post those results here.
+actual target
 KPM #5
 Facility Inspections - Percent of registered veterinary facilities inspected within three years of last inspection.
 Data Collection Period: Jan 01
@@ -197,3 +212,4 @@ We have completed 95% of inspections for 2023 as of September 20th.
 Factors Affecting Results
 OVMEB is in the process of replacing our long standing inspector who has recently retired. The new inspector is scheduled to start in October. Depending on training schedule, many of the remaining
 facility inspections will be completed by the end of the year.
+actual target

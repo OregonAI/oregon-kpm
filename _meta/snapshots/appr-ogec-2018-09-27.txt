@@ -4,13 +4,19 @@ Reporting Year 2018
 Published: 9/27/2018 4:15:37 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of statutory time limit used for preliminary reviews, investigations, staff opinions and Commission advisory opinions. -
+2
 Quality of investigations completed -
+3
 Training Program's Effectiveness -
+4
 Minimize Case Disposition Costs
 - Percentage of contested cases settled before hearing.
+5
 Customer Service
 - Percentage of customers rating their satisfaction with agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+6
 Governance Best Practices
 - Percent of total best practices met by the commission.
 Performance Summary
@@ -56,6 +62,7 @@ The data reflected is from the calendar year 2017. We are outperforming our targ
 Opinions (70%) were completed well within the statutory time limitation .  During the majority of the time period, the agency was fully staffed, which helped us to excel in this measure.
 Factors Affecting Results
 Staffing, as mentioned earlier, helped the agency to exceed this measure goal.  The majority of the year, the agency was fully staffed with experienced personnel.
+actual target
 KPM #2
 Quality of investigations completed -
 Data Collection Period: Jan 01
@@ -70,15 +77,22 @@ Report Year
 Quality of Investigations
 Actual
 4.95
+5
+5
 4.68
 4.93
 Target
 4.20
+5
+5
+5
+5
 How Are We Doing
 The review categories scored at Timeliness (4.8), Accessibility (5.0), Objectivity (5.0), and Organization (4.9), out of a maximum score of 5.  This is an improvement from the previous year (4.68).
 The improvement was due to more experienced personnel.  The agency will continue to strive for a perfect score (target) of 5.
 Factors Affecting Results
 Investigative personnel were more experienced in 2017 over 2016, resulting in an increased score.  However we still fell short of our target of a perfect score of 5.
+actual target
 KPM #3
 Training Program's Effectiveness -
 Data Collection Period: Jan 01
@@ -109,6 +123,7 @@ session.  Before the trainings, participants scored 63.48% correct answers.  At 
 below our target percentage.
 Factors Affecting Results
 The agency began using electronic devices (clickers) to capture answers to questions asked by the trainers.  The participation of the attendees has dramatically increased.
+actual target
 KPM #4
 Minimize Case Disposition Costs
 - Percentage of contested cases settled before hearing.
@@ -123,12 +138,23 @@ Report Year
 2018
 Percentage of Contested Cases Settled Before Hearing
 Actual
+100
+100
+100
+100
+100
 Target
+90
+100
+100
+100
+100
 How Are We Doing
 The data reported is for the calendar year 2017. The agency continues to settle 100 % of its cases.
 Factors Affecting Results
 The agency is required to pay the respondent's attorney fees if the agency does not prevail in a contested case proceeding. The agency is unique in state government with that requirement. The
 risk of taking cases to contested case hearings is simply too high; therefore, the agency prefers to settle its cases. The agency has a submitted a legislative concept to address this problem.
+actual target
 KPM #5
 Customer Service
 - Percentage of customers rating their satisfaction with agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -143,23 +169,84 @@ Report Year
 2018
 Overall
 Actual
+67
+52
+77
+58
+82
 Target
+95
+95
+95
+95
+95
 Accuracy
 Actual
+74
+53
+78
+60
+77
 Target
+85
+85
+85
+85
+85
 Timeliness
 Actual
+73
+61
+85
+72
+82
 Target
+90
+90
+90
+90
+90
 Helpfulness
 Actual
+72
+62
+76
+67
+82
 Target
+95
+95
+95
+95
+95
 Expertise
 Actual
+71
+55
+76
+68
+80
 Target
+90
+90
+90
+90
+90
 Availability of Information
 Actual
+71
+57
+73
+68
+84
 Target
+75
+75
+75
+75
+75
 How Are We Doing
+actual target
 The data included 116  responses.  The agency is still affected by the Kitzhaber/Hayes cases with many comments that the agency should have been harsher with the former Governor and First
 Lady.  Overall, I am please with the results, especially when you consider the Commission's regulatory functions.  The agency will continue to focus on our customer service by looking for
 improvements in each category next year.
@@ -182,8 +269,19 @@ Report Year
 2018
 Best Practices
 Actual
+96
+95
+99
+90
+100
 Target
+92
+100
+100
+100
+100
 How Are We Doing
 The Commission was unanimous in its assessment of the Best Practices Survey.
 Factors Affecting Results
 Future years should also see similar results, since this Commission should stay intact through the next couple of years with no turnover.
+actual target

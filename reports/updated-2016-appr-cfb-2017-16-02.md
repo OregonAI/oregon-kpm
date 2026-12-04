@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/Updated%202016%20APPR_CFB
 source_filename: Updated 2016 APPR_CFB_2017-16-02.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5fda005a7c553c298c83ec7bb4f8254351d6313e31f64012111bf1f26ae9330a
+source_sha256: 13c81aacd1ab71256ee9387763459ad4a4f46f8b4690919ebcc946e5ef32ba46
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,10 +63,14 @@ Reporting Year 2016
 Published: 2/16/2017 3:40:03 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT - Percentage of individuals who enter into individualized plans for employment in the vocational rehabilitation program who are successful in reaching their outcome.
+2
 INDEPENDENT LIVING - Percentage of older individuals who complete independent living services who self assess as having an increase in confidence, skills, and abilities.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES
 - Percent of total best practices met by the Commission.
 Performance Summary
@@ -95,7 +99,15 @@ Report Year
 2016
 Employment Rate
 Actual
+74
+78
+77
+78
+75
 Target
+80
+85
+85
 68.90
 68.90
 How Are We Doing
@@ -133,7 +145,17 @@ Report Year
 2016
 Independent Living
 Actual
+91
+90
+95
+90
+88
 Target
+80
+85
+85
+85
+85
 How Are We Doing
 1. OUR STRATEGY
 Our strategy is to provide specialized teaching services to individuals who are older blind in order to  instill confidence and provide alternative skills to perform daily tasks within their homes and
@@ -171,58 +193,81 @@ Report Year
 Expertise
 Actual
 94.20
+100
+91
 94.30
+94
 Target
+85
 96.50
 96.50
 96.50
+95
 Availability of Information
 Actual
 95.70
 98.10
 87.80
 91.40
+88
 Target
+85
 96.50
 96.50
 96.50
+95
 Helpfulness
 Actual
 97.10
 98.10
 90.90
 92.80
+95
 Target
+85
 96.50
 96.50
 96.50
+95
 Accuracy
 Actual
 92.80
 98.10
 84.80
+90
+86
 Target
+85
 96.50
 96.50
 96.50
+95
 Overall
 Actual
 95.70
+100
 90.90
 94.20
+92
 Target
+85
 96.50
 96.50
 96.50
+95
 Timeliness
 Actual
 97.10
+100
 84.40
 92.80
+90
 Target
+85
 96.50
 96.50
 96.50
+95
 How Are We Doing
 actual target
 1. OUR STRATEGY

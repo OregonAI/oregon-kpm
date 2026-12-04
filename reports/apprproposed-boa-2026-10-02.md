@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_BOA_2026-10-
 source_filename: APPRProposed_BOA_2026-10-02.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 1657cc20c4d7a9b1a247f15bc753642e5b84d4868fbdae8a612dd287e01bfc68
+source_sha256: bbb37142f975bd0ac008139c1b215193ca0158863f5b1b415ba99a693805f037
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,16 @@ Reporting Year 2026
 Published: 10/2/2026 3:46:43 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION - Percent of customers rating satisfaction with agency services as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 TIMELY COMPLAINT RESPONSE - Percentage of complaints filed wherein letters advising the parties of either an inquiry or investigation will be initiated and a letter advising the parties are mailed within five business days of the receipt of the initial
 complaint.
+3
 TIMELY REVIEW OF NEW COMPLAINTS - Number of days from the date of letter advising parties that an inquiry has been opened to completion of an inquiry report and approval from Director.
+4
 TIMELY INVESTIGATION - Number of days from the date of letter advising parties that an investigation has been opened to completion of investigation report and approval from Director.
+5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
 Proposal
@@ -168,6 +173,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The agency has recovered from the significant underperformance in customer service after the 2022 almost wholesale staff turnover.  In FY 2026 that recovery slid back slightly by about 10%.
 However, the end of the fiscal year did not capture a highly successful licensing renewal season which did not conclude until September 2026 and received very positive customer survey responses
 that are outside of the FY 2026 report timelines.
@@ -200,6 +206,7 @@ How Are We Doing
 Compliance team has responded to complaints in a timely manner 100% of the time, an agency first.
 Factors Affecting Results
 Experienced investigator coupled with focused team attention on achieving this target.
+actual target
 KPM #3
 TIMELY REVIEW OF NEW COMPLAINTS - Number of days from the date of letter advising parties that an inquiry has been opened to completion of an inquiry report and approval from
 Director.
@@ -214,11 +221,20 @@ Report Year
 2028
 TIMELY REVIEW OF NEW COMPLAINTS
 Actual
+136
+114
+120
 Target
+120
+120
+120
+120
+120
 How Are We Doing
 Agency continues to perform at the target rate with this KPM which is a slight decrease in performance from 2025.
 Factors Affecting Results
 Experienced staff and investigator, collaborative staff meetings.
+actual target
 KPM #4
 TIMELY INVESTIGATION - Number of days from the date of letter advising parties that an investigation has been opened to completion of investigation report and approval from Director.
 Data Collection Period: Jan 01
@@ -232,12 +248,21 @@ Report Year
 2028
 TIMELY INVESTIGATION
 Actual
+160
+207
+165
 Target
+240
+180
+150
+150
+150
 How Are We Doing
 The agency's performance improved and is within 10% of the more aggressive target of 150 days as opposed to 180 days in fiscal year 2025.
 Factors Affecting Results
 The significantly more aggressive target is suggesting a drop in performance which is misleading, because actual performance increased over FY 2025.  That said, the agency's performance is close
 enough to this more aggressive target that we will work to achieve it fully in future years and will not request an adjustment in the target for this measure.
+actual target
 KPM #5
 BEST PRACTICES
 - Percent of total best practices met by the Board.
@@ -265,3 +290,4 @@ How Are We Doing
 Agency continues to meet this target.
 Factors Affecting Results
 BOA has excellent board leadership and management staff that ensures we meet this target.
+actual target

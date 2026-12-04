@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/12.01_DEQ%20KPM%20Report%
 source_filename: 12.01_DEQ KPM Report - Final.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 007699b3fc804208f9b795a922a0470edf538adcb510c097bc8c053512c826a2
+source_sha256: 2186771c5d1d848d5d1259ac7b7aa24f9b5a048aafbbf7d1f97162e3fc70225b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,22 +63,36 @@ Reporting Year 2018
 Published: 8/22/2018 11:24:50 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PERMIT TIMELINESS - Percentage of air contaminant discharge permits issued within the target period.
+2
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions.
+3
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+4
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+5
 PERMIT TIMELINESS - Percent of Title V operating permits issued with the target period.
+6
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+7
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+8
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+9
 CLEANUP - Properties with known contamination cleaned up
+10
 MATERIALS MANAGEMENT - Waste generation
+11
 MATERIALS MANAGEMENT - Waste recovery
+12
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+13
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+14
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -174,11 +188,15 @@ Report Year
 2020
 Quantity of diesel particulate emissions (in tons)
 Actual
+0
+0
 2,486
 No Data
 No Data
 Target
 1,175
+250
+250
 2,069
 1,837
 How Are We Doing
@@ -221,14 +239,30 @@ Report Year
 2020
 National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+144
+6
+191
 No Data
 No Data
 Target
+20
+20
+20
+20
+20
 National Standards Number of days when air is unhealthy for all groups
 Actual
+60
+1
+177
 No Data
 No Data
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 DEQ developed this unhealthy air days measure in 2006 to track air quality for sensitive individuals - children, the elderly and people with existing medical conditions such as asthma, respiratory
 and heart problems - and all groups in the general population. The sensitive groups are at greater risk from the effects of air pollution than the general population. The measure indicates the
@@ -286,15 +320,29 @@ Report Year
 2020
 Air Toxics Trends in Large Communities
 Actual
+14
+0
+11
 No Data
 No Data
 Target
+10
+9
+9
+9
 TBD
 Air Toxics Trends in Smaller Communities
 Actual
+10
+9
+10
 No Data
 No Data
 Target
+7
+7
+7
+7
 TBD
 How Are We Doing
 The data reported in 2018 are from calendar year 2017.

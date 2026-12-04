@@ -4,11 +4,16 @@ Reporting Year 2026
 Published: 10/1/2026 10:52:13 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Case Actions resolved through settlement - Percent of case actions that are resolved through informal settlement resolution and without formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -61,6 +66,7 @@ practices reviewed either meet regulatory expectations or have been appropriatel
 The program has operated for many years with low staffing time and has consistently produced strong performance outcomes. Given its maturity and sustained compliance results, the Agency sees
 an opportunity to retire this KPM and establish a new performance measure focused on the Clients’ Trust Account reconciliation review program. As this developing program directly addresses
 compliance related to funds held in trust, it carries the potential for greater regulatory impact and a more meaningful assessment of risk and consumer protection.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -99,6 +105,7 @@ ins, and systematic reporting of case completion averages by investigator amongs
 the team, and reporting of aged cases to senior leadership. The team was able to achieve these results through the layoff of one investigator as the division has otherwise experience minimal turnover
 in the last biennium. The investigators have accumulated critical experience shown in the outcome of this measure. Together, this disciplined framework and the team’s growing expertise have reliably
 strengthened the efficiency of case investigation work, allowing the Agency to maintain high performance in this measure.
+actual target
 KPM #3
 Case Actions resolved through settlement - Percent of case actions that are resolved through informal settlement resolution and without formal hearing before the Office of Administrative
 Hearings.
@@ -129,6 +136,7 @@ unconsidered information, including mitigating circumstances that may not have b
 based approach supports the Agency’s
 commitment to an equitable process. By equipping respondents with both the investigative record and an opportunity to engage before a final determination is made, the settlement conference allows
 all parties to use the discussion effectively and work toward a mutually informed resolution.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -166,6 +174,7 @@ and provide better clarity to respondents, the Agency proposes a modification wh
 ‑
 based framing and instead evaluate the examination's effectiveness as a screen for
 statutory and regulatory competence.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -257,6 +266,7 @@ Target
 93%
 93%
 How Are We Doing
+actual target
 The Agency continues to provide excellent customer service to licensees and the public. All subcategories within this measure exceed the high target of 93%, ranging between 95% and 96%
 performance in each: availability of information, overall, timeliness, accuracy, expertise, and helpfulness.
 Factors Affecting Results

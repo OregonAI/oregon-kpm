@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DLCD_2018-12-18FINAL
 source_filename: APPR_DLCD_2018-12-18FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 342b568dd9c3e2e099dc5660dc8510377869c11cbc17f7f3de7e975f0169069a
+source_sha256: c58ee249f17026d22af2f9ef75439d8c7ba5017c69a431534f6e0fa72027bc4c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,19 +64,30 @@ Reporting Year 2018
 Published: 12/18/2018 10:05:15 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT LAND SUPPLY - Percent of cities that have an adequate supply of land for industrial and other employment needs to implement their local economic development plan.
+2
 HOUSING LAND SUPPLY - Percent of cities that have an adequate supply of buildable residential land to meet housing needs.
+3
 PUBLIC FACILITIES PLANS
 - Percent of cities that have updated the local plan to include reasonable cost estimates and funding plans for sewer and water systems.
+5
 TRANSIT SUPPORTIVE LAND USE - Percent of urban areas with a population greater than 25,000 that have adopted transit supportive land use regulations.
+6
 TRANSPORTATION FACILITIES - Percent of urban areas that have updated the local plan to include reasonable cost estimates and funding plans for transportation facilities.
+9
 URBAN GROWTH BOUNDARY EXPANSION
 - Percent of land added to urban growth boundaries that is not farm or forest land.
+10
 GRANT AWARDS - Percent of local grants awarded to local governments within two months after receiving application.
+11
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 BEST PRACTICES - Percent of total best practices met by the Board.
+13
 FARM LAND - Percent of farm land zoned for exclusive farm use in 1987 that retains that zoning.
 Accounts for the conversion of EFU lands resulting from expansion of urban growth boundaries and changes in zoning.
+14
 FOREST LAND - Percent of forest land zoned for forest or mixed farm/forest use in 1987 that remains zoned for those uses. Accounts for the conversion of forest lands resulting from expansion of urban growth boundaries and changes in zoning.
 Performance Summary
 Green

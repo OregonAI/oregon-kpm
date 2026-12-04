@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DPSST_2024-10-01.pdf
 source_filename: APPR_DPSST_2024-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b431e277a063b3e72797b9f40e52c2acfb97d941b152c652ae7c4df2a00efcab
+source_sha256: 32f72f1ef206a9caf0158e89f64fbc499b6ca333d922f6bf231d77dd6e50efeb
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,13 +64,21 @@ Reporting Year 2024
 Published: 10/1/2024 8:55:56 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average increase in Police Officer Trainee test scores based on assessments at entry and completion of Police Basic Training. -
+2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
+4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
+5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
+6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to successfully complete the required annual training
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
+9
 Average increase in the Center for Policing Excellence test scores based on assessments at entry and completion of Supervisory Leadership Academy and Organizational Leadership Management Academy
 -
 Performance Summary
@@ -118,6 +126,7 @@ Factors Affecting Results
 A historical view of the test scores reveals that since the 2019 reporting period, the average pre-test score has increased from 67% to 76%, while the average final score has only increased from 89%
 to 91%, creating a steady reduction in the average increase (percent change) in scores. As with all KPM’s regarding test scores, this target should be reassessed for reasonableness and alignment
 with best practices in program evaluation.
+actual target
 KPM #2
 Percentage of attendees who ranked the usefulness of DPSST criminal justice regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
 Data Collection Period: Jul 01
@@ -147,6 +156,7 @@ The percentage of Criminal Justice regional classes with an average evaluation a
 Criminal Justice Regional training program continues to maintain a consistent presence throughout the State working with our constituent partners delivering requested training.
 Factors Affecting Results
 While the regional training program continues to provide highly regarded trainings - many of which address constituent requests - the current staff size limits the number of trainings conducted.
+actual target
 KPM #3
 Percentage of attendees who ranked the usefulness of DPSST fire service regional training courses at or above "6" on a scale of 1-7. (Added per 2003 legislative direction) -
 Data Collection Period: Jul 01
@@ -179,6 +189,7 @@ Factors Affecting Results
 The Fire Program continues to work on safe, quality training focused on knowledge, skills, and abilities. The Fire Program is able to provide training that fire departments are otherwise unable to
 conduct on their own by utilizing the Fire Program’s fire training props, providing entry-level training from content experts, and offering leadership and developmental classes from qualified instructors.
 Our program staff provides a variety of perspectives, backgrounds, and skillsets that create a diverse training cadre which enhances our training abilities and footprint statewide.
+actual target
 KPM #4
 Percentage of revocation or denial actions appealed that are upheld at the appellate level. -
 Data Collection Period: Jul 01
@@ -203,6 +214,7 @@ Target
 How Are We Doing
 No data to report.
 Factors Affecting Results
+actual target
 KPM #5
 Average increase in Corrections Officer Trainee test scores based on assessments at entry and completion of Corrections Basic Training. -
 Data Collection Period: Jul 01
@@ -235,6 +247,7 @@ Factors Affecting Results
 A historical view of the test scores reveals that since the 2020 reporting period, the average pre-test score has increased from 66% to 73%, while the average final score has only increased from 90%
 to 91%, creating a steady reduction in the average increase (percent change) in scores. As with all KPM’s regarding test scores, this target should be reassessed for reasonableness and alignment
 with best practices in program evaluation.
+actual target
 KPM #6
 Armed Private Security Providers - Percentage of armed private security providers and private security firearms instructors whose armed certifications are suspended due to a failure to
 successfully complete the required annual training
@@ -266,6 +279,7 @@ suspended, resulting in a 100% suspension rate. The 626 suspended certifications
 Of note, within the 90 days after the suspension, 134 of the 626 armed private security professionals and private security firearms instructors, were able to be reinstated after they successfully
 completed the required training.
 Factors Affecting Results
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with agency services "good" or"excellent" for: timeliness, accuracy, helpfulness, expertise, information availability.
 Data Collection Period: Jul 01
@@ -349,6 +363,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Overall, DPSST received majority positive feedback on the required dimensions. However, the target of 90/95% “excellent” or “good” responses was not met and, with the exception of “availability of
 information,” all measures decreased. On the other hand, when asked if they felt service at DPSST has increased, decreased, or stayed the same, 85% of respondents indicated that service has
 stayed the same or increased (an increase from 2022).
@@ -395,5 +410,6 @@ Factors Affecting Results
 As with all KPM’s regarding test scores, this target should be reassessed for reasonableness and alignment with best practices in program evaluation. Factors affecting these results include students’
 various backgrounds, educational levels, and years of related experience prior to participating in the SLA or OLM courses. Nevertheless, results indicate positive improvements in all students following
 training.
+actual target
 Note: As stated before, the analysis of the 2022  and 2023 data was done slightly differently than prior years. Equivalent results for 2020 and 2021 are listed below. 2020 -45% (avg. pre score: 2.43,
 avg. post score: 3.43); 2021 – 42% (avg. pre score: 2.51, avg. post score: 3.42)

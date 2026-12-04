@@ -4,13 +4,21 @@ Reporting Year 2021
 Published: 9/23/2021 7:21:46 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RETIREMENT PAYMENTS - Percent of initial service retirements paid within 45 days from retirement date.
+2
 TOTAL BENEFIT ADMIN COSTS - Total benefit administration costs per member.
+3
 MEMBER TO STAFF RATIO - Ratio of members to FTE staff.
+4
 ACCURATE BENEFIT CALCULATIONS - Percent of service retirement monthly benefits accurately calculated to within $5 per month.
+5
 LEVEL OF PARTICIPATION - Percent of state employees participating in the deferred compensation program.
+6
 CUSTOMER SERVICE - Percent of member customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 TIMELY BENEFIT ESTIMATES - Percent of benefit estimates processed within 30 days.
+8
 BOARD OF DIRECTORS BEST PRACTICES - Percent of total best practices criteria met by the PERS board.
 Performance Summary
 Green
@@ -28,6 +36,7 @@ green
 yellow
 KPM #1
 TIMELY RETIREMENT PAYMENTS - Percent of initial service retirements paid within 45 days from retirement date.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -56,8 +65,10 @@ This year’s decrease can be tied to a couple of factors that affected PERS’ 
 legislation (SB1049), a multi-year effort requiring additional staffing and functional reallocations of existing staff. One of the recent implementation deployments for EPSA created additional
 workarounds for the calculation process, and the performance for this measure dropped to under 10% during that month. But by reallocating resources and creating process improvements our results
 improved for the last quarter of the Fiscal Year to about 80%.
+actual target
 KPM #2
 TOTAL BENEFIT ADMIN COSTS - Total benefit administration costs per member.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -91,8 +102,10 @@ automate some retirement functions that PERS administers, which increases the re
 member measured here. But the main reason for the large increase in costs in FY2021 is the continuation and upswing of SB1049 implementation. PERS saw a $9 million increase in SB1049 project
 costs in FY2021, more than accounting for the total overall increase in administrative expenses. This major project has required PERS to hire staff and consultants and conduct extensive work on our
 Individual Account Program (IAP).
+actual target
 KPM #3
 MEMBER TO STAFF RATIO - Ratio of members to FTE staff.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -106,7 +119,12 @@ Actual
 1,005
 1,048
 1,071
+983
+998
 Target
+995
+995
+995
 1,055
 1,055
 How Are We Doing
@@ -121,8 +139,10 @@ The 2003 PERS Reform legislation contributed to system complexity and increased 
 03-05 when the reform legislation implementation began and many permanent and limited duration staff were added. PERS’ Legislatively Approved Budget for 2017-19 includes staffing of 377
 positions (373.31 FTE), a decrease of 43 positions (10 percent) from the FY 03-05 peak staffing. But with the onset of SB1049 implementation, PERS’ Legislatively Approved Budget for 2019-21
 includes increased staffing to 417 positions (415.72 FTE). The Member to Staff Ratio measurement will remain significantly impacted during the course of SB1049 implementation.
+actual target
 KPM #4
 ACCURATE BENEFIT CALCULATIONS - Percent of service retirement monthly benefits accurately calculated to within $5 per month.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -150,8 +170,10 @@ matched the 100% rate achieved in FY2020. There were no errors found in the annu
 Factors Affecting Results
 PERS places a high value on calculating benefits correctly the first time. Our Operations Division continues to perform monthly quality assurance samplings of various calculations. The error rate of
 these quality assurance monthly audits hovered near 0% for 2021.
+actual target
 KPM #5
 LEVEL OF PARTICIPATION - Percent of state employees participating in the deferred compensation program.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -183,9 +205,11 @@ employees who are eligible to retire in the near future. Many of these retirees 
 (normally younger and lower paid) will create a challenge for increasing participation rates. To help increase participation, OSGP has begun sponsoring an annual retirement expo each fall, which has
 resulted in increased enrollments. This expo has even been recognized by groups nationally that want to mirror these efforts. OSGP has also initiated an internal measure focused on gaining 500 new
 state employee enrollees each quarter. This goal will help to mitigate the numbers of active participants exiting to retirement.
+actual target
 KPM #6
 CUSTOMER SERVICE - Percent of member customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2017
@@ -272,6 +296,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 For the FY2021 member survey, PERS received slightly lower ratings from the 2020 levels in all categories. Members rated PERS between 81% and 88% “good” or “excellent”, with 87% of members
 rating PERS overall service as good or excellent. Members rated PERS highest in Accuracy and Expertise (both 88%) and lowest in Availability of Information (81%).
 In the FY2021 employer survey, the results reflected lower ratings in every category except Expertise. Employers rated PERS between 77% and 90% “good” or “excellent,” with 87% of employers
@@ -287,6 +312,7 @@ For the Employers, PERS is working hard to reach out to our employer contacts an
 ability to do onsite reviews and trainings in the last part of the fiscal year, but PERS is working hard to provide as much training and service as we possibly can in a remote working environment.
 KPM #7
 TIMELY BENEFIT ESTIMATES - Percent of benefit estimates processed within 30 days.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -317,8 +343,10 @@ effort that has involved hiring additional staff and resources, and moving some 
 estimates. But PERS was able to increase the production of benefit estimates this year with additional cross-training resources, streamlined processes, and analyzing the workload on a daily basis.
 We were able to adapt to the aforementioned challenges quickly. We exceeded previous performance levels through improved planning and focusing on priority dates. We also maintained proactive
 and open communication and efficiently delegated the workload.
+actual target
 KPM #8
 BOARD OF DIRECTORS BEST PRACTICES - Percent of total best practices criteria met by the PERS board.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -352,3 +380,4 @@ agency focus on cost effective and efficient operations.  This emphasis has resu
 increasing importance in periods of economic stress.  The Board and agency management will continue to support this best practices focus through their activities and discussions at Board and Audit
 Committee meetings. And in response to the current self-evaluation, more attention and effort will be placed on ensuring the PERS Board takes every step to review management practices and utilize
 industry best practices as much as possible.
+actual target

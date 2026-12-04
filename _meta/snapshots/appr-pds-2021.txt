@@ -4,17 +4,22 @@ Reporting Year 2021
 Published: 9/30/2021 9:51:39 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 APPELLATE CASE PROCESSING
 - Median number of days to file opening brief.
+2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 BEST PRACTICES FOR BOARDS AND COMMISSIONS
 - Percentage of total best practices met by Commission.
+4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1]
 [1]
 Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are:
 criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases.
 (http://www.oregon.gov/OPDS/docs/CBS/ModelContractTerms/documents/ModKJan2014.pdf)
+5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-
 making capacity.[1]
 [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on
@@ -47,7 +52,17 @@ Report Year
 2021
 Median Number of Days to File Opening Brief
 Actual
+222
+227
+217
+217
+256
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 A confluence of events resulted in an anomalous recorded KPM during the last reporting year. Despite the progress made during fiscal year 2019, which reduced the median
 number of days to file the opening brief in the Criminal Appellate Section to 217 days, the median during fiscal year 2020 was 256 days. The complications attendant to adjusting
@@ -60,6 +75,7 @@ meet its goal in 2021.
 Factors Affecting Results
 The ability to meet and exceed the goal correlates positively to the number of experienced attorneys and negatively to the number of cases. The agency does not control the
 number of referred cases. Attracting, training, and retaining competent attorneys affect progress toward the goal.
+actual target
 KPM #2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -133,6 +149,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The most recent survey was conducted in August 2021.  The survey results indicate a lower level of satisfaction with customer service in 2020 than the survey results from 2019.  The overall service
 provided by OPDS was rated as good or excellent by 46% of the respondents.  The standard reporting measure for state agencies groups both “good” and “excellent” into one category.  In the
 categories of helpfulness and expertise, 60% of respondents rated the agency’s service as “good” or “excellent.”  In the category of accuracy, 64% of respondents rated the agency’s service as “good”
@@ -183,6 +200,7 @@ and communications.  The agency now has an interim executive director as it sear
 meet its KPMs, as public meetings became more difficult to schedule and conducting business in a virtual forum became more challenging.  Finally, the agency has been undergoing a significant
 modernization effort following the publication of the 6AC Report – the Right to Counsel in Oregon – in January 2019.  Those efforts required undoing decades of practices, and structurally, given the
 time availability of a volunteer commission and limited number of agency staff, it was challenging to coordinate all agency action with the PDSC.
+actual target
 KPM #4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law
 in which they provide public defense representation.[1]
@@ -215,6 +233,7 @@ This year’s percentage of respondents reporting obtaining 12 or more CLE credi
 because the state was essentially locked down for all of 2020 due to the global pandemic.  Many longer CLE programs and conferences were not offered, and shortened virtual course were offered in
 their place.  Given the pandemic, it is not surprising that fewer attorneys obtained 12 or more CLE credits.  Although only 69% of respondents obtained 12 or more CLE credits, 13% obtained between
 six and 11 CLE credits, and 18% obtained between one and five credits.
+actual target
 KPM #5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases
 which the attorney represents a parent or child with decision-making capacity.[1]
@@ -254,6 +273,7 @@ third client communication time that aligns with the start of the COVID pandemic
 related to COVID and its restrictions, including, for example, court closures, lack of access to technology/communication tools by clients.
 The Parent Child Representation Program case managers add to the client communication time with defense team. Case Managers are social service professionals and work as part of the legal
 representation team in 10-15% of the cases. Case managers work with attorneys to address non-legal barriers and help achieve timely and sensible case resolution is a best practice and a critical
+actual target
 component of the success of the PCRP. The PCRP case managers are required to spend at least 85% of their time in direct service work, providing an additional investment in client contact by the
 defense team.
 The agency needs to continue monitoring the quality of work provided by lawyers in the Parent Child Representation Program. Additional consideration should be given to the data collection and

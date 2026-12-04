@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBTP_2022.pdf
 source_filename: APPR_OBTP_2022.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 0aedadef02391a8cfc31233bf312f8743cb45a4daf40089e5343b88fc1840f03
+source_sha256: 9016dc7c2347338cf0e9fe8b6e975bcd9a210e52f9a1436c4cc6180763ca1963
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,14 +65,22 @@ Reporting Year 2022
 Published: 9/22/2022 11:41:15 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Effective Governance - Percent of total best practices by the agency.
 Performance Summary
 Green
@@ -114,7 +122,9 @@ Target
 99%
 How Are We Doing
 The Board processed 4,369 applications in 2021. Of those, only 38 were not processed within three days of receipt. The calculation is ((4369-38)/4369) = 99.13%.
+Factors Affecting Results
 More than 90 percent of all applications are processed online and completed the same day.
+actual target
 KPM #2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01
@@ -141,6 +151,8 @@ Target
 99%
 How Are We Doing
 The Board processed 294 exam applications in 2021. Of those, only two were not processed within three days of receipt. The calculation is ((294-2/294) = 99.32%
+Factors Affecting Results
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -168,6 +180,8 @@ Target
 How Are We Doing
 The Board audited 135 licensees in 2021 to verify compliance with continuing education requirements. Only one of the licensees audited did not complete the required continuing education for
 licensure. The calculatin is ((135-1/135) = 99.26%
+Factors Affecting Results
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -196,6 +210,8 @@ Target
 How Are We Doing
 The Board received 51 complaints in 2021. Of those, only one was not responded to within three days because the compliance specialist was on vacation during that time. The calculation is ((51-1/51)
 = 98%
+Factors Affecting Results
+actual target
 KPM #5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01
@@ -223,6 +239,8 @@ Target
 How Are We Doing
 There were 236 individuals who completed the Board-approved basic tax course in 2021. Of those, only seven said they were dissatisfied with the course material or instructor. The calculation is
 ((236-7)/236) = 97%
+Factors Affecting Results
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Sep 01
@@ -249,8 +267,10 @@ Target
 75%
 How Are We Doing
 The Board had 236 individuals attempt the tax preparer licensing exam in 2021. Of those, 169 passed the exam and 67 did not pass. The calculation is ((236-67/236) = 71.6%
+Factors Affecting Results
 The Board believes the COVID pandemic impacted the exam pass rate in 2021 as fewer people took the exam because doing so required sitting in a relatively small room with several other
 individuals for four hours. In addition, those who failed the exam the first time were reluctant to go back and retake the exam due to COVID.
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -341,7 +361,9 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 We polled 100 people and out of all those only one person said they were not satisifed with the Boards Staff in the helpfullness category.
+Factors Affecting Results
 KPM #8
 Effective Governance - Percent of total best practices by the agency.
 Data Collection Period: Jan 01
@@ -368,4 +390,6 @@ Target
 100%
 How Are We Doing
 The Board routinely follows best practices for agency leadership and management.
+Factors Affecting Results
 A new Board and new executive director in 2022 may impact this performance measure in the future.
+actual target

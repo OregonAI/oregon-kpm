@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/OBD%20Annual%20Performanc
 source_filename: OBD Annual Performance Progress Report.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 573667fed410f58b948bc806d57f1b6c1891138fc965eb19bdfcd87e7453fdb8
+source_sha256: 695b6b32bc902507ec2cf83c030926f5d8a1732c3fa572118b0f4ae5fda42dd0
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -62,14 +62,19 @@ Annual P erform ance P rogress R eport
 Reporting Year 2019
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -98,6 +103,7 @@ For FY 2019 we accomplished this goal by requiring our Licensees complete contin
 audits.  Staff follows up with Licensees as needed to ensure all requirements are met.
 Factors Affecting Results
 Experienced staff work with our Licensees to communciate effectively regarding the conitinuing education requirements .
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -112,6 +118,11 @@ Report Year
 2019
 Average time to Investigate Complaints
 Actual
+12
+11
+8
+7
+9
 Target
 3.50
 3.50
@@ -126,6 +137,7 @@ indicate that the time to complete investigations will go down in the future.
 Factors Affecting Results
 The total number of investigations opened for FY 2019 was 281, compared to 272 in FY 2018. The total number of investigations closed for FY 2019 was 315, compared to 260 in FY 2018, which is
 a significant increase in closed cases. The investigators did a great job in clearing up a back log of cases.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -140,13 +152,24 @@ Report Year
 2019
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2019 we achieved this goal. The Board's strategy is that the processing of accurate and complete paperwork for the issuance of a new or renewed license, should take place in a reasonable
 period of time to fulfill one of our statutory requirements of those dersiring to work in Oregon in a timely fashion.
 Factors Affecting Results
 It is one of our top priorities that applications and renewals be processed accurately and efficiently and that we not create any barriers for someone to practice once they met all applicable statutes
 and rules.
+actual target
 KPM #4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness,
@@ -238,6 +261,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 For FY 2019 we achieved 4 out of 6 of these metrics. The overall response is positive and we will continue to encourage people to submit feedback and we do review the comments received, to
 assess the feedback received.
 Factors Affecting Results
@@ -272,6 +296,7 @@ For FY 2019 we acheived this goal. The Board is in 100% compliance with Best Pra
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board reviewed the Board Best Practices at its August 23,
 2019 Board meeting.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses

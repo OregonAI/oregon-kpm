@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/StateLibraryAPPR2019.pdf
 source_filename: StateLibraryAPPR2019.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 082804485827acdaa28b7be0adbe1e8b493163152e103ed1bbd395fb05245892
+source_sha256: 96dcfe18b1ed8b18fe8ccf30f3f1e1d88e66b0bd5826880d16c132e31d1d261b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,15 +63,22 @@ Reporting Year 2019
 Published: 9/27/2019 2:29:57 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RESEARCH TRANSACTIONS
 - Number of research assistance transactions for state employees.
+2
 USE OF GOVERNMENT SERVICES ELECTRONIC RESOURCES - Average [daily] use of Government Information and Library Services electronic resources.
+3
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
+4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
+5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
+6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association Standards for a Public Library.
+7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Performance Summary
@@ -127,6 +134,7 @@ supplemental qualitative statistics. Reference transactions are a subset of tota
 Reference Transactions
 2928
 1820
+actual target
 Time
 spent on reference
 transactions
@@ -157,6 +165,8 @@ Target
 TBD
 TBD
 TBD
+185
+205
 How Are We Doing
 There continues to be robust usage of Research Databases (electronic resources offered by the State Library, Government Information and Library Services Division).
 Factors Affecting Results
@@ -169,11 +179,18 @@ resources (articles, ebooks, dataset, maps, audiovisual, etc.) and how they are 
 resources separately. See table below:
 2018
 2019
+actual target
 Average Daily
 Searches
+570
+566
 Average Daily Actions
+283
+357
 Average Daily
 Downloads
+161
+212
 Total
 1014
 1135
@@ -207,6 +224,7 @@ We are holding steady in the number of people registering for the program versus
 Factors Affecting Results
 Outreach activities at the state and national level and more patrons downloading their own books have increased registrations. However, there are still outside forces that pull people away from the
 program, from health related issues to other demands on their time.
+actual target
 KPM #4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
 Data Collection Period: Jul 01
@@ -237,6 +255,7 @@ circulation by current users to keep the overall cost per circulation down.
 Factors Affecting Results
 Registered users and retention of current users has increased. With the digital collection, patrons are not only able to borrow books from Talking Books, but also download books from BARD
 (Braille and Audio Reading Download) on demand for their digital players, IOs or Android device. In the second year of the biennium basic costs such as rent increased.
+actual target
 KPM #5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
@@ -268,6 +287,7 @@ Factors Affecting Results
 The current Oregon School Library Information System (OSLIS) platform is providing a stable environment for students to access the databases and other materials. However, a twofold effect of a
 decline in the number of certified school librarians to promote the platform and instruct students and teachers on the resources, and tech savvy librarians linking directly to the statewide databases
 and bypassing the OSLIS platform are impacting the average daily visits.
+actual target
 KPM #6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association
 Standards for a Public Library.
@@ -302,6 +322,7 @@ The State Library received a higher response rate to the survey that libraries u
 number of libraries meeting the standards. The response rate was approximately 50% in 2018 and 82% in 2019. We will continue working with library directors to increase the response rate. In
 addition, the standards were updated to reflect current practices, with additions and revisions to the criteria in categories such as technology. These changes resulted in more rigorous standards,
 raising the bar for libraries to meet the essential and enhanced criteria.
+actual target
 KPM #7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness,
@@ -393,6 +414,7 @@ Target
 98%
 98%
 How Are We Doing
+actual target
 Availability of information and timeliness are down slightly, within two percentage points. All of the other statistics are within one percentage point of last year.
 Factors Affecting Results
 Surveys with an "N/A" or "don't know" option continue to impact our ability to reach targets. The lack of communications staff to assist with promotion and awareness efforts continues to impact

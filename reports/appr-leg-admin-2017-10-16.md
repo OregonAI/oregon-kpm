@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2017-10-
 source_filename: APPR_LEG ADMIN_2017-10-16.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5999a5132dcf299879ab887b87628986f268a7fd1924f7430bffe58536779551
+source_sha256: 1d66709d582bffc403c4a811b171c25403afd73c52a5f6e0fd5aca3cc890d9bc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2017
 Published: 10/16/2017 10:27:54 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEB-SITE - The percentage approval rating of web-site users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Performance Summary
@@ -181,6 +187,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Following the 2005 legislative session, we conducted a customer satisfaction survey of the 90 members of the Legislative Assembly. In that survey, members were asked to rate our performance in
 the areas of timeliness, accuracy, helpfulness, expertise and availability of information, as well as overall performance. Potential responses ranged from poor to fair to good to excellent and included
 a "don't know" option. All 90 legislators were surveyed.
@@ -218,6 +225,7 @@ responded to the surveys, 96% rated services as "above average" or "excellent".
 Factors Affecting Results
 The Legislature has a strong IT organizatioin with committed staff, a high standard for customer service, attention to unique user requirements, and continuously improving procedures, systems and
 processes.
+actual target
 KPM #3
 WEB-SITE - The percentage approval rating of web-site users.
 Data Collection Period: Jan 01
@@ -248,6 +256,7 @@ video system software issues have been resolved. The Information Services staff 
 Factors Affecting Results
 Several changes were made to the website based on public feedback. These changes have the potential to create issues as well as increase approval ratings. The video system software that
 supports committee and chamber rooms experienced issues.
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -277,6 +286,7 @@ How Are We Doing
 The State of Oregon diversity goal is established at 12.5% for non-white employees in the workforce. Currenty the agency is exceeding that by about 14%.
 Factors Affecting Results
 The economy continues to expand giving confidence to apply for open positions. Vacancies across a broad spectrum continues to attract a wide variety of individuals.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -308,6 +318,7 @@ exceeding the goal.
 Factors Affecting Results
 Our retention has increased from the prior reporting period. Within state government there were fewer opportunities due to an executive order freezing hiring. Outside of state government the
 economy is stable, but not growing as fast as it has over the past few years. Retirements will continue to provide turnover and compensation caps are a primary drivers to increasing turnover.
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -322,7 +333,17 @@ Report Year
 2017
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+5
+5
+5
+4
+4
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 The reporting period is awards issued in 2017 for activity in the prior fiscal year. A Gold Star Certificate is award by the Oregon Department of Administrative Services Chief Financial Office for
 providing accurate and complete fiscal year end information in a timely manner. Legislative Administration Financial Services perpares financial reporting for five legislative agencies. For 2017 the
@@ -330,3 +351,4 @@ certificate was earned for all five agencies.
 Factors Affecting Results
 In any given year, actual results may be impacted by staff turnover, resource constraints within Legislative Administration, and the extent and complexity of new accounting and financial reporting
 standards set by the Governmental Accounting Standards Board (GASB).
+actual target

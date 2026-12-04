@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODE_2024-10-
 source_filename: APPRProposed_ODE_2024-10-15.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 0c156d6a11da7c042588ea8affb383962c7d8a2ea579357dce628d99ae7f1e11
+source_sha256: 1dcf8b1c36f78873d027bbc5d78b05c252e853ad4a82feac541a9d6da48701b5
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,17 @@ Reporting Year 2024
 Published: 10/15/2024 3:35:33 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+2
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade language arts
+3
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+4
 HIGH SCHOOL GRADUATION - Percentage of students who graduate high school within four years
+5
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+5
 CHRONIC ABSENTEEISM - Percentage of students who are absent more than 10% of days of the school year
+7
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -549,6 +555,8 @@ changed from including graduates from Oregon’s 4-year Graduation Cohort to foc
 numerator used for the rate changed from looking at college enrollment within 16 months of graduation to college enrollment within 12 months of graduation.
 Factors Affecting Results
 actual target
+1
+1
 A number of factors affect the college participation and success of Oregon high school graduates.  Principal among them is the quality of preparation that students receive in the early grades and in
 high school.  A number of other factors, however, also affect the rate at which students enter college and the success they have there, including the impact students’ financial and family circumstances
 has on their ability to attend college and to remain there once they start. In addition, college attendance rates are sensitive to labor market conditions, with fewer students enrolling in college when job

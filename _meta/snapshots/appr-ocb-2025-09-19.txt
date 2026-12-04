@@ -4,11 +4,15 @@ Reporting Year 2025
 Published: 9/19/2025 2:49:26 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT - Percentage of Vocational Rehabilitation participants who are employed in unsubsidized, competitive, integrated settings the second quarter after exiting the program.
+2
 INDEPENDENT LIVING - Percentage of eligible individuals closed successfully and unsuccessfully in the Older Blind Independent Living Program who reported feeling that they are in greater control and are more confident in their ability to maintain their
 current living situation as a result of services received.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES
 - Percent of total best practices met by the Commission.
 Performance Summary
@@ -41,8 +45,14 @@ Actual
 60.50
 60.40
 41.70
+42
+42
 Target
 60.50
+51
+41
+42
+42
 How Are We Doing
 This is a state-wide measure and the target has not yet been agreed upon for Oregon’s Workforce Innovation and Opportunity Act (WIOA partners during the period under review for this APPR,
 however our current State plan does have an Oregon Commission For the Blind (OCB) /Oregon Vocational Rehabilitation (OVR)/ Rehabilitation Services Administration (RSA) negotiated target and
@@ -81,8 +91,17 @@ Report Year
 2025
 Independent Living
 Actual
+98
 86.40
+91
+93
+94
 Target
+93
+93
+93
+93
+93
 How Are We Doing
 OCB provides specialized instructional services to older blind individuals in order to instill confidence and provide alternative skills to perform daily tasks around their homes and communities. We
 know that with teaching interventions, we are able to maximize our clients’ independence in all aspects of their lives. If Oregonians who experience vision loss remain independent in their
@@ -113,6 +132,10 @@ Report Year
 2025
 1. Accuracy
 Actual
+81
+84
+81
+83
 81.70
 Target
 96.50
@@ -122,6 +145,10 @@ Target
 96.50
 2. Availability of Information
 Actual
+87
+82
+80
+84
 81.50
 Target
 96.50
@@ -131,6 +158,10 @@ Target
 96.50
 3. Expertise
 Actual
+86
+91
+86
+87
 88.90
 Target
 96.50
@@ -140,6 +171,10 @@ Target
 96.50
 4. Helpfulness
 Actual
+90
+91
+89
+86
 86.80
 Target
 96.50
@@ -149,6 +184,10 @@ Target
 96.50
 5. Timeliness
 Actual
+90
+85
+81
+80
 81.70
 Target
 96.50
@@ -158,6 +197,7 @@ Target
 96.50
 6. Overall
 Actual
+94
 90.50
 89.50
 93.60

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OVMEB_2024.p
 source_filename: APPRProposed_OVMEB_2024.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1591186542aff36d7c72daa8e4b236be2262d5f3d66f8ff563f65c6acc7feaad
+source_sha256: 58fb1ee93a4798889f985a71b38c25518a54891a74cdec0b5af7e499c26a6a97
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,11 +63,15 @@ Reporting Year 2024
 Published: 1/17/2025 10:58:30 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+3
 Best Practices - Percent of best practices met by the Board.
+4
 Facility Inspections - Percent of registered veterinary facilities inspected within three years of last inspection.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -101,7 +105,14 @@ Report Year
 2026
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+264
+269
+236
 Target
+180
+180
+180
+180
 How Are We Doing
 Factors Affecting Results
 In February 2023, we added a second Investigator position to help address the long-standing backlog of cases, brought on by Covid period factors, including drastic increase in pet ownership and a

@@ -4,8 +4,11 @@ Reporting Year 2017
 Published: 9/28/2017 9:51:14 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green
@@ -188,30 +191,44 @@ Awarding Agencies
 2010
 $2,364,842,100
 $9,483,610
+20
+13
 0.40%
 2011
 $4,022,078,546
 $37,942,206
+19
+15
 0.94%
 2012
 $2,019,619,620
 $15,466,373
+19
+13
 0.77%
 2013
 $2,266,145,273
 $33,527,609
+19
+16
 1.48%
 2014
 $1,800,310,667
 $11,405,952
+18
+14
 0.63
 2015
 $1,374,624,597
 $92,400,731
+19
+17
 6.72%
 2016
 $4,162,838,043
 $29,180,024
+18
+16
 0.70%
 *Fiscal year, ending June 30 of year listed.
 COBID Vendor Sub Contracts for Statewide Price Agreements
@@ -227,6 +244,8 @@ $241,745,375.07
 0.15%
 0483
 Covendis (#awards)
+11
+81
 13.58%
 0483
 Covendis (award value)
@@ -281,41 +300,57 @@ to COBID
 $
 1,644,255,266.00
 $   9,396,071.00
+37
+20
 0.6%
 2011
 $
 3,929,150,253.00
 $ 39,425,072.00
+35
+26
 1.0%
 2012
 $
 1,770,200,609.00
 $ 21,446,766.00
+36
+20
 1.2%
 2013
 $
 2,099,222,928.00
 $ 36,147,065.00
+34
+22
 1.7%
 2014
 $
 1,758,035,190.00
 $ 12,762,419.00
+32
+19
 0.7%
 2015
 $
 2,855,051,377.20
 $ 94,423,195.00
+33
+23
 3.3%
 2016
 $
 4,178,055,231.08
 $ 29,408,719.00
+34
+22
 0.7%
 2017
 $
 2,347,725,162.58
 $ 30,721,868.00
+35
+24
 1.3%
 Table 2. Spend on statewide PA’s which use COBID vendors for FY 2017
 PA
@@ -351,10 +386,44 @@ Ethnicity/Gender
 2016
 2017 to date
 African American (Male)
+87
+105
+135
+142
+157
+180
+194
+204
 African American (Female)
+26
+37
+50
+57
+64
+81
+93
+107
 Asian Pacific (Male)
+58
+70
+86
+87
+85
+92
+92
+103
 Asian Pacific (Female)
+42
+53
+69
+74
+79
+89
+92
+107
 Caucasian (Male)
+690
+844
 1085
 1170
 1150
@@ -362,6 +431,8 @@ Caucasian (Male)
 1187
 1257
 Caucasian (Female)
+799
+942
 1158
 1227
 1233
@@ -369,15 +440,95 @@ Caucasian (Female)
 1359
 1437
 Hispanic (Male)
+124
+155
+201
+217
+203
+208
+210
+228
 Hispanic (Female)
+43
+57
+67
+77
+78
+93
+103
+110
 Native American (Male)
+48
+59
+80
+79
+76
+79
+73
+78
 Native American (Female)
+20
+27
+33
+36
+33
+33
+31
+34
 Subcontinent Asian (Male)
+30
+35
+42
+46
+48
+49
+51
+55
 Subcontinent Asian (Female)
+12
+12
+14
+17
+19
+21
+23
+25
 Other (Male)
+5
+6
+6
+5
+2
+1
+3
+4
 Other (Female)
+0
+0
+0
+0
+0
+0
+1
+2
 Unknown (Male)
+22
+23
+31
+26
+7
+4
+1
+3
 Unknown (Female)
+0
+1
+1
+1
+1
+0
+0
+0
 Total Number of Certified Firms
 2006
 2426
@@ -397,13 +548,45 @@ New Applications Received
 2016
 2017 to date
 ACDBE
+34
+40
+27
+33
 DBE
+95
+119
+115
+94
+49
 MBE
 Data Not Available
+140
+149
+135
+146
+122
 WBE
+267
+223
+249
+273
+202
 SDV
+2
+29
+20
 ESB
+392
+455
+440
+419
+327
 Totals
+894
+980
+981
+988
+753
 Graduating Firms
 2010
 2011
@@ -414,14 +597,44 @@ Graduating Firms
 2016
 2017 to date
 M/WBE
+2
+1
+1
 MBE
+3
+8
+5
+3
 WBE
 Data Not Available
+2
+1
+3
+5
 ESB (Minority)
+1
+2
+1
+3
 ESB (Caucasian Female)
+7
+7
+4
+10
 ESB (Caucasian Male)
+5
+16
+18
+11
+13
 Unknown
+1
 Totals
+6
+33
+34
+25
+35
 Factors Affecting Results
 For 2010 to 2014, contract award data was collected for $5K and up; for 2015 and 2016, contract award data methodology was changed to $10K and up.
 We could not locate the data sorting parameters from previous KPM reports. Data from the 46,786 ORPIN contracts, 2010 to present, were filtered down to 16,051 contracts by DAS using the

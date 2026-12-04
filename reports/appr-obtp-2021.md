@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OBTP_2021.pdf
 source_filename: APPR_OBTP_2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d823b733950c17124e6c14957d3723c5e041810961f152773d407085cc6f2d15
+source_sha256: 953bfafd762c21970ce2f4a8ed25a1dd786121680cbb3a790aa4ae4dc6cf0232
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,14 +65,22 @@ Reporting Year 2021
 Published: 9/21/2021 9:07:31 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 Effective Governance - Percent of total best practices by the agency.
 Performance Summary
 Green
@@ -113,7 +121,9 @@ Target
 99%
 How Are We Doing
 A total of 4,633 applications were processed in 2021. Of those, 4,618 were processed within three days of receipt. This resulted in 99.67 percent of applications processed within three days of receipt.
+Factors Affecting Results
 Nearly all applications are processed online or electronically.
+actual target
 KPM #2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01
@@ -139,6 +149,8 @@ Target
 99%
 How Are We Doing
 587 exam applications were processed in 2021. Of those, 582 were processed within three days of receipt. This resulted in 99.1 percent of exam applications processed within three days of receipt.
+Factors Affecting Results
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -165,6 +177,8 @@ Target
 How Are We Doing
 The Board audited 270 licensees to verify compliance with continuing education requirements. Only two of the 270 audited were found to be in non-compliance, which resulted in an overall compliance
 rate of 99.3 percent.
+Factors Affecting Results
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -191,6 +205,8 @@ Target
 95%
 How Are We Doing
 The Board received 57 complaints in calendar year 2020 and responded to 55 of them within three days of receipt, which resulted in an overall response rate of 96.5 percent.
+Factors Affecting Results
+actual target
 KPM #5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01
@@ -217,7 +233,9 @@ Target
 How Are We Doing
 The Board received 473 responses to a survey given to each examinee upon completion of their test. Of the 473 responses, only 19 indicated they were dissatisfied with the exam questions and how
 well they reflected what was taught in the Basic Tax Course. This resulted in an overall satisfaction rate of 96 percent.
+Factors Affecting Results
 The Board was able to send only a limited number of surveys in this reporting period. For the next reporting period, the Board will strive to send a survey to every licensee.
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Sep 01
@@ -243,6 +261,8 @@ Target
 75%
 How Are We Doing
 Three hundred sixteen unique individuals took the Board's tax preparer licensing exam during this reporting period. Of those, 244 passed the exam, for an overall pass rate of 77.2 percent.
+Factors Affecting Results
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -333,6 +353,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The Board received 99 responses to a customer satisfaction survey sent to licensees. Eighty four of the 99 respondents said they were either very satisfied or satisfied with the customer service
 provided by the Board. The other 15 respondents said they were neither satisfied nor dissatisfied. Of the 99 total responses, 92 answered the question about satisfaction with the service provided by
 Board staff. Of the 92 responding, 78 said they were either very satisfied or satisfied with the service provided by Board staff. The remainder indicated they were neither satisfied nor dissatisfied. The
@@ -340,6 +361,7 @@ Board will strive to collect more survey responses in the next reporting period.
 The timeliness measure is an aggregate of how quickly the Board processes licensing applications, exam applications, and responds to complaints. Of the 5,277 transactions, 5,255 were completed
 or responded to within three business days.
 The Board was not able to obtain feedback on the availability of information, the accuracy of information, or the expertise of staff. The Board will collect this information in the next reporting period.
+Factors Affecting Results
 KPM #8
 Effective Governance - Percent of total best practices by the agency.
 Data Collection Period: Jan 01
@@ -367,3 +389,5 @@ Target
 How Are We Doing
 The Board follows all effective governance best practices. The Board's effective management is evidenced by its KPMs, its efficient use of resources, the lack of any negative press, and the
 effectiveness of its employees.
+Factors Affecting Results
+actual target

@@ -4,11 +4,17 @@ Reporting Year 2023
 Published: 9/25/2023 8:42:19 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+6
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade reading
+7
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+8
 HIGH SCHOOL COMPLETION - Percentage of students who complete high school within four years
+9
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+10
 CHRONIC ABSENTEEISM - Percentage of students who are absent more than 10% of days of the school year
+11
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Performance Summary
 Green

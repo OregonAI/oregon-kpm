@@ -4,22 +4,31 @@ Reporting Year 2021
 Published: 10/1/2021 3:53:50 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECRUITING
 - Percent of soldiers and airmen recruited vs. recruiting goal.
+2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
+3
 REVENUE GENERATION
 - Percent of available armory time rented.
+4
 EQUIPMENT AVAILABILITY
 - Percent of equipment on hand in Oregon vs. equipment authorized.
+5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
+6
 REINTEGRATION
 - Percent of members successfully referred for reintegration services.
+7
 DOMESTIC PREPAREDNESS PLANS
 - Percentage of counties with National Incident Management System (NIMS) compliant Emergency Operations Plans (EOPS).
+8
 HAZARD MITIGATION PLANS
 - Percentage of state population covered by a FEMA approved local hazard mitigation plan.
+9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -77,6 +86,7 @@ two years.  Federally funded recruitment and retention bonuses coupled with prog
 have all contributed to successful recruiting efforts.  In the 2009-11 biennium, State lawmakers provided a $500,000 supplemental contribution to the Emergency Financial Assistance Fund created
 during the 2005-07 biennium.  During the February 2018 Legislative Session, HB 4035 appropriated $2,500,000 in scholarship funding for qualified Oregon Army and Air National Guard members to
 obtain an associate's degree or bachelor's degree from a community college or public university. This is expected to significantly influence recruiting figures in subsequent reporting years.
+actual target
 KPM #2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
@@ -118,6 +128,7 @@ at State fiscal year end 2020. The maintenance and readiness of Oregon's militar
 biennia resulted in the loss of operational funding and maintenance staff positions. The loss of funding coupled with loss of maintenance staff positions and increases in utility costs has resulted in a
 significant increase in the deferred maintenance backlog. State funding match becomes particularly critical when viewed through the lens of political and economic turbulence at the state and federal
 level. This turbulence manifests itself in government shutdowns, continuing resolutions, and budgetary sequestration. The Oregon Military Department’s ability to generate Other Funds revenue
+actual target
 through community and government use of armories was reduced due to the presence of lead dust from indoor firing ranges at numerous armories including several of our highest revenue generating
 facilities. These facilities were reopened and recovery was well under way until the COVID-19 pandemic shut down the ability to generate revenue. The loss of revenue for the duration and recovery
 from the pandemic severely impacts and contributes to a continual increase in deferred maintenance and the further decline of our facilities.
@@ -162,6 +173,7 @@ seen positive growth in usage with the focus of increasing out digital footprint
 to COVID which is an encouraging sign.  The absence of an advertising budget and event overhead (labor & utilities) puts the rental program at a competitive disadvantage though to mane facilities.
 Rising energy costs also impact availability of limited operations & maintenance funds. Rental revenues are programmed to partially offset energy costs. Another factor which has significantly
 constrained the ability to generate rental revenue is the closure of some armories to rental events due to lead dust contamination from indoor firing ranges. This can occur at any point a test is done
+actual target
 shutting down facilities for months at a time and hurting the program’s credibility with renters who had planned event.  State matching funds for federally funded projects are necessary to modernize,
 reduce deferred maintenance backlog, maintain and repair armories at levels that will entice potential rental customers. Past history has shown armory improvements enhance our ability to market
 armories for rental activity.
@@ -204,6 +216,7 @@ of soldiers and dozens of equipment items were utilized to effectively mitigate 
 storms, much of the equipment needed repair and refurbishment before it could be placed back into active service. Also, changes in unit force structure directly affect the availability of equipment. For
 example, the acquisition of a Stryker Brigade brought in multi-wheeled armored combat vehicles that do not serve a state emergency function. Another factor affecting equipment availability levels are
 deployments of Oregon National Guard units and equipment although the tempo of deployment has trended downward in recent years.
+actual target
 KPM #5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
@@ -247,6 +260,7 @@ disparities by engaging our under-served and under-resourced communities through
 regardless of race, ethnicity, culture, color, disability, gender, religion, economic status and national origin. OYCP offers high school dropouts and students failing at traditional high schools the
 opportunity to get their education back on track and build a future. OYCP is Oregon’s only statewide public alternative high school. OYCP accepts students from all 36 counties in Oregon making the
 program available to all dropouts and school districts with students who are failing academically. In 2020, students attending OYCP came from 67 different high schools throughout the state with a
+actual target
 GPA of 1.39 when entering the program. 100% of the students who graduated earned either an accredited high school diploma, a General Education Diploma (GED), or Oregon certified high school
 credits to take back to their communities to re
 enroll in high school. OYCP is certified by the Oregon Department of Education and is accredited by the Northwest Accreditation Commission. The work
@@ -294,6 +308,7 @@ miles east of the Willamette Valley population centers, and Travis Air Force Bas
 Oregon limits resources available to Service Members and their Families who then seek assistance from SMFS to avoid the expense and long travel to active duty installations in neighboring states.
 Federal fund reductions will reduce support available to Service Members and their Families in Oregon. The large geographic dispersion of Service Members and their Families in Oregon creates
 challenges in providing support to individuals living in rural areas.  The most critical factor affecting the Service Member and Family Support TSS/EEC is the projected federal budget reduction.  The
+actual target
 program's approximate federal fiscal budget of $1.6 million is funded over 99% by National Guard Bureau.  SMFS receives $0 dollars from the State of Oregon.  The reliance upon federal funding
 from, Beyond the Yellow Ribbon Program (BTYR) is not guaranteed, does not provide stability and continuity of services, and has decreased each year.  An investment in State funding would provide
 a secure basis for the critical continuation of a viable TSS in supporting the mission of the Service Member and Family Support Program Deployment Cycle.
@@ -336,6 +351,7 @@ longer period of time for plans to be modified and re-submitted due to lack of q
 funding in future years. This grant is the primary funding source for the development of Emergency Operations Plans. A significant reduction may cause several local jurisdictions to fall behind in the
 ongoing development and maintenance of these plans. The importance of continued support for OEM to increase staff to assist county governments with ongoing requirements associated with
 Emergency Operations and Preparedness planning is difficult to overstate.
+actual target
 KPM #8
 HAZARD MITIGATION PLANS
 - Percentage of state population covered by a FEMA approved local hazard mitigation plan.
@@ -375,6 +391,7 @@ three most populous counties (Multnomah, Washington, Clackamas) are home to near
 growth included Deschutes (4,015), Lane (2,485), and Jackson (1,950)…  Portland continued to add more residents than other cities in Oregon. Its 2020 population of 664,605 includes growth of
 7,505 (1.14 percent) between 2019 and 2020. Eugene, Oregon's second largest city, added 2,410 residents (1.4 percent) to reach a population of 173,620 in 2020. Other Oregon cities adding more
 than 1,500 residents each were Salem, Medford, and Redmond.”
+actual target
 KPM #9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness,
@@ -466,6 +483,7 @@ Target
 75%
 80%
 How Are We Doing
+actual target
 2021 APPR Customer Satisfaction survey results indicated Availability of Information was the highest rated category with 49% of respondents rating it as good or excellent. Overall, Customer Service
 survey results trended downward from the prior year's report. The 2021 Survey data problems are twofold: First, an acute data population disparity from very few respondents to the Oregon Military
 Department segment (1 responses), Oregon National Guard segment (3 responses) and Oregon Youth Challenge Program (8 responses) of the survey. Oregon Office of Emergency Management

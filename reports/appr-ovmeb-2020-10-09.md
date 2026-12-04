@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2020-10-09.pdf
 source_filename: APPR_OVMEB_2020-10-09.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 9a6297ddfe8623d4e40d2a069c8a57aa0053531f82c67d4bb250fcba2cd1773f
+source_sha256: 9e2380ad481a83cf302285033944848bb74bf1cc7d0a8f0957a7a8333d0a145c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,14 +63,19 @@ Reporting Year 2020
 Published: 10/9/2020 10:55:59 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
+3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+4
 BEST PRACTICES
 - Percent of best practices met by the Board.
+5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Performance Summary
 Green
@@ -100,13 +105,20 @@ Report Year
 2020
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+196
 No Data
 126.66
 82.15
 121.48
 Target
+125
+125
+150
+180
+180
 How Are We Doing
 Factors Affecting Results
+actual target
 KPM #2
 Public Protection
 - Percent of decisions not contested, appealed and/or upheld on appeal.
@@ -135,6 +147,7 @@ Target
 How Are We Doing
 Only one decision was contested.  An administrative law judge upheld the Board's action and the matter has resolved.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
@@ -225,6 +238,7 @@ Target
 90%
 95%
 How Are We Doing
+actual target
 Not meeting targets.
 Factors Affecting Results
 The Board's interaction with the public is largely through complaint investigation.  Since only about 5 percent of complaints received are found to be valid, i.e, relating to a matter the Board regulates
@@ -260,6 +274,7 @@ Target
 How Are We Doing
 The Board responds to all complaints received and conducts meetings in compliance with ORS 183 and all applicable public meeting requirements.
 Factors Affecting Results
+actual target
 KPM #5
 Facility Inspections - Percent of registered veterinary facilities inspected not less than once per biennium.
 Data Collection Period: Jan 01
@@ -287,3 +302,4 @@ TBD
 How Are We Doing
 All 700+ veterinary facilties have been inspected.  No signficant noncompliance found.  Minor noncompliance has been corrected.
 Factors Affecting Results
+actual target

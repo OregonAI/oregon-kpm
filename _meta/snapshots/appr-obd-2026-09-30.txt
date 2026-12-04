@@ -4,13 +4,18 @@ Reporting Year 2026
 Published: 9/30/2026 1:20:00 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -59,6 +64,7 @@ Compliance is monitored through license renewal attestations, reviewed during in
 to ensure all licensees satisfy the required continuing education standards.
 Factors Affecting Results
 Board staff work closely with licensees to communicate and clarify the requirements necessary to comply with Board statutes and administrative rules.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -73,6 +79,8 @@ Report Year
 2026
 Average time to Investigate Complaints
 Actual
+7
+7
 8.50
 4.50
 4.50
@@ -81,6 +89,7 @@ Target
 7.50
 7.50
 7.50
+8
 How Are We Doing
 In FY 2026, Board investigators continued to process and close cases efficiently while maintaining the quality and thoroughness of investigations. Regularly scheduled Board meetings proceeded as
 planned despite ongoing operational challenges. Investigation timelines may vary based on factors such as case complexity, the number of treatment providers involved, the timeliness of responses,
@@ -88,6 +97,7 @@ and the cooperation of all parties throughout the investigative process.
 Factors Affecting Results
 The total number of investigations opened in FY 2026 was 209 compared to 213 in FY 2025. The number of cases closed in FY 2026 was 215 compared to 225 in FY 2025. All new complaints are
 addressed and investigated in a timely manner.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -102,12 +112,23 @@ Report Year
 2026
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 In FY 2026, the Board successfully achieved this goal. Although processing times were occasionally affected by external agencies, educational institutions, licensing boards in other states, and other
 third parties, Board staff processed and issued licenses with minimal delay once all required documentation was received through the online licensing portal.
 Factors Affecting Results
 The OBD is committed to processing license applications and renewals accurately, efficiently, and in a timely manner to ensure qualified applicants are licensed without unnecessary delay.
+actual target
 KPM #4
 Customer Satisfaction with Agency Services - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy,
 helpfulness, expertise, availability of information.
@@ -198,6 +219,7 @@ Target
 85%
 90%
 How Are We Doing
+actual target
 In FY 2026, the Board successfully achieved this goal. In accordance with the Oregon Legislature's directive, the Board conducted its annual Customer Service Survey to assess stakeholder
 satisfaction with the Board's services and its fulfillment of statutory responsibilities. Overall, the survey results were positive, demonstrating the Board's continued commitment to providing accurate,
 timely, and professional service.
@@ -238,3 +260,4 @@ strengthen governance and organizational performance.
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board approved the Board Best Practices' Assessment document
 at its August 21, 2026, Board Meeting.
+actual target

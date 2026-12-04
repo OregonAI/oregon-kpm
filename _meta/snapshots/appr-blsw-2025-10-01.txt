@@ -4,13 +4,17 @@ Reporting Year 2025
 Published: 10/1/2025 4:09:56 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY COMPLAINT RESOLUTION
 - Percent of complaints upon which the Board makes a decision within six months of when the complaint is received in the Board office.
+2
 CE AUDITS
 - Percent of license renewal Continuing Education audits that meet the requirement for accredited coursework.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability
 of information.
+5
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
 Performance Summary

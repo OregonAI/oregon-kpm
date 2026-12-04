@@ -4,23 +4,33 @@ Reporting Year 2020
 Published: 9/30/2020 10:50:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+6
 FLEET ADMINISTRATION
 - Average Miles Per Gallon for DAS Permanently Assigned Fleet Vehicles.
+7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+8
 INFORMATION SECURITY
 - Overall information security maturity rating based on a sample of state agencies. Rating achieved using a compilation and aggregate score based on the ISO 27002 standard and assigning a rating using the Carnegie-
 Mellon Capability Maturity Model. (3rd party conducting information security business risk assessments)
+10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
+11
 DATA CENTER
 - Percentage of time systems are available.
 Proposal
@@ -145,6 +155,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 DAS has improved on every variable surveyed with the exception of a slight decrease in Helpfulness from 78% in 2016 to 77% in 2020.
 In reviewing the comments made, survey respondents mentioned knowledgeable staff who efficiently address problems for client agencies. Areas mentioned as areas to improve upon include
 communication with staff, especially those who presently work from home, timeliness of some direction, and changes made in IT platforms.
@@ -188,6 +199,7 @@ economic and revenue sense over the entire business cycle, such variances are mo
 Last biennium, 2017-19, our office’s economic forecast was accurate, however revenues, in part due to federal tax law changes, resulted in a large kicker. So far in 2019-21, the economic
 forecast is off due to the pandemic and recession, but revenues are not, in part due to federal policies like the CARES Act that have kept business and personal income intact, at least so far.
 OEA Note: This is submitting the September 2020 forecast General Fund figures for the 2019-21 biennium, comparing them to the 2019 Close of Session forecast for the 2019-21 biennium.
+actual target
 KPM #3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in
@@ -223,6 +235,7 @@ Implementation of new standards on a statewide basis requires focused resources 
 factor affecting results include fiscal staffing levels at state agencies, level of staff expertise, turnover, and the ability of each agency to provide accurate and timely information for the fiscal year-end
 closing.
 (The 2020 GSA percentage will be calculated around February 2021.)
+actual target
 KPM #4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
@@ -271,6 +284,7 @@ FY 20. One interesting finding is that advancement and private sector opportunit
 Table 1- Primary Reason for Leaving (Top 5)
 FY'20
 Personal / Not Disclosed / Other - 62.76%
+actual target
 Advancement Opportunities - 7.82%
 Private Sector Opportunities - 7.46%
 Relocation - 6.43%
@@ -324,6 +338,7 @@ minority groups. During FY2020 staff from DAS CHRO completed training through th
 job announcements, policies, and procedures through a racial equity lens, to attempt to eliminate unconscious biased language that might be keeping people of color from applying for jobs or, in the
 case of policies and procedures, language that may inadvertently be negatively impacting racial minority groups, therefore impacting retention of those employees. Additionally, our new HRIS,
 Workday, is allowing us to much more accurately track diversity data across the enterprise than our previous system, providing us more reliable data.
+actual target
 KPM #6
 FLEET ADMINISTRATION
 - Average Miles Per Gallon for DAS Permanently Assigned Fleet Vehicles.
@@ -344,6 +359,9 @@ Actual
 No Data
 No Data
 Target
+21
+21
+21
 21.22
 21.41
 How Are We Doing
@@ -358,6 +376,7 @@ infrastructure in the Capital Mall and Salem Motor Pool.  Adding more of these v
 goals for Zero Emission Vehicle adoption.
 The slight decrease in efficiency from 2019 to 2020 could be attributed to the sharp decrease in travel due to COVID-19 in the latter part of the FY. A higher overall percentage of short range trips and
 drop in highway travel would yield a drop in fuel efficiency.
+actual target
 KPM #7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
 Data Collection Period: Jul 01
@@ -395,6 +414,7 @@ environment.
 Considering these factors, among others, RES expects to see that market leverage will continue to shift towards the Tenants. Therefore, RES could see an advantage from a negotiation standpoint
 over the next couple of measure periods, when searching for space. However, RES also expects other aspects of the market to continue to be volatile, and anticipates other market increases, such as
 the cost of janitorial services. Recently, for example, RES has seen a large spike in janitorial service costs, due to COVID-19 safety standards and regulations.
+actual target
 KPM #8
 INFORMATION SECURITY
 - Overall information security maturity rating based on a sample of state agencies. Rating achieved using a compilation and aggregate score based on the ISO
@@ -412,6 +432,7 @@ Information Security
 Actual
 1.65
 1.65
+0
 No Data
 No Data
 Target
@@ -429,6 +450,7 @@ State as it only represents the state of security at a subset of state agencies,
 an assessment at an agency, board or commission so the data wouldn’t show whether the overall state of security has improved or degraded.  It would only show the state of security of a specific
 subset of agencies.
 The proposed metric will give us a better baseline for consistency in our reporting.
+actual target
 KPM #10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
@@ -463,6 +485,7 @@ Total claims (severe and non-severe) decreased by 9%.
 Total severe claims decreased by 8%.
 The FTE count from 2018-19 to 2019-20 was similar with a decrease of .46% from the 2018-19 to the 2019-20 year.
 Note:  We are not sure what the impact of COVID-19 had on the results. We did have a decrease in the claims filed in the month of April and May beyond what we would have anticipated.
+actual target
 KPM #11
 DATA CENTER
 - Percentage of time systems are available.
@@ -493,3 +516,4 @@ The availability of 99.93% for FY 2020 is above target.
 Factors Affecting Results
 Data Center Services remain stable. Computing platform has virtualized over 98% of the server computing platform. This has improved the stability and reliability of the computing environment as well
 as significantly expanded the use of our computing infrastructure.
+actual target

@@ -4,14 +4,19 @@ Reporting Year 2016
 Published: 9/12/2016 1:16:14 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average time from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Green
@@ -56,6 +61,7 @@ For FY 2016 we achieved this goal. The Board's strategy is that licensees should
 determine if the licensees are in compliance is to audit approximately 15% of all licensees to establish a baseline.
 Factors Affecting Results
 Experienced staff communicates with licensees regarding their continuing education requirements.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average time from receipt of new complaints to completed investigation.
@@ -69,7 +75,11 @@ Report Year
 2016
 Average time to Investigate Complaints
 Actual
+7
 8.50
+10
+12
+11
 Target
 3.50
 3.50
@@ -86,6 +96,7 @@ The Board has seen an increase in the complexity of the complaints and these com
 involved it requires the investigators to review patient records from many different licensees. The investigations can drag on because of the delay in licensees providing records as well. We are also
 seeing a substantial number of cases involving payment and financial disputes, requiring an investigation and the end result is that they are monetary in nature and thus not truly within the
 jurisdiction of the Board. Certain cases that take an extraordinary long amount of time to investigate can skew the overall average time for all complaints closed.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -99,13 +110,24 @@ Report Year
 2016
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2016 we achieved our goal. The Board's strategy is that the processing of completed paperwork for the issuance of a license, either new or a renewal, should take place in a reasonable
 period of time to fulfill one of our statutory requirements and that those desiring to work in Oregon can do so in a timely fashion. Our staff works very efficiently on processing applications and
 working with applicants to get their paperwork in accurately and completely.
 Factors Affecting Results
 Our process for issuing licenses has been in place for many years and we continue achieving this goal year after year.
+actual target
 KPM #4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness,
@@ -197,6 +219,7 @@ TBD
 85%
 85%
 How Are We Doing
+actual target
 For FY 2016 we were close to achieving our goal. In compliance with the Oregon Legislatures directive, the Board conducted a Customer Service Survey as one tool to determine the customer
 satisfaction with the accuracy of carrying out the statutory requirements and Mission of the Board. We receive overall strong positive feedback on the surveys that are completed and surveyed.
 Factors Affecting Results
@@ -234,3 +257,4 @@ How Are We Doing
 For FY 2016 we achieved this goal. The Board's is in 100% compliance with Best Practices Performance Measurements for Governing Boards and Commissions.
 Factors Affecting Results
 The Board members are engaged and dedicated to their Board requirements and duties.
+actual target

@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LTCO_2024-09
 source_filename: APPRProposed_LTCO_2024-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 821a8a982a4b31fc002912969cdf13423521800bb5e00c735ddfa7662831d707
+source_sha256: 0b7dfb9cbeaa50af122d58e3eccb524cbb2a1c140446eecc0c9ab92534409d61
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -87,6 +87,7 @@ Performance Summary                                                             
 = Target to -5%                                  = Target -5% to -15%                                   = Target > -15%
 Summary Stats:                                                                                                                             25%                                                25%                                                    50%
 KPM #1         Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual     target
 Report Year                                                        2022                          2023                         2024                          2025                         2026
@@ -108,6 +109,7 @@ Going forward, it is unrealistic that the LTCO program will ever receive a 98% r
 complaints received are situations that can be resolved by the LTCO program. Rather, it is more important to report on all complaints addressed by LTCO and its volunteers so as to better reflect all
 situations confronting Oregonians living in long term care facilities.
 KPM #2            Average initial response time, measured in business days, to LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                        2022                         2023                          2024                      2025                         2026
@@ -129,6 +131,7 @@ fully support volunteers and visit facilities.
 This measure has hovered at or just above 1.00 since the measurement switched to business days from calendar days three years ago. This response rate reflects the expectations of the program’s
 timely response to concerns expressed on behalf of Oregonians living in care facilities.
 KPM #3              Average time, measured in business days, to close LTCO non-referred cases. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = negative result
 actual     target
 Report Year                                                        2022                          2023                         2024                          2025                         2026
@@ -148,6 +151,7 @@ to facilities per month. The significant decrease in in-person visits has a dire
 frequently, the easier casework that often arises from visits are not arising as frequently. Rather, a larger volume of cases coming to LTCO are coming in via phone calls, and are the generally more
 complex cases that take more time to work. It is our belief that the proportion of complex cases has increased, which has caused an increase in the length of time spent on individual cases.
 KPM #4          Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                          2022                          2023                          2024                          2025                          2026
@@ -167,6 +171,7 @@ Since the start of the COVID-19 pandemic, the significant turnover of volunteers
 seasoned volunteers.
 Despite those factors, the agency continues to recommit itself to supporting Oregonians through our foundation of community volunteers.
 KPM #5                         Long-Term Care Certified Ombudsman hours. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                       2022                          2023                         2024                         2025                         2026
@@ -184,6 +189,7 @@ degree they were prior to the pandemic. Many of our volunteers are older adults 
 Under normal circumstances, each volunteer is asked to visit their assigned facilities for a total of up to four hours per week. However, with our overall volunteer numbers down to their lowest numbers
 in over a decade, our total number of hours continue to be significantly lower than pre-pandemic.
 KPM #6         Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual    target
 Report Year                                                        2022                          2023                          2024                       2025                          2026
@@ -200,6 +206,7 @@ the severity of the health and cognitive condition effecting each client served 
 OPG clients have suffered a greater number of negative health outcomes; both due to direct illness from the virus as well as a multitude of secondary consequences caused by the pandemic,
 including a reduction in the number of available placement options and caregivers to serve complex clients.
 KPM #7            Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 actual     target
 Report Year                                                       2022                         2023                         2024                          2025                         2026
@@ -219,6 +226,7 @@ primary limitation on processing new cases where we can identify less restrictiv
 assessments.
 KPM #8 Customer   Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01 - Jun 30
 actual    target
 Report Year                                                       2022                         2023                         2024                         2025                          2026
 Accuracy

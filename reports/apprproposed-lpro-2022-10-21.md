@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_LPRO_2022-10
 source_filename: APPRProposed_LPRO_2022-10-21.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 958eec5093012051a37d0c26a592cd604c611f653835bb0578196d24776dc4e6
+source_sha256: 4320807ffb778f27dd114309422debf232bf4768fc0832b7d75dde909a4fec47
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,6 +65,7 @@ Reporting Year 2022
 Published: 10/21/2022 2:24:30 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+2
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)

@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DELC_2026-10
 source_filename: APPRProposed_DELC_2026-10-01.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 65002029121d012a863189b678b39abd75acb28223282cf550f98537f186f679
+source_sha256: 3dc2d9f1f2cb74b8aae3121615df6ad78816394340ee8dc53ecac59c73edc738
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,22 @@ Reporting Year 2026
 Published: 10/1/2026 1:32:42 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Protecting the Health and Safety of Children in Care
 - Percentage of citations for a serious valid finding that received a timely follow-up visit to confirm compliance
+2
 Access to Early Care and Education: Infants & Toddlers - Percentage of infants/toddlers (birth – 2 years) with access to a regulated child care slot
+3
 Access to Early Care and Education: Preschool Age
 - Percentage of preschool age children (3-4 years) with access to a regulated child care slot. Regulated child care slots include Centers, Certified Family, and Registered Family Providers
+4
 Early Learning Workforce Retention (all) - Percentage of early learning providers who have remained in the workforce
+5
 Early Learning Workforce Retention (by race and ethnicity) - Percentage of early learning providers who have remained in the workforce disaggregated by race and ethnicity
+6
 Timely Central Background Registry (CBR) Approvals
 - Percentage of Central Background Registry (CBR) applications conditionally or fully approved in four weeks or less
+7
 Customer Satisfaction - Percent of customers rating their satisfaction with the DELC customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -144,6 +151,7 @@ information to identify visits requiring follow
 up for serious valid findings and to ensure they were completed within the required timeline. DELC is in the process of transitioning to a modern database,
 the Oregon Early Learning Management System (ELMS). Once launched, the updated system is expected to improve data collection and strengthen managers’ ability to support staff in meeting
 timeline requirements.
+actual target
 KPM #2
 Access to Early Care and Education: Infants & Toddlers - Percentage of infants/toddlers (birth – 2 years) with access to a regulated child care slot
 Data Collection Period: Jan 01
@@ -167,6 +175,7 @@ KPM for future biennia.
 Factors Affecting Results
 DELC does not report on this KPM in 2026 due to program year timelines. Because this KPM is significantly tied to available resources allocated by the legislature, DELC is proposing to remove this
 KPM for future biennia.
+actual target
 KPM #3
 Access to Early Care and Education: Preschool Age
 - Percentage of preschool age children (3-4 years) with access to a regulated child care slot. Regulated child care slots include Centers,
@@ -192,6 +201,7 @@ KPM for future biennia.
 Factors Affecting Results
 DELC does not report on this KPM in 2026 due to program year timelines. Because this KPM is significantly tied to available resources allocated by the legislature, DELC is proposing to remove this
 KPM for future biennia.
+actual target
 KPM #4
 Early Learning Workforce Retention (all) - Percentage of early learning providers who have remained in the workforce
 Data Collection Period: Jan 01
@@ -220,6 +230,7 @@ Factors Affecting Results
 A person is considered part of the workforce in a given year if they worked any part of that year based on Oregon Registry Online (ORO) start, hire, and end dates. By matching data for multiple years
 using a person’s unique identification number, we are able to see which years the person has been in the workforce. “Remained in the workforce” is anyone in the 2023 workforce who continued into
 the 2024 workforce. The number of people in the 2023 workforce who continued to work in 2024 is 19,737. The number of workforce members retained increased by 1,205 from our 2025 submission.
+actual target
 KPM #5
 Early Learning Workforce Retention (by race and ethnicity) - Percentage of early learning providers who have remained in the workforce disaggregated by race and ethnicity
 Data Collection Period: Jan 01
@@ -288,6 +299,7 @@ Actual
 79.400%
 78.590%
 79.400%
+actual target
 Target
 71.350%
 72.350%
@@ -356,6 +368,7 @@ The intake and background check units maintained appropriate staffing levels and
 improvements facilitated the ability to effectively track the high volume of CBR applications that DELC processes. The real time ability to monitor the flow of the application process has enabled staff to
 make immediate decisions to prevent backlog and administrative delay. Our staff remain engaged and invested in maintaining our commitment to excellence. Our staff turnover rate remains low, and
 we continue to operate high functioning teams.
+actual target
 KPM #7
 Customer Satisfaction - Percent of customers rating their satisfaction with the DELC customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise, and availability of information.
@@ -410,6 +423,7 @@ Target
 75%
 76%
 How Are We Doing
+actual target
 There was a percentage point increase in every dimension of the customer service survey for 2026 when compared to the previous 2024 survey findings. DELC has met or surpassed our target of
 76% for three dimensions of Customer Service, specifically Timeliness (76.0%), Helpfulness (82.7%), and Expertise (84.7%). While the dimensions of Customer Service Overall and Accuracy did not
 meet our target of 76%, they remained above 70%, with Overall Quality reaching 75.4% and Accuracy reaching 73.2%. The Customer Service measure with the most room for improvement includes

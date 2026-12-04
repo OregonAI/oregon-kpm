@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/StateLibraryAPPR2018.pdf
 source_filename: StateLibraryAPPR2018.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 459e281bcad41858f0f0fadc90241d05be04779af8e36b873282e259d7671cfa
+source_sha256: baae871b4d094d9082906d429fd326e1605fba0c494f6d51abd82935cb28e0f3
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,17 +63,25 @@ Reporting Year 2018
 Published: 9/28/2018 4:02:04 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RESEARCH TRANSACTIONS
 - Number of research assistance transactions for state employees.
+2
 USE OF GOVERNMENT SERVICES ELECTRONIC RESOURCES - Average [daily] use of Government Information and Library Services electronic resources.
+3
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
+4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
+5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
+6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association Standards for a Public Library.
+7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14
 BEST PRACTICES - Percent of total best practices met by the Board.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -132,6 +140,7 @@ Reference Transactions
 2930
 Time Spent on Reference Transactions
 866 hours
+actual target
 Time spent on
 *
 READ Scale level 4 or above
@@ -151,11 +160,14 @@ Average [daily] use of Government Information and Library Services electronic re
 Actual
 No Data
 No Data
+998
 No Data
 No Data
 Target
 TBD
 TBD
+185
+205
 1,055
 How Are We Doing
 This our baseline year for this measure.
@@ -163,6 +175,7 @@ Factors Affecting Results
 To measure average daily use requires standard reporting guidelines from each of our database providers. Use is defined as user interactions with resources. Aggregate data for each data point of
 interaction (searches, actions & downloads) is totaled. Averages are calculated by dividing total use by the number of business days with a time period (60 days per quarter; 240 days for yearly
 data).
+actual target
 KPM #3
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
@@ -192,6 +205,7 @@ How Are We Doing
 With an increase selection of books and the ability to download digital books, we are holding steady in patron registration.
 Factors Affecting Results
 Factors affecting the results is outreach to enhance our public awareness.
+actual target
 KPM #4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
 Data Collection Period: Jul 01
@@ -223,6 +237,7 @@ Factors Affecting Results
 Registered users and retention of current users has increased.   With the digital collection, patrons are not only able to borrow books from Talking Books, but also download books from BARD
 (Braille and Audio Reading Download) on demand for their digital players, IOs or Android devices.   We have managed to keep our costs down by increasing staff productivity while increasing
 circulation of books.
+actual target
 KPM #5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
@@ -253,6 +268,7 @@ We are below the target and lower than last’s years results.
 Factors Affecting Results
 The current platform is providing a stable environment for students to access the databases and other materials.   However, a twofold effect of a decline in the number of certified school librarians
 and the tech savvy librarians linking directly to the statewide databases and bypassing OSLIS are impacting the average daily visits.
+actual target
 KPM #6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association
 Standards for a Public Library.
@@ -283,6 +299,7 @@ This is the first year of this measure. The data for this year is our baseline m
 Factors Affecting Results
 The response rate was only about 50%. We will be working with library directors to increase the response rate and send the survey out during a better time of year to get a higher volume of
 responses.
+actual target
 KPM #7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness,
@@ -374,6 +391,7 @@ Target
 98%
 98%
 How Are We Doing
+actual target
 State Library customer service stats are all up from last year. Overall the State Library continues to earn high marks in customer service comparable with all past years. Ultimately we did not meet
 the target in any of the reporting areas.
 Factors Affecting Results
@@ -409,3 +427,4 @@ The State Library continues to reach the 100% target although some measures from
 Factors Affecting Results
 The State Library is requesting to eliminate this meausre. As the State Library director is now appointed by the Governor and confimred by the Senate, there is no longer a requirement for the
 measure. The standardized survey for board members no longer fits all the functions of the board due to the changes previously mentioned.
+actual target

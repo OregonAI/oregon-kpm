@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DLCD_2024.pdf
 source_filename: APPR_DLCD_2024.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6a5596c711188e4db602b5a48c5f05b5907aa4e63d878c4818b91940470f71fd
+source_sha256: f199b6ef2e73384947e76c6feedf273f979d2b1e70aff30fe226506911f1d60b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,19 +64,30 @@ Reporting Year 2024
 Published: 12/18/2024 10:14:45 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMPLOYMENT LAND SUPPLY - Percent of cities that have an adequate supply of land for industrial and other employment needs to implement their local economic development plan.
+2
 HOUSING LAND SUPPLY - Percent of cities that have an adequate supply of buildable residential land to meet housing needs.
+3
 PUBLIC FACILITIES PLANS
 - Percent of cities that have updated the local plan to include reasonable cost estimates and funding plans for sewer and water systems.
+5
 TRANSIT SUPPORTIVE LAND USE - Percent of urban areas with a population greater than 25,000 that have adopted transit supportive land use regulations.
+6
 TRANSPORTATION FACILITIES - Percent of urban areas that have updated the local plan to include reasonable cost estimates and funding plans for transportation facilities.
+9
 URBAN GROWTH BOUNDARY EXPANSION
 - Percent of land added to urban growth boundaries that is not farm or forest land.
+10
 GRANT AWARDS - Percent of local grants awarded to local governments within two months after receiving application.
+11
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 BEST PRACTICES - Percent of total best practices met by the Board.
+13
 FARM LAND - Percent of farm land zoned for exclusive farm use in 1987 that retains that zoning.
 Accounts for the conversion of EFU lands resulting from expansion of urban growth boundaries and changes in zoning.
+14
 FOREST LAND - Percent of forest land zoned for forest or mixed farm/forest use in 1987 that remains zoned for those uses. Accounts for the conversion of forest lands resulting from expansion of urban growth boundaries and changes in zoning.
 Performance Summary
 Green
@@ -129,6 +140,7 @@ Factors Affecting Results
 A rapidly growing number of Oregon cities have or will soon surpass the 10,000 resident population reporting threshold. Of eight cities that are recently included in the baseline for this KPM, only three
 have engaged in long range employment lands planning recently enough to be compliant by this metric. Smaller cities have fewer resources and less capacity to take on long-range planning projects.
 Without support, the first time they are included in this metric, they may be out of compliance.
+actual target
 The second factor influencing the decline in compliance is a general lack of capacity at the local level to contribute towards long range employment lands planning. Many cities lack staff capacity and
 consulting resources to prioritize EOA projects among other planning demands, especially given the current emphasis on planning for residential lands to meet housing need among other state and
 local priorities.
@@ -173,6 +185,7 @@ to as the Oregon Housing Needs Analysis (OHNA) bill, has introduced new requirem
 includes direction to the department to develop administrative rules to implement a new system for how cities are to accommodate their housing needs over time. Some cities have chosen to delay
 development and adoption of updated HCAs to obtain more certainty regarding what the OHNA bill and implementing regulations will require. Full implementation of the OHNA will move cities towards
 100 compliance in the future.
+actual target
 One of the most significant barriers to more frequent HNA updates is the lack of staff capacity and financial resources for the work at the local level. HNA’s are highly technical documents, which are
 typically prepared with assistance from consultant experts. A typical HNA can cost $50,000 - $100,000. Much of the improved performance on this measure can be attributed to the additional funding
 provided by the legislature in recent years.
@@ -218,6 +231,7 @@ infrastructure expansions to serve growth in underserved or new areas. State gra
 independent funding sources derived from utility rates and systems development charges that allow for preparation and adoption of these plans. Passage of HB 2001 in 2023 has provided additional
 department staff and funding resources to support infrastructure plan updates that will support housing development in the 2023-2025 biennium.
 Cities face a number of barriers in meeting the standard of this measure. Public facilities master plans are sometimes adopted by resolution by local governments, which does not require a
+actual target
 comprehensive plan amendment process. This can subject the adopted plan to legal challenge as a land use decision. Some cities receive utility services from special districts, private service
 providers, or regional service providers, and thus have less incentive to complete public facilities plans for the area within the city boundaries. Historically, state grant funds for periodic review of
 comprehensive plans have not covered all qualified and needed local projects. Additionally, cities that are not experiencing significant growth can expect limited collection of systems development
@@ -260,6 +274,7 @@ update their transportation plans over the next six years, which will likely bri
 Most cities and counties have not had funding or planning staff to make significant changes in their development regulations from year to year. Previously, DLCD provided grants for periodic review of
 comprehensive plans and development regulations. Those grant funds are significantly reduced and no longer support periodic review. The level of compliance has flattened accordingly. The Oregon
 Department of Transportation (ODOT) is planning to provide funding to many cities and counties within metropolitan areas to update their transportation system plans to comply with the Transportation
+actual target
 Planning Rules adopted in 2022. This funding will help many of the remaining cities and counties who are not yet meeting this metric to come into compliance.
 KPM #6
 TRANSPORTATION FACILITIES - Percent of urban areas that have updated the local plan to include reasonable cost estimates and funding plans for transportation facilities.
@@ -295,6 +310,7 @@ is because one additional city, Myrtle Point, became a subject city for this mea
 Factors Affecting Results
 There are very few cities that have not already adopted a TSP. Most of the remaining cities are small, with less than 4,000 in population. For these cities, the barriers are a lack of funding and a lack of
 staff for transportation planning.
+actual target
 KPM #9
 URBAN GROWTH BOUNDARY EXPANSION
 - Percent of land added to urban growth boundaries that is not farm or forest land.
@@ -333,6 +349,7 @@ The 10-year average for this KPM has been very slightly below target.  Since 201
 Adopting a KPM based on average performance over a 10-year period would provide a more accurate assessment of statewide performance in this area.
 For future consideration, DLCD would recommend changing this metric to capture the frequency with which farmland is lost to an “urban reserve” designation. Urban reserves are marked as the next
 lands scheduled to come into the UGB. This designation staves off speculation and ensures an orderly transition from rural to urban uses. However, farm and forest lands that are designated as urban
+actual target
 reserves retain their farm and forest zoning in the meantime, muddying KPM #9.
 KPM #10
 GRANT AWARDS - Percent of local grants awarded to local governments within two months after receiving application.
@@ -364,6 +381,7 @@ funding at some level, while in terms of dollars, approximately one quarter of t
 Factors Affecting Results
 The department must review all applications once received in an efficient process, which requires coordination with the department’s nine regional representatives and specialists. The department has
 a streamlined system for review of applications based upon criteria set by the department with advice from the Grants Advisory Committee.
+actual target
 KPM #11
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -442,6 +460,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 DLCD sent the customer service survey to 1,046 recipients directly involved with DLCD’s programmatic and policy development work, including rules advisory committee members, grantees, partners,
 and more. The department received 157 responses with a 15 percent response rate. Ninety-four percent of survey respondents reported interacting with the agency in the past two years. Almost 70
 percent of survey respondents interact with the agency once a month or more frequently. There were 191 survey responses in 2022 and 157 in 2024, with a consistent 15 percent response rate for
@@ -485,36 +504,52 @@ Target
 How Are We Doing
 The 2007 Legislature approved a Statewide Best Practices Measure. Certain boards and commissions are required to report on their ability to meet established criteria annually. Each member of
 LCDC rates the commission against 15 best practices criteria established by the Department of Administrative Services and the Legislative Fiscal Office. The best practices measured are:
+1
 .
 Executive Director’s performance expectations are current.
+2
 .
 Executive Director receives annual performance feedback.
+3
 .
 The agency’s mission and high-level goals are current and applicable.
+4
 .
 The board reviews the Annual Performance Progress Report.
+5
 .
 The board is appropriately involved in review of agency’s key communications.
+6
 .
 The board is appropriately involved in policy-making activities.
+7
 .
 The agency’s policy option packages are aligned with their mission and goals.
+8
 .
 The board reviews all proposed budgets (likely occurs every other year).
+9
 .
 The board periodically reviews key financial information and audit findings.
+10
 .
 The board is appropriately accounting for resources.
+11
 .
 The agency adheres to accounting rules and other relevant financial controls.
+12
 .
 Board members act in accordance with their roles as public representatives.
+13
 .
 The board coordinates with others where responsibilities and interests overlap.
+14
 .
 The board members identify and attend appropriate training sessions.
+15
 .
 The board reviews its management practices to ensure best practices are utilized
+actual target
 For the 2024 report year, members of LCDC self-assessed that all best practices were met.
 Factors Affecting Results
 Department policies and workflows ensure appropriate commission review and/or oversight of department mission, communication, policymaking, budget development and financial reporting.
@@ -558,6 +593,7 @@ maintaining the agricultural economy of the state for the assurance of adequate 
 land, equipment, supplies, and labor required to keep agriculture viable. This measure offers only a partial insight into DLCD’s progress under this policy. Staff estimate that several times as much
 acreage is converted to nonfarm use within EFU zones as is rezoned out of EFU zones each year. The measure does not adequately describe the rate at which Oregon’s farmland is being carved up
 or legislatively converted to other uses such as solar power, utilities, mineral aggregate, dog training facilities, and more. Staff provide additional detail in the biennial Farm Forest Report.
+actual target
 KPM #14
 FOREST LAND - Percent of forest land zoned for forest or mixed farm/forest use in 1987 that remains zoned for those uses. Accounts for the conversion of forest lands resulting from
 expansion of urban growth boundaries and changes in zoning.
@@ -596,4 +632,5 @@ ensure that land use decisions comply with applicable statutes and rules.
 In addition to zone changes and UGB expansions, land zoned forest or mixed farm-forest is also converted to non-forest uses that are allowed by statute or rule within a forest or mixed farm-forest
 zone or through development rights established by Measures 37 and 49. While this measure does not document those conversions, the department addresses these conversions in the biennial report
 to the legislature prepared pursuant to ORS 197.065. This measure offers only a partial assessment of the type or level of development and land division activity that may occur on lands zoned forest
+actual target
 or mixed farm-forest. More acreage is lost through methods that do not require rezoning.

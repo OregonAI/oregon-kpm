@@ -4,9 +4,13 @@ Reporting Year 2024
 Published: 10/17/2024 1:07:36 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of race-related equine fatalities per every 1,000 starters. Oregon's target is no more than 1.5 fatalities per 1,000 starters.
+4
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check. Target equals 5-day turnaround.
+5
 Best Practices - Percent of total best practices met by the Board.
+6
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -79,7 +83,14 @@ Report Year
 2026
 ORC KPM #2
 Actual
+99
+100
+95
 Target
+100
+100
+100
+100
 How Are We Doing
 95% of licenses were processed within five days of receipt.
 Factors Affecting Results

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OJD_2026-09-
 source_filename: APPRProposed_OJD_2026-09-22.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: ffb35e1a18b47cf7674643d0787de8624d15fdb5055e6763e8b3f0c1d3dd1360
+source_sha256: 3d6e16bc02d6a9b9469e5c08d639d3cc2f700effefebe761954dce524ac6eb4a
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,15 +63,21 @@ Reporting Year 2026
 Published: 9/22/2026 1:09:36 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Access and Fairness - Rating of court users on the court's accessibility and its treatment of customers in terms of fairness, equality, respect.
+2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting disposition will grow. This measure is a single number that can be
 compared within the court for any and all case types, from month to month and year to year, or between one court and another.
 This information can help courts pinpoint emerging problems and indicate where improvements can be made.
+3
 Time to Disposition - The percentage of cases disposed or otherwise resolved within established time frames.
+4
 Time to Judgement Entry - The percent of criminal cases that have a final judgment entered into the case register within three business days of the sentencing hearing or disposition.
+5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care, the longer they are in doubt as to where their permanent home
 will be and the more likely it is that they will have multiple placements.
 Percent of cases that have first permanency hearing within 14 months
+6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
 This measure focuses solely on violations to evaluate the timeliness and effectiveness of collection actions. Most violations do not have the same barriers to
@@ -80,10 +86,13 @@ amounts owed).
 By evaluating violations only, OJD can determine which collection practices are most successful and what needs to change to see improvement.
 The collection practices that apply well in violations can often be applied to misdemeanor
 and felony cases even if the collection rate will be lower in those case types because of the barriers to collection described above.
+7
 7. Specialty Courts: Justice System Reinvolvement - The percentage of specialty court graduates with no misdemeanor or felony charges filed in Oregon circuit courts within one year of program graduation.
+8
 Effective Use of Jurors - The percentage of available jurors who are selected for jury duty who are qualified and available to serve (juror yield) The National Center for State Courts (NCSC) commonly uses a juror yield goal of 40 percent, a value
 demonstrated to be realistic in many well-managed courts. The national average juror yield is approximately 53 percent. Although variations are expected, points falling well above or well below the average can alert the court to the need for possible
 adjustments to the number of persons summoned.
+9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative Service (DAS) annual retention rate.
 Proposal
@@ -143,6 +152,7 @@ The data collected from the Access and Fairness Survey Campaigns has helped guid
 forms, incorporating procedural justice and customer service into trainings, identifying barriers to access, and improving courthouse safety.  The modest increases in the 2026 Access and Fairness
 index scores and feedback on  forms, courthouse safety, and customer service, suggest that the changes may be making an impact.  OJD, with the assistance of OSCCIF members, will continue to
 examine the 2026 results to identify trends on how people view and experience our courts and to identify additional opportunities for improvement.
+actual target
 KPM #2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting
 disposition will grow. This measure is a single number that can be compared within the court for any and all case types, from month to month and year to year, or between one court and
@@ -173,6 +183,7 @@ courts fall below their clearance rate targets, caseflow management practices an
 Factors Affecting Results
 Lower case filings due to the COVID pandemic freed up courts to work through existing backlogs and close older cases. As filings began to increase in 2023, courts shifted focus to incoming
 caseload. New case filings have continued to increase since 2023, over 41% from FY 2023 to FY 2026. With limited resources and case filings increasing rapidly, clearance rates are declining.
+actual target
 KPM #3
 Time to Disposition - The percentage of cases disposed or otherwise resolved within established time frames.
 Data Collection Period: Jul 01
@@ -248,6 +259,7 @@ Actual
 81%
 76.200%
 78.080%
+actual target
 Target
 98%
 98%
@@ -378,6 +390,7 @@ identifying errors that need correction. Rising criminal filings and increased t
 case processing times.
 Errors can mitigate through standard data entry protocols as well as education programs and monitoring procedures to ensure that corrections can be made to court practices. This measure is not only
 a way to measure data timeliness and accuracy, but also a tool to identify training or resource needs at the courts
+actual target
 KPM #5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care, the
 longer they are in doubt as to where their permanent home will be and the more likely it is that they will have multiple placements.
@@ -408,6 +421,7 @@ Factors Affecting Results
 Reports from courts and stakeholders and informal reviews of case files indicate that the main reason these cases do not meet the time standard is that hearings are continued or rescheduled due to
 lack of court time and/or attorney availability for contested hearings. Making additional court time available and increasing the availability of legal counsel for parties would likely move the numbers
 toward their target.
+actual target
 KPM #6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
@@ -441,6 +455,7 @@ Factors Affecting Results
 To minimize the impact of fines and fees on Oregonians, in the fall of 2020 HB 4065 (2020) repealed a court’s authority to suspend driver’s license for failure to pay fine and in late 2021 OJD
 restructured the statewide automated collections process to extend collection referrals to 365 days (from 60 days). For the past several years, approximately 20 percent of people cited with a violation
 failed to appear or pay by the date on their citation. Our goal is to make payment of a citation convenient and accessible in a variety of ways; online, by mail, over the phone, and in person
+actual target
 KPM #7
 7. Specialty Courts: Justice System Reinvolvement - The percentage of specialty court graduates with no misdemeanor or felony charges filed in Oregon circuit courts within one year of
 program graduation.
@@ -478,6 +493,7 @@ The Office of the State Court Administrator’s treatment court team includes bo
 technical assistance, and local court support to improve adherence to the treatment court model, which increases the likelihood of positive post-program outcomes, such as avoiding justice system
 reinvolvement. Additionally, the team works on statewide development to enhance programs and expand access to treatment courts throughout the state.
 To continue to promote these outcomes, OJD is focusing on promoting fidelity to established best practices, using validated screening tools to create a more objective identification and entry process,
+actual target
 increasing utilization of TCMS, enhancing internal dashboards, evaluating program effectiveness, identifying disparities, partnering with the Criminal Justice Commission to administer treatment
 courts, and implementing additional performance measures for continuous quality improvement. Funding for maintenance and enhancement of TCMS is needed to continue with comprehensive data
 collection to ensure sufficient program monitoring related to outcomes and adherence to best practices.
@@ -512,6 +528,7 @@ Factors Affecting Results
 Juror yield is used by court administrators to estimate the number of jury summonses to mail to secure an adequate number of jurors from which to select juries. However, it is also a measure of
 system efficiency as it indicates the relative amount of work a court must perform to achieve an adequate jury pool. Nationally, courts send approximately two jury summonses for every qualified and
 available juror they need to secure. Courts with higher yields require fewer jurors so it is in the juror and courts’ best interest to maximize jury yields to the greatest extent possible.
+actual target
 KPM #9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative Service
@@ -540,3 +557,4 @@ In fiscal year 2026, OJD’s retention rate was 88 percent. This remains above t
 Factors Affecting Results
 Two-thirds of employees leaving OJD were due to voluntary resignations and almost a quarter were due to retirement. We will continue to collect data from exiting employees and analyze their
 reasons for leaving as part of our strategy to maintain a well-trained and stable workforce.
+actual target

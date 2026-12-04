@@ -4,13 +4,18 @@ Reporting Year 2023
 Published: 10/2/2023 6:15:30 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Performance Summary
 Green
@@ -59,6 +64,7 @@ biennial inspections as part of a licensing action. The number of completed full
 Factors Affecting Results
 Our agency is primarily conducting/completing these inspections on-site – virtual inspections remain a viable option when there are scheduling conflicts and/or unfavorable weather/travel conditions.
 Our inspection completion rate remained consistent in 2022 and 2023 at 102%.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -89,6 +95,7 @@ For the reporting period of July 1, 2022 through June 30, 2023, our agency opene
 period, only one report was not completed within 6 months of each complaint, resulting in a completion rate of 98%.
 Factors Affecting Results
 With the exceptions of 2020 and 2023, our agency has maintained a 100% investigative report completion rate for the last 8 years.
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
@@ -168,6 +175,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Our agency was unable to collect and quantify the customer service survey data information prior to the deadline of the 2023 KPM Report. We will update this incomplete KPM Report as soon as we
 are able to provide the appropriate percentages for each identified category.
 Factors Affecting Results
@@ -202,6 +210,7 @@ and June 30, 2023 completed the Best Practices voting slip. Our agency scored 97
 Factors Affecting Results
 Generally, by reviewing the Best Practices Self-Assessment Evaluation during each board meeting, all questions/issues/concerns are being properly and sufficiently addressed in a timely manner to
 ensure that all Board Members can clearly understand and identify the agency's expectations and determine if these expectations are being met.
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Data Collection Period: Jan 01
@@ -232,3 +241,4 @@ While our agency’s total percentage of cases closed within 9 months decreased 
 increase) and the number of cases closed within 9 months increased (from 21 cases closed in 2022 to 35 cases closed in 2023 – a 67% increase). Another significant factor that impacted the number
 of closed cases was the staff member who is the primary individual responsible for closing cases began a job rotation with another state agency in September of 2022 and subsequently left our
 agency in February of 2023. During this period of time, said staff member was unable to dedicate any substantial time to closing cases.
+actual target

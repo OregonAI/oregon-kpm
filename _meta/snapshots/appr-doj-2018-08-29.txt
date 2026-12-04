@@ -4,21 +4,37 @@ Reporting Year 2018
 Published: 8/29/2018 8:38:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of legal cases in which the state's position is upheld -
+2
 Percentage of appropriate litigation resolved through settlement -
+3
 Amount of monies recovered for the state divided by the cost of recovery -
+4
 Average working days from receipt of contracting document to first substantive response to agency. -
+5
 Percentage of legal billings receivables collected within 30 days -
+6
 Percentage of timely and complete charities' reports submitted relative to total charities registered -
+7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" on overall, timeliness, accuracy, helpfulness, expertise, availability of information
+8
 Percentage of Criminal Justice Division cases resolved successfully -
+9
 Percentage of crime victims' compensation orders issued within 90 days of claim receipt -
+10
 Percentage of support collected by the Child Support Program that is distributed to families -
+11
 Percentage of current child support collected relative to total child support owed -
+12
 Percentage of Child Support Program cases paying towards arrears relative to total Program cases with arrears due -
+13
 Percentage of Child Support Program cases with support orders relative to total Program cases -
+14
 Percentage of adult victims leaving domestic violence shelters with a safety plan after a stay of five days or more -
+15
 Percentage of sexual assault exams conducted by specially trained Sexual Assault Nurse Examiners (SANE) -
+16
 Percentage of Defense of Criminal Convictions (DCC) cases briefed within 210 days. -
 Performance Summary
 Green
@@ -36,6 +52,7 @@ green
 yellow
 KPM #1
 Percentage of legal cases in which the state's position is upheld -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -67,8 +84,10 @@ the trial court dismisses the lawsuit without awarding monetary damages or other
 upheld in a case in which the DOJ determines that justice requires some form of settlement with the opposing party. In those situations, the state's position can be upheld when the state reaches
 agreement with the opposing party and damages are limited to those required by law.  In the Appellate Division, some cases involve in the state's legal position being upheld on some issues and not
 others.
+actual target
 KPM #2
 Percentage of appropriate litigation resolved through settlement -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -101,8 +120,10 @@ attempted to settle the case before referring the case to DOJ. Some litigation m
 lawsuits seeking the termination of parental rights are filed after social service agencies have exhausted other interventions intended to protect children. Other cases may be rendered inappropriate
 for compromise simply by the nature of the state's interest. Settlement may not be possible because of far reaching policy implications or because federal law precludes settlement. For example,
 unemployment benefit cases cannot be settled due to federal restrictions.
+actual target
 KPM #3
 Amount of monies recovered for the state divided by the cost of recovery -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -131,8 +152,10 @@ Very large claims can skew results and the $25 target was established based on y
 from parties responsible for leaving the New Carissa's rusting hulk on a south coast beach; some of the recovery actually accrued to the state in 2007.   In 2012 DOJ received a punitive damages
 award of $56 million and in 2016 DOJ received a punitive damages award of $11 million, both of which significantly skewed the results in the respective years.  Punitive damage awards of this
 nature  are rare and to a certain extent out of DOJ's control.
+actual target
 KPM #4
 Average working days from receipt of contracting document to first substantive response to agency. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -149,6 +172,11 @@ Actual
 5.70
 5.80
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 The results for the state fiscal year ending June 30, 2018 were slightly above the target. With this measure, the lower the number the better.
 Factors Affecting Results
@@ -157,8 +185,10 @@ continues to monitor work on the remaining types of contracts for additional eff
 process. Some agencies have contract units and contract officers some of whom have a legal/contract background and some of whom received agency
 level training. Other agencies do not have
 this resource available and are more dependent on the involvement of DOJ.
+actual target
 KPM #5
 Percentage of legal billings receivables collected within 30 days -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -185,8 +215,10 @@ The results for the state fiscal year ending June 30, 2018 were below the target
 Factors Affecting Results
 Some agencies are heavy consumers of DOJ's legal services. Agencies occasionally have questions about their invoices, take time in circulating their invoices for the appropriate approvals, or even
 delay payment due to employee absence or vacancies. If even one of those agencies fails to timely pay a DOJ invoice, DOJ's performance on this KPM can slip below the target mark.
+actual target
 KPM #6
 Percentage of timely and complete charities' reports submitted relative to total charities registered -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -215,9 +247,11 @@ The legislature reduced the target of this KPM to 70% for the 2005-07 biennium. 
 performance on only one element; the timeliness of reports submitted by charities to DOJ. Additionally, for this reporting period the number of charitable organizations in Oregon continued to
 increase and as of June 30, 2018 there were 21,000 charities required to file reports. DOJ tries to make compliance as easy as possible by publishing reporting forms, training the personnel of
 charitable organizations, and answering technical assistance questions.
+actual target
 KPM #7
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" on overall, timeliness, accuracy, helpfulness, expertise,
 availability of information
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -304,6 +338,7 @@ Target
 95%
 98%
 How Are We Doing
+actual target
 The aggregate average of the six categories was 96.85% for fiscal year ending June 30, 2018 , which did not meet the target level average of 98.50%. The targets had all just increased from 95%
 the previous fiscal year. One of the six individual categories met or exceeded the target while the other five individual categories came within 4% of the target.
 Factors Affecting Results
@@ -311,6 +346,7 @@ Many things may affect the results for KPM 7. These factors include resources ap
 prepare legal advice about the issue.
 KPM #8
 Percentage of Criminal Justice Division cases resolved successfully -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -337,8 +373,10 @@ The results for fiscal year ending June 30, 2018 met the target.
 Factors Affecting Results
 Because the number of cases resolved in any given year is small (270 in fiscal year 2018), the outcome in a very small number of cases will be reflected on a percentage basis as an improvement
 or degradation in performance.
+actual target
 KPM #9
 Percentage of crime victims' compensation orders issued within 90 days of claim receipt -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -367,6 +405,7 @@ The number of incoming claims and the number of available staff are two factors 
 shortage for nearly all of the 2016-17 fiscal year. Although the program is now fully staffed, training new staff takes at minimum 6 months. With 4 new claims examiners the number of claims
 reviewed within 90-days is slowly increasing as staff become fully trained.  It is anticipated that by the end of 2018 CVSSD will be fully staffed and will be able to make determinations within the 90
 day period.
+actual target
 KPM #10
 Percentage of support collected by the Child Support Program that is distributed to families -
 Data Collection Period: Oct 01
@@ -399,6 +438,7 @@ before any is distributed to reimburse the state for the costs of previously pro
 payments to be made directly to families receiving public assistance (commonly known as "pass through"). Beginning in late 2009, federal requirements reduced the amount of child support
 assigned to the state and increased the amounts due to families. Current economic conditions have a direct impact on this measure. As long as employment levels remain low and the quantity of
 individuals receiving public assistance is elevated, the portion of support assigned and collected for families will remain below target. This measure also tends to lag economic recovery.
+actual target
 KPM #11
 Percentage of current child support collected relative to total child support owed -
 Data Collection Period: Oct 01
@@ -431,6 +471,7 @@ obligations. Oregon is generally well equipped with the tools required to persua
 affected by the reality that a few obligors are willing but unable to pay and the size of this group increased when job losses increased and the economy struggled. This measure tends to lag
 economic recovery. DOJ's effectiveness in collecting funds from obligors who have the ability to pay depends to a great extent on the resources invested to carry out collection activities. Timing of
 payments is also a factor. Payments received even one day into the following month do not count as a current support payment.
+actual target
 KPM #12
 Percentage of Child Support Program cases paying towards arrears relative to total Program cases with arrears due -
 Data Collection Period: Oct 01
@@ -461,6 +502,7 @@ Factors Affecting Results
 Results for KPM 12 are affected by the same factors that affect KPM 11. The number of cases that carry arrears increases when the economy struggles because the number of parents who cannot
 pay all or part of the support due increases. Additional work by the Child Support Program is needed just to maintain current percentages. Conversely, good economic conditions in general
 contribute to increased child support collections as noncustodial parents have improved employment opportunities.
+actual target
 KPM #13
 Percentage of Child Support Program cases with support orders relative to total Program cases -
 Data Collection Period: Oct 01
@@ -491,8 +533,10 @@ Data for the federal fiscal year ending September 30, 2018 is not yet available.
 Factors Affecting Results
 Efforts to enhance and streamline the order establishment process will have a positive impact on this measure. Working more closely with customers to establish fair and equitable orders in a
 collaborative effort will assist as well. The Child Support Program continues to close cases in which no services are required. All of these factors will affect future results for KPM 13.
+actual target
 KPM #14
 Percentage of adult victims leaving domestic violence shelters with a safety plan after a stay of five days or more -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -521,8 +565,10 @@ DOJ makes grants to support domestic violence shelters. The shelters are operate
 profit agencies, not DOJ personnel. The result measured by KPM 14 may be affected by several
 outside factors including staffing levels at shelters. DOJ along with other statewide partners provides training and technical assistance to these organization but DOJ is not directly responsible or
 involved in day-to-day operations of shelters.
+actual target
 KPM #15
 Percentage of sexual assault exams conducted by specially trained Sexual Assault Nurse Examiners (SANE) -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -552,8 +598,10 @@ assault by trained SANEs. The SANEs are employed by health care providers; they 
 serve under the Attorney General's direction or control.  The availability of SANEs is still an issue in some areas of the state, due to both geographic challenges and lack of funding for 24/7 hour
 coverage. The ongoing training provided by the Attorney General's Sexual Assault Task Force to certify more SANEs is a critical element contributing to this measure. There are approximately 135
 trained SANEs in Oregon. There will always be a need for ongoing training as SANE certifications expire after 3 years.
+actual target
 KPM #16
 Percentage of Defense of Criminal Convictions (DCC) cases briefed within 210 days. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -585,3 +633,4 @@ cases not being closed, which skewed the data upon which this KPM is based. (2) 
 are not yet up to full strength to maximize briefing efficiency. (3) One particularly significant matter consumed significant resources for preparation for and participation in a three-week trial in April.
 This trial took three attorneys off of DCC briefing for approximately two months.  (4)  We had an unusually high number of attorneys on extended OFLA/FMLA leave during portions of this fiscal
 year.  This decreased the number of attorneys we had available to decrease the backlog of DCC cases.
+actual target

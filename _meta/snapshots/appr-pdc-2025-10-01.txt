@@ -4,20 +4,26 @@ Reporting Year 2025
 Published: 10/1/2025 9:57:30 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 APPELLATE CASE PROCESSING
 - Median number of days to file opening brief.
+2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 BEST PRACTICES FOR BOARDS AND COMMISSIONS
 - Percentage of total best practices met by Commission.
+4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1]
 [1]
 Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are:
 criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases.
+5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-
 making capacity.[1]
 [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on
 Standards of Representation in Juvenile Dependency Cases (2014).
+6
 PROVISIONING OF PUBLIC DEFENSE
 - The percentage of financially eligible defendants/persons receiving a public defender.
 Performance Summary
@@ -48,13 +54,24 @@ Report Year
 2025
 Median Number of Days to File Opening Brief
 Actual
+256
+210
+205
+205
+208
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 The Appellate Division had 466 open, unbriefed cases in the Criminal Appellate Section backlog July 1, 2024.  Beginning July 1, 2024, 124 new cases were referred for appeal.  During the next 11
 months, the number of new referrals averaged 123 cases per month, resulting in a backlog on July 1, 2025, of 614 cases in the Criminal Appellate Section.  The KPM has remained between 210 and
 205 during the last four fiscal years despite that increasing number of cases being referred during the 2024 and 2025 fiscal years with no added staff increase.
 Factors Affecting Results
 The ability to meet and exceed the goal correlates positively to the number of experienced attorneys and negatively to the number of cases and the complexity of cases referred.
+actual target
 KPM #2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -134,6 +151,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The survey was redesigned using Microsoft forms to allow for a more customized response to the 15 questions-based on provider type.  The survey was sent via email to 1423 people which included
 all active public defense attorneys, contract administrators, experts, and vendors.  There were 220 responses for a 15.5% response rate.
 Of the 220 respondents, attorneys made up 58% of the respondents. Amongst the 127 attorneys, 60% spent most of their time as a contract attorney and 35% as an hourly attorney.
@@ -171,6 +189,7 @@ which eight out of the ten commissioners responded.
 Factors Affecting Results
 The Commission members are continuing the work of the agency.  The commission has created sub- committees to review and discuss agency requirements and policies.  The commission has set up
 monthly commission workgroup meetings for agency staff to bring topics to share and discuss with commission members before presenting to monthly commission meetings.
+actual target
 KPM #4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law
 in which they provide public defense representation.[1]
@@ -205,6 +224,7 @@ Under OPDC’s 2023-2025 public defense legal services contracts, attorneys work
 which they are contracted (e.g., criminal or juvenile cases) during the two-year contract period. Of those attorneys who did not respond and those who responded that they had not completed 12 hours
 of relevant CLE credit in the previous year, many of those have likely completed some lesser number of relevant CLE credit hours and/or will likely fulfill this obligation prior to the expiration of the
 current contracts on June 30, 2025.
+actual target
 KPM #5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases
 which the attorney represents a parent or child with decision-making capacity.[1]
@@ -245,6 +265,7 @@ who represent a parent or other party. The percentages are naturally lower becau
 expected to spend a third of their time with those clients. Such a commitment would be inappropriate and impractical.
 There has been a slight increase in this measure since last year though the average time attorneys spent with their clients remains very similar – 22.33% The low rate of attorneys who report meeting
 the one-third target is due to a number of different factors that are likely not related to performance or outcomes such as what activities an attorney includes in reporting “client time” and the evolving
+actual target
 use of case managers as integral members of the defense team. In other words, this KPM should be adjusted to more accurately reflect what the agency is seeking to measure. A few of these factors
 are identified and briefly discussed below.
 How is “client time” entered?
@@ -288,3 +309,4 @@ This is a new KPM approved in the 2025 Legislative Session. This new KPM is rela
 unrepresented dashboard.
 Factors Affecting Results
 The agency is currently working on metrics to measure this KPM in 2026.
+actual target

@@ -4,16 +4,24 @@ Reporting Year 2022
 Published: 9/30/2022 4:35:07 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Sales to Minors
 - Percentage of licensees who refuse to sell to minor decoys.
+2
 RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
+3
 Licensing Time - Average days from application receipt to license issuance.
+4
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 OLCC Rate of Return
 - Net OLCC distribution divided by actual expenses.
+6
 Best Practices - Percent of total best practices met by the Board.
+7
 Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
+8
 Time to license- marijuana
 - Average days to license completed marijuana applications.
 Performance Summary
@@ -63,6 +71,7 @@ Factors Affecting Results
 One of the majpor deterrence for alcohol licenses is the liklihood of detection.  A consistent operational tempo has been missing the past two years as commission focus has been supporting the
 public health objectives of the state government.  The resumption of operations will serve as a reminder for licensees to ensure that their employees are confirming that customers are eligible to make
 alcohol purchases.
+actual target
 KPM #2
 RATE OF SECOND VIOLATION - Percentage of licensees detected to have violated a liquor law in a second, separate, incident occurring within 2 years after the year of the first violation.
 Data Collection Period: Jul 01
@@ -96,6 +105,7 @@ authority to bring more case presenters to the effort, and has refined informati
 The changes, along with the resumption of more active schedules for State of Oregon Administrative Law Judges means that the commission will more rapidly work through the backlog of charged
 licensees.  The likely result of a higher rate of processed cases, is a higher rate of second violations to be anticipated over the next several years before there is stabilization in the flow of referred and
 resolved cases.
+actual target
 KPM #3
 Licensing Time - Average days from application receipt to license issuance.
 Data Collection Period: Jul 01
@@ -109,7 +119,17 @@ Report Year
 2022
 Average Number of Days to Issue (Below Target Is Better)
 Actual
+81
+79
+85
+105
+98
 Target
+75
+75
+75
+75
+75
 How Are We Doing
 The FY 2022 average licensing time statewide was 98 days. This is above the legislatively set target of 75, and below last year’s licensing time of 109 days. The Commission continues to adapt to
 changes caused by the COVID-19 pandemic and the changes in licensee privileges extended by the legislature in the 2021 session.
@@ -121,6 +141,7 @@ accelerated applications for off-premises licenses for bars and restaurants, lic
 changed licensee privileges during the 2021 session, changing which license types that applicants may select, and making hundreds of licensees eligible for refunds.  Additionally, several alcohol
 license investigators were re-assigned to help with processing the backlog of marijuana license renewal investigations.  Monthly break-downs of days to license show substantial slowing in process
 times beginning in March.
+actual target
 External factors are difficult to control. A primary external factor affecting how quickly a liquor license can be issued is the license application review by the local governing body (city or county). Statute
 gives local governments up to 90 days (45 days plus an additional 45 day extension – if requested) to review a license application within their jurisdiction and provide a recommendation (positive,
 negative, or neutral). The OLCC cannot complete the processing of an application until the local government review is completed. Lengthy application review by local governments usually occurs in
@@ -219,6 +240,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 The overall agency rating was 71 percent (rated as good or excellent) compared to 65 percent in 2021. The OLCC missed the 85 percent target in all five areas when averages were taken from five
 stakeholder groups.
 The OLCC met or exceeded the 85 percent average target for surveys from liquor agents and alcohol licensees for helpfulness and knowledge of staff.  Marijuana licensees provided an evaluation of
@@ -269,6 +291,7 @@ Factors Affecting Results
 Because the commission’s largest cost driver, agent compensation, is part of a rate-based formula pegged to liquor sales, the commission will need to dramatically increase revenue rates above
 increases in regulatory and administrative expenditures to attain the target rate of return of 2.5.
 The commission will also begin to service bond obligations for the new warehouse project starting the 2022 fiscal year, placing the achievement of the target rate even further out of reach.
+actual target
 KPM #6
 Best Practices - Percent of total best practices met by the Board.
 Data Collection Period: Jan 01
@@ -298,6 +321,7 @@ The commission missed the target by 1.2 percent.  One question on appropriate en
 improve.
 Factors Affecting Results
 5 of 7 commissioners completed their surveys during the month it was held open.  Commissioners that responded offered confirmatory comments.
+actual target
 KPM #7
 Sales to Minors- Recreational Marijuana - This measure is the rate at which licensees refuse to sell marijuana products to minor decoys.
 Data Collection Period: Jul 01
@@ -325,6 +349,7 @@ Target
 How Are We Doing
 The commission conducted no marijuana minor decoy operations during the 2022 fiscal year.
 Factors Affecting Results
+actual target
 KPM #8
 Time to license- marijuana
 - Average days to license completed marijuana applications.
@@ -339,7 +364,17 @@ Report Year
 2022
 Time to license- marijuana
 Actual
+161
+204
+195
+88
+83
 Target
+85
+85
+85
+85
+85
 How Are We Doing
 The FY 2022 mean marijuana licensing time statewide was 83 days for the 469 cases for which a new recreational marijuana license was issued during fiscal year 2022. The median time to license
 was 73 days indicating that there were a relatively small number of cases that disproportionately raised the average days to issuance. The commission experienced a short period of slowed license
@@ -351,6 +386,7 @@ There are many factors affecting the number of days it takes to issue a recreati
 processes are developed to implement newer marijuana law and rules.
 External factors are difficult to control. A primary external factor affecting how quickly a recreational marijuana license can be issued is the license application review by the local governing body (city
 or county). The issuance of Land Use Compatibility Statement by the local governing unit is the triggering event that allows the Oregon Liquor Control Commission to assign an investigator to begin
+actual target
 actively processing a marijuana application.
 Applicants have also struggled to complete applications correctly and in a timely manner. The commission adopted a policy of side-tracking applications from non-responsive or unprepared applicants,
 in order to expedite processing engaged and prepared applicants.

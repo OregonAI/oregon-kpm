@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OLTCO_2022-10-03.pdf
 source_filename: APPR_OLTCO_2022-10-03.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1c2b47ee72d956ebee5616aa34b47618bcde5586127bc7af4a0212bbd88da955
+source_sha256: c5d2e5fa92c338925f5bdfc9e6a5c93cd7544ad16181f0fe32da8f86cb389f7c
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -63,13 +63,21 @@ Reporting Year 2022
 Published: 10/3/2022 10:01:47 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+2
 Average initial response time, measured in business days, to LTCO non-referred cases. -
+3
 Average time, measured in business days, to close LTCO non-referred cases. -
+4
 Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+5
 Long-Term Care Certified Ombudsman hours. -
+6
 Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+7
 Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+8
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
 Green
@@ -87,6 +95,7 @@ green
 yellow
 KPM #1
 Percentage of non-referred complaints to LTCO where action is needed that are partially or fully resolved. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -119,8 +128,10 @@ evaluation of our effectiveness on the numerous types of cases we address for re
 Going forward, it is unrealistic that the LTCO program will ever receive a 98% resolution of all complaints handled primarily by program volunteers given the programs’ changed approach. Not all
 complaints received are situations that can be resolved by the LTCO program. Rather, it is more important to report on all complaints addressed by LTCO and its volunteers so as to better reflect all
 situations confronting Oregonians living in long term care facilities.
+actual target
 KPM #2
 Average initial response time, measured in business days, to LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -133,6 +144,8 @@ Average initial response time, measured in business days, to LTCO non-referred c
 Actual
 1.03
 1.17
+1
+1
 Target
 1.50
 1.50
@@ -149,8 +162,10 @@ standing practice ensures that LTCO has a high level of expertise initially resp
 complaint to a volunteer Certified Ombudsman who is assigned to a facility from which a resident’s complaint is coming.
 This measure has hovered at or just above 1.00 since the measurement switched to business days from calendar days three years ago. This response rate reflects the expectations of the program’s
 service to residents of care facilities.
+actual target
 KPM #3
 Average time, measured in business days, to close LTCO non-referred cases. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -161,8 +176,15 @@ Report Year
 2022
 Average time, measured in business days, to close LTCO non-referred cases.
 Actual
+15
 13.46
+24
+22
 Target
+25
+25
+25
+17
 How Are We Doing
 This measure is the period of time between intake date of case/complaint and the time the case is closed by staff or volunteers. It is specific to the LTCO program.
 Prior to 2019, this measure included all calendar days, including weekend and holidays. The measure now reflects actual business days. This year is the first year with a new target of 17
@@ -176,8 +198,10 @@ from 200 to 400 in any given month. The significant decrease in in-person visits
 residents as frequently, the easier casework that often arises from visits are not arising as frequently. Rather, a larger majority of cases coming to LTCO are coming in via phone calls, and are the
 generally more complex cases that take more time to work. In other words, the proportion of complex cases have increased, which has caused an increase in the length of time spent on individual
 cases.
+actual target
 KPM #4
 Percent of NF and ALF/RCF facilities to which a Long-Term Care Certified Ombudsman is assigned. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -211,9 +235,11 @@ Since the start of the COVID-19 pandemic, it has been difficult to train new vol
 not regularly cover the same number of facilities as seasoned volunteers.
 Despite those factors, the agency’s decision in 2018 to combine our 1.5 FTE of volunteer recruiters into a single team to serve all agency programs has improved the inquiries and applications the
 LTCO program has received. Additionally, federal funding for the LTCO program to assist LTCO in serving residents impacted by the COVID-19 pandemic is allowing a robust approach to recruiting
+actual target
 more volunteers going forward.
 KPM #5
 Long-Term Care Certified Ombudsman hours. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -246,8 +272,10 @@ Factors Affecting Results
 Under normal circumstances, each volunteer is asked to visit their assigned facilities for a total of up to four hours per week. However, with our overall volunteer numbers down to their lowest numbers
 in over a decade, and with the ongoing hesitation to visit facilities within our overall volunteer ombudsmen team, our total number of hours continue to be significantly lower than pre-pandemic.
 Fortunately, as indicated by the year-to-year trend, we are starting to see an increase in volunteer participation again as we continue to come out of the highest restrictions during the pandemic.
+actual target
 KPM #6
 Number of hospitalizations, ER visits, arrests, or psychiatric holds of OPGC clients during the reporting period. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -262,6 +290,9 @@ Actual
 1.14
 1.38
 Target
+1
+1
+1
 How Are We Doing
 Overall, the clients on the OPG caseload experienced more negative health and safety incidents than in previous years; however, the value of the current KPM is limited. OPG has plans to address
 this by altering the KPM to compare the data collected for the reporting year with data for the same clients for the one-year period of their lives prior to appointment of OPG as their guardian. However,
@@ -272,8 +303,10 @@ The total number of clients served by the program, (124 clients served during th
 health and cognitive condition are the primary factors affecting these results. The COVID-19 pandemic has also directly impacted this KPM, as OPG clients have suffered a greater number of negative
 health outcomes; both due to direct illness from the virus as well as a multitude of secondary consequences caused by the pandemic, including a lack of available placement options and caregivers to
 serve clients.
+actual target
 KPM #7
 Number of referrals diverted away from OPGC by finding less restrictive alternatives. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -306,9 +339,11 @@ even assess most new cases referred to the program. During the 2021 legislative 
 seven-fold increase in assessments completed compared to the previous year. The 2021 expansion also provided the OPG program with a dedicated screener position, which allowed for greater time
 for pre-assessment screening activities. This likely explains why OPG was able to identify LRA’S in twice as many screening cases this year compared to the previous year. OPG also received
 significantly more overall referrals this year, compared to last year.
+actual target
 KPM #8
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2018
@@ -395,6 +430,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 This measure tabulates the results of primarily on-line responses to an anonymous survey.
 Performance over the years for all of the subsections has ranged between 70% to 89%.
 This year’s measures are 83% for Overall Experience, 82% for Timeliness, 75% for Accuracy, 84% for Helpfulness, 83% for Expertise, and 77% for Availability of Information.

@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_BOPPPS_2018.pdf
 source_filename: APPR_BOPPPS_2018.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1af7fb98b2eb977a591f178f4da8b1d7e1026f1878bf8021cd19cdabf50a35f2
+source_sha256: 14e8fb0ac370166c6e931ea3837d807d2e96803d75746a218b57a2a55faeb090
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,22 @@ Reporting Year 2018
 Published: 9/24/2018 9:29:41 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PAROLE RECIDIVISM - Percentage of Matrix Inmates (offenders whose crime(s) were committed before November 1, 1989), Dangerous Offenders (sentenced by the court as a dangerous offender pursuant to ORS 161.725 and ORS 161.735), and
 Aggravated Murderers convicted of a new felony within three years of initial release. (Subset of OBM #64)
+2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before the offender's release date from prison.
+3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
+4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
+5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
+6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from parole or post-prison supervision.
+7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -122,6 +130,7 @@ person was released from custody, if the person was incarcerated as a result of 
 • Aggravated Murderers
 • Murder w/Life Sentence (crimes committed after 06/30/1995)
 Factors Affecting Results
+actual target
 Wheeler County does not report statistics.
 KPM #2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or
@@ -158,6 +167,7 @@ our information system and that agreement does allow some enhancement work so th
 resources are available. In our policy option packages, the Board has asked for funding to continue this interagency agreement.
 In addition, the Board has asked for a Research Analyst 4 (RA4) in its 2019 policy options package. Adding an RA4 position would allow the Board to report KPMs and expand its use of evidence
 based practices by allowing Board staff to analyze Board data and assist Board management in determining effective practices.
+actual target
 KPM #3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
 Data Collection Period: Jul 01
@@ -185,6 +195,7 @@ TBD
 How Are We Doing
 Exceeding target.
 Factors Affecting Results
+actual target
 KPM #4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
 Data Collection Period: Jul 01
@@ -212,6 +223,7 @@ Target
 How Are We Doing
 Exceeding target.
 Factors Affecting Results
+actual target
 KPM #5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
 Data Collection Period: Jul 01
@@ -246,6 +258,7 @@ our information system and that agreement does allow some enhancement work so th
 resources are available. In our policy option packages, the Board has asked for funding to continue this interagency agreement.
 In addition, the Board has asked for a Research Analyst 4 (RA4) in its 2019 policy options package. Adding an RA4 position would allow the Board to report KPMs and expand its use of evidence
 based practices by allowing Board staff to analyze Board data and assist Board management in determining effective practices.
+actual target
 KPM #6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from
 parole or post-prison supervision.
@@ -281,6 +294,7 @@ our information system and that agreement does allow some enhancement work so th
 resources are available. In our policy option packages, the Board has asked for funding to continue this interagency agreement.
 In addition, the Board has asked for a Research Analyst 4 (RA4) in its 2019 policy options package. Adding an RA4 position would allow the Board to report KPMs and expand its use of evidence
 based practices by allowing Board staff to analyze Board data and assist Board management in determining effective practices.
+actual target
 KPM #7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
 Data Collection Period: Jul 01
@@ -311,6 +325,7 @@ Factors Affecting Results
 Significant workload demands on Board members and key support staff eroded the Board's efforts to gain compliance in prior biennia. However, with the addition of a fifth Board member, workload
 has been distributed more evenly and efficiently. This has allowed the Board to increase our percentage of administrative review responses completed from zero to 23%.
 We expect another significant jump in completions in our 2019 report.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
 expertise, and availability of information.
@@ -401,6 +416,7 @@ TBD
 100%
 100%
 How Are We Doing
+actual target
 We slightly down from last year but still maintining over 90% overall satisfaction. Our individual measurements are very close to the last few years. We have not reached our goal of 100%.
 Factors Affecting Results
 Large increase in number of staff and expansion of Board duties to include the assessment and classification of sex offenders and setting up hearings for reclassification of sex offenders and relief

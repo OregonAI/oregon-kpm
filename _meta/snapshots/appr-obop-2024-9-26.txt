@@ -4,11 +4,17 @@ Reporting Year 2024
 Published: 9/26/2024 2:24:28 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of inspected pharmacies that are in compliance annually. -
+2
 Percentage of individual and facility licenses that are issued within 30 days. -
+3
 Percent of pharmacies inspected every two years. -
+4
 Average number of days to complete an investigation from complaint to board presentation. -
+5
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness, Expertise, and Availability of Information.
+6
 Board Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -54,13 +60,22 @@ patient safety risks. This report summarizes inspection data from January to Dec
 Compliance Officers conducted 511 Retail Pharmacy and Institutional Pharmacy inspections. Inspection results included 121 Passes, 205 Passed With Notes, 24 Required Responses, 51 with
 Deficiency Notifications, and 109 with Non-Compliance Notifications. Approximately 64% of pharmacies required no further board action, and 35.8% had no observed violations.
 Deficiency Notification
+51
 Non-Compliance Notification
+109
 Response Needed
+24
 Pass
+121
 Passed with Notes
+143
 No Response Needed
+62
 New Outlet Inspection
+1
+actual target
 Total:
+511
 Factors Affecting Results
 In 2020, the board instituted a biennial inspection model with a focus on patient safety. The COVID-19 public health emergency, which persisted until May 2023, significantly impeded our inspection
 activities. Concurrently, pharmacies encountered challenges in meeting public demands and operational continuity. Also, in October 2023, the board implemented a new inspection process to improve
@@ -99,6 +114,7 @@ Staffing limitations have impacted our ability to process applications promptly.
 vacations or other protected/approved leave), affecting application processing in the first and second quarters. Despite these challenges, our team remains committed to enhancing communication
 with applicants and refining internal workflow processes for greater efficiency. The efficiency of current processes could be significantly improved by upgrading to a more modern software platform,
 which is currently under consideration.
+actual target
 KPM #3
 Percent of pharmacies inspected every two years. -
 Data Collection Period: Jan 01
@@ -127,6 +143,7 @@ The board implemented a biennial inspection cycle in 2021. The COVID-19 pandemic
 so the most recent percentage reflects data from two cycles. At the end of the inspection life cycle, there is usually a spike in inspections as the team focuses on closing out their work for the biennium.
 Therefore, there tends to be a higher number of inspections every other year. However, due to staff absences and medical leave, fewer inspections were able to be completed than expected. One
 compliance officer position was approved to be hired to add capacity to the team, but the position was not filled until November 2023.
+actual target
 KPM #4
 Average number of days to complete an investigation from complaint to board presentation. -
 Data Collection Period: Jan 01
@@ -140,8 +157,17 @@ Report Year
 2024
 Number of days to process complete investigation from complaint to Board presentation.
 Actual
+102
+141
+123
+122
 138.25
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The total number of investigatory cases from January 1, 2023 – December 31, 2023, was 1160, which is an increase from 2022’s total of 1061 and 2021's total of 834. This number is inclusive of all
 cases, which include those initiated from inspection results, licensee and registrant application cases, drug diversion and theft cases, impairment cases, unprofessional conduct cases and all
@@ -156,6 +182,7 @@ Compliance team has had additional vacancies that may continue to affect these r
 It should be noted that beyond a certain threshold, there may be a direct, inverse relationship between the overall number of cases and processing efficiency. This is primarily due to the time
 associated with manual tracking of cases, disposition of correspondence, and the strategic planning of resource allocation for the triaging of cases; the impact of these, in part, could be substantially
 mitigated by an upgrade to a more contemporary software platform, which is in consideration.
+actual target
 KPM #5
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness,
 Expertise, and Availability of Information.
@@ -246,6 +273,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The percentage results provided represent the respondents who responded with a rating of either “Excellent” or “Good”. Those that responded “Don’t Know” or “N/A” were not factored into these
 ratings. Our overall customer satisfaction average of 83% is a decrease of 5% from 2021. The overall service questions indicate decrease in satisfaction of applicants.
 Factors Affecting Results
@@ -292,3 +320,4 @@ questions in the results and around the process. Because the survey was conducte
 Executive Director hired and onboarded), some board members expressed that it was difficult to recall and assess the best practices from earlier in 2023 and asked how to separate scores around two
 different Executive Director tenures. The evaluation was helpful in that it brought up suggestions that agency staff develop and implement a revised board member orientation process. This process
 was revised and went into effect in 2024.
+actual target

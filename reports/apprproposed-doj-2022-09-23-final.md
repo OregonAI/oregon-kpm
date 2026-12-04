@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOJ_2022-09-
 source_filename: APPRProposed_DOJ_2022-09-23 - FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6b22ddec7a0a37ac75d4007fc63d9c19a7ccccbbac4a5ffbe6f3bcf1f87f1499
+source_sha256: 41094b7ab497c4a6d8843711dd4d31ea40229884ea9d2a6dc0aa3a2d65509041
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,18 +63,31 @@ Reporting Year 2022
 Published: 9/23/2022 4:34:03 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of legal cases in which the state's position is upheld or partially upheld -
+2
 Percentage of appropriate litigation resolved through settlement -
+3
 Percentage of Defense of Criminal Convictions (DCC) cases briefed within 182 days. -
+4
 Amount of monies recovered for the state (excluding punitive damage recoveries) divided by the cost of recovery -
+5
 Percent of delinquent annual filers notified within 160 days of late filing -
+6
 Number of permanency hearings in which the state agency's (DHS) position is upheld or partially upheld. -
+7
 Average working days from receipt of contracting document to first substantive response to agency. -
+8
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" on overall, timeliness, accuracy, helpfulness, expertise, availability of information
+9
 Percentage of legal billings receivables collected within 30 days -
+11
 Percentage of child support cases with support orders during the federal fiscal year. -
+12
 Percentage of dollars collected for current support in the child support cases -
+13
 Percentage of eligible child support cases paying toward arrears -
+14
 Percentage of crime victims' compensation orders issued within 90 days of claim receipt -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -96,6 +109,7 @@ green
 yellow
 KPM #1
 Percentage of legal cases in which the state's position is upheld or partially upheld -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -120,8 +134,10 @@ This is a composite score with Civil Enforcement Division at 98%, Trial Division
 Factors Affecting Results
 In order to reach the target goal, DOJ division attorneys, paralegals and staff continued in their efforts to properly assess those cases that should be resolved through litigation rather than settlement
 and then obtain a favorable result.
+actual target
 KPM #2
 Percentage of appropriate litigation resolved through settlement -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -149,8 +165,10 @@ General Counsel Division's contested matters not resolved by settlement result i
 The Trial Division handles cases which include hundreds of cases each biennium in which adults in custody represent themselves and seek either money damages by alleging a variety of civil rights
 and tort claims or they seek to be released due to conditions of their confinement.  Those cases are often resolved on early motions for dismissal or motions for summary judgment which skew
 settlement percentages to a much lower number than the target for the Department as a whole.
+actual target
 KPM #3
 Percentage of Defense of Criminal Convictions (DCC) cases briefed within 182 days. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -176,8 +194,10 @@ deadlines due to the courts providing approval for time extensions to both the d
 Factors Affecting Results
 As was the case last year, we were well below our target, reflecting the effects of the COVID-19 pandemic on our work.  Recognizing the challenges that the pandemic caused, the Court of Appeals
 was generous in granting extensions of time for briefs, both to us and to the defense bar.  The drop in percentage of our briefs filed within 182 days reflects the number of extensions we requested.
+actual target
 KPM #4
 Amount of monies recovered for the state (excluding punitive damage recoveries) divided by the cost of recovery -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -204,8 +224,10 @@ Large settlements can affect our performance by dramatically increasing the reco
 of Environmental Quality claim for cleanup and remediation costs of an estuary site located near St. Helens, Oregon.  That settlement was the result of several years of litigation.  Recoveries of that
 magnitude are very rare and unlikely to occur in the future.  Accordingly, the Civil Recovery Section’s recovery to cost ratio for the fiscal year ending in June 2022 is not predictive of the anticipated
 ratio for the current or future year.
+actual target
 KPM #5
 Percent of delinquent annual filers notified within 160 days of late filing -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -236,8 +258,10 @@ The process of notifying charitable registrants that their reports are delinquen
 reports that generate letters to the organizations that are delinquent in filing their report, notifying them of the delinquency and how to address it.  Occasionally, we may stop all correspondence to a
 particular organization for administrative or legal reasons and that may account for approximately 1% of delinquent registrants not receiving notification of the delinquency.  We recently developed a
 database query to enable us to identify any organization in which the stop correspondence box is checked so that we can ensure they receive appropriate notification of their delinquent status as well.
+actual target
 KPM #6
 Number of permanency hearings in which the state agency's (DHS) position is upheld or partially upheld. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -261,8 +285,10 @@ Factors Affecting Results
 Child Advocacy Program attorneys represent the Oregon Department of Human Services Child Welfare Division in all juvenile dependency court cases.  Program attorneys prepared for and
 litigated numerous permanency hearings across the state, and appeared alongside ODHS caseworkers either in person or remotely in almost every county.  The case outcomes remained
 positive even given the challenges of staffing levels, court requirements, and health concerns related to the COVID-19 pandemic.
+actual target
 KPM #7
 Average working days from receipt of contracting document to first substantive response to agency. -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -277,15 +303,21 @@ Actual
 4.53
 6.58
 Target
+5
+5
+5
+5
 How Are We Doing
 Our average time for first substantive response has lengthed by 2 days and we have exceeded the target by 1.58 days.
 Factors Affecting Results
 Over the last three state fiscal years, we have experienced a significant increase in requests for legal sufficiency review (4,271 in SFY 20, compared to 5,651 in SFY 21 and 5,231 in SFY 22).  In
 anticipation of this increased demand, we requested and received additional position authority.   We continue to hire and train new attorneys to meet the increased demand.  We also continue to focus
 on consistent and timely internal reporting and provided additional training around this KPM.
+actual target
 KPM #8
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" on overall, timeliness, accuracy, helpfulness, expertise,
 availability of information
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2020
@@ -360,6 +392,7 @@ Target
 98%
 98%
 How Are We Doing
+actual target
 Our average scores show little change, except in one area:  Timeliness.    We have reviewed those responses and will work with the impacted agencies to address concerns.  The aggregate average
 of the six categories was 96.59% for fiscal year ending June 30, 2022, which did not meet the target level average of 98.50%.
 Factors Affecting Results
@@ -367,6 +400,7 @@ Many things may affect the results for KPM 8. Considering the specific responses
 legal sufficiency review of contracts and grants.
 KPM #9
 Percentage of legal billings receivables collected within 30 days -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -391,6 +425,7 @@ The results for the state fiscal year ending June 30, 2022 were at the target le
 Factors Affecting Results
 Some agencies are heavy consumers of DOJ's legal services. Agencies occasionally have questions about their invoices, take time in circulating their invoices for the appropriate approvals, or even
 delay payment due to employee absence or vacancies. If even one of those agencies fails to timely pay a DOJ invoice, DOJ's performance on this KPM can slip below the target mark.
+actual target
 KPM #11
 Percentage of child support cases with support orders during the federal fiscal year. -
 Data Collection Period: Oct 01
@@ -419,6 +454,7 @@ This measure is necessary for federal reporting requirements and must be reporte
 Factors Affecting Results
 Efforts to enhance and streamline the order establishment process have had a positive impact on this measure.  Working more closely with customers to establish fair and equitable orders in a
 collaborative effort assists as well.  The Oregon Child Support Program continues to close cases for which no services are required.  All of these factors affect current and future results for KPM 11.
+actual target
 KPM #12
 Percentage of dollars collected for current support in the child support cases -
 Data Collection Period: Oct 01
@@ -453,6 +489,7 @@ Economic factors impact this measure as lower incomes make collections more diff
 parents who have the ability to pay also depends on the resources invested to carry out collection activities. Timing of payments is a factor as well. Payments received even one day into the following
 month do not count as a current support payment in the month the payment was due. Therefore, individuals on a 26-paycheck cycle (every other week) have months where the final payment on
 current support comes after the end of the month. The individual may be current on support payments at the end of the year, but the collections on current support will not reach 100%.
+actual target
 KPM #13
 Percentage of eligible child support cases paying toward arrears -
 Data Collection Period: Oct 01
@@ -487,8 +524,10 @@ economy typically leads to a decrease in collections and an increase in arrears 
 FFY 2020 and 2021 were anomalies for this measure because the first individual stimulus payment was offset for past-due child support. The offsets began in FFY 2020 and continued into FFY 2021,
 with stimulus payments for joint filers being held for six months and released in FFY 2021. This means that many more cases than usual received a payment toward arrears, raising the percentage
 much higher than the target. It’s anticipated that this measure will be closer to the target percentage going forward.
+actual target
 KPM #14
 Percentage of crime victims' compensation orders issued within 90 days of claim receipt -
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -512,3 +551,4 @@ How Are We Doing
 CVSSD did not achieve the target for Fiscal Year 2021-22.
 Factors Affecting Results
 Over the last two years, the division has been understaffed due to staff turnover and the difficulty in filling vacant positions with qualified staff.
+actual target

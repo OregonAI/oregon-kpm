@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_GOVERNOR_2018-10-01.
 source_filename: APPR_GOVERNOR_2018-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: c6f7bc94fd90d2070df13f57c9431569ff637200eb64c2546213a9d4fba0b69d
+source_sha256: dd0da2a6ada112665db3d703df6fd805b3c3dd193580bc7eb305f3b2edf5e09b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,8 +63,11 @@ Reporting Year 2018
 Published: 10/1/2018 4:51:27 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green
@@ -256,38 +259,56 @@ to COBID
 2010
 $ 1,644,255,266.00
 $   9,396,071.00
+37
+20
 0.6%
 2011
 $ 3,929,150,253.00
 $ 39,425,072.00
+35
+26
 1.0%
 2012
 $ 1,770,200,609.00
 $ 21,446,766.00
+36
+20
 1.2%
 2013
 $ 2,099,222,928.00
 $ 36,147,065.00
+34
+22
 1.7%
 2014
 $ 1,758,035,190.00
 $ 12,762,419.00
+32
+19
 0.7%
 2015
 $ 2,855,051,377.20
 $ 94,423,195.00
+33
+23
 3.3%
 2016
 $ 4,178,055,231.08
 $ 29,408,719.00
+34
+22
 0.7%
 2017
 $ 2,347,725,162.58
 $ 30,721,868.00
+35
+24
 1.3%
 2018
 $ 2,598,852,600.00
 $ 43,521,287.00
+33
+18
 1.6%
 Table 2. Results from analysis performed 9/20/18 for FY2018
 FY
@@ -305,6 +326,8 @@ to COBID
 2018
 $ 2,598,852,600.00
 $ 43,521,287.00
+33
+18
 1.6%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2018.
 PA
@@ -345,10 +368,48 @@ Ethnicity/Gender
 to
 9/24/18
 African American (Male)
+87
+105
+135
+142
+157
+180
+194
+200
+195
 African American (Female)
+26
+37
+50
+57
+64
+81
+93
+104
+105
 Asian Pacific (Male)
+58
+70
+86
+87
+85
+92
+92
+102
+89
 Asian Pacific (Female)
+42
+53
+69
+74
+79
+89
+92
+110
+110
 Caucasian (Male)
+690
+844
 1085
 1170
 1150
@@ -357,6 +418,8 @@ Caucasian (Male)
 1146
 1049
 Caucasian (Female)
+799
+942
 1158
 1227
 1233
@@ -365,15 +428,105 @@ Caucasian (Female)
 1411
 1375
 Hispanic (Male)
+124
+155
+201
+217
+203
+208
+210
+225
+229
 Hispanic (Female)
+43
+57
+67
+77
+78
+93
+103
+111
+109
 Native American (Male)
+48
+59
+80
+79
+76
+79
+73
+78
+67
 Native American (Female)
+20
+27
+33
+36
+33
+33
+31
+35
+32
 Subcontinent Asian (Male)
+30
+35
+42
+46
+48
+49
+51
+57
+61
 Subcontinent Asian (Female)
+12
+12
+14
+17
+19
+21
+23
+26
+24
 Other (Male)
+5
+6
+6
+5
+2
+1
+3
+4
+3
 Other (Female)
+0
+0
+0
+0
+0
+0
+1
+2
+1
 Unknown (Male)
+22
+23
+31
+26
+7
+4
+1
+5
+2
 Unknown (Female)
+0
+1
+1
+1
+1
+0
+0
+0
+0
 Total Number of Certified Firms
 2006
 2426
@@ -396,12 +549,51 @@ New Applications Received
 1/1/18 to
 9/24/18
 ACDBE
+34
+40
+27
+38
+3
 DBE
+95
+119
+115
+94
+59
+38
 MBE
+140
+149
+135
+146
+163
+120
 WBE
+267
+223
+249
+273
+272
+194
 SDV
+2
+29
+26
+16
 ESB
+392
+455
+440
+419
+434
+343
 Totals
+894
+980
+981
+988
+753
+714
 Graduating Firms
 2010
 2011
@@ -414,13 +606,49 @@ Graduating Firms
 1/1/18 to
 9/24/18
 M/WBE
+2
+1
+1
+6
 MBE
+3
+8
+5
+3
+3
 WBE
+2
+1
+3
+5
+3
 ESB (Minority)
+1
+2
+1
+3
+75
 ESB (Caucasian Female)
+7
+7
+4
+10
+128
 ESB (Caucasian Male)
+5
+16
+18
+11
+13
+106
 Unknown
+1
 Totals
+6
+33
+34
+25
+35
 321*
 Factors Affecting Results
 FACTORS AFFECTING RESULTS

@@ -4,12 +4,17 @@ Reporting Year 2025
 Published: 10/3/2025 11:53:26 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+3
 Best Practices - Percent of best practices met by the Board.
+4
 Facility Inspections - Percent of registered veterinary facilities inspected within three years of last inspection.
+5
 License Processing - The average number of business days to process a license once a complete application is received.
 Performance Summary
 Green
@@ -39,7 +44,17 @@ Report Year
 2025
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+169
+264
+269
+236
+235
 Target
+180
+180
+180
+180
+180
 How Are We Doing
 This measure is holding steady with where we have been the last couple years. Starting in late 2023, OVMEB Inspectors dug through a longstanding backlog of cases stemming from increase in
 complaints from 2020-2021. From 2016 to 2020, the highest number of cases received was 67. Cases nearly doubled the next year and have increased and remained high since. In 2023, we brought
@@ -51,16 +66,36 @@ Numbers
 Days to
 Close
 2016
+61
+196
 2017
+51
+196
 2018
+48
+126
 2019
+67
+82
 2020
+63
+121
 2021
+112
+169
 actual target
 2022
+148
+264
 2023*
+201
+269
 2024
+184
+236
 2025
+150
+235
 *Addition of second Investigator
 Factors Affecting Results
 The number 235 days includes cases that remain open from 2024. It is helpful to look at open cases year on year.
@@ -320,7 +355,9 @@ Report Year
 2025
 Percentage of licenses issued within 5 days once a complete application is received.
 Actual
+5
 Target
+7
 How Are We Doing
 This is our newest KPM. This is an extremely important measure, as it reflects our turnaround time for processing a license application. Our licensing process strives to ensure we provide proper
 oversight, while also ensuring efficient process time so applicants can get tow work. We receive approximately 300-350 new applications per year. We have one licensing administrator to process

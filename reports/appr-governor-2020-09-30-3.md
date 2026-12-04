@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_GOVERNOR_2020-09-30%
 source_filename: APPR_GOVERNOR_2020-09-30 (3).pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: a28d9f652f3404c11649f8021fd70a0ed0bbc40e2d04dd6e1d35d854663bf336
+source_sha256: 6cec2509a5b3071e40fbf7bfd9d3e31fc68ae9dfb9ccd4bc283076f15b8c5f03
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,8 +63,11 @@ Reporting Year 2020
 Published: 10/1/2020 6:16:06 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green

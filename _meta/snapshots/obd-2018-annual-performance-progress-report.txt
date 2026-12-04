@@ -3,14 +3,19 @@ Annual P erform ance P rogress R eport
 Reporting Year 2018
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Continuing Education Compliance
 - Percent of Licensees in compliance with continuing education requirements.
+2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
+3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
+4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+5
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -57,6 +62,7 @@ For FY 2018 we accomplished this goal by requiring our Licensees complete contin
 audits.  Staff follows up with Licensees as needed to ensure all requirements are met.
 Factors Affecting Results
 Experienced satff work with our Licensees to communciate effectively regarding the conitinuing education requirements.
+actual target
 KPM #2
 Time to Investigate Complaints
 - Average months from receipt of new complaints to completed investigation.
@@ -71,6 +77,11 @@ Report Year
 2018
 Average time to Investigate Complaints
 Actual
+10
+12
+11
+8
+7
 Target
 3.50
 3.50
@@ -83,6 +94,7 @@ to complete an investigation to approximately 7 months.
 Factors Affecting Results
 The total number of investigations for FY 2018 was 272, compared to 199 in FY 2017, and still our investigators were able to complete investigations and for the Board to act in time, to achieve this
 goal, speaks to the effectiveness and hard work of our staff.
+actual target
 KPM #3
 Days to Complete License Paperwork
 - Average number of working days from receipt of completed paperwork to issuance of license.
@@ -97,13 +109,24 @@ Report Year
 2018
 Average Number of Working Days to Issue license after Paperwork is Completed.
 Actual
+7
+7
+7
+7
+7
 Target
+7
+7
+7
+7
+7
 How Are We Doing
 For FY 2018 we achieved this goal. The Board's strategy is that the processing of accurate and complete paperwork for the issuance of a new or renewed license, should take place in a reasonable
 period of time to fulfill one of our statutory requirements of those dersiring to work in Oregon in a timely fashion.
 Factors Affecting Results
 It is one of our top priorities that applications and renewals be processed accurately and efficiently and that we not create any barriers for someone to practice once they met all applicable statutes
 and rules.
+actual target
 KPM #4
 CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness,
@@ -195,6 +218,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 For FY 2018 we did not achieve this goal. Athough targets were not met, the overall response is positive and we will continue to encourage people to submit feedback and we do review the
 comments received, to assess the feedback received. It is anticipated that once our new website is redesigned and implemented with new survey tools, that FY 2019 report will include both more
 results and ebncourage more feedback.
@@ -230,6 +254,7 @@ For FY 2018 we acheived this goal. The Board is in 100% compliance with Best Pra
 Factors Affecting Results
 The Board Members are engaged and dedicated to their responsibilities, duties and obligations serving Oregon in their capacity. The Board reviewed the Board Best Practices at its August 24,
 2018 Board meeting.
+actual target
 Best Practices Self-Assessment
 Annually, Board members are to self-evaluate their adherence to a set of best practices
 and report the percent total best practices met by the Board (percent of yes responses

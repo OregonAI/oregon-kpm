@@ -4,24 +4,35 @@ Reporting Year 2023
 Published: 9/29/2023 7:46:10 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+6
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+7
 INFORMATION SECURITY
 - Overall maturity rating for implementation of the Center for Internet Security’s (CIS) Basic Six critical security controls. This rating is an aggregate score based on the Carnegie Mellon Capability Maturity Model Integration
 (CMMI), and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+8
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+9
 RISK MANAGEMENT - CFR - Annual statewide number of workers' compensation claims filed per 200,000 hours worked (aka, Claims Frequency Rate (CFR)).
+10
 DATA CENTER
 - Percentage of time systems are available.
+11
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Performance Summary
 Green
@@ -449,6 +460,11 @@ $1.89
 -10.35%
 Quantity of Leases
 (negotiated in Salem)
+20
+16
+13
+12
+9
 -33%
 Volume (Square footage in Salem)
 336,213
@@ -459,6 +475,11 @@ Volume (Square footage in Salem)
 -84.17%
 Quantity of Leases
 (negotiated in *entire portfolio)
+133
+111
+77
+66
+90
 26.67%
 Volume (Square footage of *entire portfolio)
 1,164,922
@@ -515,13 +536,17 @@ developing the tools and processes required to assess the new set of controls, a
 the Assessment Team has completed assessments on five Executive Branch agencies, boards and commissions, with another 12 assessments currently in progress.
 EIS-CSS CIS Control Assessments measure agency, board, and commission implementation of the CIS Critical Security Controls and constituent safeguards according to at least two of the following
 four criteria, depending on the Safeguard:
+1
 .
 Whether or not procedures are established and documented to support the safeguard;
+2
 .
 Whether or not the safeguard is implemented and, if so, to what degree (e.g. Not implemented, implemented on some systems, implemented on most systems, implemented on all
 systems);
+3
 .
 The degree to which safeguards are automated or technically enforced (If applicable); and
+4
 .
 Whether or not the safeguard is regularly reviewed and reported to leadership (if applicable).
 Each of the above criteria is evaluated and assigned a percentage score. For example, regarding Safeguard implementation, scoring options include:

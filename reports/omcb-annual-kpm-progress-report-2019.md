@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/OMCB%20Annual%20KPM%20Pro
 source_filename: OMCB Annual KPM Progress Report (2019).pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 1eac38b28b781bd9008c872e758c1cc4c318f2d6c5412e5b059c31249efc8bbe
+source_sha256: aee0c7ffb640d42b13892012eeeed8eb59269a9f796b10b28813199fb81fab85
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2019
 Published: 10/1/2019 6:03:09 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Performance Summary
 Green
@@ -111,6 +116,8 @@ Target
 100%
 100%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -137,6 +144,8 @@ Target
 100%
 75%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -228,6 +237,8 @@ Target
 95%
 95%
 How Are We Doing
+actual target
+Factors Affecting Results
 KPM #4
 BEST PRACTICES - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -253,6 +264,8 @@ Target
 100%
 100%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Data Collection Period: Jan 01
@@ -278,4 +291,6 @@ TBD
 TBD
 TBD
 How Are We Doing
+Factors Affecting Results
 We are currently gathering the data for this new KPM & will post an updated report once the data becomes available.
+actual target

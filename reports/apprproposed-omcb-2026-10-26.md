@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OMCB_2026-10
 source_filename: APPRProposed_OMCB_2026-10-26.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 142d872db79a076368bde4893c93c544e600df2a7f78616f9bb9d19ebc3ceb73
+source_sha256: b28fd26dae82c48ee18b37232277dc527a09f77877c7b136a95d92e0c6f8dc27
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2026
 Published: 10/26/2026 8:01:32 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
+5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -124,6 +129,7 @@ Although budgeted for two inspectors, OMCB was without two inspectors during the
 The former executive director held off on releasing the new inspector into the field until standard operating procedures and an agency training manual was produced and incorporated into training.
 Concurrently, the Education and Compliance Program Manager position was vacant from July 2025 to November 2025, thereby delaying development and implementation of a training manual.  From
 June 23rd, 2025 to April 1, 2026, only one inspector was trained and qualified to perform inspections, thereby reducing OMCBs ability to meet 100% of the KPM during this reporting period.
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -149,6 +155,7 @@ Target
 How Are We Doing
 OMCB continues to perform well in this area. For the current reporting period, 76 complaints were brought to the Board.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
@@ -215,6 +222,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 There are only 3 consumer surveys recorded during the reporting period; this is an insufficient sample to assess the overall customer service KPM.
 Factors Affecting Results
 Based on staff feedback, there may have been account management access issues after the former Education and Compliance Program Manager departed OMCB.  Access to the survey and
@@ -247,6 +255,7 @@ voting slip.  Six of eight returned the voting slip.
 Factors Affecting Results
 One board member was likely on medical leave and did not return the voting slip. The voting slips were distributed late because the staff person who ordinarily distributes the slip (in previous years)
 left the agency, and the new staff member was not aware of this process until the former executive director made him aware of it in July 2026.
+actual target
 KPM #5
 Timely Resolution of Complaints - Percent of cases closed within 9 months.
 Data Collection Period: Jul 01
@@ -274,3 +283,4 @@ Factors Affecting Results
 OMCB improved dramatically over last year's reporting period. Improvement was primarily attributed to the recruitment and installment of the Education and Compliance Program Manager position in
 November 2025.  In early 2025, the former program manager went on leave for 3 months, then left the agency.  There were 59 open cases requiring action in order to move the cases toward closure.
 An intensive effort to handle these cases resulted in the KPM improving over the prior calendar year.
+actual target

@@ -4,8 +4,11 @@ Reporting Year 2023
 Published: 9/27/2023 7:15:18 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Satisfaction - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 Percentage of State Contract Awards to Business Certified by the Certification Office for Business Inclusion and Diversity -
+3
 State Hiring - Number of protected classes being hired, promoted, and retained in state agencies.
 Performance Summary
 Green
@@ -205,63 +208,85 @@ $
 3,929,150,253.00
 $
 39,425,072.00
+35
+26
 1.0%
 2012
 $
 1,770,200,609.00
 $
 21,446,766.00
+36
+20
 1.2%
 2013
 $
 2,099,222,928.00
 $
 36,147,065.00
+34
+22
 1.7%
 2014
 $
 1,758,035,190.00
 $
 12,762,419.00
+32
+19
 0.7%
 2015
 $
 2,855,051,377.20
 $
 94,423,195.00
+33
+23
 3.3%
 2016
 $
 4,178,055,231.08
 $
 29,408,719.00
+34
+22
 0.7%
 2017
 $
 2,347,725,162.58
 $
 30,721,868.00
+35
+24
 1.3%
 2018
 $
 2,598,852,600.00
 $
 43,521,287.00
+33
+18
 1.6%
 2019
 $
 1,729,404,795.00
 $
 11,832,925.00
+33
+16
 0.7%
 2020
 $
 1,762,559,228.00
 $ 9,782,767.00
+33
+19
 0.6%
 2021
 $2,743,854,331.00
 $5,187,768.00
+28
+9
 0.2%
 2022
 $ value of contracts unavailable from OregonBuys at this time
@@ -282,9 +307,15 @@ Awarded
 to COBID
 2021
 1,707
+35
+35
+26
 2.05%
 2022
 2,033
+109
+30
+17
 5.4%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2021.
 PA
@@ -341,57 +372,77 @@ $
 1,770,200,609.00
 $
 21,446,766.00
+36
+20
 1.2%
 2013
 $
 2,099,222,928.00
 $
 36,147,065.00
+34
+22
 1.7%
 2014
 $
 1,758,035,190.00
 $
 12,762,419.00
+32
+19
 0.7%
 2015
 $
 2,855,051,377.20
 $
 94,423,195.00
+33
+23
 3.3%
 2016
 $
 4,178,055,231.08
 $
 29,408,719.00
+34
+22
 0.7%
 2017
 $
 2,347,725,162.58
 $
 30,721,868.00
+35
+24
 1.3%
 2018
 $
 2,598,852,600.00
 $
 43,521,287.00
+33
+18
 1.6%
 2019
 $
 1,729,404,795.00
 $
 11,832,925.00
+33
+16
 0.7%
 2020
 $
 1,762,559,228.00
 $ 9,782,767.00
+33
+19
 0.6%
 2021
 $2,743,854,331.00
 $5,187,768.00
+28
+9
 0.2%
 2022
 $ value of contracts unavailable from OregonBuys at this time
@@ -414,12 +465,21 @@ Awarded
 to COBID
 2021
 1,707
+35
+35
+26
 2.05%
 2022
 2,033
+109
+30
+14
 5.4%
 2023
 3,054
+156
+31
+16
 5.11%
 Table 3. Spend on statewide PA’s which use COBID vendors for FY 2022.
 PA
@@ -467,15 +527,60 @@ Certified
 of
 8.14.23)
 African American - Male
+158
+181
+195
+200
+203
+197
+153
+160
+177
+170
 African American - Female
+63
+80
+94
+107
+113
+118
+86
+95
+93
+112
 Asian Pacific - Male
+87
+94
+95
+106
+97
+103
+89
+89
+90
+89
 Asian Pacific - Female
+81
+91
+95
+112
+112
+113
+90
+100
+102
+102
 Caucasian - Male
 1145
 1205
 1177
 1143
 1070
+873
+629
+553
+495
+494
 Caucasian - Female
 1241
 1334
@@ -488,15 +593,115 @@ Caucasian - Female
 1070
 1070
 Hispanic American - Male
+203
+208
+211
+224
+236
+234
+188
+194
+197
+213
 Hispanic American - Female
+77
+94
+104
+113
+116
+117
+88
+86
+97
+104
 Native American - Male
+76
+79
+72
+74
+66
+62
+55
+64
+70
+74
 Native American - Female
+29
+30
+29
+32
+28
+33
+20
+26
+24
+24
 Subcontinent Asian - Male
+48
+49
+52
+58
+63
+61
+53
+57
+53
+56
 Subcontinent Asian - Female
+21
+24
+26
+30
+27
+26
+20
+23
+25
+24
 *Unknown - Male
+4
+3
+1
+2
+2
+4
+4
+4
+4
+1
 *Unknown - Female
+1
+0
+0
+0
+1
+1
+0
+0
+0
+0
 *Other - Male
+2
+1
+4
+4
+6
+6
+3
+5
+5
+7
 *Other - Female
+0
+0
+1
+2
+2
+4
+2
+6
+6
+6
 Totals:
 3236
 3473
@@ -521,15 +726,65 @@ Decertified
 Withdrawn
 Graduation
 African American
+39
+14
+71
+13
+4
 Asian Pacific
+17
+5
+39
+7
+5
 Caucasian - Female
+87
+36
+177
+56
+31
 Caucasian - Male
+56
+21
+148
+10
+41
 Hispanic American
+35
+10
+61
+20
+10
 Native American
+8
+1
+16
+8
+2
 Subcontinent Asian
+10
+7
+18
+5
+3
 Unknown
+0
+0
+0
+0
+0
 Other
+2
+2
+3
+3
+0
 Totals:
+254
+96
+533
+122
+96
 Decisions 2023 as of 8/14/23
 New
 Denied
@@ -537,15 +792,65 @@ Decertified
 Withdrawn
 Graduation
 African American
+62
+6
+50
+12
+0
 Asian Pacific
+22
+3
+24
+2
+1
 Caucasian - Female
+127
+20
+109
+43
+11
 Caucasian - Male
+74
+6
+64
+8
+10
 Hispanic American
+62
+3
+40
+13
+2
 Native American
+15
+2
+8
+0
+1
 Subcontinent Asian
+17
+1
+10
+2
+0
 Unknown
+1
+0
+2
+0
+0
 Other
+0
+4
+0
+4
+0
 Totals:
+380
+45
+307
+84
+25
 COBID may award certification to a business regardless of the length of time the business has been in operation. According to the U.S. Small Business Administration, 50% of businesses do not
 survive longer than five years of operation. The majority of certified firms are from the non-traded sector and are increasingly subject to market and economic volatility, especially due to the current
 economy and recent pandemic.
@@ -605,14 +910,87 @@ New Applications by type
 of
 8.14.23)
 ACDBE
+34
+40
+28
+38
+4
+5
+5
+1
+7
+3
 DBE
+119
+115
+99
+123
+122
+106
+101
+76
+141
+88
 Interstate
+7
+73
+62
+52
+108
+65
+68
+50
 DBE (FAA)
+1
+1
+1
+0
 MBE
+149
+135
+146
+166
+176
+170
+258
+207
+241
+212
 WBE
+221
+250
+274
+274
+274
+293
+313
+267
+332
+237
 SDVBE
+2
+29
+26
+26
+35
+45
+31
+24
+27
 ESB
+455
+441
+422
+437
+471
+497
+482
+404
+460
+336
 Totals:
+978
+983
 1005
 1137
 1135
@@ -620,20 +998,39 @@ Totals:
 1313
 1052
 1274
+953
 New Applications by type for
 comparison -  January 1 thru
 August 14, 2023
 2022
 2023
 ACDBE
+3
+3
 DBE
+81
+88
 Interstate
+46
+50
 DBE (FAA)
+0
+0
 MBE
+149
+212
 WBE
+204
+237
 SDVBE
+9
+27
 ESB
+279
+336
 Totals:
+771
+953
 Increase
 of 188
 Overall Applications Per Type
@@ -650,7 +1047,24 @@ Overall Applications Per Type
 of
 8.14.23)
 Expansion
+5
+7
+12
+16
+27
+45
+20
+23
+23
 Interstate
+7
+73
+62
+52
+108
+75
+75
+50
 NCA
 2487
 1872
@@ -663,17 +1077,27 @@ NCA
 2350
 1430
 New
+978
+983
+993
 1001
 1014
 1106
 1205
+987
 1216
+903
 3-Year Review
 1239
 1254
+757
 1097
+885
 1033
 1017
+842
+826
+541
 Totals:
 4704
 4114
@@ -689,12 +1113,20 @@ Overall Applications Per Type
 2022
 2023
 Expansion
+17
+23
 Interstate
+52
+50
 NCA
 1539
 1430
 New
+719
+903
 3-Year Review
+547
+541
 Totals:
 2874
 2947
@@ -817,6 +1249,7 @@ People with Reported Disability
 1,135
 1,064
 1,142
+991
 All Employees
 41,512
 42,020
@@ -830,12 +1263,18 @@ Male
 All
 Pct. All
 American Indian/Alaska Native
+545
+385
+930
 2.1%
 Asian
 1,149
+762
 1,911
 4.4%
 Black/African American
+658
+624
 1,282
 2.9%
 Hispanic
@@ -844,9 +1283,13 @@ Hispanic
 4,725
 10.8%
 Native Hawaiian/Other Pacific Islander
+176
+123
+299
 0.7%
 Two or More Races
 1,032
+624
 1,656
 3.8%
 White
@@ -876,12 +1319,17 @@ Male
 Race/Ethnicity
 People of Color
 1,722
+977
+754
 White
 3,342
 2,507
 1,871
 Disability Status
 Reported
+48
+79
+54
 Not Reported
 5,234
 3,529
@@ -924,11 +1372,15 @@ Management Comments:
 The State of Oregon is committed to DEI and is always learning and implementing more equitable ways to operate and build a culture of care and belonging. At the end of FY’23, the Office of Cultural
 Change hired a new Director of Cultural Change, who will be growing the office and providing more resources, guidance, and support to agencies in advancing DEI in the upcoming fiscal year.
 For FY’23-FY’24, The Office of Cultural Change has prioritized the following:
+1
 .
 Support agencies in the implementation of their Affirmative Action Plans for the 2023-2025 biennium.
+2
 .
 Launch cohorts to engage with and support agencies in developing and implementing their DEI Plans.
+3
 .
 Work with Human Resources to build more equitable hiring and promotion processes.
+4
 .
 Build a DEI Cabinet to help advise on Statewide policies, practices, and protocols, and to help build a culture of inclusion and belonging.

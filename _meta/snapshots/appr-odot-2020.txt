@@ -4,24 +4,41 @@ Reporting Year 2020
 Published: 9/30/2020 8:52:03 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities - Traffic fatalities per 100 million vehicles miles traveled (VMT).
+2
 Pavement Condition - Percent of pavement lane miles rated “fair” or better out of total lane miles in state highway system.
+2
 Serious Traffic Injuries (Rate) - Serious traffic injuries per 100 million vehicle miles traveled (VMT)
+3
 Large Truck At-Fault Crashes - Number of large truck at-fault crashes per million vehicle miles traveled (VMT).
+3
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+4
 Rail Crossing Incidents - Number of highway-railroad at-grade incidents.
+4
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+5
 Derailment Incidents - Number of train derailments caused by human error, track, or equipment.
+5
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+6
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+7
 Transit Rides - Average number of transit rides each year per Oregonian
+8
 Bike Lanes and Sidewalks - Percent of urban state highway miles with bike lanes and pedestrian facilities in "fair" or better condition.
+9
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+10
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+12
 DMV Field Office Wait Time
 - Percentage of DMV Field Office Customers Served within 20 Minutes
+13
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
+15
 Certified Firms (DMWESB*) - Percent of ODOT Awarded Contracts to Oregon Certified Small Businesses.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -294,9 +311,17 @@ Report Year
 2022
 Rail Crossing Incidents
 Actual
+22
+21
+21
 No Data
 No Data
 Target
+10
+10
+10
+10
+10
 How Are We Doing
 In 2019, 21 rail crossing incidents occurred, which under-performed our goal of 10. The incident data in the table for 2019 includes eight incidents involving injuries with no fatalities. In 2018 and 2019,
 there were 21 rail-crossing incidents, a decrease from 22 in 2017. Since 2010, rail-crossing incidents have varied between a high of 25 in 2016 and a low of 14 in 2011. This trend indicates a need for
@@ -378,9 +403,17 @@ Report Year
 2022
 Derailment Incidents
 Actual
+16
+20
+19
 No Data
 No Data
 Target
+25
+25
+25
+25
+25
 How Are We Doing
 In 2019, there were 19 derailments reported in Oregon, a decrease of one from 20 derailments in 2018. Between 2010 and 2019, the number of derailments per year varied from a low of 10 in 2012 to
 a high of 23 in 2010 and 2014 with an average of 17.8 per year over that ten-year period. According to FRA’s 2019 data for Oregon and its neighboring states, derailments decreased in Oregon,
@@ -416,9 +449,17 @@ Report Year
 2022
 Mobility
 Actual
+615
+500
+520
 No Data
 No Data
 Target
+515
+525
+540
+550
+570
 How Are We Doing
 There are two types of delay caused by traffic congestion: 1) recurring congestion caused by more trips (demand) than the system is designed to carry, and 2) non-recurring congestion due to activity
 such as traffic incidents, weather, and construction work zones. Much of the demand for transportation is influenced by economic activity, which is beyond the control of the public sector. However,
@@ -515,6 +556,11 @@ No Data
 No Data
 No Data
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 (2019 performance data is not available. National Transit Database ridership data from the Federal Transit Administration (FTA) is not released until late October 2020.) From 2011 to 2018, local
 transit providers reported an average of 32.5 rides per capita. However, the state’s annual population growth over this period (1.31 percent) and some decline in ridership resulted in an average annual

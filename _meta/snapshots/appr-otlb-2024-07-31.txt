@@ -4,9 +4,13 @@ Reporting Year 2024
 Published: 7/31/2024 12:56:43 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Timely Licensing - Percent of all licensing applications processed within 3 days.
+2
 Timely Resolution of Complaints - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+3
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -46,6 +50,9 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Timely Resolution of Complaints - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
 Data Collection Period: Jul 01
@@ -59,7 +66,20 @@ Report Year
 2024
 Timely consideration of Board complaints within 120 days of receipt
 Actual
+100
+100
+100
+100
+100
 Target
+100
+100
+100
+100
+100
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
 availability of information
@@ -149,6 +169,9 @@ Target
 95%
 95%
 95%
+How Are We Doing
+actual target
+Factors Affecting Results
 Based on 64 responses.
 KPM #4
 Best Practices - Percent of total best practices met by the Board.
@@ -174,3 +197,6 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

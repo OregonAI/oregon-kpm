@@ -4,18 +4,30 @@ Reporting Year 2020
 Published: 9/22/2020 11:31:53 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 OPERATIONS - The percentage of total funding used in agency operations.
+2
 FUNDING FROM OTHER SOURCES - The percent of funds contributed from other sources on OWEB funded restoration projects.
+3
 GRANT-MAKING ACROSS OREGON - Percent of Oregon's 76 sub-basins (defined as 8-digit hydrologic unit code areas) within which Oregonians benefit from OWEB's grant programs.
+4
 TIMELINESS OF GRANT-MAKING - The percent of open solicitation grant agreements executed within one month after Board award.
+5
 FISH POPULATIONS - The percentage of monitored native fish species that exhibit increasing or stable levels of abundance.
+6
 WATERSHED COUNCIL GOVERNANCE - Percent of OWEB funded watershed councils that demonstrate effective organizational governance and management using OWEB merit criteria.
+7
 PAYMENTS - The percentage of complete grant payment requests paid within 24 days.
+8
 STREAMSIDE HABITAT - The number of riparian stream miles restored or enhanced as a result of OWEB funded grants.
+9
 UPLAND HABITAT - Acres of upland habitat restored or enhanced as a result of OWEB funded grants.
+10
 NATIVE SPECIES HABITAT AND WATER QUALITY - Percent of restoration, acquisition or technical assistance funding invested to address habitat for threatened, endangered or species of concern, or water-quality concerns identified on 303(d) listed
 streams.
+11
 NATIVE FISH HABITAT QUANTITY - Miles of fish habitat opened as a result of completed fish passage projects funded through OWEB grants.
+12
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -50,6 +62,11 @@ Actual
 9.88
 8.79
 Target
+6
+11
+11
+11
+11
 How Are We Doing
 In FY 2020, the percentage of total funding used in agency operations was slightly lower than 2019 (9.88%). The methodology used for both years calculates the percentage of operations costs to total
 costs (total costs = operations plus grants). In 2020, grant payments increased, resulting in this minor change compared with 2019 results.
@@ -61,6 +78,7 @@ Factors Affecting Results
 During the 2017 Legislative session, OWEB’s calculation for this KPM was revised to include direct-cost positions in agency operations costs. These positions were previously excluded, resulting in a
 lower percentage for this calculation. In 2018, the agency worked with DAS and the Legislative Fiscal Office to correct the methodology to the following equation:  the percentage of operations costs to
 total costs (total costs = operations plus grants).  Subsequent to this correction, values for 2017 and 2018 were calculated using this method.
+actual target
 KPM #2
 FUNDING FROM OTHER SOURCES - The percent of funds contributed from other sources on OWEB funded restoration projects.
 Data Collection Period: Jan 01
@@ -96,6 +114,7 @@ local governments, Tribes, non-governmental organizations, citizen groups, lando
 projects, which address a variety of priority actions—ranging from sage-grouse habitat conservation to instream improvements to fish habitat.
 Information to calculate this KPM is provided from the information grantees report to OWRI. Using information from OWRI is the most reliable and accurate means to report this information because it
 reflects project costs and associated funders after projects are complete (rather than estimates and predictions of costs and funders at the time the project is proposed).
+actual target
 KPM #3
 GRANT-MAKING ACROSS OREGON - Percent of Oregon's 76 sub-basins (defined as 8-digit hydrologic unit code areas) within which Oregonians benefit from OWEB's grant programs.
 Data Collection Period: Jul 01
@@ -133,6 +152,7 @@ This KPM is calculated as the percent of Oregon sub-basins with at least 50% of 
 biennium.  Sub-basin is a terminology used by the U.S. Geological Survey as part of its categorization of hydrologic units.  A sub-basin is equivalent to an 8-digit hydrologic unit code.  There are 76
 sub-basins within Oregon that have at least 50% of their land area contained with the State of Oregon boundary.
 OWEB offers nearly 20 grant programs, including Open Solicitation; Focused Investment Partnerships; several specific and specialized programs, such as Conservation Reserve Enhancement
+actual target
 Program Technical Assistance grants; and Small Grants, among others.
 KPM #4
 TIMELINESS OF GRANT-MAKING - The percent of open solicitation grant agreements executed within one month after Board award.
@@ -175,6 +195,7 @@ executed grant agreements in 2020,  the following are example issues that—indi
 administrative rules for grantees to resolve outstanding final reports for other, open grants prior to being issued a new grant agreement impacted 18 out of the 136 executed agreements and had an
 average delay of 50 days; 2) 8 out of 136 agreements required time for Oregon Department of Justice (DOJ) to review agreements for awards greater than $150,000, which averaged 18 days of delay;
 and 3) all executed grant agreements took an average of 17 days to be signed by the grantee and returned to OWEB. Additional impacts to the KPM value were due to the COVID-19 pandemic.
+actual target
 Specifically, Measure 76 Lottery Fund revenues were negatively affected by the video lottery revenue reductions due to bar and restaurant closures and restrictions due to coronavirus. These impacts
 resulted in OWEB taking multiple steps to be prudent in its grant-making until the true effects of revenue impacts were known, including a delay in board decisions on Spring 2020 open solicitation
 grant awards from April 22 until June 10, 2020.  However, because the original April award date is logged into OWEB’s grant system and used for the purpose of this KPM calculation, the delay on
@@ -228,6 +249,7 @@ OWEB's ability to report on this measure is dependent upon ODFW. FY 2019-20 moni
 monitored on a longer term or regular basis necessary to evaluate trends in abundance (e.g., Pacific Lamprey). Abundances of salmon and steelhead SMUs across Oregon have remained lower
 relative to some recent high-abundance years, likely as a response to poor conditions for ocean survival. Continued monitoring in the coming years will identify whether these declines are temporary or
 if they indicate a longer term, decreasing trend that persists during more favorable ocean conditions. OWEB will continue to work with ODFW to refine the capability to report on this measure through
+actual target
 assessment and monitoring efforts. Conservation and recovery plans are a priority for ODFW, and specific targets described in these plans identify monitoring priorities needed to track the long-term
 status and trends for Endangered Species Act-listed and native fish species. ODFW maintains the Salmon Recovery Tracker to report on progress made towards achieving the measurable criteria
 identified in the State of Oregon’s fish conservation and recovery plans. These criteria focus on fish abundance, productivity, diversity, and spatial structure, as well as the condition of habitat.
@@ -270,6 +292,7 @@ Factors Affecting Results
 The purpose of OWEB’s grants to watershed councils is to support effective watershed council staff and operations in carrying out activities and projects to protect or restore native fish or wildlife
 habitats and improve water quality. These groups also undertake resource assessment, planning, design and engineering, technical assistance, monitoring, and outreach to involve landowners and
 citizens in voluntary actions to protect, restore and maintain the ecological health of lands and waters. The councils’ ability to demonstrate progress in work plan implementation and maintain effective
+actual target
 organizational management and governance shows the effectiveness of OWEB’s investment in helping to support the operating costs of watershed councils.
 Currently watershed councils are evaluated for merit every two years at the start of each biennium. The watershed council capacity (Council Capacity) grant process supports OWEB’s goal of resilient,
 sustainable local organizations, is performance and outcome based, and contains high standards for eligibility, reporting, and accountability. In July of 2014, the OWEB Board adopted new rules and
@@ -309,6 +332,7 @@ target of complete grant payment requests paid within 24 days. OWEB met its targ
 Factors Affecting Results
 OWEB is statutorily required to make payments within a 45-day period and continues to meet and well exceed this statutory requirement as noted in the KPM results. The review of payments, effective
 staffing levels matched to workload, and strategic investments in new techniques and technology to improve efficiency enables OWEB to meet this target.
+actual target
 KPM #8
 STREAMSIDE HABITAT - The number of riparian stream miles restored or enhanced as a result of OWEB funded grants.
 Data Collection Period: Jan 01
@@ -324,6 +348,8 @@ Riparian Plant Communities
 Actual
 No Data
 318.60
+242
+203
 300.65
 Target
 TBD
@@ -342,6 +368,7 @@ There is a high degree of variability in the number of riparian miles restored f
 approximately 181 to 567 miles, demonstrating the variability associated with this KPM based on the number and size of riparian restoration projects being completed in any single year.
 There is some lag time for reporting that results in data availability being delayed by one year.  For this reason, previous years' data may be revised upward as projects are completed and reported to
 OWRI.
+actual target
 KPM #9
 UPLAND HABITAT - Acres of upland habitat restored or enhanced as a result of OWEB funded grants.
 Data Collection Period: Jan 01
@@ -378,6 +405,7 @@ ranged from approximately 40,000 to 96,000 acres, demonstrating the variability 
 single year.
 There is some lag time for reporting that results in data availability being delayed by one year.  For this reason, previous years' data may be revised upward as projects are completed and reported to
 OWRI.
+actual target
 KPM #10
 NATIVE SPECIES HABITAT AND WATER QUALITY - Percent of restoration, acquisition or technical assistance funding invested to address habitat for threatened, endangered or species
 of concern, or water-quality concerns identified on 303(d) listed streams.
@@ -412,6 +440,7 @@ analyzed for this KPM. Only approved and funded grants, identified by their gran
 the factors affecting results. Currently, OWEB staff are working to include all grant types in the analysis and to explore the rationale for grants that do not indicate they are addressing priority habitat
 and/or water quality concerns. In 2020, the third year of reporting on this KPM, OWEB included all open, funded, completed, and monitoring grants that indicated they addressed either native species
 or water quality.
+actual target
 KPM #11
 NATIVE FISH HABITAT QUANTITY - Miles of fish habitat opened as a result of completed fish passage projects funded through OWEB grants.
 Data Collection Period: Jan 01
@@ -428,6 +457,7 @@ Actual
 No Data
 146.60
 179.21
+131
 73.17
 Target
 TBD
@@ -451,6 +481,7 @@ variable nature of fish-passage improvement projects by year.
 Also, the yearly numbers of salmon habitat opened or improved have generally been decreasing since 2010. This trend likely is due to the fact that restoration efforts early in the history of the Oregon
 Plan for Salmon and Watersheds may have focused on fish-passage projects that were less complicated and simpler to implement. As restoration efforts have matured, more complicated and
 expensive projects are beginning to be implemented, which take more planning time.
+actual target
 There is some lag time for reporting that results in data availability being delayed by one year.  For this reason, previous years' data may be revised upward as projects are completed and reported to
 OWRI.
 KPM #12
@@ -543,6 +574,7 @@ Target
 91%
 91%
 How Are We Doing
+actual target
 OWEB strives for excellent customer service in all areas for its applicants and grantees.  In 2020, OWEB exceeded the target for overall quality of service, with 91.8% of respondents rating OWEB in
 the excellent and good categories. This result is down only slightly from 2019 (92.5%). OWEB takes pride in the agency’s impressive ratings for customer service, which exceed the high bar of 91%
 that has been set.  Compared with 2019, OWEB’s results improved slightly for Timeliness and Accuracy, and decreased slightly for Helpfulness, Employee expertise, and Availability of information.

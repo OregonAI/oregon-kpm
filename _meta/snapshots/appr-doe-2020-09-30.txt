@@ -4,13 +4,19 @@ Reporting Year 2020
 Published: 9/30/2020 3:47:46 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ENERGY SAVINGS AND PRODUCTION - Annual energy savings and production from the agency's programs.
+1
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+3
 APPLICATION PROCESSING
 - Percent of applications reviewed and approved within administrative or statutory deadlines.
+4
 ENERGY USE BY STATE BUILDINGS - Electrical and fossil fuel energy use in state owned buildings by use type and building area.
+5
 GREENHOUSE GAS CONTENT OF OREGON'S ELECTRICITY AND STATIONARY FUEL - Greenhouse gas emissions per unit
+6
 TRANSPORTATION FUELS USED IN OREGON - Percentage of petroleum vs non-petroleum fuels used for transportation in Oregon: a) On-road fuel and b) Non-road fuel.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -70,6 +76,10 @@ No Data
 No Data
 Target
 2,852
+847
+386
+236
+236
 b. Energy Incentive Programs
 Actual
 1,247.90
@@ -79,11 +89,23 @@ No Data
 No Data
 Target
 2,700
+750
+350
+200
+200
 c. Small-Scale Energy Loan Program
 Actual
+0
+0
+0
 No Data
 No Data
 Target
+0
+0
+0
+0
+0
 d. Public Buildings
 Actual
 24.10
@@ -92,13 +114,24 @@ Actual
 No Data
 No Data
 Target
+30
+30
+30
+30
+30
 e. Residential Programs
 Actual
 144.10
 133.40
+0
 No Data
 No Data
 Target
+116
+61
+0
+0
+0
 How Are We Doing
 Results.
 For this reporting year, ODOE did not meet the overall target for this measure. The agency has taken a conservative approach to energy efficiency accounting to avoid over or double
@@ -355,6 +388,11 @@ Actual
 No Data
 No Data
 Target
+51
+51
+51
+51
+51
 How Are We Doing
 Results.
 Energy use of state-owned office buildings in 2019 increased from 2018. Improved data collection and evaluation has increased visibility into building energy use, but it has also led to higher
@@ -469,7 +507,11 @@ No Data
 No Data
 No Data
 Target
+0
 TBD
+0
+0
+0
 How Are We Doing
 KPM 5 a & b
 Resutls.

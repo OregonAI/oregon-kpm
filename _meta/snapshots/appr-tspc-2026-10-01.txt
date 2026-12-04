@@ -4,11 +4,16 @@ Reporting Year 2026
 Published: 10/1/2026 10:52:57 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 EMAIL CUSTOMER SERVICE - Percent of emails responded to within 3 days.
+2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
+3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
+4
 Program Approval Customer Service - Percentage of new program and major modification proposals processed within 30 days of formal submission to the Commission.
+5
 CUSTOMER SATISFACTION - Percent of customers rating their satisfaction with the TSPC customer service as "good" or "excellent": Overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -53,6 +58,7 @@ period of June 1 through June 30, 2026, the average email response time was 7.5 
 Factors Affecting Results
 The agency has reviewed reports on this metric from past years and discovered an inaccuracy in reported data since 2019. Since 2019, the agency has been unable to track this metric utilizing the
 system currently in place.
+actual target
 KPM #2
 APPLICANT CUSTOMER SERVICE - Percent of license applications initially processed within 30 days.
 Data Collection Period: Jun 03
@@ -82,6 +88,7 @@ Staff proficiency with the online system continues to improve and unit managemen
 the instructions, check their messages regularly, and submit supporting documentation promptly. Applicants, in turn, are also becoming more adept at navigating and using the system.
 It is important to note that the agency is currently developing its new data system, the Educator Data System (EDS), and though it does not anticipate that the new system will be operational by the
 next APPR reporting period, it does anticipate it be operational the following year.
+actual target
 KPM #3
 INVESTIGATION SPEED
 - Percent of investigated cases resolved in 180 days (unless pending in another forum).
@@ -120,6 +127,7 @@ TSPC receives a large number of school district misconduct reports, patron compl
 if allegations meet the statutory threshold for TSPC investigation. Although an evaluation is conducted, there is a large case volume which requires investigation which can be timely due to the need to
 obtain necessary information, coordinate witness and educator interviews, and collaborate with partner agencies who may also be conducting an investigation into related concerns. Internal process
 modifications are expected to have a positive impact on these factors.
+actual target
 KPM #4
 Program Approval Customer Service - Percentage of new program and major modification proposals processed within 30 days of formal submission to the Commission.
 Data Collection Period: Jun 07
@@ -152,6 +160,7 @@ The EP&P unit holds tremendous staff expertise for doing this type of work as we
 standards involved, the quality of the evidence and/or needs presented by the EPP, the quality and clarity of the submission, the quality and coordination and communication involved, and the quality
 and clarity of the tools and systems used for review, providing feedback, and decision making. The timing of the actual request and determining whether the request is actually a major modification
 also influence our results.
+actual target
 KPM #5
 CUSTOMER SATISFACTION - Percent of customers rating their satisfaction with the TSPC customer service as "good" or "excellent": Overall customer service, timeliness, accuracy,
 helpfulness, expertise, and availability of information.
@@ -194,6 +203,7 @@ Actual
 Target
 80%
 How Are We Doing
+actual target
 The agency received a substantial response to its Customer Satisfaction Survey and appreciates the time respondents took to provide feedback. Survey results show that the agency exceeded its
 80% target in four areas: Overall Customer Service, Accuracy, Helpfulness, and Expertise. The agency also came close to meeting its 80% target in the areas of Timeliness and Availability of
 Information, which received scores of 77% and 76%, respectively.

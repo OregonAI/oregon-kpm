@@ -4,10 +4,15 @@ Reporting Year 2023
 Published: 7/6/2023 2:13:55 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Timely Licensure - Percent of initial and renewal license and limited permit applications from qualified applicants that are processed within 5 business days.
+2
 Timely Resolution of Complaints - Average number of days from the date an investigation is opened to completion of investigation report for Board action
+3
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Discipline Resolution - Percentage and number of complaints resolved by means other than from formal administrative hearings within a year.
+5
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -56,6 +61,7 @@ For initial license applications, we must submit fingerprints to the Oregon Stat
 fingerprints (electronically) to the OSP. The OSP turn-around time for results can take an average of fourteen days and during these past two years, turn around time was a month or more in many
 cases. We accomodated by passing an Administrative rule that provided an expedited process. Results are delivered electronically through a web-based program. For initial licenses, the Board's
 application process effectively begins not when we receive the application, but when we receive the background check from the OSP.
+actual target
 KPM #2
 Timely Resolution of Complaints - Average number of days from the date an investigation is opened to completion of investigation report for Board action
 Data Collection Period: Jul 01
@@ -69,10 +75,13 @@ Report Year
 2023
 TIMELY RESOLUTION OF COMPLAINTS
 Actual
+45
 Target
+60
 How Are We Doing
 This is a new KPM. Data submitted on this report is based upon numbers collected before the KPM was added.
 Factors Affecting Results
+actual target
 KPM #3
 Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
 of information.
@@ -163,6 +172,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 As of January 1, 2021, OBMI instituted a new and completely online Self-Service Portal.  We have detailed information on our website on how to navigate the Portal and all renewal applicants are sent
 multiple automated renewal email reminders.
 Factors Affecting Results
@@ -195,6 +205,7 @@ Target
 How Are We Doing
 100% of all complaint/disciplinary cases have been resolved through negotiation.
 Factors Affecting Results
+actual target
 KPM #5
 Best Practices - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -221,3 +232,4 @@ Target
 100%
 How Are We Doing
 Factors Affecting Results
+actual target

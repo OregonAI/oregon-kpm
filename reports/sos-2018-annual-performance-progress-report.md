@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/SOS%202018%20Annual%20Per
 source_filename: SOS 2018 Annual Performance Progress Report.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 42abce8e99b4c1e07698cdd70d42fab49d81e5a39abcd02721b26933a8b7371c
+source_sha256: de71f5efe0c94df482482773280f9706738670d362107c69f8321bd1a28c5a21
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -96,9 +96,11 @@ Consistent and easy to use web analytics tools make it hard to compare results f
 succeeding has also been problematic. As far as we know, we may still be the only state archives collecting this information. However we do know that we are continuing to add records that will be
 easily accessed online by tracking how many records from our holdings are being added to the web portal for the public to access. In 2016 we had 40,000 records available and to date we have
 over 120,000 records.
+actual target
 st
 KPM #3
 Audit Efficiency - Dollar savings per dollar spent on economy and efficiency audits.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -127,8 +129,10 @@ Factors Affecting Results
 All audits we complete have important benefits, such as increased transparency about how well state government programs are working and improvements in program efficiency and effectiveness.
 Our results on this measure, however, depend on how many audits we undertake that have the potential for identifiable and quantifiable revenue enhancements, savings, or questioned costs.  We
 will continue to undertake audits with the potential for these financial benefits, but we caution that many high impact audits will not have benefits that are measureable in dollar terms.
+actual target
 KPM #4
 Audit Recommendation Implementation - Percentage of audit recommendations implemented.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -160,8 +164,10 @@ some recommendations, the implementation percentage tended to increase over time
 to having implemented all recommendations.  This process will allow for more complete reporting and will increase process efficiency. As noted above, we saw more partially implemented
 recommendation in FY 2017 versus FY 2016.  We suspect that this was a result of the change in our follow up methodology.  We also anticipate this measure will rise over time as we put our new
 follow process into place.
+actual target
 KPM #5
 Business registration - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -189,8 +195,10 @@ just behind #1 New Zealand (0.50 days) and #2 Canada (1.0 days) for fastest plac
 Factors Affecting Results
 Increased volume of customer phone calls and business registrations required an increase in staffing through double filling of four positions. Delays in the recruiting, hiring and training process
 combined with staff retirements and turnover limited staffing levels available to maintain business registration document processing and aggressive performance targets.
+actual target
 KPM #6
 Notary - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -207,6 +215,8 @@ Actual
 0.04
 0.09
 Target
+1
+1
 0.60
 0.60
 0.20
@@ -214,8 +224,10 @@ How Are We Doing
 In FY 2018, document processing turnaround time averaged 0.09 days. This is considerable faster than the target goal of 0.20 days.
 Factors Affecting Results
 Cross training of staff has helped the Division to meet and exceed processing performance measures. Notary documents are consistently processed same day received.
+actual target
 KPM #7
 UCC - Document processing turnaround time from receipt.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -242,8 +254,10 @@ In FY 2018, document processing turnaround time averaged 0.05 days. This is cons
 Factors Affecting Results
 Successful adoption of electronic filing of UCC documents including Revenue Warrants reduces the volume of paper filings requiring manual data entry. This results in faster all-around UCC
 document processing. UCC documents are consistently processed same day received.
+actual target
 KPM #8
 Campaign Finance Information - Percent of committee filings determined to be sufficient.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -272,8 +286,10 @@ correct process in filing transactions the number of sufficient filings continue
 Factors Affecting Results
 Individuals entering and filing transactions who may not completely understand campaign finance reporting requirements and who do not seek assistance from the Elections Division results in more
 insufficient filings.
+actual target
 KPM #9
 Staff Diversity - Employment of Women, People of Color, and Persons with Disabilities as a percentage of the SOS workforce.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -327,6 +343,7 @@ target goal. Our representation of people with disabilities has slightly decreas
 Factors Affecting Results
 Factors contributing to our ability to meet targets are driven in part by the applicant pool for vacant positions as well as our relatively small workforce and the impact of even minor attrition, which
 significantly fluctuates our representation.  We continue to look for outreach strategies that will allow us to progress towards our goals.
+actual target
 KPM #10
 Customer Satisfaction - Percent of customers rating their overall satisfaction with the agency as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise
 and availability of information.
@@ -417,6 +434,7 @@ Target
 85%
 90%
 How Are We Doing
+actual target
 In FY 2017, Our customers gave us high ratings for Overall level of service, Timeliness of services, Accuracy in processing requests, Helpfulness, Knowledge and Expertise of our employees, and
 Making information easily available. Al targets are being exceeded. The Corporation Division will conduct the next customer satisfaction survey in 2018.
 2018 Data not yet collected, data collection period runs from Jan 1 – Dec 31

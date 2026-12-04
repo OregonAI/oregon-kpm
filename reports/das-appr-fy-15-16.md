@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/DAS_APPR_FY%2815-16%29.pd
 source_filename: DAS_APPR_FY(15-16).pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: f138f33b148886a15ba78a54b1e2aaeefcf5fe5a35187acbe1571cb96e03b9cc
+source_sha256: 9d3300742b528306caa6019abacba69861e897bd8118a351c66c83b4ab98894d
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,26 +63,38 @@ Reporting Year 2016
 Published: 11/3/2016 11:38:52 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in the state workforce as a percentage of the total civilian labor force.
+6
 FLEET ADMINSTRATION
 - Average Miles Per Gallon for DAS Permanently Assigned Fleet Vehicles.
+7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+8
 INFORMATION SECURITY
 - Overall information security maturity rating based on a sample of state agencies. Rating achieved using a compilation and aggregate score based on the ISO 27002 standard and assigning a rating using the Carnegie-
 Mellon Capability Maturity Model. (3rd party conducting information security business risk assessments)
+9
 PROCUREMENT EFFECTIVENESS
 - Estimated savings resulting from price agreement pricing compared to prices that would be paid without the benefit of a price agreement.
+10
 RISK MANAGEMENT
 - Annual number of Severe Worker's Compensation claims per 100 FTE
+11
 SUSTAINABILITY - Percentage reduction in greenhouse gas emissions.
+13
 DATA CENTER
 - Percentage of time systems are available.
 Performance Summary
@@ -189,6 +201,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Satisfaction ratings in all customer service categories have increased from the prior 2014 results. The last three biennia have been trending up. This reflects the continued effort of agency staff to
 provide accurate, timely services to the broad range of DAS customers.
 The highest rated quality areas continue to be ‘knowledge and expertise’ and 'helpfulness'. The lowest rated quality area remains ‘availability of information’. However, this is also the most improved
@@ -234,6 +247,7 @@ The close of legislative session general fund forecast amount- $17,998,055,960
 Factors Affecting Results
 The state’s volatile underlying economy and current tax structure yield larger year-to-year swings than in the typical state. While Oregon comes out ahead of the typical state in both an economic
 and revenue sense over the entire business cycle, such variances are more challenging and difficult to accurately forecast.
+actual target
 KPM #3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in
@@ -268,6 +282,7 @@ The extent and complexity of new accounting and financial reporting standards is
 Implementation of new standards on a statewide basis requires focused resources to plan, modify systems as needed, update policies, and provide training to state agencies. Another important
 factor affecting results include fiscal staffing levels at state agencies, level of staff expertise, turnover, and the ability of each agency to provide accurate and timely information for the fiscal year-
 end closing.
+actual target
 KPM #4
 WORKFORCE TURNOVER
 - Annual turnover rate for the State and DAS workforce.
@@ -317,6 +332,7 @@ leaving and Table 2 lists the top five secondary reasons given for leaving state
 from the secondary reason data.  The first one is a positive change which is 1.36% less employees left for their “own or family member health reason(s)”.  The second indicates 1.06% more
 employees left state service due to work/life balance.
 Table 1- Primary Reason for Leaving (Top 5)
+actual target
 FY 13-14
 FY 14-15
 Other- 58.96%
@@ -392,6 +408,7 @@ Calculation: 15.82% / 21.7% = 72.9% of the goal of 100% reflection of the Oregon
 Factors Affecting Results
 One challenge is being considered the employer of choice for people in minority ethnic groups. The state, as one of Oregon’s largest employers, has not been adequately marketed to these
 groups. Much of Oregon’s diversity is concentrated in the Portland metropolitan area. The state has opened several office locations in the metro area but the majority of state jobs remain in Salem.
+actual target
 KPM #6
 FLEET ADMINSTRATION
 - Average Miles Per Gallon for DAS Permanently Assigned Fleet Vehicles.
@@ -422,6 +439,7 @@ achieve its goal of a 10% increase in efficiency by 2020.
 Factors Affecting Results
 Continued investment in replacing older cars with higher fuel efficiency vehicles in general plus transition to smaller size or smaller engines for pickup trucks and SUV’s where feasible has yielded
 positive results.
+actual target
 KPM #7
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
 Data Collection Period: Jul 01
@@ -461,6 +479,7 @@ Factors Affecting Results
 The market is heavily leaning on the power and position of the landlords, as the supply of space is low in comparison with the current market demand, giving immense negotiation power to
 landlords.  We are continuing to negotiate prices under-market however, and accumulate vast savings in facility costs for state agencies (over $70 million in cost savings since 2014). Moving
 forward, we predict that the power will continue to shift heavily towards the landlords, we should see a disadvantage from a negotiations standpoint over the next couple of years.
+actual target
 KPM #8
 INFORMATION SECURITY
 - Overall information security maturity rating based on a sample of state agencies. Rating achieved using a compilation and aggregate score based on the ISO
@@ -479,7 +498,13 @@ Actual
 2.73
 2.80
 3.11
+0
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 DAS and a third party vendor use the International Organization for Standardization (ISO) information security standards ISO 27001 and 27002, and the Carnegie Melon Software Engineering
 Institute’s Capability Maturity Model integration (CMMi) to provide a framework for the risk assessment. Initial Information Security Business Risk Assessment (ISBRA) results, beginning in 2007,
@@ -495,6 +520,7 @@ staff awareness of, and involvement in, the security program aids and improves t
 establish direction based on effectively managing risk. They must focus on specific category initiatives. Resources - these initiatives often take more planning and investment of resources which
 may result in a slower maturity growth rate. However, these initiatives are important in reducing overall risk. Budget - with reduced funding and resources, focusing on security categories with low
 cost and high return on investment will be critical to continued success.
+actual target
 KPM #9
 PROCUREMENT EFFECTIVENESS
 - Estimated savings resulting from price agreement pricing compared to prices that would be paid without the benefit of a price agreement.
@@ -534,6 +560,7 @@ Factors Affecting Results
 The more likely explanation for PC Hardware’s stellar results (with a 6.7% rate of savings) is the moving away from a Western States Contracting Alliance (WSCA) / National Association of State
 Procurement Officials (NASPO) cooperative procurement and venturing to conduct a procurement solo. A second likely explanation is the channeling of all purchases through a single price
 agreement and vendor, in this case a reseller. This is the ultimate leveraging of spend – a tenet of strategic sourcing. It is the opposite of spreading the state’s (and other governmental entities)
+actual target
 spend across many price agreements and vendors. A third factor may be the usual better performance associated with a recent solicitation and resulting awarding of price agreements. The current
 award was done less than a year ago and therefore is “fresh”. Pricing may therefore be currently significantly advantageous but may fritter away over time if the vendor tries to recuperate lower
 than desirable profit margins early on in the life of the price agreement as a foot in the door approach to winning an award. This third factor is tempered by the fact that the cost structure is a cost
@@ -591,21 +618,32 @@ Actual
 1.57
 1.56
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 The number of severe claims per 100 FTE continues to trend downward, however the trend line is nearly flattened.  This is an indication that more effort is needed to prevent these types of claims.
 Fiscal
 Year
 Number of Severe Claims
 Per 100 FTE
+11/12
 2.03
+12/13
 1.76
+13/14
 1.58
+14/15
 1.57
+15/16
 1.56
 Calculation detail:
 Claims involving disability: 639
 Total Claims: 1925
 FTE in 100s: 410
+actual target
  # WC claims w/disability per 100 FTE: 1.56
 Factors Affecting Results
 The decrease is affected by the changes in FTE during and post-recession.  The overall number of claims and the number of severe claims has continued to rise and fall with FTE.
@@ -635,6 +673,7 @@ TBD
 How Are We Doing
 No data for 2016.
 Factors Affecting Results
+actual target
 KPM #13
 DATA CENTER
 - Percentage of time systems are available.
@@ -665,3 +704,4 @@ The availability of 99.90% for FY 2016 is on target, but shows a slight decline 
 Factors Affecting Results
 Availability data no longer includes planned outages and false outage reports that cause the availability to be reported at higher value than actual. The Data Center is transitioning to a Unified
 Computing Platform and has stabilized the computing environment as well as significantly expanding the usage of our computing infrastructure.
+actual target

@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20COUNSL_2017-09
 source_filename: APPR_LEG COUNSL_2017-09-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: f3615e89d5d702570d3794a503197299d127a8c782f95606ae2c4db285a375a8
+source_sha256: f6a7baef952f43921ffea9f9aae7e173d0e629f8f0dffd3d5dbcc0e2b5e79bda
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,9 +65,13 @@ Reporting Year 2017
 Published: 9/29/2017 4:47:35 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
+3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
+4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Performance Summary
 Green
@@ -172,6 +176,9 @@ Target
 90%
 88%
 88%
+How Are We Doing
+actual target
+Factors Affecting Results
 KPM #2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -196,6 +203,9 @@ Target
 90%
 90%
 90%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -220,6 +230,9 @@ Target
 100%
 100%
 95%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
 Data Collection Period: Jan 01
@@ -244,3 +257,6 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

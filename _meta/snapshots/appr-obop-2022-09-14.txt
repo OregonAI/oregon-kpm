@@ -4,10 +4,14 @@ Reporting Year 2022
 Published: 9/14/2022 8:58:09 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": Overall, Timeliness, Accuracy, Helpfulness, Expertise, Availability of Information.
+2
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
+3
 Timely Investigations - Percent of complaints presented to the Board within 180 days of receipt.
+4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Performance Summary
 Green
@@ -113,6 +117,7 @@ Target
 75%
 75%
 How Are We Doing
+actual target
 The Board fell below its target of 75% in all areas of customer service in 2022.
 Overall Customer Satisfaction
 decreased from 68% in 2021 to 54% in 2022, which is 21 points below target and the
@@ -176,6 +181,7 @@ Factors Affecting Results
 Agency leadership continues to look for opportunities for improved performance and increased transparency, regardless of the Board members' reports of success. Board staff sends materials with
 this survey to help clarify the survey questions and explain how they directly relate to agency operations; however, members report on their perceptions of best practices which could reflect
 aspirational rather than actual performance levels.  The survey will fall below 100% if just one of the nine Board members indicates that any one of the 15 best practice measures are not being met.
+actual target
 KPM #3
 Timely Investigations - Percent of complaints presented to the Board within 180 days of receipt.
 Data Collection Period: Jan 01
@@ -209,6 +215,7 @@ professional association to allow respondents more and more time to respond to a
 been working diligently to hire and train new staff members and improve complaint-processing speed, but without compromising the integrity of the investigation process.  However, the time to recruit,
 the ability to offer a competitive wage, and delays in hiring new staff members through DAS CHRO has continued to create barriers to an adequately staffed compliance section.  The Board expects to
 show improvement in the 2023 report with a sufficiently staffed and trained compliance section that has adapted to the challenges of working remotely and is able to catch up on the backlog of cases.
+actual target
 KPM #4
 Efficient Application Processing - Average number of calendar days from completed license application file to application approval.
 Data Collection Period: Jan 01
@@ -222,7 +229,15 @@ Report Year
 2022
 Efficient Application Processing
 Actual
+3
+6
+5
+7
 Target
+15
+15
+15
+15
 How Are We Doing
 The Board has well surpassed its goal to take an average of no more than 15 calendar days to approve a completed licensure application.  The 2022 report reflects an average of 7 days, which is
 greater than the average of 5 days in the 2021 report, but 8 days below the target. Note that this is a newer KPM approved in 2019, so there is no data prior to this time.
@@ -230,3 +245,4 @@ Factors Affecting Results
 As part of the new Agency organization under Mental Health Regulatory Agency, management has continued to implement streamlined processes and best-practice sharing between the two regulated
 boards that has enabled more efficient application processing.  Additionally, the Agency has benefited greatly from the approval of a new Licensing Manager position as part of the 2021-23 budget.
 Despite these good results, the Agency is still continuously looking for ways to improve, including staff retention, cross-training to help cover for absences and vacancies, and continuous feedback.
+actual target

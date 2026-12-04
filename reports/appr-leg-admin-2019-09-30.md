@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2019-09-
 source_filename: APPR_LEG ADMIN_2019-09-30.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8f1a41a1e54201005cc5cc0625fde4702e7bb51cd0313fd58b64870fca20c414
+source_sha256: 8b5ffcdcaa5a1143550c47ba7b51fe2f4345d472fa13c416a358027c8705b1e1
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2019
 Published: 9/30/2019 8:17:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEB-SITE - The percentage approval rating of web-site users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Performance Summary
@@ -181,7 +187,9 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Overall customer service continues to be stable and above the target. The one category that has fallen is availability of information.
+Factors Affecting Results
 With only 90 possible responses the scores can easily be skewed from one year to another depending on whether or not a member responds. The quantity of reponses have been generally
 declining.
 KPM #2
@@ -211,7 +219,9 @@ Target
 97%
 How Are We Doing
 Satisfaction continues to be high and stable with a slight uptick from 2018. The target was increased for 2019 renewing the focus on problem resolution.
+Factors Affecting Results
 Information Services focuses heavily on continual improvements and the unique requirements of Legislative processes.
+actual target
 KPM #3
 WEB-SITE - The percentage approval rating of web-site users.
 Data Collection Period: Jan 01
@@ -238,7 +248,9 @@ Target
 85%
 How Are We Doing
 Web-site users showed a lower approval rating. The target was increased making the target hard reach.
+Factors Affecting Results
 The number of respondents fell creating a larger fluctuation in the results and the ratings often include comments relating the Legislative satisfaction and not the users experience with the web site.
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -266,7 +278,9 @@ Target
 100%
 How Are We Doing
 Currently the agency is at 20.6% which is notably above the goal of 12.5%.
+Factors Affecting Results
 Employees are not required to provide a response and may not fully represent the agency's diversity rate.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -294,7 +308,9 @@ Target
 20%
 How Are We Doing
 Voluntary turnover remains under the target.
+Factors Affecting Results
 With relatively stable private and governmental opportunities the rate is not expected to change significantly.
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -309,9 +325,20 @@ Report Year
 2019
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+5
+4
+4
+4
 No Data
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 Financial Services has recieved five gold stars for all but one of the past five years, but will take another year of recieving five gold stars to be back at the target of five. Stars are not issued until
 February of each year and 2019's stars won't be issued until February 2020.
+Factors Affecting Results
 Complexity of accounting transactions and reporting fluctuate signficantly depending on the quantity of investments and activities of the Legislative branch.
+actual target

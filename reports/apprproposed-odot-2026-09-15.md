@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_ODOT_2026-09
 source_filename: APPRProposed_ODOT_2026-09-15.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 9d07eccf7a9f85711e079d77d6444f47999d939392c505e37e2df27436bbdd2f
+source_sha256: 519959d06184f6df43a8c11b3ed8bfbdf433a43ead9957f2bdd57ecca01ca4f9
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,32 @@ Reporting Year 2026
 Published: 9/15/2026 1:49:41 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Traffic Fatalities and Serious Injuries Rate - Traffic Fatalities and Serious Injuries per 100 million vehicles miles traveled (VMT).
+3
 Pavement Condition - Percent of pavement centerline miles rated “fair” or better out of total centerline miles in the state highway system
+4
 Bridge Condition - Percent of state highway bridges that are not "distressed"
+5
 Public Transit Vehicle Condition
 - Percent of Public Transit buses that meet replacement standards
+6
 Traffic Congestion - Number of Congested Lane Miles - Ratio of annual average daily traffic to hourly highway capacity
+7
 Passenger Rail Ridership - Number of state-supported rail service passengers.
+8
 Transit Rides - Average number of transit rides each year per Oregonian
+9
 Pedestrian and Bicycle Facilities Index - Percent of miles of ODOT priority pedestrian and bicycle corridors in fair or better condition and percent of miles of ODOT priority pedestrian and bicycle corridors that meet target crossing spacing.
+10
 Construction Projects On-time - The percentage of state administered projects that have satisfactorily completed all on-site work within 90 days of the baselined contract completion date
+11
 Construction Projects On Budget - The percentage of projects for which total construction expenditures do not exceed the original construction authorization by more than 10%
+12
 Disadvantaged Business Enterprise Utilization - Percent of ODOT Awarded Contracts to Oregon Disadvantaged Business Enterprises (DBEs)
+13
 DMV Service Index - The number of DMV service performance measures trending positive by meeting their goal
+14
 Customer Satisfaction - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -321,7 +334,15 @@ Report Year
 2028
 Mobility
 Actual
+444
+500
+511
 Target
+550
+550
+550
+550
+550
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2026 reports below and graphs above show 2025 data and performance).
 There are two types of traffic congestion: 1) recurring congestion caused by more trips (high demand) than the system is designed to carry, and 2) non-recurring congestion caused by events such as
@@ -430,6 +451,11 @@ Actual
 19.80
 20.30
 Target
+32
+32
+32
+32
+32
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2026 reports below and graphs above show 2025 data and performance).
 The KPM is calculated as rides per capita, or the average number of rides taken per Oregonian each year. The target of 32 rides each year per Oregonian was set in 2018 based on 2011-2016
@@ -686,6 +712,11 @@ Actual
 3.25
 3.25
 Target
+4
+4
+4
+4
+4
 How Are We Doing
 The “report year” refers to the data and performance of the prior year’s performance (i.e. Report year 2026 reports below and graphs above show 2025 data and performance).
 The DMV KPM was updated in 2023 to capture more components of customer service, expanded from the former single metric of Field Office Wait Time. This metric looks at four points of service,
@@ -701,12 +732,17 @@ Self-Service Options
 - Percentage of customers who complete their transaction using a DMV self-service option.
 Rating
 Definition
+1
 25% under performance goal
+2
 10-25% under performance goal
+3
 <10% under performance goal
 actual target
+4
 Meets, up to 10% greater than
 goal
+5
 10% or more exceeding goal
 The average index remained stable at 3.25 from 2024 to 2025, demonstrating consistency in performance. DMV has successfully maintained the improvement achieved since the 2022 index of 2.85.
 Our goal is to meet or exceed a 4 rating. No other states publish a similar DMV performance index including specified targets.

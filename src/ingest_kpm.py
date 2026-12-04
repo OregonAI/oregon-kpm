@@ -4,6 +4,7 @@
   python3 src/ingest_kpm.py --years 2016,2017,2018     # the validated first slice
   python3 src/ingest_kpm.py --only appr-boa-2016-10-07
   python3 src/ingest_kpm.py --limit 5 --refetch
+  python3 src/ingest_kpm.py --rederive [--only DOC_ID] [--pdf-dir DIR]   # offline, no fetch
 
 THE DOCUMENT IS THE AUTHORITY ON ITS OWN REPORTING YEAR, NOT ITS FILENAME.
 
@@ -157,12 +158,11 @@ def fetch_pdf(url: str, dest: Path, refetch: bool) -> None:
 
 
 def page_furniture(pages: list[list[str]]) -> tuple[set[str], set[str]]:
-    """Lines repeated at the top/bottom of most pages: letterhead, banners, footers.
+    """Candidate running headers/footers: lines repeated at the top/bottom of most pages.
 
-    Same threshold as oregon-audits and oregon-records-retention -- a line is furniture
-    only if it appears on more than half the pages, which keeps a genuine repeated heading
-    in a short report from being stripped as chrome. Shared behaviour, not a third
-    implementation.
+    Same threshold as oregon-audits and oregon-records-retention -- a line is a candidate
+    only if it appears on more than half the pages. A candidate is NOT yet furniture:
+    `clean_pages` removes it only if it also looks like browser/report chrome (see below).
     """
     if len(pages) < 4:
         return set(), set()
@@ -177,10 +177,83 @@ def page_furniture(pages: list[list[str]]) -> tuple[set[str], set[str]]:
             {l for l, n in bot.items() if n > half})
 
 
-def is_page_number(line: str, npages: int) -> bool:
-    s = line.strip()
-    return bool(re.fullmatch(r"(page\s+)?\d{1,3}(\s*(of|/)\s*\d{1,3})?", s, re.I)) and \
-        len(s) <= 16 and npages > 1
+# oregon-kpm#94. A line is not a page number because it is 1-3 digits: in these reports
+# that shape is overwhelmingly a TABLE VALUE (`84`, `81`, `83`), a footnote marker or a
+# subscript. Measured on all 869 PDFs, the old rules (this one plus the repetition rule) removed
+# 29,790 lines in 866 documents; the counter rule below removes 25 page numbers, in one
+# document. The reports are browser prints; only a handful carry a counter at all.
+_COUNTER = re.compile(r"(?:page\s+)?(\d{1,3})(?:\s*(?:of|/)\s*\d{1,3})?", re.I)
+
+
+def page_counter_lines(pages: list[list[str]]) -> set[tuple[int, int]]:
+    """(page index, line index) of every line that is a PAGE COUNTER, by evidence.
+
+    A page number is the first or the last non-blank line of a page, in counter shape, whose
+    value is the page's own position plus ONE offset shared by more than half the document's
+    pages (and at least three). The offset is whatever the document uses -- a cover page
+    that is not numbered shifts it -- and is learned from the document, never assumed.
+    Anything that does not continue that count, wherever it sits, is source text.
+
+    KNOWN LIMIT (oregon-kpm#94 review N3; pinned by tests, not solved): position and the
+    shared count are all the evidence there is, so a real value that is first or last on its
+    page and continues the count is removed -- e.g. a page whose counter is missing and which
+    ends in a table value equal to its page number, or a document with no counter whose pages
+    each open with a bare number equal to the page position. A coverage condition ("on nearly
+    every page") would not separate them from a counter and would fail open on documents with
+    an unnumbered cover. Measured on all 873 stored PDFs neither occurs: the only removals are
+    the 25 numbers in dlcdappr2016-final.
+    """
+    found: set[tuple[int, int]] = set()
+    if len(pages) < 3:
+        return found
+    for edge in ("first", "last"):
+        cand: list[tuple[int, int, int]] = []      # (page, line index, value)
+        for pi, lines in enumerate(pages):
+            idx = [i for i, l in enumerate(lines) if l.strip()]
+            if not idx:
+                continue
+            li = idx[0] if edge == "first" else idx[-1]
+            s = lines[li].strip()
+            m = _COUNTER.fullmatch(s)
+            if m and len(s) <= 16:
+                cand.append((pi, li, int(m.group(1))))
+        offsets: dict[int, int] = {}
+        for pi, _, v in cand:
+            offsets[v - (pi + 1)] = offsets.get(v - (pi + 1), 0) + 1
+        if not offsets:
+            continue
+        off, n = max(offsets.items(), key=lambda kv: kv[1])
+        if n >= 3 and n > len(pages) / 2:
+            found |= {(pi, li) for pi, li, v in cand if v - (pi + 1) == off}
+    return found
+
+
+def clean_pages(pages: list[list[str]]) -> list[str]:
+    """The lines of the full text: every non-blank line EXCEPT page furniture.
+
+    Furniture is exactly two things, and nothing else is ever dropped (oregon-kpm#94):
+
+      1. a page counter -- see `page_counter_lines`;
+      2. a line repeated at the top or bottom of most pages that is also browser/report
+         chrome (PAGE_FURNITURE: a print-header URL or date, `KPM - View Report`, ...).
+
+    Repetition alone is NOT enough. Each KPM is one page and every page opens with
+    `Data Collection Period:` and closes with the chart legend `actual target`, so the old
+    repetition-only rule stripped the report's own section labels (`Data Collection Period`
+    877 lines in 105 documents, `Factors Affecting Results` 579 in 83, `How Are We Doing`
+    210 in 31, over all 869) and the notes then claimed the anchor was missing.
+    """
+    head, foot = page_furniture(pages)
+    chrome = {l for l in head | foot if PAGE_FURNITURE.search(l)}
+    counters = page_counter_lines(pages)
+    out: list[str] = []
+    for pi, lines in enumerate(pages):
+        for li, l in enumerate(lines):
+            s = l.strip()
+            if not s or s in chrome or (pi, li) in counters:
+                continue
+            out.append(s)
+    return out
 
 
 def looks_letter_spaced(text: str) -> bool:
@@ -353,15 +426,7 @@ def extract_text(pdf_path: Path) -> tuple[str, str]:
         alt = pdftotext_pages(pdf_path)
         if alt and not looks_letter_spaced("\n".join(alt)):
             raw_pages = alt
-    pages = [t.splitlines() for t in raw_pages]
-    head, foot = page_furniture(pages)
-    out: list[str] = []
-    for lines in pages:
-        for l in lines:
-            s = l.strip()
-            if not s or s in head or s in foot or is_page_number(s, len(pages)):
-                continue
-            out.append(s)
+    out = clean_pages([t.splitlines() for t in raw_pages])
     text = strip_control(re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip())
 
     # A LINE OF PDF TEXT THAT STARTS WITH '## ' TRUNCATES THE DOCUMENT.
@@ -372,6 +437,126 @@ def extract_text(pdf_path: Path) -> tuple[str, str]:
     # before any comparison, so the in-order check and source_sha256 are unaffected.
     text = re.sub(r"^(#{1,6}\s)", r" \1", text, flags=re.M)
     return text, (raw_pages[0] if raw_pages else "")
+
+
+# `main()` refuses a fresh ingest under MIN_CHARS ("scanned or broken PDF"); `--rederive`
+# applies the same floor, and refuses a text shorter than MIN_KEEP of what is committed.
+# MIN_KEEP is 0.9, chosen from the data (oregon-kpm#94 review S1): across all 869 reports
+# new/old length is never below 1.0, so nothing legitimate is near it, while the failures it
+# exists for (an unreadable scan, a truncated extraction) land far below. The headroom is for
+# a future rule that strips a counter from every page of a long document, which costs <1%.
+MIN_CHARS = 500
+MIN_KEEP = 0.9
+
+# Openings of the conversion_notes entries that build_document writes AFTER the anchor
+# clause, in order (see build_document).
+NOTES_AFTER_ANCHORS = ("filename implied reporting year", "agency name taken from")
+
+_ANCHOR_NOTE = re.compile(r"missing expected anchors: [^;]*")
+
+
+def missing_anchors(text: str) -> list[str]:
+    """The ANCHORS absent from `text`. The ONE implementation: a fresh ingest (`main`) and
+    `--rederive` both call it, so they cannot disagree on a report's anchor note."""
+    flat = loose(text)
+    nospace = re.sub(r"\s+", "", text)
+    return [a for a in ANCHORS
+            if a not in flat and re.sub(r"\s+", "", a) not in nospace]
+
+
+def rederive_report(md: str, text: str, sha: str, missing: list[str]) -> str:
+    """Return `md` with its `## Full text` body replaced by `text` -- and nothing else changed
+    except the two frontmatter fields that are a function of that body: `source_sha256` and
+    the `missing expected anchors` clause of `conversion_notes` (recomputed from `missing`).
+
+    Everything the fetch loop stamped at retrieval time (`retrieved`, the crosswalk fields,
+    the year and agency) stays as committed: this is a re-reading of the PDF already
+    fetched, not a new retrieval. The frontmatter is re-dumped with build_document's own
+    yaml options; that round-trips byte-for-byte on every committed report.
+    """
+    m = re.match(r"---\n(.*?)\n---\n(.*)\Z", md, flags=re.S)
+    if not m or "\n## Full text\n\n" not in m.group(2):
+        raise ValueError("not a report this ingester wrote: no frontmatter or no Full text")
+    fm = yaml.safe_load(m.group(1))
+    fm["source_sha256"] = sha
+    notes = fm.get("conversion_notes") or ""
+    if fm.get("text_source") == "ocr":
+        from ocr_corroborate import restoration_notes    # lazy, as in main()
+        notes = restoration_notes(notes, text)
+    clause = ("missing expected anchors: " + ", ".join(missing)) if missing else ""
+    if _ANCHOR_NOTE.search(notes):
+        notes = _ANCHOR_NOTE.sub(clause, notes, count=1)
+        notes = "; ".join(x for x in notes.split("; ") if x.strip(" ;"))
+        notes = re.sub(r";\s*;", ";", notes).strip(" ;")
+    elif clause:
+        for later in NOTES_AFTER_ANCHORS:
+            if later in notes:
+                i = notes.index(later)
+                notes = notes[:i] + clause + "; " + notes[i:]
+                break
+        else:
+            notes = (notes + "; " if notes else "") + clause
+    fm["conversion_notes"] = notes
+    head = yaml.safe_dump(fm, sort_keys=False, allow_unicode=True, width=100).rstrip()
+    glance = m.group(2).split("\n## Full text\n\n", 1)[0]
+    return f"---\n{head}\n---\n{glance}\n## Full text\n\n{text}\n"
+
+
+def rederive_one(rid, snapshots, out_dir, extract=None, hasher=None, pdf_dir=None) -> str:
+    """Re-read one stored PDF and rewrite its snapshot text and report. OFFLINE, always:
+    there is no fetch here, no manifest write, and no delete. A report whose PDF is not
+    stored (for an OCR report: whose `.ocr.pdf` is not stored) is left exactly as committed
+    and reported as "no-pdf", never removed. A re-reading that comes out empty, under
+    MIN_CHARS, or under MIN_KEEP of the committed text is "refused" and writes nothing: the
+    rules only ever restored text (all 869 reports: new/old length 1.0 to 1.36), so a loss
+    of more than a tenth is a failed extraction.
+
+    The PDFs are gitignored (`snapshot_policy: hash-only`), so they live wherever a checkout
+    that fetched them keeps them: `pdf_dir` says where, defaulting to `snapshots`. The text
+    snapshot is always written to `snapshots`.
+    """
+    extract = extract or extract_text
+    md_path = Path(out_dir) / f"{rid}.md"
+    md = md_path.read_text(encoding="utf-8")
+    pdf_dir = Path(pdf_dir or snapshots)
+    pdf = pdf_dir / f"{rid}.pdf"
+    if re.search(r"^text_source: ocr$", md, flags=re.M):
+        # An OCR report's text came from the OCR copy. The original is the scan with no text
+        # layer: re-reading THAT would extract nothing and write an empty report over a full
+        # one. No OCR copy here means nothing to re-derive from, same as no PDF at all.
+        pdf = pdf_dir / f"{rid}.ocr.pdf"
+    if not pdf.is_file():
+        return "no-pdf"
+    text, _first_page = extract(pdf)
+    committed = md.split("\n## Full text\n\n", 1)[-1].strip()
+    if len(text) < MIN_CHARS or len(text) < MIN_KEEP * len(committed):
+        return "refused"
+    (Path(snapshots) / f"{rid}.txt").write_text(text, encoding="utf-8")
+    if hasher is None:
+        from corpus_toolkit.repo import hash_snapshot   # lazy, as in main()
+        def hasher(r):
+            # hash_snapshot wants the source file and the .txt side by side; the PDF may be
+            # in another checkout (pdf_dir), so present both through a scratch directory
+            # rather than re-implementing the toolkit's hashing contract here.
+            import tempfile
+            with tempfile.TemporaryDirectory() as td:
+                (Path(td) / f"{r}.pdf").symlink_to(pdf.resolve())
+                (Path(td) / f"{r}.txt").symlink_to((Path(snapshots) / f"{r}.txt").resolve())
+                return hash_snapshot(r, "pdf", Path(td))
+    md_path.write_text(rederive_report(md, text, hasher(rid), missing_anchors(text)),
+                       encoding="utf-8")
+    return "rederived"
+
+
+def rederive_all(snapshots, out_dir, only=None, extract=None, hasher=None,
+                 pdf_dir=None) -> dict:
+    """rederive_one over every committed report (or just `only`), in id order."""
+    result: dict[str, list[str]] = {"rederived": [], "no-pdf": [], "refused": []}
+    for md in sorted(Path(out_dir).glob("*.md")):
+        if only and md.stem != only:
+            continue
+        result[rederive_one(md.stem, snapshots, out_dir, extract, hasher, pdf_dir)].append(md.stem)
+    return result
 
 
 def loose(s: str) -> str:
@@ -527,11 +712,15 @@ def build_document(src: dict, text: str, sha: str, year: str, agency: str,
     notes = [ocr_provenance] if ocr_provenance else []
     if missing_anchors:
         notes.append("missing expected anchors: " + ", ".join(missing_anchors))
+    # The notes below follow the anchor clause; their openings are NOTES_AFTER_ANCHORS, in
+    # this order, and `--rederive` reads that tuple to put a recomputed anchor clause back
+    # in the same place. Change the order here and in the tuple together (a test builds a
+    # document with both and compares).
     if year_disagrees:
-        notes.append(f"filename implied reporting year {year_disagrees}; the document "
+        notes.append(f"{NOTES_AFTER_ANCHORS[0]} {year_disagrees}; the document "
                      f"states {year} and the document wins")
     if agency_source != "document":
-        notes.append(f"agency name taken from {agency_source}, not the document's own "
+        notes.append(f"{NOTES_AFTER_ANCHORS[1]} {agency_source}, not the document's own "
                      f"cover page")
 
     fm = {
@@ -645,9 +834,28 @@ def main() -> int:
     ap.add_argument("--only", metavar="DOC_ID")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--refetch", action="store_true")
+    ap.add_argument("--rederive", action="store_true",
+                    help="OFFLINE: re-read every STORED pdf with the current text rules and "
+                         "rewrite only each report's Full text, source_sha256 and anchor "
+                         "note. Never fetches, never writes the manifest, never deletes; a "
+                         "report with no stored PDF is left untouched (oregon-kpm#94)")
+    ap.add_argument("--pdf-dir", type=Path, metavar="DIR",
+                    help="with --rederive: where the stored PDFs are (they are gitignored; "
+                         "default _meta/snapshots)")
     ap.add_argument("--ocr", action="store_true",
                     help="OCR PDFs that have no text layer (needs ocrmypdf + tesseract-ocr)")
     args = ap.parse_args()
+
+    if args.rederive:
+        result = rederive_all(SNAPSHOTS, OUT_DIR, only=args.only, pdf_dir=args.pdf_dir)
+        print(f"{len(result['rederived'])} re-derived, {len(result['no-pdf'])} left as "
+              f"committed (no stored PDF), {len(result['refused'])} refused (re-reading "
+              f"far shorter than the committed text).")
+        for rid in result["no-pdf"]:
+            print(f"  no stored PDF: {rid}")
+        for rid in result["refused"]:
+            print(f"  refused: {rid}")
+        return 1 if result["refused"] else 0
 
     # Loaded once, kept in full (not just the filtered subset below), so a source's
     # dict here is the SAME object that ends up in manifest_data["sources"] -- mutating
@@ -726,7 +934,7 @@ def main() -> int:
                     ocr_provenance = ocr_notes(s)
                     text_source = "ocr"
 
-            if len(text) < 500:
+            if len(text) < MIN_CHARS:
                 raise ValueError(f"only {len(text)} chars extracted — scanned or broken PDF")
 
             year = find_reporting_year(first_page, text)
@@ -742,10 +950,7 @@ def main() -> int:
                 disagreements.append(f"{src['filename']}: filename {fy} vs document {year}")
 
             agency, agency_source = find_agency(first_page, src.get("agency"))
-            flat = loose(text)
-            nospace = re.sub(r"\s+", "", text)
-            missing = [a for a in ANCHORS
-                       if a not in flat and re.sub(r"\s+", "", a) not in nospace]
+            missing = missing_anchors(text)
 
             (SNAPSHOTS / f"{rid}.txt").write_text(text, encoding="utf-8")
             # From the OCR'd copy where there was no text layer -- the original has no text

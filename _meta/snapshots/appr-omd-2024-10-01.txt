@@ -4,18 +4,25 @@ Reporting Year 2024
 Published: 10/1/2024 11:50:37 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECRUITING
 - Percent of soldiers and airmen recruited vs. recruiting goal.
+2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
+3
 REVENUE GENERATION
 - Percent of available armory time rented.
+4
 EQUIPMENT AVAILABILITY
 - Percent of equipment on hand in Oregon vs. equipment authorized.
+5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
+6
 REINTEGRATION
 - Percent of members successfully referred for reintegration services.
+9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary

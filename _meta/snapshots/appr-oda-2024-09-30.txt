@@ -4,30 +4,43 @@ Reporting Year 2024
 Published: 9/30/2024 4:23:34 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -73,6 +86,7 @@ The Food Safety Program works cooperatively with local, State, and federal food 
 Program uses a combination of education and regulatory activities to achieve a high compliance rate using science-based food safety laws, rules, and standards.
 Factors Affecting Results
 Reporting period for KPM #1 runs through the calander year and will updated when data is available.
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -111,6 +125,7 @@ Additional duties assigned to the program include:
 2018- USDA Country of Origin Labeling Reviews
 Factors Affecting Results
 Reporting period for KPM #2 runs through the calendar year and will be updated when data is available.
+actual target
 KPM #3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
@@ -146,6 +161,7 @@ Oregon Invasive Species Information Hub. The Hub now serves as a searchable tool
 economy. The species profiles include information about the species, species description and introduction pathways. This is a work in progress and will be updated in a phased approach.
 Factors Affecting Results
 Reporting period for KPM #3 runs through the calander year and will updated when data is available.
+actual target
 KPM #4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
@@ -177,6 +193,7 @@ $83.5 million annually to Oregonians ($101 million in 2024 dollars). The analysi
 impact to Oregon.  Adjusted only for inflation, this potential impact exceeds $2.3 billion in 2024.
 Factors Affecting Results
 Reporting period for KPM #4 runs through the calendar year and will updated when data is available.
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -208,6 +225,7 @@ OEM. Conservation work was initiated and continued for 32 of Oregon’s more tha
 Endangered list in 2023.
 Factors Affecting Results
 Reporting period for KPM #5 runs through the calander year and will updated when data is available.
+actual target
 KPM #6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
@@ -246,6 +264,7 @@ investigation was completed) for the case review step will continue receive revi
 continues to look for opportunities to improve compliance through outreach, compliance assistance and partnerships with other ODA Programs and Agencies.  Furthermore, the Program continues to
 look for efficiency improvements to address enforcement responses in a timelier manner, while at the same time still achieving regulatory goals and environmental outcomes.  This efficiency
 improvement work is ongoing.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -281,6 +300,7 @@ organic certification include: initial review, inspection, final review, and qua
 customers in Klamath and Josephine counties. Based on their growing seasons, most customers were not ready for an inspection, based on their growing seasons, until up to six to eight months after
 their application date. This makes it unreasonable to have a 15-day KPM for the entire annual organic process.
 The reporting period for KPM #7 runs through the calendar year and will updated when data is available.
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -313,6 +333,7 @@ available. The Program Area works government to government to resolve technical 
 Machinery and Equipment program, and overseeing the state's Commodity Commissions.
 Factors Affecting Results
 Reporting period for KPM #8 runs through the calander year and will updated when data is available. Actual results for 2022 and 2023 have been modified based on available data.
+actual target
 KPM #9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based
@@ -328,12 +349,22 @@ Report Year
 2024
 Ag Employment
 Actual
+178
+93
+143
+131
 Target
+160
+160
+160
+175
+160
 How Are We Doing
 The number of jobs saved or created due to activities to retain or expand existing Oregon agricultural and food processing capacity is measured by factoring in the previous year’s sales data and
 building an assumption using the higher average income of a job.
 Factors Affecting Results
 Reporting period for KPM #9 runs through the calander year and will updated when data is available. Actual results for 2022 and 2023 have been modified based on available data.
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -365,6 +396,7 @@ Factors Affecting Results
 The reporting period for KPM #10 runs through the calendar year and will be updated when data is available.  The program has been able to maintain routine inspection schedules, however with the
 passage of SB 85 in 2023 and the increased workload of implementation combined with education and outreach to livestock industry it is anticipated there could be impacts to the programs ability to
 meet inspection timelines.
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -379,7 +411,16 @@ Report Year
 2024
 Metric Value
 Actual
+10
+0
+8
+3
 Target
+7
+5
+5
+5
+5
 How Are We Doing
 In the Silverton Hills of Marion County and a small section of northwestern Linn County, grass seed and cereal grain residue are burned following harvest (primarily July-September). Field burning
 follows careful meteorological examination to ensure maximum smoke evacuation while reducing the potential for smoke "impacts" on the public. Precise prediction of weather patterns conducive to
@@ -393,6 +434,7 @@ season.
 In the Willamette Valley, a field’s location in relation to dominant prevailing winds dramatically affects the number of impacts recorded.
 Consequently, the number of impacts can vary depending upon any given year’s prevailing wind direction, field location, and the locations of air quality samplers. For
 example, three samplers are located contiguously from Lyons, then “up-canyon” in Mill City and Detroit. These sampler locations may register smoke impacts redundantly.
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -450,6 +492,7 @@ that are partially influenced by agriculture.  These are measurements of water q
 Temperature, Biological Oxygen Demand, and bacteria concentrations are the predominant parameters in decline.  Temperature is significantly degrading (getting warmer) in 58% of all DEQ
 monitored stations that had adequate data to be assessed (2022 Oregon Statewide Status and Trends Report).  Also reduced stream flows effect bacteria concentrations, as bacteria quantity can
 remain the same, but a reduced flow will show an increased bacteria concentration.
+actual target
 KPM #13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -535,6 +578,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 The top remarks for improvement were around improving the website, ability to conduct business online and other technology types of requests.  Overall, the customer survey had strong comments on
 the expertise of information and providing information that was useful the first time.
 Factors Affecting Results

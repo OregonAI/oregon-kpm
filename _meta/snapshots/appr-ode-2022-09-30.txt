@@ -4,16 +4,27 @@ Reporting Year 2022
 Published: 9/30/2022 11:28:12 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Protecting the Health & Safety of Children in Child Care - Percentage of citations for a serious valid finding that received a timely follow-up visit to confirm compliance
+2
 Access to Early Care and Education: Infants & Toddlers - Percentage of infants/toddlers (birth-2 years) with access to a regulated child care slot.
+3
 Access to Early Care and Education: Preschool Age - Percentage of preschool age children (3-4 years) with access to a regulated child care slot. Regulated child care slots include Certified Centers, Certified Family, and Registered Family Providers.
+4
 Early Learning Workforce Retention (all) - Percentage of early learning providers who have remained in the workforce.
+5
 Early Learning Workforce Retention (by race and ethnicity) - Percentage of early learning providers who have remained in the workforce disaggregated by race and ethnicity.
+6
 EARLY LITERACY - Percentage of students meeting or exceeding statewide academic achievement standards in 3rd grade reading
+7
 STUDENTS ON TRACK TO GRADUATE - Percentage of 9th grade students on track to graduate.
+8
 HIGH SCHOOL COMPLETION - Percentage of students who complete high school within four years
+9
 COLLEGE GOING - College-going rate of Oregon residents into post-secondary institutions
+10
 CHRONIC ABSENTEEISM - Percentage of students who are absent more than 10% of days of the school year
+11
 CUSTOMER SERVICE - Percentage of customers rating the agency's customer service as "good" or "excellent"
 Performance Summary
 Green

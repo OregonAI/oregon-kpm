@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_GOVERNOR_201
 source_filename: APPRProposed_GOVERNOR_2016-12-27.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 09dd0cd445279a93f8877709f677e035710d9c0659e21b1fe4ae7c19b3f630f1
+source_sha256: f6a897970426e29bd0abedac70525d2b4375d2ab54da6ee26c7613272c0f44f3
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,13 +63,18 @@ Reporting Year 2016
 Published: 12/27/2016 11:23:43 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SATISFACTION
 - Percent of participants (customers) who rate the Regional Solutions process very good to excellent.
+2
 CERTIFIED INDUSTRIAL SITES
 - Number of new industrial sites / acres certified as "project ready".
+3
 OREGON FUGITIVES RETURNED
 - Percent of Oregon fugitives returned to Oregon in the most cost-effective and timely manner, giving priority to the most serious offenders.
+4
 NUMBER OF STATE CONTRACT AWARDS TO CERTIFIED MINORITY, WOMEN AND EMERGING SMALL BUSINESSES (MWESB) -
+5
 STATE HIRING
 - Number of protected classes being hired, promoted, and retained in state agencies.
 Proposal
@@ -223,9 +228,17 @@ Report Year
 2018
 Number of New Industrial Sites Certified as Project Ready
 Actual
+6
 No Data
+1
+0
+0
 Target
+5
 TBD
+5
+5
+0
 How Are We Doing
 Goal:
 Assist Oregon communities to build capacity to retain, expand, and attract businesses.
@@ -264,8 +277,14 @@ Actual
 89.16
 No Data
 91.25
+0
+0
 Target
+90
 TBD
+90
+90
+90
 How Are We Doing
 Goal:
 Return as many Oregon fugitives to Oregon as possible in the most cost
@@ -345,31 +364,45 @@ Awarding Agencies
 2010
 $2,364,842,100
 $9,483,610
+20
+13
 0.40%
 2011
 $4,022,078,546
 $37,942,206
+19
+15
 0.94%
 actual target
 2012
 $2,019,619,620
 $15,466,373
+19
+13
 0.77%
 2013
 $2,266,145,273
 $33,527,609
+19
+16
 1.48%
 2014
 $1,800,310,667
 $11,405,952
+18
+14
 0.63
 2015
 $1,374,624,597
 $92,400,731
+19
+17
 6.72%
 2016
 $4,162,838,043
 $29,180,024
+18
+16
 0.70%
 *Fiscal year, ending June 30 of year listed.
 COBID Vendor Sub Contracts for Statewide Price Agreements
@@ -386,6 +419,8 @@ $241,745,375.07
 0.15%
 0483
 Covendis (#awards)
+11
+81
 13.58%
 0483
 Covendis (award value)

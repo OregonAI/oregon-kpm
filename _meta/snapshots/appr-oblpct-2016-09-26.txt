@@ -4,10 +4,13 @@ Reporting Year 2016
 Published: 9/26/2016 4:06:10 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of complaints presented to the Board within 90 days of receipt of complaint. -
+2
 CUSTOMER SERVICE
 -
 Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+3
 Board Best Practices
 - Percent of total best practices met by the Board.
 Green

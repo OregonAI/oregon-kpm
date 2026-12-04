@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2016-09-
 source_filename: APPR_LEG ADMIN_2016-09-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d9648bfe947d7d53a34997b9e32b2fa309c22f7f14ac2f2bf87695a46eaf2f16
+source_sha256: ab4f9334688b4b8e2080a5e21e5dc56d82dcd9225dbbdf2417ebd83cf31cc63b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2016
 Published: 9/29/2016 2:39:59 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEB-SITE - The percentage approval rating of web-site users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Green
@@ -180,6 +186,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Following the 2005 legislative session, we conducted a customer satisfaction survey of the 90 members of the Legislative Assembly.  In that survey, members were asked to rate our
 performance in the areas of timeliness, accuracy, helpfulness, expertise and availability of information, as well as overall performance.  Potential responses ranged from poor to fair to good to
 excellent, and included a “don’t know” option.  All 90 legislators were surveyed.
@@ -225,6 +232,7 @@ responded to the surveys, 97% of customers rated service as “above average’ 
 Factors Affecting Results
 The Legislature has a strong IT organization, with committed staff, a high standard for customer service, attention to unique user requirements, and continuously-improving procedures, systems,
 and processes.
+actual target
 KPM #3
 WEB-SITE - The percentage approval rating of web-site users.
 Data Collection Period: Jan 01
@@ -253,6 +261,7 @@ Modest improvement and above target in satisfaction ratings in 2016.
 Factors Affecting Results
 Little to no change in web site content may indicate we are at entitlement on the approval rating. There are content changes planned for 2017, post session, which may trigger further satisfaction
 rating increases.
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -286,6 +295,7 @@ Factors Affecting Results
 The prosperous economy gives confidence to apply for open positions.
 More available vacancies in a broad spectrum of departments attracts a wide variety of individuals.
 Constant conversation and attention is created by talking with hiring managers about their diversity goals.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -319,6 +329,7 @@ Our retention has decreased due to:
 ·       The improving economy which allows for employees to seek higher paying or better opportunity positions outside of the agency.
 ·       The continued retirement wave which will continue for the next 5-8 years .
 ·       Compensation caps.
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -332,7 +343,17 @@ Report Year
 2016
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+5
+5
+5
+5
+4
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 The reporting period is awards issued in 2016, for activity in the prior fiscal year.  The Gold Star Award is for excellence in financial reporting.  Legislative Administration Financial Services prepares
 the financial feports for 5 agencies.  In 2016 the gold star was received for 4 of the 5 agencies.
@@ -340,3 +361,4 @@ Factors Affecting Results
 In any given year, actual results may be impacted by staff turnover, resource constraints within Legislative Administration, and the extent and complexity of new accounting and financial reporting
 standards promulgated by the Governmental Accounting Standards Board (GASB).
 Additionally, this years gold star performance was affected by a lack of available training for a complex new task (debt refunding).
+actual target

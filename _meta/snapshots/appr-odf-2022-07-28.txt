@@ -4,33 +4,46 @@ Reporting Year 2022
 Published: 7/28/2022 11:36:34 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE TO COUNTY 'GOVERNMENTS AND FOREST LANDOWNERS
 - Percent of Oregon’s forested counties and forest protective associations rating that ODF programs collectively provide “good” or “excellent” customer service:
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+2
 BOARD OF FORESTRY PERFORMANCE
 - Percent of total best practices met by the Board of Forestry.
+3
 FOREST PRACTICES ACT COMPLIANCE
 - Percent of forest operations that are in compliance with the Forest Practices Act
+4
 URBAN AND COMMUNITY FOREST MANAGEMENT
 - Percent of Oregon cities actively managing their urban and community forest resources.
+5
 STATE FORESTS TOTAL REVENUE
 - Percent increase in total revenue produced by State Forests
+6
 AIR QUALITY PROTECTION
 - Total number of smoke intrusions into designated areas per total number of units burned.
+7
 PERCENTAGE OF PRIVATE FORESTLAND MANAGED AT OR ABOVE FOREST PRACTICES ACT STANDARDS. - Percentage of industrial private forestlands managed under an approved certification system, stewardship agreement, or other
 approved management plan including wildlife habitat conservation and management plans
+8
 FOREST STREAM WATER QUALITY - Percent of monitored stream sites associated predominately with forestland with significantly increasing trends in water quality.
+9
 VOLUNTARY PUBLIC AND PRIVATE INVESTMENTS MADE TO CREATE HEALTHY FORESTS
 - Cumulative public and private forest landowner investments made in voluntary projects for the Oregon Plan for Salmon and Watersheds or for the
 Oregon Conservation Strategy.
+10
 STATE FORESTS NORTH COAST HABITAT
 - Complex forest structure as a percent of the State Forests landscape.
+11
 FIRE SUPPRESSION EFFECTIVENESS
 - Percent of wildland forest fires under ODF jurisdiction controlled at 10 acres or less.
+12
 PREVENTION OF HUMAN-CAUSED WILDLAND FOREST FIRES
 - Number of Oregon residents per human-caused wildland forest fires. (population expressed in thousands of residents)
 This metric measures the ability to maintain or reduce the
 number of human-caused wildfires as the population of Oregon increases. An upward trend indicates a positive result.
+13
 DAMAGE TO OREGON FORESTS FROM INSECTS, DISEASES, AND OTHER AGENTS
 - Percent of forest lands without significant damage mortality as assessed by aerial surveys.
 Performance Summary
@@ -69,6 +82,7 @@ Target 100% 100% 95% 95% 95%
 Accuracy
 Actual 100% 100% 88% 80% 100%
 Target 100% 100% 95% 95% 95%
+actual target
 The Department of Forestry strives to exceed expectations in service to Oregon's forested counties and forest protective associations. Results from this year's survey indicate that while Department
 employees have demonstrated local success in building strong relationships within our communities and providing service to Oregonians, the complex sociopolitical environment surrounding State
 Forest land management continues to challenge our ability to meet expectations in service to all.
@@ -109,6 +123,7 @@ Areas for further improvement include: completion of the Board’s Forestry Prog
 key matters and limited time of the volunteer board; increasing collaboration with other agencies around shared goals including monitoring and climate-smart forestry; building stronger alignment in
 budgeting and investment strategies; defining a sustainable funding solution for State Forests; expanding public input to assess values held by all Oregonians; continuing to meet across the state,
 connecting with the public in the field; and revisiting the current committee structure used to delegate work amongst the Board.
+actual target
 Overall, the Board had positive reflections on their effectiveness as a board with recognition to the significant volume of complex issues requiring their attention.
 KPM #3
 FOREST PRACTICES ACT COMPLIANCE
@@ -142,21 +157,30 @@ were considered and discussed. Mt. Hood Environmental identified several aspects
 compliance estimates.
 MHE proposed process changes related to study design, data collection methods, and analysis, that specifically focused on improving efficiency, meeting performance criteria for agency goals, and
 addressing the current limitations. These are:
+1
 .
 Explicitly define all sampling elements.
+2
 .
 Narrow research questions to address agency goals.
+actual target
+3
 .
 Quantify the population.
+4
 .
 Account for nonresponse bias
 .
+5
 .
 Reduce potential for systematic error with standardized training and QA/QC protocols.
+6
 .
 Include large harvests (greater than 500 acres) with a sub-sampling protocol.
+7
 .
 Apply within-unit stratification for roads and streams to mitigate autocorrelation and increase sampling efficiency.
+8
 .
 Determine sample size using power analysis or a similar approach.
 ODF will implement all eight of these recommendations in future compliance monitoring efforts.
@@ -206,6 +230,7 @@ Oregon Annual Urban and Community Forestry Conference virtually due to pandemic 
 wise Community Forests – Strategies for our Future.” The UCF program granted OCT $5000 to offset the costs of the virtual conference coordinator, Social Enterprises.  Despite our inability to travel
 and provide onsite technical assistance for most of 2021, we assisted 90 of Oregon’s incorporated cities, several receiving more than one assist. With our limited staff, we made over 300 assists
 statewide – not only to cities, but also to schools and universities, nonprofit organizations, other government sectors, and the general public.
+actual target
 Factors Affecting Results
 The Department receives no state funds for its UCF Assistance Program and thus relies solely on federal funds to achieve our mission and this KPM. Based on the availability and uses of federal
 sources, the Department has a very limited staff to serve the entire state (1.75 FTE). A statewide survey conducted in 2014 clearly shows that if cities receive assistance from the Department of
@@ -256,6 +281,7 @@ continuing to provide a balanced range of social and environmental values.
 Factors Affecting Results
 The major factor affecting FY 2021 increase in timber sale revenue was harvest volumes (264.3 MMbf) were 9.1% higher than FY 2020.  FY2021 timber sale revenue was 19.4 percent above the 10-
 year average of $101,732,429.
+actual target
 KPM #6 AIR QUALITY PROTECTION - Total number of smoke intrusions into designated areas per total number of units burned.
 Data Collection Period: Jan 01 - Dec 31
 * Upward Trend = negative result
@@ -272,6 +298,7 @@ In addition to restoration burning, weather variations and economic market condi
 burning. In 2021 heightened wildfire risk, due to persistent drought conditions, had a direct effect in reduction of the number of units burned, relative to the long-term average.  The two smoke
 intrusions that were recorded in 2021 were both a result of burning done in the “West Bend Project” area, which has proven to be an extremely difficult region to burn within without overnight
 smoldering producing smoke impacts to sections of the Bend, OR SSRA.
+actual target
 KPM #7 PERCENTAGE OF PRIVATE FORESTLAND MANAGED AT OR ABOVE FOREST PRACTICES ACT STANDARDS. - Percentage of industrial private forestlands managed under an
 approved certification system, stewardship agreement, or other approved management plan including wildlife habitat conservation and management plans
 Data Collection Period: Jul 01 - Jun 30
@@ -292,6 +319,7 @@ certification. Forest Stewardship Council (FSC) U.S. provides certification veri
 accreditation for voluntary certification schemes. The Sustainable Forestry Initiative (SFI) provides certification endorsed by the PEFC.
 The Department of Forestry (ODF) approves and monitors management plans, under the USDA-Forest Service's State and Private Forestry Program and enters into Stewardship Agreements (ORS
 541.423) with forestland owners, who agree to manage beyond FPA standards.
+actual target
 Sustainable Forestry Initiative, Inc.    3,889,098 acres
 American Tree Farm System             495,368 acres
 Forest Stewardship Council U.S.          144,735 acres
@@ -361,6 +389,7 @@ quality. Statewide data for 2021 for all land uses, including agricultural and f
 b. In 2021, two monitored sample points (4 percent) showed significantly decreasing trends in water quality. Compared to last year, when four monitored sampled points (7 percent) indicated
 significantly decreasing trends in water quality, this represents a slight increase in overall water quality trends. This year the target was met, which is an improvement compared to 2020 when it was
 not. It is important to note that about half of the ambient sites statewide, and  a large majority (74%) of forest monitoring sites continue to have "good" or "excellent" water quality and that has remained
+actual target
 consistent over the last eleven years. No increasing or decreasing trend was observed on nearly 88 percent of monitored forest stream sites.
 The performance is based on the Oregon Water Quality Index (OWQI). The OWQI describes general stream water quality status and trends. The OWQI also shows the general effectiveness of water
 quality management activities. No industry standards exist. However, 2021 data for mixed land use in Oregon indicate two monitored stream sites showing a decreasing trend in water quality.
@@ -422,6 +451,7 @@ Voluntary restoration activities by landowners, combined with continued regulato
 fish habitat on forestland. The Oregon Conservation Strategy provides an analogous voluntary framework for restoration of all habitat types. The Conservation Strategy emphasizes proactively
 conserving declining species and habitats to reduce the possibility of future federal or state listings. The strategy presents issues and opportunities and recommends voluntary actions that will improve
 the efficiency and effectiveness of conservation in Oregon. The Department revised its stewardship agreement program to improve efficacy of encouraging forestland owners to self- regulate to meet
+actual target
 and exceed applicable regulatory requirements and achieve conservation, restoration and improvement of fish and wildlife habitat and water quality.  The Department continues to implement a
 programmatic Safe Harbor Agreement for Northern Spotted Owls to provide regulatory certainty and encourage voluntary enhancement of owl habitat for landowners who choose to participate. In
 2019, the stewardship agreement tool had increased interest and resulted in nearly 32,000 acres enrolled because of a new agreement with one large landowner in Northwest Oregon who focused on
@@ -471,6 +501,7 @@ The year-to-year changes in complex structure are the result of updates to SLI d
 Following an external expert review, ODF adopted a new growth model in 2018 to improve consistency of inventory estimates. The new growth model provides improved estimates of stand growth and
 development; however, further refinements are needed to accurately estimate complex forest structure. As a result the estimates may change as the refinements are implemented and new information
 becomes available.
+actual target
 KPM #11
 FIRE SUPPRESSION EFFECTIVENESS
 - Percent of wildland forest fires under ODF jurisdiction controlled at 10 acres or less.
@@ -511,6 +542,7 @@ continued lightning events resulted in multiple IMT deployments in July and Augu
 acres), and Fox Complex (9,740 acres) were to Central and Eastern Oregon, where drought conditions were the most severe statewide.  In Western Oregon, a significant lightning event in early
 August produced multiple complexes spanning the length of the Cascade crest. That event required IMT mobilization to the Skyline Ridge Complex (5,760 acres). Despite consistently challenging
 conditions created by both the fire environment and resource drawdown, early detection and initial attack success kept 94% of ODF fires at less than 10 acres.
+actual target
 KPM #12
 PREVENTION OF HUMAN-CAUSED WILDLAND FOREST FIRES
 - Number of Oregon residents per human-caused wildland forest fires. (population expressed in thousands of residents)
@@ -544,6 +576,7 @@ human-caused wildland fires is 730 fires annually.
 Factors Affecting Results
 Steady increase in Oregon's population and the use of forestland for recreation as well as increasing rural residential home sites are key components for these results. Heavily populated areas of the
 state, where weather and fuel conditions are aided by public activities, such as debris burning, equipment use, and forest recreation, drive the data.
+actual target
 KPM #13
 DAMAGE TO OREGON FORESTS FROM INSECTS, DISEASES, AND OTHER AGENTS
 - Percent of forest lands without significant damage mortality as assessed by aerial surveys.
@@ -584,6 +617,7 @@ this species to survive across its range. We assisted collaborating researchers 
 influential climate factors. Cooperative statewide trapping surveys and monitoring for invasive spongy moth (previously gypsy moth) was conducted where this insect was detected in 2020. No moths
 were found in 2021 and the area will be surveyed again in 2022 to affirm that it has not established in this area. Emerald ash borer remains undetected in the state with no reports, to date, of this
 invasive insect.
+actual target
 Efforts to quarantine and slow the spread of Sudden Oak Death, an exotic disease affecting tanoak, have been ongoing along the southwestern coast of Oregon. A new clonal lineage of Sudden Oak
 Death (NA2) was detected outside Port Orford in the spring of 2021. Since then, this infestation has been the SOD program’s top priority. We surveyed over 400 acres with ground transects and aerial
 surveys, resulting in over 200 samples and 154 positive detections of the NA2 variant. Previously found only in nurseries, this is the first time that variant has been found in wildlands. A tentative 600 ft

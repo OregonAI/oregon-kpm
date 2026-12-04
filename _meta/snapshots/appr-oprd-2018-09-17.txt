@@ -4,18 +4,25 @@ Reporting Year 2018
 Published: 9/17/2018 7:08:18 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PARK VISITATION
 - Visitors per acre of Oregon Parks and Recreation Department property.
+2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
+3
 Grant Programs
 - Percent of Oregon communities that benefit from an OPRD-managed grant program.
+4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
+5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
+6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 COMMISSION BEST PRACTICES
 - Percent of total best practices met by the State Parks and Recreation Commission.
 Performance Summary
@@ -46,7 +53,17 @@ Report Year
 2018
 Visitors Per Acre of Oregon Parks and Recreation Department Property
 Actual
+421
+458
+513
+467
+480
 Target
+450
+450
+450
+450
+500
 How Are We Doing
 FY 2018 results are 480 visitors per acre which is a 2.8% increase from 467 visitors per acre in FY 2017, and is below the target of 500 per acre. The main contributing factor to this increase is a
 small increase in property acquisition (denominator) along with a larger increase in visitation (numerator). The Department has continued to increase park acreage in order to best serve an
@@ -54,6 +71,7 @@ increasing population while maintaining a quality visitor experience. The total 
 Factors Affecting Results
 Factors affecting the numerator (visitor attendance) include weather, economic conditions, perceived attractiveness of the recreational offering, and park closures (e.g. due to construction, etc.).
 Factors affecting the denominator (acreage) include availability of land for acquisition (e.g. willing sellers) and availability of funds for purchase.
+actual target
 KPM #2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
@@ -90,6 +108,7 @@ The overall numbers of new designations is relatively steady in comparative stat
 the National Register program coordinator position was vacant between June and December 2017, which reduced the expected number of listings. Efforts over the next several years under the
 recently published Oregon Historic Preservation Plan will focus on reaching out to non-traditional and underrepresented populations to achieve greater geographic and thematic diversity in the
 stories represented by our recognized historic places.
+actual target
 KPM #3
 Grant Programs
 - Percent of Oregon communities that benefit from an OPRD-managed grant program.
@@ -123,6 +142,7 @@ Success in meeting this measurement is attributed to continued outreach efforts 
 Factors Affecting Results
 Availability of grant funding, grant program requirements for local match and other local commitments, maximum allowable grant award amounts, number of grant applicants and geographic
 distribution of grant applicants are the factors that affect results.
+actual target
 KPM #4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
@@ -157,6 +177,7 @@ that Oregon's population increased.
 Factors Affecting Results
 Oregon's population has been increasing at a higher rate than many states, thus impacting the denominator in calculating results. Acquisition is affected by the availability of land meeting agency
 criteria, the availability of adequate funds for purchase, and real estate prices.
+actual target
 KPM #5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
@@ -190,6 +211,7 @@ The Park Construction Priorities are funded each biennium from the Parks and Nat
 and deferred maintenance, including improvements in efficiency and sustainability; and 2) enhancements to meet future needs. The backlog reduction could be impacted by decisions to increase or
 decrease the focus of resources on the enhancement projects. The Department continues an emphasis on buying down of the original backlog. Emergent maintenance issues arise that compete for
 funding.
+actual target
 KPM #6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -281,6 +303,7 @@ Target
 92%
 95%
 How Are We Doing
+actual target
 The data source for this KPM is no longer functioning, and OPRD anticipates there won't be a working replacement until 2019. OPRD is in the process of switching data sources from an automated
 phone survey to a web-based survey, and were unexpectedly unable to retrieve data from the obsolete system before it was deactivated. There will be a gap in the data until the new system starts
 producing results. A new reporting system is currently in the pilot stage.
@@ -319,3 +342,4 @@ discuss their findings to produce a consensus report. The process for self-evalu
 The first data was available in November, 2007. The most recent data applies to FY 2018.
 Factors Affecting Results
 Many measures are subjective, and require experienced Commissioners to develop reasoned answers. Newly-appointed Commissioners can affect the results.
+actual target

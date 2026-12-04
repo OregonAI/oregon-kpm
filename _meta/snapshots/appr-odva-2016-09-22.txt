@@ -4,16 +4,24 @@ Reporting Year 2016
 Published: 9/22/2016 2:49:09 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 a. Loan Program - Delinquent Accounts
 - Percentage of Oregon Department of Veterans' Affairs home loan accounts that are delinquent.
+1
 b. Loan Program - Loan Origination. Increase the loan origination volume to $35 million or more in new loans per year.
+2
 a. Oregon Veterans Homes - Maintain an occupancy rate of at least 80% for licensed beds in both Veteran Homes.
+2
 b. Oregon Veterans Homes - Maintain below-market veteran private pay rates.
+3
 Veteran Services - Disability Compensation and Pension Benefits - Amount of average U.S. Department of Veterans Affairs (federal VA) disability and pension compensation received per Oregon Veteran who receives these benefits.
+4
 Veteran Services - Power of Attorney (POA)
 - Number of powers of attorney granted by veterans to veteran service officers and the Department.
+5
 Customer Satisfaction - Percentage of customers rating their satisfaction with the Oregon Department of Veterans' Affairs customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and availability of
 information.
+6
 Best Practices - Percent of total applicable best practices met by the Board.
 Green
 Yellow
@@ -60,6 +68,7 @@ Factors Affecting Results
 Oregon's improved economy, coupled with lower unemployment levels throughout the State has helped lower the Department's delinquency metric.  Prudent underwriting standards and timely
 contact with borrowers experiencing payment difficulties also helps keep delinquency levels low.  ODVA staff strives to maintain an open, positive and respectful attitude when working with our
 borrowers experiencing challenges trying to stay current on their loan obligations.
+actual target
 KPM #1
 b. Loan Program - Loan Origination. Increase the loan origination volume to $35 million or more in new loans per year.
 Data Collection Period: Jul 01
@@ -88,6 +97,7 @@ Loan origination levels have been increasing in recent years.  Fiscal year 2016 
 Factors Affecting Results
 Low interest rate levels, an improving Oregon economy and frequent contact with our lending partners have had a positive impact on Department loan originations.  Factors such as low housing
 inventory, rising housing prices and the inability to offer a loan refinance product have tended to limit further growth of our loan origination levels.
+actual target
 KPM #2
 a. Oregon Veterans Homes - Maintain an occupancy rate of at least 80% for licensed beds in both Veteran Homes.
 Data Collection Period: Jul 01
@@ -122,6 +132,7 @@ occupancy.  Because these homes only admit veterans, their spouses and Gold Star
 that is different than civilian long-term care facilities.  Both facility provide high quality care that honors veteran service and is sensitive to military culture and aging issues. Both homes also provide
 memory care, which is an increasing need in the aging veteran population. Below market private pay rates at the two Veteran Homes also positively impact occupancy levels.  We anticipate that
 occupancy rates will continue to exceed the targets going forward.
+actual target
 KPM #2
 b. Oregon Veterans Homes - Maintain below-market veteran private pay rates.
 Data Collection Period: Oct 01
@@ -153,6 +164,7 @@ Factors Affecting Results
 The factors influencing the veteran private pay rates generally include traditional cost drivers in the long-term care industry, the needs of the veteran requiring care and reimbursement from the
 Federal VA/Medicare/Medicaid sources. Inherent in these factors are the critical costs of recruiting, training and maintaining a qualified nursing workforce who tend to the medical and social needs
 of veterans on a 24/7 basis.
+actual target
 KPM #3
 Veteran Services - Disability Compensation and Pension Benefits - Amount of average U.S. Department of Veterans Affairs (federal VA) disability and pension compensation received per
 Oregon Veteran who receives these benefits.
@@ -182,6 +194,7 @@ Federal Fiscal Year 2015 results are not  yet available, so no comparison is pos
 Factors Affecting Results
 The quality and effectiveness of the Department's claims representation results in the receipt of higher disability compensation and pension dollars by Oregon veterans and their families.  The US
 Department of Veterans Affairs claims rating policies, backlog, and procedural changes may affect compensation received.
+actual target
 KPM #4
 Veteran Services - Power of Attorney (POA)
 - Number of powers of attorney granted by veterans to veteran service officers and the Department.
@@ -211,6 +224,7 @@ This is the first year in tracking this KPM.  The results for 2015 exceeded our 
 Factors Affecting Results
 Some veterans may not want to be identified as veterans for receiving assistance; some veterans may not meet the criteria for benefits; and others may be entitled to benefits buy may not wish to
 apply.
+actual target
 KPM #5
 Customer Satisfaction - Percentage of customers rating their satisfaction with the Oregon Department of Veterans' Affairs customer service as "good" or "excellent": overall, timeliness,
 accuracy, helpfulness, expertise, and availability of information.
@@ -301,6 +315,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Ninety-three percent of those surveyed indicated their overall satisfaction with the Department to be excellent or good.
 Factors Affecting Results
 Some customers mistake the Oregon Department of Veterans' Affairs for the U.S. Department of Veterans' Affairs (Federal VA).  The Department advocates for veterans to help them obtain their
@@ -335,3 +350,4 @@ Factors Affecting Results
 Not all Boards and Commissions Best Practices Key Performance Measure applies to the Veterans' Affairs Advisory Committee because it is not a board or a commission with authority over the
 Department.  The Advisory Committee acts in an advisory role and therefore five Best Practice Criteria are not applicable and will not be used to calculate the Department's outcome on this
 performance measure.  The Advisory Committee does meet 100 percent of the 10 Best Practice Criteria that are applicable.
+actual target

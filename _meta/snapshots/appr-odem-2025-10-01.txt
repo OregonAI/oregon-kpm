@@ -4,15 +4,23 @@ Reporting Year 2025
 Published: 10/1/2025 8:54:31 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Emergency Information Equity and Accessibility - Percentage of press releases are made available in the top 3 languages spoken in Oregon within 24 hours, Web Content Accessibility Guidelines (WCAG) Compliance score, and public briefings
 delivered with captioning and ASL interpreting.
+2
 Statewide Exercise Participation - Percentage of whole community partners with a role in the Comprehensive Emergency Management Plan (CEMP) in Oregon (public and private) that participate in an annual multidisciplinary/multijurisdictional exercise
 coordinated by ODEM.
+3
 State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency Management maturity model.
+4
 Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
+5
 Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
+6
 Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 Employee Engagement - Percentage of engaged or highly engaged employees per Gallup Q12.
+8
 Audit Accountability - Percentage of corrective actions completed within management’s target date.
 Performance Summary
 Green
@@ -425,24 +433,46 @@ Tracking
 06/30/25
 09/30/25
 On Time
+4
+3
+4
+5
+7
 Past Due
+9
+5
+1
+2
+1
 Rate
 31%
 38%
 80%
 71%
 86%
+13
+8
+5
+7
+8
 Row Labels
 Count of Target
 Date
 actual target
 Internal Audit
+2
 In-Process
+2
 SOS Audit
+5
 Corrected
+1
 In-Process
+3
 Past Due
+1
 Grand Total
+7
 The Audit KPM aligns with strategic goals by integrating risk management into daily operations and governance, ensuring audit recommendations are resolved on time to strengthen accountability and
 agency performance across all operations. The metric provides a clear point-in-time snapshot of audit accountability. Because the source data is openly available and the percentage is easy to
 calculate, it works well for both leadership and public reporting.

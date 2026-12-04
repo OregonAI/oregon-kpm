@@ -4,11 +4,16 @@ Reporting Year 2018
 Published: 10/1/2018 12:10:18 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -60,6 +65,7 @@ not available in a timely manner to reassess compliance and an assumption of non
 detected were transaction oriented and could not be reproduced in the given period. Therefore being impossible to achieve compliance.
 In response, the Agency modified the administration of the compliance review in 2015 to both clarify the process for participants and eliminate questions that could be not corrected if found
 noncompliant.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -94,6 +100,7 @@ provides direction throughout the investigation as well as conducts a preliminar
 case management process.
 Further, the Agency has experienced limited vacancy in the Regulations division and has recruited new employees with extensive experience and education in investigative best practices and
 financial accounting. The retention of experienced investigators has been a key component in the Agency’s ability to continue to meet this measure.
+actual target
 KPM #3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the
 Office of Administrative Hearings.
@@ -125,6 +132,7 @@ Factors Affecting Results
 The settlement process is an important in resolving disciplinary actions. This step provides the respondent with the opportunity to meet with the Regulations Manager after the completion of each
 investigation. This allows all parties to better understand each other, thus improving the number of cases settled without an administrative hearing. However, some respondents decline a settlement
 agreement because they prefer to present their position in a formal administrative hearing.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -161,6 +169,7 @@ education nor the examination.
 With the approval of the Legislature, in FY 2018, the Agency began sending the survey to licensees within one month of obtaining their license. The change in the timing between the exam and
 response to the survey has increased the performance of this measure from 64% at its low to 75%, in the most recent reporting period. New licensees are now reacting to the question more
 precisely with recent reflection on the examination process.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -252,6 +261,7 @@ Target
 85%
 85%
 How Are We Doing
+actual target
 The Agency meets or exceeds all customer service targets.
 Factors Affecting Results
 The Agency strives to provide “live-answer” phone support and “real-time” email response during business hours. The Agency transitioned to the statewide IBM telephone system in June 2016.

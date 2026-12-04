@@ -4,11 +4,17 @@ Reporting Year 2018
 Published: 10/9/2018 11:13:29 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percent of inspected pharmacies that are in compliance annually. -
+2
 Percent of audited pharmacists who complete continuing education on time. -
+3
 Percent of pharmacies inspected annually. -
+4
 Average number of days to complete an investigation from complaint to board presentation. -
+5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy, Helpfulness, Expertise, and Availability of Information.
+6
 Board Best Practices
 - Percent of total best practices met by the Board.
 Performance Summary
@@ -60,6 +66,7 @@ notification is reviewed by the Board to determine if disciplinary action is nec
 days to correct deficiencies and report back to the Board.  When a Notification of Non-Compliance is issued, a pharmacy must address deficiencies immediately and respond within 15 days.  The
 Board will determine what if any level of discipline is associated with the violations.
 Factors Affecting Results
+actual target
 Compliance through Education is the Board's priority and Inspectors utilize the inspection to help educate pharmacists, staff and PICs during the inspection process.  A pharmacy may pass
 inspection with or without notes.   If notes are recieved, the Inspector identified areas of improvement or minor deficiencies to be addressed without additional Board follow up.  Pharmacies that
 receive "passed with notes" usually show improvement in subsequent years.  When deficiencies are identified, outlets are advised what needs to be corrected.   The Self Inspection Form cites to the
@@ -99,6 +106,7 @@ Due to the biennial renewal, the audit results found that 50 individuals failed 
 Pharmacy Jurisprudence Examination) exam or accept Board discipline.  It is a pharmacists responsibility to complete 30 hours of CE during each two-year period and respond to an audit when
 selected within the response time-frame.   Pharmacists continue to maintain the same level of passing rate for the CE audit between 95-97%.
 We will continue to communicate with licensees regarding their CE requirements.
+actual target
 KPM #3
 Percent of pharmacies inspected annually. -
 Data Collection Period: Feb 01
@@ -130,6 +138,7 @@ Factors Affecting Results
 With a fully staffed Compliance Department, we have been able to maintain successful inspection completion of all retail and institutional pharmacies located in Oregon.   The need to expand
 inspections such as to manufacturers, wholesalers, community health clinics and supervising dispensing practitioner outlets and drug rooms continues to grow.   Staff have identified a schedule to
 incorporate other outlet categories in the coming years.
+actual target
 KPM #4
 Average number of days to complete an investigation from complaint to board presentation. -
 Data Collection Period: Jan 01
@@ -143,7 +152,17 @@ Report Year
 2018
 Number of days to process complete investigation from complaint to Board presentation.
 Actual
+97
+107
+98
+93
+106
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The total number of investigations/inspections that resulted in cases from January 1, 2017 through December 1, 2017 was 566.  This includes Board initiated cases, cases initiated because of
 inspection deficiencies or notifications of non-compliance, license application cases etc.  Drug diversion, theft, fraud and impairment cases always take priority for the public's safety and may cause
@@ -153,6 +172,7 @@ Of the Board's five full-time equivalent (FTE) pharmacists that conduct pharmacy
 regular day to day activies, as well as take/respond to compliance related phone calls.   The fifth position is primarily dedicated to conducting inspections.   The number of cases from year to year
 has generally increased over the last ten years without additional staffing.   As of October 2018, we have 661 cases and anticipate over 800 before the year's end.   The time to complete
 investigations is likely to rise without additional staffing.
+actual target
 KPM #5
 CUSTOMER SERVICE - Percent of Customers Rating Their Satisfaction With the Agency’s Customer Service as “Good” or “Excellent” : Overall Customer Service, Timeliness, Accuracy,
 Helpfulness, Expertise, and Availability of Information.
@@ -243,6 +263,7 @@ Target
 85%
 90%
 How Are We Doing
+actual target
 We emailed a link to the SurveyMonkey Customer Service Survey to Board customers that obtained a new license between the dates of January 1, 2017 and December 31, 2017.   We emailed the
 survey link to 2995 new licensees.  47 email addresses came back to us as undeliverable.  Of the 2948 remaining licensees that provided valid email addresses, 578 individuals responded to the
 surveys.   This represents an overall response rate of 20%.  This is a 1.05% decrease from the 2016 overall response rate.  Customer services continues to be a high priority for staff.
@@ -286,3 +307,4 @@ Each year, our Board reviews the Best Practices Self Assessment criteria and sco
 looking at ways to do things better and more efficiently.
 Factors Affecting Results
 The Board Members and Officers are very active.   They are committed to excellence and ensuring the Board and agency are effectively through the work of the Executive Director and staff.
+actual target

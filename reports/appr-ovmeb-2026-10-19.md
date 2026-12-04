@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OVMEB_2026-10-19.pdf
 source_filename: APPR_OVMEB_2026-10-19.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: c43f527ddca57b3e1931bfd13c2197f0a76e0d00d78082849164892d29027d52
+source_sha256: a42de5968f157e851b8cc7756a47f0fee8a11bcf203b470e1a7b256bc9e5c726
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,17 @@ Reporting Year 2026
 Published: 10/19/2026 4:53:18 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Public Protection
 - Average time from receipt of a new complaint to completion of the investigation.
+2
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent.
+3
 Best Practices - Percent of best practices met by the Board.
+4
 Facility Inspections - Percent of registered veterinary facilities inspected within three years of last inspection.
+5
 License Processing - The average number of business days to process a license once a complete application is received.
 Performance Summary
 Green
@@ -98,7 +103,17 @@ Report Year
 2026
 Average Time from Receipt of a New Complaint to Completion of Investigation
 Actual
+264
+269
+236
+235
+182
 Target
+180
+180
+180
+180
+200
 How Are We Doing
 OVMEB continues to make steady progress in reducing investigation timelines, reflecting several years of sustained effort to eliminate a longstanding backlog. Beginning in late 2023, investigators
 worked through a large volume of aged cases stemming from the surge in complaints received between 2020 and 2021. Complaint volume during those years nearly doubled compared to historical
@@ -554,7 +569,9 @@ Report Year
 2026
 Percentage of licenses issued within 5 days once a complete application is received.
 Actual
+5
 Target
+7
 How Are We Doing
 In 2026, the Board continues to perform strongly in this area. Licensing remains one of our highest
 ‑

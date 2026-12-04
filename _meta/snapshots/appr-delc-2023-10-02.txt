@@ -4,15 +4,22 @@ Reporting Year 2023
 Published: 10/2/2023 4:02:29 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Protecting the Health and Safety of Children in Care
 - Percentage of citations for a serious valid finding that received a timely follow-up visit to confirm compliance
+2
 Access to Early Care and Education: Infants & Toddlers - Percentage of infants/toddlers (birth – 2 years) with access to a regulated child care slot
+3
 Access to Early Care and Education: Preschool Age
 - Percentage of preschool age children (3-4 years) with access to a regulated child care slot. Regulated child care slots include Centers, Certified Family, and Registered Family Providers
+4
 Early Learning Workforce Retention (all) - Percentage of early learning providers who have remained in the workforce
+5
 Early Learning Workforce Retention (by race and ethnicity) - Percentage of early learning providers who have remained in the workforce disaggregated by race and ethnicity
+6
 Timely Central Background Registry (CBR) Approvals
 - Percentage of Central Background Registry (CBR) applications conditionally or fully approved in four weeks or less
+7
 Customer Satisfaction - Percent of customers rating their satisfaction with the DELC customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -49,6 +56,7 @@ The percentage of citations for serious valid findings that received timely foll
 Factors Affecting Results
 Regional Managers review the Serious Valid Compliance Verification report monthly in 1:1 meetings with their team members. The Child Care Licensing Division (formerly known as the Office of Child
 Care) has built in a quality check that includes Senior Licensors verifying that licensors have checked the "serious" box and assigned themselves a compliance verification visit in our database.
+actual target
 KPM #2
 Access to Early Care and Education: Infants & Toddlers - Percentage of infants/toddlers (birth – 2 years) with access to a regulated child care slot
 Data Collection Period: Jan 01
@@ -77,6 +85,7 @@ of slots.
 In addition, the number of publicly funded slots is likely underestimated. Local entities such as school districts or counties sometimes use their own public funds to deliver child care services, but that
 information was not in the available data and so those slots could have been missed. Head Start Child Care Partnerships use federal dollars to fund child care slots within community facilities, but
 those community facilities may not have been identified in the dataset. Also, families receiving Relief Nursery services often participate in a publicly funded early learning program, but a reliable
+actual target
 number of those who participated in these programs was not available.
 KPM #3
 Access to Early Care and Education: Preschool Age
@@ -107,6 +116,7 @@ Public slots included in this report do not capture all public investments in ch
 of slots.
 In addition, the number of publicly funded slots is likely underestimated. Local entities such as school districts or counties sometimes use their own public funds to deliver child care services, but that
 information was not in the available data and so those slots could have been missed. Head Start Child Care Partnerships use federal dollars to fund child care slots within community facilities, but
+actual target
 those community facilities may not have been identified in the dataset. Also, families receiving Relief Nursery services often participate in a publicly funded early learning program, but a reliable
 number of those who participated in these programs was not available.
 KPM #4
@@ -132,6 +142,7 @@ professional learning registry for the child care workforce. By matching data fo
 workforce. “Remained in the workforce” is anyone in the 2019 workforce who continued into the 2020 workforce. Unlike previous years, the 2020 workforce is anyone who worked in the first three
 months of 2020 (Jan-March 15, 2020). [Because child care was closed during the start of the pandemic and an emergency licensing structure was used, hire/position dates weren’t updated in the
 system in a consistent way to have confidence to know who was truly working in the later part of 2020].
+actual target
 KPM #5
 Early Learning Workforce Retention (by race and ethnicity) - Percentage of early learning providers who have remained in the workforce disaggregated by race and ethnicity
 Data Collection Period: Jan 01
@@ -169,6 +180,7 @@ Target
 Multiracial
 Actual
 76.690%
+actual target
 Target
 e. Early Learning Workforce Retention (by race and ethnicity)
 Actual
@@ -218,6 +230,7 @@ For 2022, 61.41% of CBR applications were approved in four weeks or less.
 For 2023, year-to-date (as of 9/25/2023), 67.73% of CBR applications have been approved in four weeks or less.
 Final progress for 2023 will be reported in the following year's APPR.
 Factors Affecting Results
+actual target
 KPM #7
 Customer Satisfaction - Percent of customers rating their satisfaction with the DELC customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise, and availability of information.
@@ -248,5 +261,6 @@ g. Accuracy
 Actual
 Target
 How Are We Doing
+actual target
 No data to report for the current year because this is a newly adopted measure. Progress will be reported in the following year's APPR.
 Factors Affecting Results

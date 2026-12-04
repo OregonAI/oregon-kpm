@@ -24,13 +24,16 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOGAMI_09_26_2017.pd
 source_filename: APPR_DOGAMI_09_26_2017.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 6289276bbe69d5254191b865c8410a763aa789d123238ca217c86c849b2296ff
+source_sha256: ecf9ab0eb2d0397306d2f9e3c51f2f604088971b5e78f8c6be3cdfeb19755fce
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
 conversion_notes: no text layer in the source PDF; text recovered by OCR. Two independent engines (tesseract
   (ocrmypdf) + paddleocr PP-OCRv6) agree on 94% of the word sequence and 85% of the 312 figures, 98% dictionary-recognizable;
-  NOT human-verified — treat every number as unchecked against the source
+  the agreement and dictionary rates above were measured on the text as ingested before oregon-kpm#94
+  restored lines an earlier filter had dropped, when it held 312 figures; the text now holds 320 figures
+  and the 8 restored ones were NOT checked by a second engine; NOT human-verified — treat every number
+  as unchecked against the source
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -75,6 +78,7 @@ DETAILED GEOLOGIC MAP COMFLETION- Percent of Oregon where geologic data in the f
 PERCENT OF MNE SITES INSPECTED BIENNALLY - Percent of permitted mine sites inspected biennially.
 CUSTOVER SERVICE- Percent of custorrers rating their satisfaction with the agency's customer service as "good" or "excellent": overall custorrer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 GOVERNANCE- Percent of yes responses by Governing Board members to the set of best practices.
+4
 @ red
 ll green
 ™ yellow
@@ -100,6 +104,7 @@ This new KPM was legislatively approved during the 2017 Legislative Session. The
 agency plans to provide an interim report prior to December 30, 2017 with quarterly data for the time period July 1, 2017 through September 30, 2017.
 Data: Population in Urban Growth Boundaries (UGBs) that have received hazard risk assessments; divided by 2010 population census of UGBs; multiplied by the proportion of hazards with
 completed assessments.
+Factors Affecting Results
 The completion of hazard risk assessments is dependent on funding through local, state, and federal resources.
 KPM #2 DETAILED GEOLOGIC MAP COMPLETION - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
 Data Collection Period: Jul 01 - Jul 01
@@ -116,10 +121,12 @@ How Are We Doing
 This new KPM was legislatively approved during the 2017 Legislative Session. The agency will gather data from July 1, 2017 through June 30, 2018 and provide an updated report in September
 2018. The agency plans to provide an interim report prior to December 30, 2017 with quarterly data for the time period July 1, 2017 through September 30, 2017.
 Data: Total square miles in Oregon's Nominal Inhabited Area (NIA) with high resolution geologic maps; divided by total square miles of NIAs.
+Factors Affecting Results
 Compiling geologic data in the form of high resolution maps is dependent on funding from local, state, and federal resources.
 -KPM #3 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01 - Jul 01
 * Upward Trend = positive result
+7
 ie) 0 0 () 0 Year
 T T T T 1
 13 14 15 16 17
@@ -133,6 +140,7 @@ This new KPM was legislatively approved during the 2017 Legislative Session. The
 ly data for the time period July 1, 2017 through September 30, 2017.
 2018. The agency plans to provide an interim report prior to December 30, 2017 with quarter!
 Data: Total square miles in Oregon wih lidar data; divided by the total square miles in Oregon.
+Factors Affecting Results
 Obtaining lidar data is dependent on funding from local, state, and federal resources.
 /KPM #4 PERCENT OF MINE SITES INSPECTED BIENNIALLY - Percent of permitted mine sites inspected biennially.
 Data Collection Period: Jul 01 - Jul 01
@@ -148,6 +156,7 @@ How Are We Doing
 This new KPM was legislatively approved during the 2017 Legislative Session. The agency will gather data from July 1, 2017 through June 30, 2018 and provide an updated report in September
 2018. The agency plans to provide an interim report prior to December 30, 2017 with quarterly data for the time period July 1, 2017 through September 30, 2017.
 Data: On an annual basis, July 1 through June 30, determine one-half of the total number of permitted sites and compare to the total number of sites inspected.
+Factors Affecting Results
 Completing site inspections is dependent on funding and staffing resources.
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -161,8 +170,10 @@ a a 74 E
 70-4
 60 4
 50-4
+404
 30 4
 20 4
+104
 i!) i) 0 19} ar
 1314 15 16 17 13 14 15 16 17 13 14 15 16 17 13 14 15 16 17 13 14 15 16 17 13 14 15 16 17
 actual i target
@@ -185,12 +196,17 @@ How Are We Doing
 The agency's customer service performance declined in all areas except “availability of information". Survey responses in the past were limited in number (approximately 20 responses) and
 targeted very limited venues. For the first time in FY 2017, the Agency promoted the survey through an email blast to recent project partners, the Agency list-serv, and with a feature on Agency
 websites. The number of responses nearly doubled from 22 responses to 40 responses.
+Factors Affecting Results
 In prior years, the majority of survey responses were gathered following meetings with geoscience stakeholders. With the new collection method used in 2017, the Agency believes that it received
 responses from a more diverse group of stakeholders which impacted the survey results.
 ‘KPM #6 GOVERNANCE - Percent of yes responses by Governing Board members to the set of best practices.
 Data Collection Period: Jul 01 - Jul 01
 * Upward Trend = positive result
+110
 ‘on
+90
+80
+70
 60-
 50 -
 40-4
@@ -209,5 +225,6 @@ appropriately involved in policy-making decisions; 7) The agency's policy option
 periodically reviews key financial information and audit findings; 10) The board is appropriately accounting for resources; 11) The agency adheres to accounting rules and other relevant financial
 controls; 12) The board members act in accordance with their roles as public representatives; 13) The board coordinates with others where responsibilities and interests overlap; 14) The board
 members identify and attend appropriate training sessions; 15) The board reviews its management practices to ensure best practices are utilized.
+Factors Affecting Results
 The board and agency have worked diligently to formalize standard operating policies and procedures in administration, finance, human resources and information technology. In addition the
 board completed the Director's Performance Evaluation in 2017.

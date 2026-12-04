@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/2018_APPR_OMD.pdf
 source_filename: 2018_APPR_OMD.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 201370683169cf1bb00b50c8f6f0c0ddd734c376ff0886af0a68855e4d76b7ec
+source_sha256: dd582812861961acc1b7a02fde58ebcad0daa2a039b4b3129b4ef02f83e72650
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,22 +63,31 @@ Reporting Year 2018
 Published: 9/26/2018 11:35:10 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RECRUITING
 - Percent of soldiers and airmen recruited vs. recruiting goal.
+2
 ARMORY CONDITION
 - Percent of statewide armories in adequate or better condition.
+3
 REVENUE GENERATION
 - Percent of available armory time rented.
+4
 EQUIPMENT AVAILABILITY
 - Percent of equipment on hand in Oregon vs. equipment authorized.
+5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
+6
 REINTEGRATION
 - Percent of members successfully referred for reintegration services.
+7
 DOMESTIC PREPAREDNESS PLANS
 - Percentage of counties with National Incident Management System (NIMS) compliant Emergency Operations Plans (EOPS).
+8
 HAZARD MITIGATION PLANS
 - Percentage of state population covered by a FEMA approved local hazard mitigation plan.
+9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -136,6 +145,7 @@ families, delegation of parental powers by parents serving in active military se
 federal taxable income for two years.  Federally funded recruitment and retention bonuses coupled with programs to reward Guard members who sponsor new enlistees, hiring additional recruiters
 and new marketing initiatives have all contributed to successful recruiting efforts.  In the 2009-11 biennium, State lawmakers provided a $500,000 supplemental contribution to the Emergency
 Financial Assistance Fund created during the 2005-07 biennium.  During the February 2018 Legislative Session, HB 4035 appropriated $2,500,000 in scholarship funding for qualified Oregon Army
+actual target
 and Air National Guard members to obtain an associates degree or bachelor's from a community college or public university. This is expected to positively influence recruiting figures in subsequent
 reporting years.
 KPM #2
@@ -178,6 +188,7 @@ $135 million at State fiscal year end 2018.  The maintenance and readiness of Or
 2013-15 biennia resulted in the loss of operational funding and mantenance staff positions.  The loss of funding coupled with loss of maintenance staff positions and increases in utility costs has
 resulted in a significant increase in the deferred maintenance backlog.  State funding match becomes particularly critical when viewed through the lens of political and economic turbulence at the
 federal level.  This turbulence manifests itself in government shutdowns, continuing resolutions and budgetary sequestration.
+actual target
 KPM #3
 REVENUE GENERATION
 - Percent of available armory time rented.
@@ -219,6 +230,7 @@ due to several reasons.  Budget reductions and  corresponding staff cuts incurre
 Because of reduced staff in our facilities, we miss out on rental opportunities when customers come in and no one is on site to greet them. The absence of staff marketing the armories statewide, no
 advertising budget and event overhead (labor & utilities) puts the rental program at a competitive disadvantage.  Rising energy costs also impact availability of limited operations & maintenance
 funds.  Rental revenues are programmed to partially offset energy costs.  Another factor which has significantly constrained the ability to generate rental revenue is the closure of some armories to
+actual target
 rental events due to lead dust contamination from indoor firing ranges.  Remediation efforts are underway but several facilities in key markets are not currently generating any revenue.  Two
 armories that were closed for rental activities have since re-opened in late FY 2017, Lane County Armed Forces Reserve Center in Springfield and Anderson Readiness Center in Salem.  Forest
 Grove was formerly a significant revenue producer before its closure.  After lead remediation testing was completed, a clearance letter was provided for building re-occupancy relating to lead
@@ -269,6 +281,7 @@ Guard.  Hundreds of soldiers and dozens of equipment items were utilized to effe
 the December storms, much of the equipment needed repair and refurbishment before it could be placed back into active service.  Also, changes in unit force structure directly affect the availability
 of equipment.  For example, the acquisition of a Stryker Brigade brought in multi-wheeled armored combat vehicles that do not serve a state emergency function.  Another factor affecting equipment
 availablity levels are deployments of Oregon National Guard units and equipment although the tempo of deployment has trended downward in recent years.
+actual target
 KPM #5
 YOUTH CHALLENGE
 - Percent of youth who complete the academic phase of the program with a GED, high school diploma, or credit recovery at graduation
@@ -311,6 +324,7 @@ from 133 different high schools throughout the state with a GPA of 1.34 when ent
 General Education Diploma (GED), or Oregon certified high school credits to take back to their communities to re
 enroll in high school. The Youth Challenge program is certified by the Oregon
 Department of Education and is accredited by the Northwest Accreditation Commission. The work skills portion of the program involves training in conjunction with public works and community
+actual target
 service projects such as: the American Red Cross, Equine Research, Habitat for Humanity, Humane Society of Oregon, Oregon Hunters Association, Oregon State Parks & Recreation Department
 and Special Olympics Oregon.  In 2017, students provided 23,484 hours of volunteer community service. At minimum wage of $10.25 per hour this equates to $240,711 of benefit to these agencies
 and organizations.
@@ -328,7 +342,17 @@ Report Year
 2018
 Percent of members successfully referred for reintegration services.
 Actual
+100
+100
+100
+100
+100
 Target
+98
+98
+98
+98
+98
 How Are We Doing
 The Service Member Family Support Program (SMFS) has successfully referred or provided reintegration services to 100% of Oregon National Guard (ORNG) service members returning from
 deployment since federal fiscal year 2009. This has been accomplished by providing Yellow Ribbon Reintegration Program training, conducting seminars and workshops during unit training
@@ -345,6 +369,7 @@ miles east of the Willamette Valley population centers; and Travis Air Force Bas
 Oregon limits resources available to service members and their families who then seek assistance from the SMFS to avoid the expense and long travel to active duty installations in neighboring
 states. Federal fund reductions will reduce support available to service members and their families in Oregon. The large geographic dispersion of service members and their families in Oregon
 creates challenges in providing support to individuals living in rural areas.  The most critical factor affecting the Service Member and Family Support TSS/EEC is the projected federal budget
+actual target
 reduction.  The program's approximately $1.2 million federal fiscal year budget is funded 100% by the National Guard Bureau with $0 dollars by the State of Oregon.  The reliance upon federal
 funding of the Beyond The Yellow Ribbon Program is currently set to end with Federal Fiscal Year 2018.  Due to the previous non-execution of a federal service contract, we do not have long-term
 secure funding projected past 30 September 2018 and the TSS/EEC program will be lost entirely.  An investment in State funding would provide a secure basis for the critical continuation of a viable
@@ -391,6 +416,7 @@ Security Grant funding in future years. This grant is the primary funding source
 fall behind in the ongoing development and maintenance of these plans.  The importance of continued support for OEM to increase staff to assist county governments with ongoing requirements
 associated with Emergency Operations and Preparedness planning is difficult to overstate. OEM has submitted several policy option packages in the 2019-21 Agency Requested Budget that if
 approved will significantly contribute to emergency planning for county governments.
+actual target
 KPM #8
 HAZARD MITIGATION PLANS
 - Percentage of state population covered by a FEMA approved local hazard mitigation plan.
@@ -432,6 +458,7 @@ approval of hazard mitigation plans for all cities within Clackamas, Jackson and
 increase of total Oregon population covered from 2018 to 2019.  This increase would result in actual percentage exceeding the 90% target by 1%.  OEM will prospectively emphasize notifying local
 governments further in advance of the date their plans lose FEMA approved status. Past practice has been to provide a one year notice. An 18-month or 24-month advance notice should help
 prompt local governments to begin the process earlier.
+actual target
 KPM #9
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with Military Department customer service as "good" or "excellent": overall customer service, timeliness,
@@ -523,6 +550,7 @@ Target
 75%
 75%
 How Are We Doing
+actual target
 2018 APPR Customer Satisfaction survey results indicated Expertise was the highest rated category with 75% of respondents rating it as good or excellent.  Each category trended downward from
 the prior year's report except for Availability of Information which remained unchanged at 68%.  There is a data population disparity due to very few respondents to the Oregon Military and Oregon
 National Guard segments of the survey. Oregon Office of Emergency Management (OEM) accounted for 90% of all survey responses. While other state and federal agencies do customer

@@ -7,6 +7,45 @@ Repo-curation dates only — official effective dates live in frontmatter.
 ## [Unreleased]
 
 ### Fixed
+- 2026-12-04 — oregon-kpm#94: the ingester no longer deletes source text from `## Full text`.
+  Cause: two filters in `src/ingest_kpm.py`. `is_page_number` dropped every line that was only
+  1-3 digits, wherever it sat (these reports are browser prints with no page numbers, so the
+  lines are table values, footnote markers and subscripts), and `page_furniture` dropped any
+  top/bottom line repeated on more than half the pages, which in a one-KPM-per-page report is
+  the report's own labels. Now only (1) a line that continues a page counter learned from the
+  document and (2) a repeated top/bottom line that is also print chrome (URL, printed date,
+  `KPM - View Report`) are removed. Re-measured on the PDFs (each
+  hash-verified against the manifest; the 84 reports added for #91 were re-fetched
+  sequentially with the ingester's own `fetch_pdf`, one try each, 84 of 84 matching the
+  manifest sha256): re-run on all 869 PDFs (the six OCR documents from their `.ocr.pdf`), the
+  old rules removed 29,790 lines from 866 documents; the new rules remove 55 lines from 3 documents (25 page numbers in
+  `dlcdappr2016-final`, 30 print headers in two). Re-derivation restored 29,735 lines in 865
+  of the 869 documents (0 lines lost; 4 unchanged), checked per document with whitespace
+  removed (old text is a subsequence of new): 22,150 bare 1-3 digit lines (854 documents; 2,369
+  of them in the 84 #91 reports, matching the issue), 5,792 chart-legend lines (629), 877
+  `Data Collection Period` labels (105), 579 `Factors Affecting Results` (83), 210 `How Are
+  We Doing` (31) and 127 other repeated content lines (14). The issue estimated about 758 of
+  869 documents; measured, it is 865. Added `python3 src/ingest_kpm.py --rederive [--pdf-dir
+  DIR]`, an offline re-read of stored PDFs that rewrites only each report's `## Full text`,
+  `source_sha256` and the anchor clause of `conversion_notes`, and never fetches, writes the
+  manifest or deletes a report. `build_series.py` now skips the restored legend line (it
+  opened phantom runs and orphaned Targets). `_meta/series.json`: rows 54,620 -> 54,606 (14
+  phantom duplicate rows gone, no actual or target changed), `rows_without_collection_period`
+  6,113 -> 85, measure keys 1,831 -> 1,658 (titles no longer swallow the period and trend
+  lines). Review follow-ups on the same change: `--rederive` now skips an OCR report whose
+  `.ocr.pdf` is not in the PDF folder (it used to fall back to the textless original and write
+  an empty `## Full text`) and refuses, writing nothing, any re-reading under 500 characters or
+  under 90% of the committed text (over all 869 reports new/old length is 1.0 to 1.36, so
+  nothing legitimate is near it). The six OCR reports' `conversion_notes` quoted figure counts
+  and agreement rates measured on the text as ingested before this fix; they now say so,
+  state how many figures the text holds now and that the restored ones were NOT checked by a
+  second engine (the rates themselves are unchanged: Paddle was not re-run, only page images
+  are cached; amended by `ocr_corroborate.restoration_notes` through `--rederive`). Known
+  limit of the page-counter rule, not fixed: a real value that is the first or last line of
+  a page, in counter shape, and continues a count shared by most pages, cannot be told from a
+  page number by position, and no coverage condition helps (it would fail open on documents
+  with an unnumbered cover). Measured on all 873 stored PDFs it occurs nowhere; the only
+  counter removals are the 25 numbers in `dlcdappr2016-final`.
 - 2026-12-04 — oregon-kpm#97 follow-up, a correction to the record only: no source,
   baseline or manifest entry changes. #97 described the five sources `DRIFT.md` lists as
   changed since 2026-11-01 (`APPR_DPSST_2017-09-30`, `APPR_ODOE_2025-09-29`,

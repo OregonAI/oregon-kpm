@@ -4,19 +4,25 @@ Reporting Year 2024
 Published: 12/20/2024 9:04:44 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon Public Employees Retirement Fund Net Performance - Historical 20-year Net Performance compared to target returns.
 2A
 Oregon Short-Term Fund Expenses - Biennial asset management fee charged against Oregon Short-Term Fund assets for Treasury operations compared to peer group.
 2B
 Oregon Short-Term Fund Performance - Annual performance of the Oregon Short-Term Fund compared to benchmark rates.
+3
 Local Government Participation in the Oregon Short-Term Fund - Annual change in the participation of local governments in the Oregon Short-Term Fund.
+4
 Tax-exempt general obligation bond interest rates. - Average interest rate on tax-exempt general obligation bonds issued as compared to targets.
+5
 Percentage of eligible Oregonians with a College Savings Account - The total number of 529 college savings accounts as a percentage of the total eligible population in Oregon compared to the national average.
 6A
 Unclaimed Property Disbursements - Percentage of total unclaimed property returned to owners and/or heirs compared to total amount received.
 6B
 Unclaimed Property Claim Response Time - Average number of days to respond to Unclaimed Property claims as compared to statutory maximum.
+7
 Adherence to Board Best Practices - Percent of total best practices met by the Oregon 529 Savings Board and Oregon Retirement Savings Board.
+8
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -346,7 +352,15 @@ Report Year
 2024
 Unclaimed Property Claims
 Actual
+360
+316
+192
+128
 Target
+120
+120
+120
+120
 How Are We Doing
 2024 APPR Treasury-Wide Note: Nine of Treasury’s ten KPMs were newly established in the 2021-23 biennium, and accordingly there are no historical actuals or targets for the KPM in
 the 2020 column.
@@ -414,48 +428,58 @@ actual target
  #
 Best Practice
 ORSB
+529
 Average
 Meets
+1
 The Board is updated on a regular basis
 4.7
 4.7
 4.7
 Yes
+2
 The Board's mission and high-level goals are current and applicable
 5.0
 4.7
 4.9
 Yes
+3
 The Board reviews the Quarterly Data Performance Report
 5.0
 4.7
 4.9
 Yes
+4
 The Board is informed of rule and policy-making activities
 4.5
 4.0
 4.3
 Yes
+5
 The Board is presented the plans' annual audit
 4.8
 4.7
 4.8
 Yes
+6
 The Board reviews key investment information
 5.0
 5.0
 5.0
 Yes
+7
 The Board members attend appropriate training sessions
 4.8
 4.3
 4.6
 Yes
+8
 The Board reviews best practices
 4.5
 4.7
 4.6
 Yes
+9
 Board meeting materials are available one week prior to the meeting
 4.7
 4.3

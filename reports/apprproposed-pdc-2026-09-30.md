@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_PDC_2026-09-
 source_filename: APPRProposed_PDC_2026-09-30.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 6d292422d4a1802a0016d03bd4fbdfa1712fa4b6a4fba351ebb9de84d07a69c0
+source_sha256: 29580aebd60d38cb9b7127c5981cd3db0b884b33fc2743def8071d2b40036cd7
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,20 +65,26 @@ Reporting Year 2026
 Published: 9/30/2026 4:46:28 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 APPELLATE CASE PROCESSING
 - Median number of days to file opening brief.
+2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+3
 BEST PRACTICES FOR BOARDS AND COMMISSIONS
 - Percentage of total best practices met by Commission.
+4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1]
 [1]
 Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are:
 criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases.
+5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-
 making capacity.[1]
 [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on
 Standards of Representation in Juvenile Dependency Cases (2014).
+6
 PROVISIONING OF PUBLIC DEFENSE
 - The percentage of financially eligible defendants/persons receiving a public defender.
 Proposal
@@ -132,7 +138,14 @@ Report Year
 2028
 Median Number of Days to File Opening Brief
 Actual
+205
+208
+223
 Target
+180
+180
+180
+180
 How Are We Doing
 The Appellate Division lost ground during the 2025-26 fiscal year in its effort to file opening briefs in 180 days or less in at least half of its cases. The median filing date climbed to 223 days, whereas
 the median filing date ranged between 210 and 205 during the last four fiscal years. The number of case referrals has modestly increased during that time while the number of attorneys in the Criminal
@@ -140,6 +153,7 @@ Appellate Section has not.
 Factors Affecting Results
 The ability to meet and exceed the goal correlates positively to the number of experienced attorneys and negatively to the number of cases and the complexity of cases referred. Attracting, training,
 and retaining competent attorneys affect progress toward the goal. The agency does not control the number or type of referred cases.
+actual target
 KPM #2
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -213,6 +227,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The survey asked 15 questions based on provider type.  The survey was sent via email to 2096 people, which included all active public defense attorneys, contract administrators, experts and
 vendors.  There were 353 responses for a 17% response rate.
 Of the 353 respondents, attorneys made up just over a third of the respondents.  Amongst the 122 attorneys, most (64%) spend most of their time as a contract attorney and 34% as an hourly
@@ -252,6 +267,7 @@ dynamics affecting Commission performance.
 Factors Affecting Results
 The Governance, Policy, Standards sub-committee has been discussing the Best Practices for Boards and Commission survey questions, along with making recommendations to the Commission for
 clarity and changes to some of the survey questions.  This was the first year the Commission received an annual summary of the work the Commission has been engaged with and completed.
+actual target
 KPM #4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law
 in which they provide public defense representation.[1]
@@ -283,6 +299,7 @@ distributed to 799 contract attorneys, with 99 or 12% of those attorneys respond
 Factors Affecting Results
 The criminal and juvenile capacity contracts require 12 CLE during the 2-year contract cycle.  This KPM is measured at 12 months, which has always caused confusion with our providers.  The CLE
 requirement is administered through the Oregon State Bar (OSB) which is 45 hours of CLE within 3 years.   This will be the last year OPDC reports on this KPM.
+actual target
 KPM #5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases
 which the attorney represents a parent or child with decision-making capacity.[1]
@@ -316,6 +333,7 @@ Factors Affecting Results
 This KPM relies entirely attorneys self-reporting their time in the “client time” category. Last year, OPDC identified many attorneys who were under reporting “client time”. The agency issued additional
 guidance on what constitutes “client time” and held a virtual meeting with providers in November 2025 to ensure “client time” was being accurately reported. Since November 2025, 24.8% of attorneys
 are meeting the KPM. OPDC will continue to engage on reporting during the biannual meetings with PCRP providers.
+actual target
 KPM #6
 PROVISIONING OF PUBLIC DEFENSE
 - The percentage of financially eligible defendants/persons receiving a public defender.
@@ -341,3 +359,4 @@ This is the first year for this KPM.  The data for this measurement is derived f
 ensure accurate reflection of this KPM.
 Factors Affecting Results
 The factors to determine this metric include defendants/persons in and out of custody, exclude warrants, first time unrepresented and unrepresented no more than 7calendar days.
+actual target

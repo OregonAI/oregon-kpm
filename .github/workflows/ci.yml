@@ -21,7 +21,10 @@ jobs:
       # can turn this gate red for a reason that has nothing to do with the corpus
       # (oregon-kpm#43 review). Kept in sync with requirements.txt by hand; both pin the
       # same two versions for the same reason.
-      - run: pip install pyyaml==6.0.2 pytest==9.1.1
+      # pypdf: the --rederive guard tests (oregon-kpm#94) build a real PDF with no text layer and
+      # read it with the real extractor, so they need the library the ingester uses. Same pin
+      # as the version those tests were written against.
+      - run: pip install pyyaml==6.0.2 pytest==9.1.1 pypdf==6.14.2
       - run: pytest tests/ -v
 
   frontmatter:

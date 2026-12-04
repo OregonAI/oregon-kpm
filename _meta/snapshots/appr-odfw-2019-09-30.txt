@@ -4,20 +4,28 @@ Reporting Year 2019
 Published: 9/30/2019 9:34:41 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Hunting License Purchases
 - Percent of the license buying population in Oregon with hunting licenses and/or tags
+2
 Angling License Purchases
 - Percent of the license buying population in Oregon with angling licenses and/or tags.
+3
 Wildlife Damage
 - Number of wildlife damage complaints addressed annually.
+4
 Oregon Species of Concern
 - Percent of fish species of concern (listed as threatened, endangered, or sensitive) being monitored
+5
 Oregon Species of Concern Percent of wildlife species of concern (listed as threatened, endangered, or sensitive) being monitored. -
+6
 Decreasing the Number of Unscreened Water Diversions
 - Number of unscreened priority water diversions.
+7
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent. Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent" for timeliness,
 accuracy, helpfulness, expertise and availability of information.
+8
 Boards and Commissions
 - Percent of total best practices met by the Department of Fish and Wildlife, State Fish and Wildlife Commission.
 Performance Summary
@@ -80,6 +88,7 @@ less habitat for wildlife, particularly lower elevation winter range, (5) increa
 including two old world louse species causing deer hair loss in western and more recently eastern
 Oregon.  Reduced opportunity due to fewer available animals also contributes to the social factors because limited number of hunting tags means some hunters are not able to hunt their
 accustomed areas each year which may reduce interest in the sport and affect family hunting.
+actual target
 KPM #2
 Angling License Purchases
 - Percent of the license buying population in Oregon with angling licenses and/or tags.
@@ -124,6 +133,7 @@ the vast majority of state population increases have been in urban rather than r
 (3) societal tastes and preferences changing in favor other forms of recreation, and (4) complexity of regulations required to provide diverse fishing opportunities
 compatible with wild fish conservation. In addition, in a national study of recreational fishing conducted for the American Sportfishing Association, survey respondents indicated that "not enough
 time", "takes time away from family", and "health/age" are the main reasons why fishing is no longer a top activity for them. Participation can also be affected by the quality and quantity of
+actual target
 fishing opportunities. A key driver is fish abundances, but there are many other factors, such as the weather and public access. Although certain fishery opportunities and success have been robust
 in recent years, participation has not increased apace.
 KPM #3
@@ -164,6 +174,7 @@ conflicts, such as changing from pastures and forestry to nurseries and vineyard
 years complaints of damage caused by deer and elk increase because animals move to agricultural lands, many of which are irrigated, (2) there is an increase in conflicts with bears reported during
 years when there are poor wild berry and acorn crops because the bear rely more on foods associated with humans, (3) years with distemper outbreaks result in increased raccoon and fox related
 complaints.
+actual target
 KPM #4
 Oregon Species of Concern
 - Percent of fish species of concern (listed as threatened, endangered, or sensitive) being monitored
@@ -201,6 +212,7 @@ years. The lists can be found at:
 http://www.dfw.state.or.us/wildlife/diversity/species/threatened_endangered_candidate_list.asp
 https://www.dfw.state.or.us/wildlife/diversity/species/docs/2017_Sensitive_Species_List.pdf
 Factors Affecting Results
+actual target
 The actual level and types of data collected, timeframe, context of threats and species status are factors related to prioritization of monitoring efforts. Given these factors, the actual level of
 monitoring and dedicated resources could increase without an increase or decrease in number of species monitored. In addition, when a species is removed from the list, which would be considered
 a positive development, that change can have the effect of lowering percentage of listed species being monitored. Four species that were monitored in 2017 were not monitored by ODFW in 2018
@@ -247,6 +259,7 @@ the extent of the effort can vary from year to year. ODFW does not control this 
 monitoring of these wildlife species of concern.
 These data are provided by agency personnel from their knowledge of monitoring on an ongoing basis. The lists of threatened and endangered species were updated in 2015 (removal of Gray
 Wolf) and the list of sensitive species was updated in 2016. The list of species of greatest conservation need identified in the Oregon Conservation Strategy were updated in 2016.
+actual target
 These lists can be found at:
 http://www.dfw.state.or.us/wildlife/diversity/species/threatened_endangered_species.asp
 http://www.dfw.state.or.us/wildlife/diversity/species/sensitive_species.asp
@@ -293,6 +306,7 @@ users with maintenance on fish screens installed through the ODFW Cost Share Pro
 installed increases, maintenance responsibility and costs also rise. Budget cuts to the Fish Screening and Passage Program has resulted in reduced staff both in headquarters and the field.
 Increasing costs to install and maintain fish screens along with reduced funds and staff will decrease the ability of this Program to maintain existing screening infrastructure and install new screens.
 Under the current funding trend, the annual number of screens ODFW is able to install and maintain will continue to decrease.
+actual target
 KPM #7
 Customer Service
 - Percent of customers rating their overall satisfaction with the agency above average or excellent. Percent of customers rating their satisfaction with the agency's
@@ -384,6 +398,7 @@ TBD
 93%
 93%
 How Are We Doing
+actual target
 ODFW sends out an online customer survey directly to customers each quarter. This survey measures satisfaction ratings of customers who purchased a license or permit during the previous three
 months. In calendar year 2018, a total of 5,208 customer survey responses were recorded, 93% of survey respondents ranked the overall quality of services as “good” or “excellent. For all six of the
 categories the percentage of customers that ranked customer service as “good” or “excellent” ranged between 85% and 93%. "Expertise" was the lowest ranking area, while “Accuracy” and
@@ -452,6 +467,7 @@ criteria for this best practice is, “Prior to the agency issuing its Annual Pe
 policy changes or new practices may be identified in that process”. This suggests that there may be an opportunity for the OFWC to facilitate a deeper review of their progress on best practices and
 any necessary changes.
 Factors Affecting Results
+actual target
 Many of the best practices are met by routine commission activities. Keeping on schedule for these activities will allow the Commission to continue to meet these practices.
 These results reflect the 2018 OFWC self-assessment. In 2019, four of the seven commission members were newly appointed, for this reason the 2019 APPR self-assessment survey will be
 deployed in January of 2020, so all members will have had time on the commission to provide an accurate self-assessment.

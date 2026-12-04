@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DCBS_2023.pdf
 source_filename: APPR_DCBS_2023.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b6c3e3671ca6f62e561cf33848709646a071f64e576605674ec336de32235771
+source_sha256: 6d6aa152149a38210757298709e8c23e1dc01de6dc68c2c008322a15c7eebddc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,24 +64,37 @@ Reporting Year 2023
 Published: 12/22/2023 2:51:18 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER RESPONSE TIME - Average elapsed time, in days, between a customer's initial contact with office and internal owner's communication of decision.
+2
 EFFECTIVE REGULATION - Percent of licensees receiving a satisfactory examination score.
+3
 OCCUPATIONAL INJURY AND ILLNESS INCIDENCE RATES - Number of occupational injury and illness cases per 100 full-time workers.
+4
 TIMELY WORKER BENEFITS
 - Percent of injured workers who receive timely benefits from insurers.
+5
 ACCURATE WORKER BENEFITS - Percent of injured workers who receive accurate benefits from insurers.
+6
 RE-EMPLOYMENT OF INJURED WORKERS - Difference in percentage from workers with disabling injuries from those without disabling injuries.
+8
 WORKERS' COMPENSATION COVERAGE
 - Number of claims against employers without workers' compensation coverage per 1,000 accepted disabling claims.
+9
 WORKERS' COMPENSATION INSURER PERFORMANCE
 - Percentage of workers' compensation insurers meeting standards for benefit delivery and reporting.
+10
 UPHELD WORKERS' COMPENSATION DECISIONS
 - Percent of Workers' Compensation Board decisions affirmed on appeal to the Judiciary.
+11
 PERMITS FOR MINOR CONSTRUCTION WORK
 - Number of building permits that can be used by contractors in multiple jurisdictions for minor construction work.
+12
 ON-TIME WORK - Percent of timelines for key department activities that are met.
+13
 E-TRANSACTIONS FOR CUSTOMERS
 - Percent of customer transactions completed electronically.
+14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
@@ -114,8 +127,14 @@ Actual
 27.90
 31.60
 30.80
+35
 38.90
 Target
+45
+45
+45
+45
+45
 How Are We Doing
 The Division of Financial Regulation’s consumer advocates respond to thousands of complaints each year from consumers who believe financial and insurance companies have treated them unfairly. In
 fiscal year 2023, the division communicated the results of its decision an average of 39 days after initial contact with the consumer.
@@ -125,6 +144,7 @@ the unit allows consumers to file complaints online and encourages the use of e-
 education efforts. As a result, complaints are often submitted to the Advocacy Unit earlier in the process, increasing the ease of resolution. Externally, changes in policies and procedures by financial
 and insurance companies can affect the number of complaints and the results. For example, an insurer might add a mechanism for consumers to appeal decisions, which would decrease the number
 of complaints the division receives because more cases would be settled between the consumer and the insurer.
+actual target
 KPM #2
 EFFECTIVE REGULATION - Percent of licensees receiving a satisfactory examination score.
 Data Collection Period: Jul 01
@@ -155,6 +175,7 @@ that 95 percent were operating at or above desirable levels of compliance or saf
 Factors Affecting Results
 The economy has a direct impact on the compliance or safety and soundness of our financial and insurance institutions. As economic conditions in the state evolve, the overall condition of our financial
 and insurance institutions may be expected to continue to change as well.
+actual target
 KPM #3
 OCCUPATIONAL INJURY AND ILLNESS INCIDENCE RATES - Number of occupational injury and illness cases per 100 full-time workers.
 Data Collection Period: Jan 01
@@ -175,6 +196,7 @@ Actual
 3.90
 Target
 4.10
+4
 3.90
 3.80
 3.70
@@ -187,6 +209,7 @@ the survey sample selection. For the survey, approximately 4,000 Oregon employer
 practices of Oregon employers and employees affect this measure. Also, economic factors, such as the relative number of new employees in the workforce or the availability of employer resources to
 invest in safety training and equipment can affect the injury and illness incidence rates. Based on specific OSHA reporting requirements, SOII data should be distinguished from the data collected from
 workers’ compensation claims submitted to the Department of Consumer and Business Services by insurers.
+actual target
 KPM #4
 TIMELY WORKER BENEFITS
 - Percent of injured workers who receive timely benefits from insurers.
@@ -220,6 +243,7 @@ payments or untimely payments during audits, we assess civil penalties for perfo
 insurer’s control can impact results as well, such when the employer delays notifying the insurer of an injury. When employers do not notify insurers in a timely fashion, this may lead to a late first
 benefit payment to the injured worker. To improve performance in this area, WCD continues to encourage insurers to educate their insured employers of the importance of notifying them of claims
 quickly to ensure workers receive their benefits on time.
+actual target
 KPM #5
 ACCURATE WORKER BENEFITS - Percent of injured workers who receive accurate benefits from insurers.
 Data Collection Period: Jul 01
@@ -251,6 +275,7 @@ The majority of factors that can impact results are within an insurer’s contro
 the Workers’ Compensation Division (WCD) assesses civil penalties against insurers that do not meet performance standards, provides training on accurate benefit calculation and payment
 requirements for individual insurers, and may conduct follow-up audits. Additionally, WCD provides tools, such as a Web-based benefit calculator, to help companies ensure their benefit payments are
 accurate. With the implementation of a risk-based audit methodology, what and who WCD audits within the fiscal year may vary and can influence the results from year-to-year.
+actual target
 KPM #6
 RE-EMPLOYMENT OF INJURED WORKERS - Difference in percentage from workers with disabling injuries from those without disabling injuries.
 Data Collection Period: Jul 01
@@ -282,6 +307,7 @@ Factors Affecting Results
 Changes in the Oregon economy or in business practices may affect this measure by reducing or increasing opportunities for job openings. Also, affecting results are changes in laws, rules, or
 department initiatives during the various times employees or employers trigger the use of return-to-work programs offered by the department. To see the effects department’s efforts, it is necessary to
 track injured workers’ employment over time. The data reported for fiscal year 2023 represents re-employment levels for workers who were injured in fiscal year 2020.
+actual target
 KPM #8
 WORKERS' COMPENSATION COVERAGE
 - Number of claims against employers without workers' compensation coverage per 1,000 accepted disabling claims.
@@ -296,11 +322,17 @@ Report Year
 2023
 Claims Against Employers w/o WC Coverage
 Actual
+2
 2.30
 1.50
 1.60
 2.20
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 The department continues to achieve a high level of compliance with workers’ compensation coverage laws, which protects both the employer and the employee in the event of a workplace injury. For
 fiscal year 2023, two out of every 1,000 accepted disabling injured worker claims were made against an employer without workers’ compensation coverage. This indicates that, on average, 99.8
@@ -311,6 +343,7 @@ noncomplying employer claims is so low. In the past three years, the department 
 noncomplying employers. Also, changes in the Workers’ Compensation Division (WCD) investigation processes or insurance coverage costs may affect results. Mandatory electronic reporting of
 workers’ compensation insurance policies, which became effective July 1, 2009, gives WCD additional information that helps improve compliance of employers to purchase workers’ compensation
 insurance coverage for Oregon workers.
+actual target
 KPM #9
 WORKERS' COMPENSATION INSURER PERFORMANCE
 - Percentage of workers' compensation insurers meeting standards for benefit delivery and reporting.
@@ -345,6 +378,7 @@ Factors Affecting Results
 This data is self-reported by the insurers which mean the results could be influenced by an individual insurer’s reporting. There is also the risk of incorrect reporting if not properly monitored. WCD
 verifies the accuracy of insurer reporting during the annual audit. Ongoing education, further clarification of standards, and focused auditing and enforcement should improve insurer compliance with
 requirements and use audit resources more efficiently over time.
+actual target
 KPM #10
 UPHELD WORKERS' COMPENSATION DECISIONS
 - Percent of Workers' Compensation Board decisions affirmed on appeal to the Judiciary.
@@ -378,6 +412,7 @@ Our goal is to achieve substantial justice by providing fair and impartial decis
 confirmed by the Senate, provides timely and impartial resolution of disputes arising under the workers' compensation law. Over the past year, the Board has reviewed and resolved approximately
 180 cases. That number does not include another 21 decisions regarding claim disputes arising under the Board’s Own Motion authority pursuant to ORS 656.278. A Board decision may be appealed
 to the Court of Appeals if one of the parties believes the decision is not supported by substantial evidence or is in error as a matter of law.
+actual target
 KPM #11
 PERMITS FOR MINOR CONSTRUCTION WORK
 - Number of building permits that can be used by contractors in multiple jurisdictions for minor construction work.
@@ -412,6 +447,7 @@ Construction activity has historically had a major impact on outcomes for this m
 recessions. Construction activity is currently high and still responding to the building shortage resulting from the last economic slump. The high volume of minor label usage currently charting is likely
 attributable to the current construction activity boom. Stakeholders are currently exploring the potential for expansion of the minor label program. Should the scope of work that can be done through
 minor labels be expanded, we would expect an increase.
+actual target
 KPM #12
 ON-TIME WORK - Percent of timelines for key department activities that are met.
 Data Collection Period: Jul 01
@@ -443,6 +479,7 @@ Factors Affecting Results
 Reaching our targets can be challenging because in many cases we hold ourselves to a higher standard than what is required by law. There are many factors the department evaluates as a result of this
 data, such as staffing levels and available resources; clarity of our processes and ease of customer compliance; and customer completeness and follow-through. Regardless of the contributing factor,
 we strive to perform at high levels and take action to constantly improve our performance.
+actual target
 KPM #13
 E-TRANSACTIONS FOR CUSTOMERS
 - Percent of customer transactions completed electronically.
@@ -477,6 +514,7 @@ The primary factor affecting results is customers' and businesses' willingness t
 services are available online, and preference for online vs. paper transactions affect the overall percent of transactions that are conducted electronically. When electronic systems are available, our
 customers tend to embrace them. We will continue to focus on making more services available electronically for business and consumers as funds are available to do so. With limited resources, we
 must balance the need to develop new electronic systems with other priorities, such as maintaining existing services.
+actual target
 KPM #14
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -568,6 +606,7 @@ Target
 95%
 90%
 How Are We Doing
+actual target
 The department’s overall rating of 97 percent in fiscal year 2023 is a strong performance, especially since many of our customers are entities we regulate, audit, or inspect. Our ongoing focus on
 customer satisfaction has resulted in high ratings that have consistently performed well compared to our target since measurement began in 2007. Three of the agency’s divisions provided data for the
 measure, based on surveys of their customers. Participating divisions were Oregon OSHA, Workers’ Compensation Division, and the Division of Finance Regulation. Data from each division are

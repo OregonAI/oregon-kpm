@@ -4,15 +4,23 @@ Reporting Year 2026
 Published: 9/29/2026 12:00:21 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Emergency Information Equity and Accessibility - Percentage of press releases are made available in the top 3 languages spoken in Oregon within 24 hours, Web Content Accessibility Guidelines (WCAG) Compliance score, and public briefings
 delivered with captioning and ASL interpreting.
+2
 Statewide Exercise Participation - Percentage of whole community partners with a role in the Comprehensive Emergency Management Plan (CEMP) in Oregon (public and private) that participate in an annual multidisciplinary/multijurisdictional exercise
 coordinated by ODEM.
+3
 State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency Management maturity model.
+4
 Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
+5
 Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
+6
 Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 Employee Engagement - Percentage of engaged or highly engaged employees per Gallup Q12.
+8
 Audit Accountability - Percentage of corrective actions completed within management’s target date.
 Performance Summary
 Green
@@ -50,6 +58,8 @@ Target
 How Are We Doing
 All press releases were made available in the top 5 languages spoken within 24 hours (100%), WCAG score exceeded benchmark by .4% (80.4%), and OEM delivered one public briefing with
 captioning and ASL interpretation provided (100%).
+Factors Affecting Results
+actual target
 KPM #2
 Statewide Exercise Participation - Percentage of whole community partners with a role in the Comprehensive Emergency Management Plan (CEMP) in Oregon (public and private) that
 participate in an annual multidisciplinary/multijurisdictional exercise coordinated by ODEM.
@@ -72,6 +82,8 @@ Target
 How Are We Doing
 The participation data collected by the OEM Exercise Program demonstrates strong participation from general State Government coordination structures (ESFs and RSFs); however, OEM is only
 seeing 32% of individual State Agencies and non-governmental CEMP listed agencies – a significant gap in supporting the State of Oregon to educate and test organizations on their expected roles.
+Factors Affecting Results
+actual target
 KPM #3
 State Response and Recovery Capabilities - Percentage of Emergency Support Function/State Recovery Function Lead Agencies advancing capabilities through the Oregon Emergency
 Management maturity model.
@@ -119,6 +131,8 @@ Initial and 20% were at Stage 2: Repeatable. In 2025, 70% of responding agencies
 No agencies reached Stage 3: Defined or higher in either year. Because participation doubled from 2024 to 2025, the year-over-year comparison should be interpreted directionally. Even so, the
 results suggest that while OEM now has a more representative picture of RSF capability, most RSFs remain in the early stages of development and broader participation has revealed additional
 foundational gaps.
+actual target
+Factors Affecting Results
 KPM #4
 Statewide 9-1-1 Reliability and Redundancy - Percent of 9-1-1 Jurisdictions that have compliant Jurisdiction Plans (as described in ORS 403.130) reviewed and approved by ODEM.
 Data Collection Period: Jul 01
@@ -141,7 +155,9 @@ Target
 90%
 How Are We Doing
 95% of reports received from all statewide jurisdictions.
+Factors Affecting Results
 Targeted outreach and education resulted in elevating from not meeting benchmark to exceeding benchmark for this reporting period.
+actual target
 KPM #5
 Maintaining Enhanced State Hazard Mitigation Plan Status - Percent of FEMA Region 10 annual Enhanced State Validation Summary review components rated as “On Target".
 Data Collection Period: Jul 01
@@ -161,6 +177,8 @@ Target
 0%
 How Are We Doing
 KPM proposed for deletion due to migration of enhanced status to new programmatic requirements which were determined to be unfeasible for OEM.
+Factors Affecting Results
+actual target
 KPM #6
 Customer Satisfaction - Percentage of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information.
@@ -239,8 +257,10 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 Performance for Q2 2026: 93% of all survey respondents rated OEM customer service availability of information as 'good' or 'excellent', compared to a target of 80%. OEM is currently evaluating
 process improvements to expand depth and breadth of survey respondents as well as ways to improve meaningful use of survey data.
+Factors Affecting Results
 KPM #7
 Employee Engagement - Percentage of engaged or highly engaged employees per Gallup Q12.
 Data Collection Period: Jul 01
@@ -262,6 +282,8 @@ Target
 How Are We Doing
 OEM experienced a significant increase in employee engagement in 2025 with 57% of employees highly engaged, and only 5% actively disengaged. The remaining 38% are in the “not engaged”
 category.
+Factors Affecting Results
+actual target
 KPM #8
 Audit Accountability - Percentage of corrective actions completed within management’s target date.
 Data Collection Period: Jul 01
@@ -282,3 +304,5 @@ Target
 75%
 How Are We Doing
 We are currently at 100% of all audit recommendations within their target date.
+Factors Affecting Results
+actual target

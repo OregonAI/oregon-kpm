@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OMB_2021_08_16%20FIN
 source_filename: APPR_OMB_2021_08_16 FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 43ac6a3e1020bb4fb4c28449bb119bb251563638e1d129f168da33f8fdaaf5ee
+source_sha256: ecb2f8de110b271e7a3a18e4f1f3844ca7d27e4918fea405ae5b8f384c8271fc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,19 +63,26 @@ Reporting Year 2021
 Published: 8/23/2021 11:09:40 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 LICENSE APPROPRIATELY
 - Percentage of Board-Issued license denials that were upheld upon appeal.
+2
 DISCIPLINE APPROPRIATELY
 - Percentage of disciplinary actions not overturned by appeal.
+4
 MONITOR LICENSEES WITH BOARD ORDERS AND CORRECTIVE ACTION AGREEMENTS
 - Percentage of licensees with Board Orders or Corrective Action Agreements who have a new complaint within 3 years.
+6
 RENEW LICENSES EFFICIENTLY
 - Average number of calendar days to process and mail a license renewal.
+7
 ASSESS CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating satisfaction with the agency's customer service as "good" or "excellent" for: overall customer service, timeliness, accuracy, helpfulness, expertise,
 information availability.
+8
 BOARD BEST PRACTICES
 - Percent of total best practices met by the Board.
+9
 LICENSE EFFICIENTLY
 - Average number of calendar days from receipt of completed license application to issuance of license.
 Performance Summary
@@ -133,13 +140,39 @@ Licenses Issued
 1,675
 1,785
 Final Orders Denying Licensure
+0
+0
+0
+2
+0
 License Denials Appealed
+0
+0
+0
+1
+0
 License Denials Upheld on Appeal
+0
+0
+0
+0
+1
 License Denials Overturned on Appeal
+0
+0
+0
+0
+0
 Appeals Pending at Close of Fiscal Year
+0
+0
+0
+1
+0
 This measure is associated with our strategic plan goal of improving access to quality care through efficiently managing licensure application and renewal processes.
 Factors Affecting Results
 The Board provides extensive due process to all applicants to ensure appropriate outcomes.  The target is set at 100% based on past history and the expectation that there will continue to be no
+actual target
 successful appeals of our licensure decisions.  The higher the percentage, the better we are doing at meeting this performance measure.
 When the measure was established and the target set to 100%, the agency did not consider that during most fiscal years there are few, if any, appeals and thus few, if any, appeals outcomes. This
 has frequently resulted in a calculated result of zero, which is not an indication that we missed the target, only that there is no data for that year. The KPM reporting tool does not allow entry of “not
@@ -183,12 +216,43 @@ Fiscal Year:
 2020
 2021
 Investigations Closed
+659
+745
+805
+743
+880
 Orders and Agreements Issued
+60
+55
+41
+79
+85
 Orders and Agreements Appealed
+0
+1
+0
+2
+1
 Orders and Agreements Upheld on Appeal
+0
+1
+0
+0
+0
 Orders and Agreements Overturned on Appeal
+0
+0
+1
+0
+0
 Appeals Pending at Close of Fiscal Year
+2
+2
+1
+3
+4
 The Board has had only two successful appeals of its disciplinary actions since 2008.  In fiscal year 2015, the Court of Appeals reversed a 2012 order due to what the court determined to be
+actual target
 insufficient notice; the Court did not evaluate the merits of the case.  In fiscal year 2019, the Court of Appeals reversed a 2014
 order, also due to insufficient notice; however, the Court found that part
 of the Notice was sufficient and remanded the case to the Board for further consideration.  Again, the Court did not evaluate the merits of the case.  The Board has changed the structure of its Notices
@@ -243,6 +307,7 @@ Factors Affecting Results
 There are relatively few licensees with Board orders or Corrective Action Agreements.  Thus, results are significantly impacted by one or two cases.  The lower the percentage, the better the Board is
 doing at remediating licensees.
 Based on legislative direction, the target was changed to 3 percent beginning in fiscal year 2020.
+actual target
 KPM #6
 RENEW LICENSES EFFICIENTLY
 - Average number of calendar days to process and mail a license renewal.
@@ -263,6 +328,11 @@ Actual
 5.36
 1.06
 Target
+15
+10
+10
+10
+10
 How Are We Doing
 This measure demonstrates our efficiency in renewing health care professionals' licenses.  We process renewal applications efficiently and consistently while also ensuring public safety by thoroughly
 evaluating each application.
@@ -276,6 +346,7 @@ While operating efficiently is our goal, rushing licensure renewal, and possibly
 essential to ensuring the licensee meets state requirements and will continue to practice safely.
 Since the launch of online license renewal in October 2009, the time to process a renewal significantly decreased until 2016.  During fiscal years 2016 through 2020, the agency experienced a high
 rate of staff turnover.  Despite the vacancies, we were able to exceed our target through streamlining of the licensing process and technological improvements.
+actual target
 KPM #7
 ASSESS CUSTOMER SATISFACTION WITH AGENCY SERVICES
 - Percent of customers rating satisfaction with the agency's customer service as "good" or "excellent" for: overall
@@ -367,6 +438,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 This measure demonstrates our customer's opinions on their level of satisfaction with the services we provide.  We manage a continuous survey process that utilizes SurveyMonkey, an Internet survey
 tool, and postcards.  All survey data collected, both electronically and through postcards, is 100% anonymous.
 The agency’s Management Council monitors the survey results on a continuous basis and we use the feedback from our customers to improve our systems and processes. Our success is
@@ -421,6 +493,7 @@ The Board has been able to meet the target since the measure was implemented in 
 Factors Affecting Results
 For consistency with the other health regulatory boards, the target changed to 100% beginning in fiscal year 2018.  However, it should be noted that if the Oregon Medical Board were to have a
 dissenting Board member, we would not meet this target.  The higher the percentage, the better the Board is doing at fulfilling governance best practices.
+actual target
 KPM #9
 LICENSE EFFICIENTLY
 - Average number of calendar days from receipt of completed license application to issuance of license.
@@ -441,6 +514,11 @@ Actual
 0.11
 0.08
 Target
+5
+1
+1
+3
+3
 How Are We Doing
 This measure demonstrates our efficiency in licensing health care professionals and the customer service we provide to the citizens of Oregon.  We process applications efficiently and consistently
 with public safety.  We perform careful background checks on all applicants for licensure.  The measure reflects the time to licensure within direct control of the agency - the number of days to license
@@ -452,3 +530,4 @@ While operating efficiency is our goal, rushing licensure for applicants, and po
 to making sure the applicant meets state requirements for providing medical care.
 The target of five days was established in 2009 based on the agency weekly license approval schedule.  The agency currently approves licenses more frequently.  The target changed to one day
 beginning with fiscal year 2018. Based on legislative direction, the target was changed to 3 days beginning in fiscal year 2020.
+actual target

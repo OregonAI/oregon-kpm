@@ -4,12 +4,16 @@ Reporting Year 2025
 Published: 9/30/2025 12:48:41 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLVE APPEALS
 - Percentage of appeals of land use decisions that are resolved within statutory deadlines or, if all parties agree, with no more than a 21-day extension of the statutory deadline.
+2
 TIMELY SETTLE RECORD
 - Percentage of record objections that are resolved within 60 days after the record objection is received by LUBA.
+4
 SUSTAINED ON APPEAL
 - Percentage of final opinions that are sustained on appeal.
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Performance Summary

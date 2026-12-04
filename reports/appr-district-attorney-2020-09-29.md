@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_District%20Attorney_
 source_filename: APPR_District Attorney_2020-09-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5c65247232ac983e0d72cc77daf94bf634a2f0d3b742decfb355b0f62ed7fd80
+source_sha256: 81f4f8af5cdd40785da6cb234947e27f11f2a3fcd10a9024bdc4945027fcb38e
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,10 +65,13 @@ Reporting Year 2020
 Published: 9/29/2020 1:29:08 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Child Support Collections
 - Percentage of current child support collected relative to total child support owed.
+2
 Services to Victims
 - Percentage of adult criminal cases where the named victim(s) are provided "prompt notice" of their rights as crime victims.
+3
 Early and Special Resolution Programs
 - Percentage of District Attorney offices resolving cases through early and special resolution, number of cases resolved.
 Performance Summary
@@ -121,6 +124,7 @@ effectiveness in collecting funds from non-custodial parents who have the abilit
 a factor.  Payments received even one day into the following month do not count as a current support payment in the month the payment was due.  Therefore, individuals on a 26 paycheck cycle
 (every other week) have months where the final payment on COA comes after the end of the month.  The individual may be current on support payments at the end of the year, but the collections on
 current will not reach 100%.
+actual target
 KPM #2
 Services to Victims
 - Percentage of adult criminal cases where the named victim(s) are provided "prompt notice" of their rights as crime victims.
@@ -160,6 +164,7 @@ incomplete or incorrect contact information for the victims; and 4) Logistical a
 out in the appropriate time period and those systems make tracking this measure much easier. Several other counties across the state have switched to automated, email based systems to increase
 their ability to track these notifications. Some counties still call or write each victim individually or provide the information to victims when they appear for Grand Jury.  Depending on the size and
 available technology of each county office, the ability to track this information can either be simple or onerous. This lack of uniformity impacts the net results.
+actual target
 KPM #3
 Early and Special Resolution Programs
 - Percentage of District Attorney offices resolving cases through early and special resolution, number of cases resolved.
@@ -197,3 +202,4 @@ Factors Affecting Results
 The two main factors that affect a greater result in this performance measure are the lack of participation by one or more of the necessary justice system participants and the lack of financial and/or
 staff support to expand these courts.  Available court/judge time is beginning to become a problem in some counties.  Finally, small counties have difficulty maintaining a caseload that justifies the cost
 and time necessary to operate a specialty court.
+actual target

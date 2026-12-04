@@ -4,13 +4,19 @@ Reporting Year 2021
 Published: 9/22/2021 2:44:30 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of statutory time limit used for preliminary reviews, investigations, staff opinions and Commission advisory opinions. -
+2
 Quality of investigations completed -
+3
 Training Program's Effectiveness -
+4
 Minimize Case Disposition Costs
 - Percentage of contested cases settled before hearing.
+5
 Customer Service
 - Percentage of customers rating their satisfaction with agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+6
 Governance Best Practices
 - Percent of total best practices met by the commission.
 Performance Summary
@@ -57,6 +63,7 @@ The data is reflected from calendar year 2020. Categories are as follows: Prelim
 Factors Affecting Results
 The increase in investigation time is due to an increase in cases that were suspended or had time waived due to ongoing criminal investigations or negotiations. The Agency was impacted by the
 COVID-19 pandemic but quickly adapted to the changing requirements.
+actual target
 KPM #2
 Quality of investigations completed -
 Data Collection Period: Jan 01
@@ -76,11 +83,17 @@ Actual
 4.98
 4.98
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 The review categories scored at Timeliness (5), Accessibility (5), Objectivity (5), and Organization (4.9), out of a maximum score of 5. The agency will continue to strive for a perfect score 5 of 5.
 Factors Affecting Results
 There was no turnover in 2020 for the investigator positions. The stability of these positions and the experience and quality of the personnel filling the positions has increased the overall quality of the
 work performed.
+actual target
 KPM #3
 Training Program's Effectiveness -
 Data Collection Period: Jan 01
@@ -112,6 +125,7 @@ a decrease of 66.29% of incorrect answers. This is a substantial increase in kno
 Factors Affecting Results
 There was turnover in the training program in 2020 as well as the impact of the COVID-19 pandemic. The trainers quickly adapted to the new virtual learning environment and continue to strive to
 improve this measure.
+actual target
 KPM #4
 Minimize Case Disposition Costs
 - Percentage of contested cases settled before hearing.
@@ -126,7 +140,17 @@ Report Year
 2021
 Percentage of Contested Cases Settled Before Hearing
 Actual
+100
+100
+100
+100
+99
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 There was one contested case in 2020 in which the Oregon Court of Appeals affirmed without opinion (AWOP) the administrative law judge's order. The agency continues to strive to settle 100% of its
 cases.
@@ -134,6 +158,7 @@ Factors Affecting Results
 Previously, the agency was required to pay the respondent’s attorney fees if the agency does not prevail in a contested case proceeding. The agency was unique in state government with that
 requirement. The risk of taking cases to contested case hearings was simply too high; therefore, the agency preferred to settle its cases. Legislation in 2019 changed this requirement, however, the
 agency continues to settle cases as a cost saving method.
+actual target
 KPM #5
 Customer Service
 - Percentage of customers rating their satisfaction with agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability
@@ -148,24 +173,84 @@ Report Year
 2021
 Overall
 Actual
+58
+82
 85.50
+92
+88
 Target
+95
+95
+95
+95
+95
 Accuracy
 Actual
+60
+77
+86
+96
+90
 Target
+85
+85
+85
+85
+85
 Timeliness
 Actual
+72
+82
+87
+95
+91
 Target
+90
+90
+90
+90
+90
 Helpfulness
 Actual
+67
+82
+84
+92
+87
 Target
+95
+95
+95
+95
+95
 Expertise
 Actual
+68
+80
+85
+92
+88
 Target
+90
+90
+90
+90
+90
 Availability of Information
 Actual
+68
+84
+84
+90
+90
 Target
+75
+75
+75
+80
+80
 How Are We Doing
+actual target
 The data includes 641 responses for 2020. There was a slight decrease in our overall measurements. Our overall satisfaction score was 88%. The agency continues to focus on our customer service
 by looking for improvements in each year. The office remained fully staffed during the COVID-19 pandemic to ensure all questions and concerns were handled in a timely and efficient manner.
 Factors Affecting Results
@@ -189,7 +274,17 @@ Report Year
 2021
 Best Practices
 Actual
+90
+100
+98
+99
+100
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The Commission staff collaborated with Commission members to draft four legislative concepts to be presented in the 2021 Legislative Session that will immediately impact and improve the
 effectiveness of the Commission. We continue to actively include and engage our Commissioners in ongoing projects and goals. The Commission members spoke highly of the staffing and leadership
@@ -198,3 +293,4 @@ Factors Affecting Results
 The Commission experienced some turnover in 2020. The Commission also successfully transitioned into a hybrid format which allowed for Commissioners to meet remotely and in-person and
 remain fully engaged. This newly implemented model will continue to be utilized as it has shown the ability to expand engagement throughout the state, including remote areas. The agency will
 continue to encourage Commissioner involvement in each of the listed best practices to ensure successful outcomes.
+actual target

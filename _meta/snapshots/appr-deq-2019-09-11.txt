@@ -4,26 +4,41 @@ Reporting Year 2019
 Published: 9/11/2019 12:52:37 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 AIR QUALITY DIESEL EMISSIONS - Quantity of diesel particulate emissions (in tons).
+2
 AIR QUALITY CONDITIONS
 - National Standards: Number of days when air is unhealthy for sensitive groups and all groups.
+3
 AIR QUALITY - AIR TOXICS
 - Air Toxics Trends in Larger and Smaller Communities
+4
 Permit Timeliness - Issuance of new permits
 - Percentage of new air quality permits that are issued within timeliness targets.
+5
 Permit Timeliness - Issuance of Permit Modifications
 - Percentage of air quality permit modifications issued within the target timeliness period.
+6
 Permit Timeliness - Current Permits
 - Percent of air quality permits that are current (not on administration extension)
+7
 PERMIT TIMELINESS - Percentage of individual wastewater discharge permits issued within 270 days.
+8
 UPDATED PERMITS - Percent of total wastewater permits that are current.
+9
 WATER QUALITY CONDITIONS
 - Percent of monitored stream sites with significantly increasing trends in water quality.
+10
 CLEANUP - Properties with known contamination cleaned up
+11
 MATERIALS MANAGEMENT - Waste generation
+12
 MATERIALS MANAGEMENT - Waste recovery
+13
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14
 ERT - Percent of local participants who rank DEQ involvement in Economic Revitalization Team process as good to excellent.
+15
 BOARDS AND COMMISSIONS - Percent of total best practices met by the Environmental Quality Commission.
 Performance Summary
 Green
@@ -53,18 +68,24 @@ Report Year
 Quantity of diesel particulate emissions (in tons)
 Actual
 2,271
+0
+0
 2,486
 No Data
 Target
 1,175
 1,175
+250
+250
 2,069
 How Are We Doing
 Diesel particulate matter is a known human carcinogen. Although there is a particular health risk for those exposed to diesel particulate in the workplace, about 92 percent of Oregon's population
 face an exposure health risk of some kind, based on the 2011 U.S. Environmental Protection Agency National Air Toxics Assessment, the most recent data available.
 The measure reflects the anticipated decline in diesel engine emissions over time attributable to following factors:
+1
 .
 The natural turnover of older, higher emitting trucks and equipment
+2
 .
 The early replacement and retrofitting of older diesel trucks and equipment that occur because of grants the agency distributes
 Diesel engine emissions in Oregon remain slightly above the target.  DEQ derives the data for this measure from an assessment of all air pollutants from all sources in the state that EPA
@@ -90,10 +111,30 @@ Report Year
 2019
 a. National Standards Number of days when air is unhealthy for sensitive groups
 Actual
+73
+144
+6
+191
+154
 Target
+20
+20
+20
+20
+20
 b. National Standards Number of days when air is unhealthy for all groups
 Actual
+11
+60
+1
+177
+166
 Target
+3
+3
+3
+3
+3
 How Are We Doing
 Note:
 Data presented for 2019 KPM represent conditions in calendar year 2018.
@@ -122,10 +163,30 @@ Report Year
 2019
 a. Air Toxics Trends in Large Communities
 Actual
+11
+14
+0
+11
+11
 Target
+12
+10
+9
+9
+9
 b. Air Toxics Trends in Smaller Communities
 Actual
+10
+10
+9
+10
+8
 Target
+8
+7
+7
+7
+7
 How Are We Doing
 Note:
 The 2019 data represent the conditions that occurred during calendar year 2018.

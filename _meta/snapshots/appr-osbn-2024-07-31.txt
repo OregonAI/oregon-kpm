@@ -4,13 +4,18 @@ Reporting Year 2024
 Published: 7/31/2024 4:26:52 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLUTION OF COMPLAINTS
 - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 TIMELY LICENSING - Percent of licensing applications processed within target.
+5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -60,6 +65,7 @@ During FY 24, the Investigations department faced several challenges, including 
 a lengthy delay in assigning cases and increased caseloads for the remaining investigators. We acknowledge the increased workload on our investigators and are taking steps to address this issue.
 To compound matters, the agency saw a change in the data system and a significant increase in licensee complaints. This surge in complaints has put additional strain on the department's resources
 and highlighted the need for more efficient processes. OSBN has also noted a longer timeline for receiving medical and HR records.
+actual target
 KPM #2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
@@ -92,6 +98,7 @@ Factors Affecting Results
 In its investigative and disciplinary process, the Board works to determine what factors lead to the violation of the Nurse Practice Act.  Disciplinary action is based on addressing those factors to the
 greatest extent possible.  Many situations can be resolved through additional education or monitored practice.  In other situations that are not suitable to remediation, the Board action is more punitive
 in nature as a deterrent to any such future violations.
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
@@ -183,6 +190,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The agency showed significant improvement in every element of this measure.  As our customer base is very large, at more than 100,000 people, 100 percent satisfaction may not be attainable.  We
 emailed a survey link to a random 25% of board customers that obtained a license between the dates of January 1, 2024, and June 30, 2024.  Out of 7,714 surveys sent, we received 701 responses
 for an overall response rate of 9%.
@@ -219,6 +227,7 @@ The agency met its target in FY24.  This measure demonstrates our efficiency in 
 Factors Affecting Results
 We strive to process applications efficiently and in keeping with our public safety standards.  It is the agency's goal to issue a license within five business days of receiving a complete application.  A
 complete application consists of a submitted paid application, background check results, and any other required documentation, such as transcripts.
+actual target
 KPM #5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -249,3 +258,4 @@ Factors Affecting Results
 The agency uses the Oregon boards and commissions best practices for governance as a guide for this measure. The criteria being evaluated includes executive director performance expectations
 and feedback, strategic management and policy development, and fiscal oversight and board management. Board members discuss fiscal, oversight, and governance issues at Board meetings on a
 regular basis. The Board president frequently communicates with the agency executive director on various issues.
+actual target

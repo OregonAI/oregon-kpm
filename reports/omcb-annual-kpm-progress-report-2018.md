@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/OMCB%20Annual%20KPM%20Pro
 source_filename: OMCB Annual KPM Progress Report (2018).pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 82e52b4d426909597e11c938545e5816e6dea8345d197ac7458a584cf10f48c5
+source_sha256: ce55cc744b44e0290a746c3c2d327f25637d272433dd72793db8263faa67932b
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,12 +63,16 @@ Reporting Year 2018
 Published: 10/3/2018 9:32:30 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Facility Inspection
 - Percent of licensed facilities inspected not less than once per biennium.
+2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
+3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 BEST PRACTICES - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -109,6 +113,9 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #2
 Complaint Investigation
 - Percent of investigative reports completed within six months of a complaint from any person against a licensee.
@@ -134,6 +141,9 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target
 KPM #3
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise,
@@ -224,6 +234,9 @@ Target
 95%
 95%
 95%
+How Are We Doing
+actual target
+Factors Affecting Results
 KPM #4
 BEST PRACTICES - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -248,3 +261,6 @@ Target
 100%
 100%
 100%
+How Are We Doing
+Factors Affecting Results
+actual target

@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_PDSC_2018.pdf
 source_filename: APPR_PDSC_2018.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: d84a3e245a30df1499f5ffe5c8f7343b2346eba565367293fc30843ef4c31f9c
+source_sha256: 1e0f9e0a17296b303f57e6c160c020d0f9fe31a4ec767cda8479fada39873fc8
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -67,7 +67,9 @@ KPM # Approved Key Performance Measures (KPMs)
 1 APPELLATE CASE PROCESSING - Median number of days to file opening brief.
 2 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 3 BEST PRACTICES FOR BOARDS AND COMMISSIONS - Percentage of total best practices met by Commission.
+4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1] [1] Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are: criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases. (http://www.oregon.gov/OPDS/docs/CBS/ModelContractTerms/documents/ModKJan2014.pdf)
+5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-making capacity.[1] [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on Standards of Representation in Juvenile Dependency Cases (2014).
 Performance Summary Green Yellow Red
 = Target to -5% = Target -5% to -15%= Target > -15%
@@ -77,6 +79,7 @@ Summary Stats: 20% 40% 40%
 40%
 redgreenyellow
 KPM #1 APPELLATE CASE PROCESSING - Median number of days to file opening brief.
+Data Collection Period: Jan 01 - Dec 31
 * Upward Trend = negative result
 Report Year 2014 2015 2016 2017 2018
 Median Number of Days to File Opening Brief
@@ -89,7 +92,21 @@ The ability to meet and exceed the goal correlates positively to the number of e
 227 223 209 222 227
 Year
 14 15 16 17 180
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+actualtarget
 KPM #2 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+Data Collection Period: Jan 01 - Dec 31
 Report Year 2014 2015 2016 2017 2018
 Timeliness
 Actual 89% No Data 90.84% No Data 82%
@@ -113,17 +130,35 @@ How Are We Doing
 The most recent survey was conducted in July 2018. The survey results indicated a lower level of satisfaction with customer service than the last time the survey was administered in 2016. The overall service provided by OPDS was rated as good or excellent by 82% of the respondents. The standard reporting measure for state agencies groups both “good” and “excellent” into one category. In the categories of helpfulness of OPDS employees, 87% of respondents rated the agency’s service as “good” or “excellent.” The lowest rating was in the category of availability of information, where 74% of the respondents rated the agency’s service as “good” or “excellent.”
 Factors Affecting Results
 The ratings in three categories were lower in 2018 than the most recent survey in 2016. There are several factors which contribute to this lower rating, including turnover in Accounts Payable staff and discontent with the availability of funding for trial-level providers during the contracting process. Between 2013 and 2017, the agency lost more than half of its staff to retirements and resignations. This change naturally required considerable training and mentoring of several new staff members which resulted in some processing delays. In addition to the staff turnover, trial-level attorney providers have been repeatedly under-funded for their work on public defense cases. This contract cycle was particularly difficult, and many of the survey comments reveal a general displeasure with both OPDS’ funding model and the level of funding received for trial-level attorney providers.
+89
+0
 90.84
+0
+82
 94.1
+0
 94.5
+0
 88 85.4
+0
 87.17
+0
+74
 90.6
+0
 90.57
+0
+82
 95.1
+0
 94.24
+0
+87
 93.8
+0
 92.67
+0
+81
 Timeliness
 Accuracy
 Availability of Information
@@ -132,7 +167,19 @@ Helpfulness
 Expertise
 Year
 14 15 16 17 18 14 15 16 17 18 14 15 16 17 18 14 15 16 17 18 14 15 16 17 18 14 15 16 17 180
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+actualtarget
 KPM #3 BEST PRACTICES FOR BOARDS AND COMMISSIONS - Percentage of total best practices met by Commission.
+Data Collection Period: Jan 01 - Dec 31
 * Upward Trend = positive result
 Report Year 2014 2015 2016 2017 2018
 Percentage of total best practices met
@@ -145,8 +192,21 @@ There are no factors that would prohibit the agency from meeting all the best pr
 100 100 100 100 100
 Year
 14 15 16 17 180
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+110
+actualtarget
 KPM #4
 TRIAL LEVEL REPRESENTATION - During the term of the OPDS contract, percent of attorneys who obtain at least 12 hours per year of continuing legal education credit in the area(s) of law in which they provide public defense representation.[1] [1] Case types listed in the 2014-2015 Public Defense Legal Services Contract General Terms are: criminal cases, probation violations, contempt cases, civil commitment cases, juvenile cases, and other civil cases. (http://www.oregon.gov/OPDS/docs/CBS/ModelContractTerms/documents/ModKJan2014.pdf)
+Data Collection Period: Jan 01 - Dec 31
 * Upward Trend = positive result
 Report Year 2014 2015 2016 2017 2018
 Percent of Attorneys with 12 CLE Credits Annually
@@ -157,8 +217,21 @@ The survey was sent to 698 attorneys, with a 70% response rate. Of the 491 respo
 Factors Affecting Results
 This was the second time this agency requested all public defense lawyers across the state to report CLE information. Because attorneys are accustomed to reporting to the Oregon State Bar every three years, this request was outside of their normal reporting period, and required them to take additional steps to report CLE activities. Additionally, the contract provision requiring lawyers to earn at least 12 CLE hours each year in their areas of public defense practice didn’t go into effect until January 2016. This survey was structured to collect information from 2017.
 0 0
+74
+0
+78
 Year
 14 15 16 17 180
+10
+20
+30
+40
+50
+60
+70
+80
+90
+actualtarget
 KPM #5
 PARENT CHILD REPRESENTATION PROGRAM (PCRP) - Percent of PCRP attorneys who report spending approximately 1/3 of their time meeting with court appointed clients in cases which the attorney represents a parent or child with decision-making capacity.[1] [1] For a discussion on determining decision-making capacity, see The Obligations of the Lawyer for Children in Child Protection Proceedings with Action Items and Commentary, Oregon State Bar, Report of the Task Force on Standards of Representation in Juvenile Dependency Cases (2014).
 Data Collection Period: Jul 01 - Jun 30
@@ -176,6 +249,18 @@ The Parent Child Representation Program includes case managers, who are social s
 The agency needs to continue to monitor the quality of work provided by lawyers in the Parent Child Representation Program.  Because the PCRP is just four years old, additional consideration should be given to which metrics are most sensible to measure and which are indicative of quality effective legal representation.  In addition, data should be used to establish benchmarks which are indicative of competent and effective legal representation.
 [1] Annual Report 2016-2017, Parent Child Representation Program.  https://www.oregon.gov/opds/commission/reports/PCRP_Report_PDSC_Jan_2018.pdf
 0 0
+54
 63 67
 Year
 14 15 16 17 180
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+actualtarget

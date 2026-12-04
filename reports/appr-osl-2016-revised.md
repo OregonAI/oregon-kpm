@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OSL_2016_Revised.pdf
 source_filename: APPR_OSL_2016_Revised.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 0642b92c88663e90c77e9fdc36a0e6abbfaf3e4642474ecd830e76f56b5e0eee
+source_sha256: 8f01c132d6afd35938717adbcc03571d35a899b5bbcf3dc615ba8e9c6d91cd00
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,27 +63,41 @@ Reporting Year 2016
 Published: 10/10/2016 4:11:19 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RESEARCH TRANSACTIONS
 - Number of research assistance transactions for state employees.
+2
 STATE EMPLOYEE INFORMATION CENTER USERS
 - Percent of state employees registered to use the State Employee Information Center website.
+3
 COST PER CONTACT - Cost per state employee contact.
+4
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
+5
 PERCENT OF ELIGIBLE USERS
 - Percent of eligible users that are registered for Talking Book and Braille Services.
+6
 TALKING BOOK AND BRAILLE SERVICES CIRCULATION
 - Number of talking books, Braille books and other materials checked out per year.
+7
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
+8
 USE OF BEST PRACTICES IN SERVING CHILDREN
 - Percent of public library grantees incorporating best practices in their services to children.
+9
 USE OF THE OREGON.GOV SEARCH ENGINE - Average daily visits to the search engine for Oregon.gov.
+10
 USE OF LIBRARY DATABASES - Average daily visits to Library-funded databases.
+11
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
+12
 USE OF L-NET - Average daily visits to the Library-funded L-net e-reference website.
+13
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+14
 BEST PRACTICES - Percent of total best practices met by the Board.
 Green
 Yellow
@@ -128,6 +142,7 @@ Factors Affecting Results
 This performance measure counts the times an individual calls us and/or uses one of our services. This measure does not capture all services. The agency has been working with patrons to better
 understand their needs and teach them how to better interact with our services. As patrons learn how to better use our services and we make our services more accessible for our patrons there will
 be less need for interaction between the librarian and the patron directly.
+actual target
 KPM #2
 STATE EMPLOYEE INFORMATION CENTER USERS
 - Percent of state employees registered to use the State Employee Information Center website.
@@ -159,6 +174,7 @@ Government Information and Library Services staff continues to assess and develo
 employees throughout the state. Primary factors attributing to an increase or decrease in this measure are (1) the variability in the number of state employees from quarter to quarter and (2) the
 unknown plateau of state employees whose job duties would benefit from research services. The decrease in registered users in 2015 is a result of a database cleanup. The Library migrated to a
 new Integrated Library System in 2015 which resulted in a cleanup of outdated patron records.
+actual target
 KPM #3
 COST PER CONTACT - Cost per state employee contact.
 Data Collection Period: Jul 01
@@ -187,6 +203,7 @@ The Library continues exceeded the target. This is largely due to an increase in
 awareness items delivered and as well as an increase in the number of reference transactions.
 Factors Affecting Results
 The continuing increase in contacts coupled with decreased expenditures due to budget cuts resulted in another significant decrease in this measure.
+actual target
 KPM #4
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
@@ -216,6 +233,7 @@ With the advent of the digital talking book players and digital talking books we
 Factors Affecting Results
 Factors affecting results is an increase in outreach to enhance our public awareness.  People are now able to download books to their iOS and Android devices as well as to their computer, which
 assists in recruitment and retention.
+actual target
 KPM #5
 PERCENT OF ELIGIBLE USERS
 - Percent of eligible users that are registered for Talking Book and Braille Services.
@@ -245,6 +263,7 @@ Talking Books stayed steady compared to the previous year.    We continue to add
 Factors Affecting Results
 Factors affecting results is an increase in outreach to enhance our public awareness.  With the new technology, we are seeing an increasing in patron retention.  There is an increase in the older
 population in the State, which is the main demographic.
+actual target
 KPM #6
 TALKING BOOK AND BRAILLE SERVICES CIRCULATION
 - Number of talking books, Braille books and other materials checked out per year.
@@ -274,6 +293,7 @@ There is a slight decrease in the amount circulated from the previous year and w
 Factors Affecting Results
 Registered users and retention of current users has leveled.  With the digital format, patrons are not only able to borrow books from Talking Books, but also download books from BARD (Braille and
 Audio Reading Download) on demand for either their digital player, iOS device, or Android device.
+actual target
 KPM #7
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
 Data Collection Period: Jul 01
@@ -303,6 +323,7 @@ Factors Affecting Results
 Registered users and retention of current users has increased.  With the advent of the digital players, patrons are not only able to borrow books from Talking Books, but also download books from
 BARD (Braille and Audio Reading Download) on demand for their digital players, iOS or Android devices.  We have managed to keep our costs down by increasing staff productivity while increasing
 circulation of books.
+actual target
 KPM #8
 USE OF BEST PRACTICES IN SERVING CHILDREN
 - Percent of public library grantees incorporating best practices in their services to children.
@@ -331,6 +352,7 @@ How Are We Doing
 (The actual figure for 2016 will be reported by January 1, 2017, in a revision to the Annual Performance Progress Report for Fiscal Year 2015-2016.)
 Factors Affecting Results
 (The actual figure for 2016 will be reported by January 1, 2017, in a revision to the Annual Performance Progress Report for Fiscal Year 2015-2016.)
+actual target
 KPM #9
 USE OF THE OREGON.GOV SEARCH ENGINE - Average daily visits to the search engine for Oregon.gov.
 Data Collection Period: Jul 01
@@ -362,6 +384,7 @@ The Oregon.gov website was redesigned and a new website was launched in April 20
 hosts.  The State Library’s Google CSE continues to function on individual state agency websites; however, as agencies transition to the new Oregon.gov platform the search engine will no longer
 be assessable. There was a significant decrease in performance several months after the new Oregon.gov search engine was launched. This Key Performance Measure is proposed for deletion in
 the 2017-19 biennium.
+actual target
 KPM #10
 USE OF LIBRARY DATABASES - Average daily visits to Library-funded databases.
 Data Collection Period: Jul 01
@@ -390,6 +413,7 @@ We had a decrease from the previous years and we are below the target.
 Factors Affecting Results
 We continue to market and deliver training on the databases offered by the vendor. We also added a practice test/ computer skills database that is available in all libraries in the state.  The vendor
 is going through a process of refining and redefining the capturing of statistical data.
+actual target
 KPM #11
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
@@ -419,6 +443,7 @@ We are below the target; however, we are above last’s years results.
 Factors Affecting Results
 The current platform is providing a stable environment for students to access the databases and other materials.  However, a decline in the number of certified school librarians is impacting the
 average daily visits.
+actual target
 KPM #12
 USE OF L-NET - Average daily visits to the Library-funded L-net e-reference website.
 Data Collection Period: Jul 01
@@ -431,12 +456,23 @@ Report Year
 2016
 Average Daily Visits to teh Library-funded L-net E-reference Website
 Actual
+98
+102
+94
+84
+57
 Target
+95
+95
+100
+100
+105
 How Are We Doing
 There was a decrease from 2015 to 2016.
 Factors Affecting Results
 Answerland services are provided 24/7 by Oregon librarians in 45 different K-12, public, academic, and law libraries, and by OCLC QuestionPoint service. Approximately 450 people in libraries
 around Oregon are involved in helping the service operate.  During the fiscal year the State Library was in the process of transferring service from an open source software to OCLC QuestionPoint.
+actual target
 KPM #13
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness,
@@ -528,6 +564,7 @@ Target
 98%
 98%
 How Are We Doing
+actual target
 The results represent an unweighted average of the results of surveys taken by customers of our three external program units: Library Support and Development Services, Talking Book and Braille
 Library, and Government Information and Library Services. In 2016, the Library received lower ratings in all categories compared to 2015.
 Factors Affecting Results
@@ -561,3 +598,4 @@ The State Library Board is hoping to be able to compare their results to those f
 Factors Affecting Results
 The results of the Board member survey show that most members agree that the Board is doing what it is supposed to be doing. There was some confusion by the board in understanding the
 questions were a few questions where marked with the answer “not sure.” One question had a “disagree” regarding training sessions.
+actual target

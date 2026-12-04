@@ -4,18 +4,25 @@ Reporting Year 2026
 Published: 9/30/2026 10:19:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PARK VISITATION
 - Visitors per acre of Oregon Parks and Recreation Department property.
+2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
+3
 Grant Programs
 - Percent of Oregon communities that benefit from an OPRD-managed grant program.
+4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
+5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
+6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 COMMISSION BEST PRACTICES
 - Percent of total best practices met by the State Parks and Recreation Commission.
 Performance Summary
@@ -46,7 +53,17 @@ Report Year
 2026
 Visitors Per Acre of Oregon Parks and Recreation Department Property
 Actual
+479
+495
+500
+508
+476
 Target
+450
+450
+490
+490
+490
 How Are We Doing
 In FY 2026, the visitors per acre went down slightly, to 476 per acre, a 6% decrease over FY2025. OPRD does not consider this deviation material. Given both visitation and acreage decreased
 modestly, the resulting ratio shift is neither unexpected nor concerning. To ensure long-term financial sustainability, the agency continues to review properties for potential transfer to another land
@@ -55,6 +72,7 @@ Factors Affecting Results
 Visitor density (visitors per acre) is influenced by factors in both attendance and total park acreage. Attendance can vary due to weather conditions, economic trends, the perceived quality of
 recreational offerings, and temporary park closures for construction, storm damage, or other disruptions. Acreage is shaped by strategic dispositions as well as acquisitions. In FY26, the total visitor
 counts were lower due to transfer of properties and park closures due to construction.
+actual target
 KPM #2
 HERITAGE PROGRAM BENEFITS
 - Number of properties, sites, or districts that benefit from an OPRD-managed heritage program.
@@ -110,6 +128,7 @@ professional community members, but community
 ‑
 prepared nominations generally require higher levels of staff support and longer preparation
 timelines. In addition, SHPO continued statewide thematic studies designed to expand representation in the National Register.
+actual target
 Although Oregon’s Special Assessment program has been reauthorized, its impact is not yet visible in the FY 2026 results. Participation in this revitalized incentive may increase over time as property
 owners become aware of the program, but SHPO anticipates a delayed effect on nomination volume. Taken together, these shifts—declining tax
 ‑
@@ -155,6 +174,7 @@ Factors Affecting Results
 Several factors influence grant program results, including the availability of funding, the frequency of application cycles (annual vs. biennial), and specific program requirements such as local match
 commitments and other eligibility criteria. Additional variables include the maximum allowable grant award amounts, the number of applicants, and the geographic distribution of those applicants
 across the state.
+actual target
 KPM #4
 PROPERTY ACQUISITION
 - Recreation lands index: Park lands and waters acquired by OPRD as a percentage of total goal. (Linked to Oregon Benchmark #91)
@@ -191,6 +211,7 @@ opposite effect. This measure helps assess long-term capacity and plan for futur
 management while under financial constraints could ultimately have a negative impact on other KPMs. For example, increased acreage spreads resources thin for upkeep and services across
 increasing space, lowering visitor satisfaction (KPM 6), which can in turn lower overall visitation (KPM 1), and impact agency funding continuing this cycle. In the future, a better metric could be
 resources per acre to ensure a high standard of visitor experience at a state park.
+actual target
 KPM #5
 FACILITIES BACKLOG
 - Percent reduction in facilities backlog since 1999.
@@ -228,6 +249,7 @@ source. Investments are focused in two key areas:
 Progress in reducing the backlog may be affected by decisions to shift resources toward enhancement projects, depending on evolving priorities and available funding.
 The Department is reassessing its continued emphasis on reducing the original maintenance backlog to ensure that current priorities reflect the most urgent and necessary needs. Emergent
 maintenance issues continue to arise, often requiring immediate funding.
+actual target
 KPM #6
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -319,6 +341,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 FY 2026 results  indicate a modest  decline in customer satisfaction scores.  OPRD  continues to use this scoring rubric to refine customer-facing interactions and enhance the overall visitor
 experience. Other agency customer service feedback tools have not reflected a similar decrease. As a voluntary survey, it is likely that there may be a selection bias in these scores, with those who
 are upset more likely to respond.
@@ -363,3 +386,4 @@ rated the Commission as 'meets' or 'exceeds' expectations across all best practi
 Factors Affecting Results
 Because many of the best practices measures are subjective, they rely on the experience and judgment of individual Commissioners to develop reasoned responses. As a result, the appointment of
 new Commissioners—who may be less familiar with agency operations or evaluation criteria—can influence results.
+actual target

@@ -4,12 +4,19 @@ Reporting Year 2017
 Published: 10/4/2017 4:08:32 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Union representation - Average number of days to resolve a petition for union representation when a contested case hearing is not required.
+2
 Recommended orders - Average number of days for an Administrative Law Judge to issue a recommended order after the record in a contested case hearing is closed.
+3
 Final Board orders - Average number of days from submission of a case to the Board until issuance of a final order.
+4
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-permitted employees.
+5
 Appeals - Percentage of Board Orders which are reversed on appeal.
+6
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-prohibited employees.
+7
 Customer Satisfaction
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
@@ -28,6 +35,7 @@ green
 yellow
 KPM #1
 Union representation - Average number of days to resolve a petition for union representation when a contested case hearing is not required.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -38,14 +46,26 @@ Report Year
 2017
 Days to Resolve Petition for Union Rep, No Hearing
 Actual
+74
+54
+58
+30
+50
 Target
+79
+79
+79
+79
+79
 How Are We Doing
 The agency continues to do better than its target of 79 days to process an uncontested representation petition.
 Factors Affecting Results
 The agency continues to prioritize processing representation matters.  Cases that go to an election inevitably take longer to process, particularly compared to a card-check matter.  Incomplete or
 otherwise improperly filed petitions by the parties can also delay processing a petition.
+actual target
 KPM #2
 Recommended orders - Average number of days for an Administrative Law Judge to issue a recommended order after the record in a contested case hearing is closed.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -56,13 +76,25 @@ Report Year
 2017
 Average Days Close of Record to Recommended Order
 Actual
+148
+100
+80
+69
+89
 Target
+60
+60
+60
+110
+110
 How Are We Doing
 The agency met its target by a significant margin.
 Factors Affecting Results
 The number of claims and affirmative defenses in a case affects the amount of time neeed to draft a recommended order, as does the complexity of a case.
+actual target
 KPM #3
 Final Board orders - Average number of days from submission of a case to the Board until issuance of a final order.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -73,14 +105,26 @@ Report Year
 2017
 Average Days Submission to Final Order
 Actual
+64
+49
+44
+26
+24
 Target
+70
+70
+70
+60
+60
 How Are We Doing
 The agency's performance has stayed above the new target of 60 days.
 Factors Affecting Results
 The number of claims appealed may affect how long it takes to issue and order.  In some cases, it is necessary to get a transcript before drafting a final order.  Finally, cases where the Board is
 unable to reach a unanimous opinion usually take more time.
+actual target
 KPM #4
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-permitted employees.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -109,8 +153,10 @@ The agency provides mediation services for the parties under its jurisdiction.  
 factors that influence settlement are beyone the control of the mediator and parties.  Such factors include, but are not limited to, the economy, health insurance costs, local and statewide political
 trends, and tax revenues.
 This percentage is determined by the number of cases closed during the fiscal year and is based on whether a strike or final-offer implementation occurred.
+actual target
 KPM #5
 Appeals - Percentage of Board Orders which are reversed on appeal.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -137,8 +183,10 @@ The agency continues to satisfy its target.
 Factors Affecting Results
 The number of cases appealed, the complexity of the cases, and hte clarity of the Board's orders all can affect the results.
 The percentage reflects the reversal rate of the hightes appellate body by the fiscal year of the Board order.
+actual target
 KPM #6
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-prohibited employees.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -167,10 +215,12 @@ The agency provides mediation services for the parties under its jurisdiction.  
 factors that influence settlement are beyond the control of the mediator and parties. Such factors include, but are not limited to, the economy, health insurance costs, local and statewide political
 trends, and tax revenues.
 This percentage is determined by the number of cases closed during the fiscal year and is based on whether the agency received and interest arbitration award in that fiscal year.
+actual target
 KPM #7
 Customer Satisfaction
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and
 availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2013
@@ -257,6 +307,7 @@ TBD
 95%
 0%
 How Are We Doing
+actual target
 As of the last recorded survey, the agency did not meet any of its targets. (See 2016 data)
 Factors Affecting Results
 The survey results are affected by a variety of factors, including: the small sample size of the returns, agency performance, an unfavorable result in a matter before the agency, and external

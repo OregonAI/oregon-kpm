@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_2021_BOPPPS.pdf
 source_filename: APPR_2021_BOPPPS.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 8e72a6d015343f222ce58288560b6177d34f776515312c6c5240dc66c4b923e2
+source_sha256: 65503987bd6a30a742a4dddfce91107f299be5fff7575c6766fd4df26fed6535
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,22 @@ Reporting Year 2021
 Published: 9/30/2021 2:06:08 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 PAROLE RECIDIVISM - Percentage of Matrix Inmates (offenders whose crime(s) were committed before November 1, 1989), Dangerous Offenders (sentenced by the court as a dangerous offender pursuant to ORS 161.725 and ORS 161.735), and
 Aggravated Murderers convicted of a new felony within three years of initial release. (Subset of OBM #64)
+2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before the offender's release date from prison.
+3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
+4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
+5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
+6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from parole or post-prison supervision.
+7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
+8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
 Green
@@ -117,6 +125,7 @@ Met target.
 Factors Affecting Results
 This statistic looks back 3 years (offenders released between 07/01/16 – 06/30/17) for recidivism of the specific group of people in the description. These are the adults in custody that the Board of
 Parole has release authority over. Due to the small sample size, this statistic can vary greatly.
+actual target
 KPM #2
 ORDER OF SUPERVISION - Percentage of offenders being released from prison where the Board's order of supervision has been received by the community corrections office on or before
 the offender's release date from prison.
@@ -146,6 +155,7 @@ Factors Affecting Results
 Pandemic commutations did not provide time for the Board to have orders ready before release.
 In addition, due to pandemic budget contraints, the Board had to lay-off 5 people or 19% of the staff. Funds were reinstated for the 2021-23 biennium and the Board is in the process of refilling those
 positions.
+actual target
 KPM #3
 VICTIM NOTIFICATION - Percentage of notifications sent to active registered victims no later than 30 days before any hearing conducted by the Board.
 Data Collection Period: Jul 01
@@ -172,6 +182,7 @@ How Are We Doing
 Exceeding target.
 Factors Affecting Results
 No staff turnover. Victims Specialist uses a system that was refined for efficiency and includes notices and duplicate reminders in order to ensure notifications are sent on time.
+actual target
 KPM #4
 ARREST WARRANT - Percentage of warrants received by the Board in which the warrant is issued within 5 days.
 Data Collection Period: Jul 01
@@ -201,6 +212,7 @@ Below target.
 Factors Affecting Results
 Due to pandemic budget contraints, the Board had to lay-off 5 people or 19% of the staff.
 Funds were reinstated for the 2021-23 biennium and the Board is in the process of refilling those positions.
+actual target
 KPM #5
 REVOCATION - Percentage of revocations for offenders who violate their conditions of parole or post-prison supervision.
 Data Collection Period: Jul 01
@@ -227,6 +239,7 @@ How Are We Doing
 Exceeding target.
 Factors Affecting Results
 The Board continues processes that were improved in 2019. No staff turnover.
+actual target
 KPM #6
 DISCHARGE OF SUPERVISION - Percentage of expiration (of post-prison supervision or parole) orders that have been completed and mailed within 5 days of an offenders discharge from
 parole or post-prison supervision.
@@ -255,6 +268,7 @@ Below target.
 Factors Affecting Results
 Due to pandemic budget contraints, the Board had to lay-off 5 people or 19% of the staff.
 Funds were reinstated for the 2021-23 biennium and the Board is in the process of refilling those positions.
+actual target
 KPM #7
 ADMINISTRATIVE REVIEW - Percentage of administrative review responses completed and mailed within 60 days of receipt of an inmate/offender administrative review request.
 Data Collection Period: Jul 01
@@ -283,6 +297,7 @@ How Are We Doing
 Exceeding target.
 Factors Affecting Results
 The Board had 5 members for most of the year and this allows an appropriate distribution of workload for the timely completion of administrative review responses.
+actual target
 KPM #8
 CUSTOMER SERVICE - Percent of customers rating satisfaction with the Agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
 expertise, and availability of information.
@@ -373,6 +388,7 @@ Target
 100%
 95%
 How Are We Doing
+actual target
 Near all targets.
 Factors Affecting Results
 Customer service is strong for the Board but we are always looking for improvement. The pandemic has been difficult. The Board suffered layoffs and also converted to wireless phones during the

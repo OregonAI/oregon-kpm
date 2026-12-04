@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOC_2017-02-
 source_filename: APPRProposed_DOC_2017-02-15.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: a1c1a599603f98197c9f7586ca59ca167f9400bb1f662344252d2e34a523b1bd
+source_sha256: db716e491227c44e924a7e839645342c09b83337d166a37ceb20423230e973bd
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,18 +63,31 @@ Reporting Year 2016
 Published: 2/15/2017 9:21:19 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of inmates in compliance with 40-hour work/education requirements of the constitution (Ballot Measure 17). -
+2
 Percentage of high and medium-risk inmates that complete a program prioritized in their corrections plan. -
+3
 Percent of offenders on post-prison supervision convicted of a felony within three years of release from prison. -
+4
 The rate of Class 1 assaults on individual staff per month (rate per 1000 employees). -
+5
 The rate of inmate walk-a-ways from outside work crews per month. -
+6
 Reduce the annual average electricity and natural gas usage. Measure on a BTU per square foot basis. -
+7
 Number of inmates sanctioned for Level 1 misconducts (monthly average/1,000 inmates). -
+8
 The number of escapes per year from secure-custody facilities (armed perimeter). -
+9
 The number of escapes from DOC unarmed perimeter facilities. -
+10
 Percent of inmates who successfully complete transitional leave. -
+11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 Percent of total inmate care encounters that occur offsite. -
+13
 Number of workers compensation time loss days per 100 employees on a fiscal year basis. -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -99,6 +112,7 @@ green
 yellow
 KPM #1
 Percentage of inmates in compliance with 40-hour work/education requirements of the constitution (Ballot Measure 17). -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -126,6 +140,7 @@ the 40 hour requirement, 6% had 31-39 hours, 5% had 21-30 hours, 5% had 11-20 ho
 It is becoming difficult to reach the target for a variety of reasons. To work on an outside work crew, inmates must be minimum custody and meet strict criteria to ensure public safety. The
 Department must also find a balance in prioritizing case management to support work opportunities, treatment, and education – all of which can be part of an inmate’s corrections plan. Oregon
 Corrections Enterprises (OCE) works in partnership with the Department of Corrections by providing work opportunities that, as much as possible, mirror real world employment experiences.
+Factors Affecting Results
 Institution maintenance, janitorial work, kitchen help, garment factory, and laundry are examples of work that count toward the 40 hour requirement. Programs such as education and alcohol and
 drug treatment qualify, but also cause conflicts with scheduling and take priority over work crew assignments. The average monthly population, number of exempt inmates and the number of inmate
 jobs needed to support institution operations remained relatively unchanged. The Department increased the percentage of Ballot Measure 17 compliant inmates slightly in 2016, however, limited
@@ -134,11 +149,13 @@ of crews.
 Previous data suggests that a higher number of inmates in the past were reported in compliance when in fact they did not meet the full 40 hour requirement. Efforts have begun to correct this
 reporting. Some work opportunities, such as outside work crews are limited by the amount of funding that public entities have available to finance those activities. The number of inmates that were
 used to assist Oregon Department of Forestry in their fire-fighting efforts increased during the extremely heavy 2015 fire season. The number of inmate work days for fire-fighting efforts was
+actual target
 10,681, an almost 20% increase from the previous reporting period. These inmates fought fires, and worked kitchen support and camp support operations during last year's fire season. Oregon
 Corrections Enterprises (OCE) continued to work on expansion of work opportunities offered, yet continued to struggle to have enough correctional officer staffing to support expansion efforts.
 While OCE experienced some challenges last year, an average of 1,312 inmates continued participating in its programs.
 KPM #2
 Percentage of high and medium-risk inmates that complete a program prioritized in their corrections plan. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -169,6 +186,8 @@ appropriately complete a program on their corrections plan, but our automation s
 program completions from the calculation.
 We are working to provide a means to more correctly identify the education program need codes.  We are also working to resolve issues related to user-created COG program exit codes that
 negatively impact the COG completion count.
+Factors Affecting Results
+actual target
 KPM #3
 Percent of offenders on post-prison supervision convicted of a felony within three years of release from prison. -
 Data Collection Period: Jan 01
@@ -195,8 +214,11 @@ Target
 How Are We Doing
 The 2015 calendar year rate for releases to supervision in 2012 is 30.4% (cohort 1/1/12 - 12/31/12).  This continues the trend that sees an increase in recidivism; however, this is still under the
 current target of 32%.
+Factors Affecting Results
+actual target
 KPM #4
 The rate of Class 1 assaults on individual staff per month (rate per 1000 employees). -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -209,6 +231,8 @@ Actual
 1.50
 1.63
 1.31
+0
+0
 Target
 1.50
 1.50
@@ -229,8 +253,11 @@ From the completion of this work, we are able to retrieve accurate data starting
 quarters of accurate data, we will reevaluate the range and target for this measure. It is unclear if the rate will increase or decrease with the completion of this work. Two factors offset: 1) we are
 counting the number of individual assaults now (per measure definition), not incidents. 2) we are consistently applying the class 1 definition which is a narrower definition than staff assault as
 defined in administrative rule 291-105 - Prohibited Inmate Conduct and Processing Disciplinary Actions.
+actual target
+Factors Affecting Results
 KPM #5
 The rate of inmate walk-a-ways from outside work crews per month. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -240,9 +267,17 @@ Report Year
 2018
 Rate of Walk-A-Ways from outside Work Crews per Month
 Actual
+0
 0.16
 0.50
+0
+0
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 On average, the Department has approximately 213 inmates out on work crews daily.  The department utilizes an automated system along with a multi-disciplinary team approach to assist in the
 identification of inmates who are appropriate for outside work crew assignments.  The target for this KPM is 1.  While  no walk aways are acceptable, we recognize that inmates working outside a
@@ -254,8 +289,11 @@ was returned to custody on August 27, 2015.  On December 28, 2015, Inmate Travis
 Penitentiary and Inmate William McGinnis walked away from a crew working at a Salem Park.  Both inmates were apprehended at separate times on April 28, 2016.  On June 23, 2016 Inmate
 Richard Clark walked away from a Deer Ridge Correctional Institution work crew.  He was returned to custody on June 24, 2016.
 Each incident of an inmate walk away is thoroughly reviewed to identify measures, security practices, training etc. that can be addressed to prevent future walk-aways.
+Factors Affecting Results
+actual target
 KPM #6
 Reduce the annual average electricity and natural gas usage. Measure on a BTU per square foot basis. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -267,6 +305,9 @@ DOC Utility Consumption in BTUs/Sq Ft
 Actual
 13,277
 12,379
+0
+0
+0
 Target
 14,270
 14,270
@@ -278,8 +319,11 @@ State agencies are required to report energy usage to ODOE per ORS 276.915 SEED 
 energy use in the Energy Star Portfolio Manager beginning July 1, 2015.  It was determined that 2015 would be baseline year for state agencies.  ODOC was granted an
 exemption to have baseline year as 2013, due to being part of the Strategic Energy Management cohort and completing energy projects and occupant behavior practices to
 conserve energy.
+Factors Affecting Results
+actual target
 KPM #7
 Number of inmates sanctioned for Level 1 misconducts (monthly average/1,000 inmates). -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -292,6 +336,8 @@ Actual
 8.86
 9.04
 9.86
+0
+0
 Target
 9.30
 9.30
@@ -303,14 +349,17 @@ DOC did not meet the KPM target for the 2016 reporting period.  There was an inc
 A contributing factor to the rise in Level 1 sanctions is the steady increase in the inmate population during this reporting period and use of emergency beds.
 During this reporting period we also had groups of inmates involved in disturbances on four separate occasions that elevated these numbers in the categories of disturbance, assault and
 unauthorized organization.
+Factors Affecting Results
 The rising inmate population within existing capacity and the increasing proportion of young and gang-related inmates presents an on-going challenge.  During this reporting period groups of
 inmates were involved in disturbances on four separate occasions that elevated these numbers in the categories of disturbance, assault and unauthorized organization.
 The Department continues to work on a number of areas to review inmate incentives and inmate sanctions and their relationship to Level 1 Misconducts. The Operations Division and the Special
 Investigations Unit have worked closely to identify the causal factors for inmate extortion. Operations Division and the Office of Population Management have collaborated to automate Unusual
 Incident reports to better flag data that is linked to Level 1 misconducts.  The PRAS Rule is being evaluated to better leverage behaviors that will result in the reduction of Level 1 misconducts.
 The department continues the revision of the Rule on Prohibited Conduct (Inmate) to more effectively manage inmate misconduct.
+actual target
 KPM #8
 The number of escapes per year from secure-custody facilities (armed perimeter). -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -320,12 +369,25 @@ Report Year
 2018
 Annual escapes from secure-custody facilities
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 For this KPM the target is zero and we have had zero escapes.  Effective training of staff and consistent application of good security preocedures are relfected in the results of this measure.  We will
 continue to hold ourselves to this high standard.
+Factors Affecting Results
+actual target
 KPM #9
 The number of escapes from DOC unarmed perimeter facilities. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -335,7 +397,17 @@ Report Year
 2018
 The number of escapes from DOC unarmed perimeter facilities
 Actual
+4
+3
+4
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 While escapes are rare with our secure-custody facilities, minimum facilities (especially our unfenced minimums) pose a higher risk of inmates escaping.  The department has approximately 4,555
 minimum-custody beds.  The department continues to refine our classification tools to ensure inmates are correctly classified as minimum custody inmates and are appropriate for minimum custody
@@ -346,6 +418,8 @@ Correctional Facility.  He was apprehended on January 11, 2016.  On November 17,
 to custody the next day.   The final escape occurred at Shutter Creek Correctional Institution.  Inmate Justin Alley was discovered missing  at 7:20 pm on April 14, 2016 and was back in custody
 approximately 3 hours later.
 Our target for escapes from unarmed perimeters is zero.  So when escapes do occur the event is scrutinized to identify deficiencies and to determine possible corrective actions.
+Factors Affecting Results
+actual target
 KPM #10
 Percent of inmates who successfully complete transitional leave. -
 Data Collection Period: Jan 01
@@ -376,6 +450,8 @@ efficiency and effectiveness of the process, as well as substantially improve bo
 2016 calendar year.
 In addition, DOC continues its focus to develop a solid transition plan that will increase the successful reintegration of inmates into the community.  The completion rate for this 2015 report
 increased more than one percentage point from the 2014 report; which is a continual improvement above the target of 88%.
+Factors Affecting Results
+actual target
 KPM #11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
 expertise and availability of information.
@@ -392,38 +468,81 @@ Actual
 No Data
 No Data
 55.50
+0
+0
 Target
+90
+90
+90
+90
+0
 Expertise
 Actual
 No Data
 No Data
 66.80
+0
+0
 Target
+90
+90
+90
+90
+0
 Accuracy
 Actual
 No Data
 No Data
 67.80
+0
+0
 Target
+90
+90
+90
+90
+0
 Helpfulness
 Actual
 No Data
 No Data
 52.90
+0
+0
 Target
+90
+90
+90
+90
+0
 Availability of Information
 Actual
 No Data
 No Data
 64.90
+0
+0
 Target
+90
+90
+90
+90
+0
 Timeliness
 Actual
 No Data
 No Data
 55.30
+0
+0
 Target
+90
+90
+90
+90
+0
 How Are We Doing
+actual target
 Customer service is a legislatively-mandated Key Performance Measure for all state agencies. Historically, DOC has used Parole & Probation Officers as the customer. However, Executive Team
 decided it was time to change the customer and to focus on one of our biggest initiatives over the past several years – visiting. Working with the DOC Research Unit, an online survey of 37
 questions was developed. We advertised the survey on our website, social media, and in visiting areas. 316 people completed the survey.
@@ -462,8 +581,10 @@ Next Steps:
 Provide location-specific survey results
 Identify areas for improvement
 Survey again in two years
+Factors Affecting Results
 KPM #12
 Percent of total inmate care encounters that occur offsite. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -476,12 +597,22 @@ Actual
 0.85
 1.08
 0.78
+0
+0
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 We have met our goal this year with a reduction of percentage points from last year. We did find and remedy some data collection issues which helped us more accurately record true offsite trips vs
 trips from one institution to another for health services.
+Factors Affecting Results
+actual target
 KPM #13
 Number of workers compensation time loss days per 100 employees on a fiscal year basis. -
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2014
@@ -493,6 +624,9 @@ Number of Workers Comp Time Loss Days per 100 Employees
 Actual
 64.01
 103.94
+77
+0
+0
 Target
 66.15
 66.15
@@ -501,3 +635,5 @@ Target
 66.15
 How Are We Doing
 DOC created a statewide safety administrator and appointed someone with specific expertise in compliance and continuous improvement to reduce the incidence and severity of injuries.
+Factors Affecting Results
+actual target

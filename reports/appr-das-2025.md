@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DAS_2025.pdf
 source_filename: APPR_DAS_2025.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5c09df91998b395d0a5c02741808ab38842a6919159db8a66b6627d13df7ff8c
+source_sha256: 08f623c688faaa2c0f3111194e81f1eb4d2b56ed544626b34f2f1bdb5e33e494
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,24 +63,35 @@ Reporting Year 2025
 Published: 4/6/2026 9:42:32 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+2
 FORECAST RELIABILITY
 - General Fund Forecast Tracking Metric
+3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in Financial Reporting)
+4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
+5
 WORKFORCE DIVERSITY
 - Racial/ethnic diversity in DAS and the state workforce as a percentage of the total civilian labor force.
+6
 RENT COSTS - DAS negotiated lease rates in private sector vs. average market rates.
+7
 INFORMATION SECURITY
 - Overall implementation of the Center for Internet Security’s (CIS) Implementation Group 1 controls and a select set of Implementation Group 2 controls, for which there are Enterprise services offerings. This rating is an
 aggregate score and is derived from cybersecurity assessments conducted by the Enterprise Information Services (EIS) Cyber Security Services (CSS) Assessment Team.
+8
 PERCENT OF STATE PROCUREMENT SPEND FACILITATED THROUGH THE OREGONBUYS SYSTEM - Measures statewide adoption of the OregonBuys e-Procurement system by measuring the overall percentage of state purchasing facilitated
 through the system.
+9
 RISK MANAGEMENT - CFR - Annual statewide number of workers' compensation claims filed per 200,000 hours worked (aka, Claims Frequency Rate (CFR)).
+10
 DATA CENTER
 - Percentage of time systems are available.
+11
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Performance Summary
 Green
@@ -162,6 +173,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 All categories have seen a slight increase in performance vs. the prior calendar year when utilizing a consistent methodology for calculating satisfaction. The agency met targets in all categories
 except in information availability.
 Factors Affecting Results
@@ -283,6 +295,7 @@ withholding and an increase in capital gains tax revenue, the net effects of tho
 changed the definition of taxable income and therefore lowered the expected General Fund in the state by approximately $888 million for the 2025-27 biennium.
 With highly variable income taxes comprising 90% or more of General Fund revenues, the likelihood of any one fiscal year being precisely on target (100%) is small. However, OEA strives to maintain
 an average error close to 100% over time.  For 2009 to 2021, the average deviation was 99.6%. The effects of the Covid-19 pandemic have since increased the error temporarily.
+actual target
 KPM #3
 FINANCIAL REPORTING
 - Percent of Agencies receiving Gold Star Award (The Gold Star Award is the state agency equivalent of the GFOA Certificate of Achievement for Excellence in
@@ -317,6 +330,7 @@ Factors Affecting Results
 The extent and complexity of new accounting and financial reporting standards issued by the Governmental Accounting Standards Board (GASB) affects the agency accounting process.
 Implementation of new standards on a statewide basis requires focused resources to plan, modify systems as needed, update policies, and provide training to state agencies. Another important factor
 affecting results include fiscal staffing levels at state agencies, level of staff expertise, turnover, and the ability of each agency to provide accurate and timely information for the fiscal year-end closing.
+actual target
 KPM #4
 WORKFORCE TURNOVER
 - Annual voluntary turnover rate for the State and DAS workforce.
@@ -370,6 +384,7 @@ For FY25 we made some improvement toward our benchmark of 4.50%. The decrease in
 COVID-19 pandemic, factors which Gartner
 [2]
 predicted would continue to impact turnover rates in labor market for years to come.
+actual target
 Turnover will continue to be tracked and assessed to determine whether turnover decreases persist to return to pre-pandemic levels.
 Additionally, under the direction of Governor Kotek, state agencies starting January 1, 2023 have initiated activities to increase employee engagement and support employee development and growth.
 Employee engagement and turnover data will continue to be tracked and assessed to inform current and future engagement efforts.
@@ -460,6 +475,7 @@ more diverse than the Oregon state government’s workforce, this key performanc
 Calculation: 25.7% / 30.0% = 85.7% of the goal of 100% reflection of the Oregon workforce. (This calculation is based on the state racial/ethnic diversity percent of 25.7% divided by Oregon civilian
 labor force diversity percent of 30% which equals 85.7% of the target measurement.)
 Department of Administrative Services
+actual target
 As of the end of FY’25, the racial and ethnic diversity of the DAS workforce was 22.7%. This is an increase of 1.7% from the previous fiscal year.
 Calculation: 22.7% / 30% = 75.7% of the goal of 100% reflection of the Oregon workforce.
 Factors Affecting Results
@@ -535,6 +551,7 @@ Improved utilization of government office space
 Reduced rent escalators
 Increased tenant improvement allowances
 These outcomes are directly tied to the procedural efficiencies and negotiation strategies implemented by the RES team.
+actual target
 As agency engagement in space planning and decision-making continues to increase, RES is better positioned to negotiate favorable office lease terms. This collaboration is more critical than ever in
 ensuring that the State maintains a strong negotiating position in a shifting market.
 2020
@@ -602,6 +619,12 @@ n/a
 Class A/B Grossed-up Leases, used in Salem
 Market analysis
 Quantity of Leases (negotiated in Salem)
+16
+13
+12
+9
+10
+6
 -66.67%
 Volume (Square footage in Salem)
 378,206
@@ -614,6 +637,12 @@ Volume (Square footage in Salem)
 Grossed-up Leases, Statewide Private Office
 Portfolio
 Quantity of Leases (negotiated in office portfolio)
+111
+77
+66
+90
+85
+78
 -8.97%
 Volume (Square footage of office portfolio)
 870,787
@@ -626,10 +655,13 @@ Volume (Square footage of office portfolio)
 Factors Affecting Results
 RES improved its methodology to determine the market analysis rate for the Salem market area, and the average cost of the Salem negotiated rates, with a more in-depth study of market conditions.
 To arrive at its conclusions, RES considered three primary areas:
+1
 .
 Market Analysis of Salem Office Rates
+2
 .
 Review of State Leases Recently Negotiated or Entered Into in the Salem Market
+3
 .
 Reference to the Uniform Rent Rate
 RES conducted a comprehensive market analysis of the Salem office market. This analysis provided insight into current market costs and conditions, supporting more economically advantageous
@@ -669,6 +701,7 @@ agency implementation of the CIS Controls and constituent safeguards appears to 
 example, the current assessment data shows that Executive Branch agencies, boards and commissions performed best in terms of security awareness and training (CIS v8.0 Control 14), network
 defense (CIS v8.0 Control 13) and malware defense (CIS v8.0 Control 10.) For these controls, and the constituent safeguards that comprise them, Enterprise Information Services has developed well-
 established solutions in KnowBe4 training modules, and Microsoft Defender. Conversely, agencies, boards, and commissions struggle in areas for which there are no Enterprise service offerings. For
+actual target
 CIS controls that have no enterprise solution, assessors generally encounter a diverse ecosystem of tools, systems, and processes ranging from spreadsheets to complex asset inventory and
 configuration management tools. Lacking a unified approach and standardized tool set generally results in ad-hoc control implementation and insufficient control coverage and complicates top-down
 Enterprise guidance around the same.
@@ -715,6 +748,7 @@ Due to stringent Treasury rules surrounding Payment Card Industry Data Security 
 during the interim to establish a more meaningful performance measure for the eProcurement system.
 Factors Affecting Results
 n/a
+actual target
 KPM #9
 RISK MANAGEMENT - CFR - Annual statewide number of workers' compensation claims filed per 200,000 hours worked (aka, Claims Frequency Rate (CFR)).
 Data Collection Period: Jul 01
@@ -747,6 +781,7 @@ DAS Risk Management held statewide hybrid meetings three times during the year w
 DAS Risk Management continues to work directly with SAIF Corporation to provide timely services to state agencies with an emphasis on the larger agencies that drive the claims frequency and
 severity.
 The unit type is a number. Here is the calculator: (Total # of claims/Total # of hours worked) x 200,000. This is a target goal, therefore having a number slightly below the goal would be best.
+actual target
 KPM #10
 DATA CENTER
 - Percentage of time systems are available.
@@ -782,6 +817,7 @@ Increased repeatability and consistency through automation tools used in its ser
 Identification and elimination of single points of failure within system architecture to enable resiliency and availability
 Investments in monitoring and alerts with tolerance thresholds for system administrators to respond and eliminate potential service outages
 Continued regulatory compliance and security adherence through regular software updates and patches that help reduce exposure to system by bad actors
+actual target
 KPM #11
 GREENHOUSE GAS (GHG) EMISSIONS - Total GHG emissions and intensity from buildings and fleet.
 Data Collection Period: Jan 01
@@ -843,6 +879,7 @@ The state of Oregon’s GHG reduction goals for 2035 and 2050 reference 1990 as 
 calculate a GHG baseline for that year, DAS has been unable to precisely calculate an actual percentage reduction compared to targets. For this reporting year, DAS used a methodology provided in a
 climate action planning tool developed for agencies in 2022 to estimate emission increases or decreases relative to the 1990 baseline. These estimates use statewide GHG emissions trend data for
 the buildings and transportation sectors from 1990 onward as a proxy for GHG emissions trends in DAS operations.
+actual target
 For both buildings and fleets, data for a prior year is generally available by the middle of the following year. This is due to the effort to collect, verify and process data across the fleet and building
 portfolio. Data for both fleets and buildings are collected and reported by calendar year in accordance with DAS GHG data reporting requirements, as well as the Oregon Department of Energy’s
 Standard Energy Efficiency Data (“SEED”) platform reporting for state building energy use. Building energy use is reported for all DAS-owned buildings over 5,000 square feet in accordance with

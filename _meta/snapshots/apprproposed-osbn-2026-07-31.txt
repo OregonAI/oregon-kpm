@@ -4,13 +4,18 @@ Reporting Year 2026
 Published: 7/31/2026 4:12:23 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLUTION OF COMPLAINTS
 - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 TIMELY LICENSING - Percent of licensing applications processed within five days.
+5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -69,6 +74,7 @@ in a corresponding increase in caseloads, which has placed additional strain on 
 employment, and patient records, which further delays investigative process.
 OSBN has taken proactive steps to address these challenges. The investigation department’s policies and procedures have been refined to increase consistency and improve workflow. Additional
 staff members have been added to increase department capacity.
+actual target
 Due to the increasing complexities within the investigative environment, the agency has requested a revision to KPM #1 to better reflect current realities. Obtaining essential records from healthcare
 providers and institutions has become more difficult, and the volume of complaints has increased, resulting in substantially heavier caseloads for investigators.  By rewording the KPM to measure “the
 percentage of complaints where a case was opened and presented to the Board within 365 days from receipt of complaint,” will reflect a more realistic expectation.
@@ -101,6 +107,7 @@ Factors Affecting Results
 In its investigative and disciplinary process, the Board works to determine which factors lead to the violation of the Nurse Practice Act. Disciplinary action is based on addressing those factors to the
 greatest extent possible. Many situations can be resolved through additional education or monitored practice. In other situations that are not suitable to remediation, the Board action is more punitive in
 nature as a deterrent to any such future violations.
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
@@ -174,6 +181,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The agency maintained strong scores across all components of this measure. With a customer base of more than 123,000 people, our results remain consistently positive. We emailed a survey link to
 a random 25% sample of customers who obtained a license between January 1, 2026, and June 30, 2026. Of the 8,383 surveys sent, we received 659 responses, resulting in an overall response rate
 of 8%.
@@ -209,6 +217,7 @@ We are committed to processing applications efficiently while upholding our publ
 application. A complete application includes payment, background check results, and any required documentation, such as transcripts. Over the last fiscal year, the licensing department has prioritized
 documentation of policies and procedures. In addition to automated notification, the department has begun daily proactive outreach to both existing licensees and applicants and is reviewing submitted
 documentation within one business day. This has resulted in the department issuing completed applications within one to three business days.
+actual target
 KPM #5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -236,3 +245,4 @@ was due to a leadership transition.
 Factors Affecting Results
 The criteria being evaluated includes executive director performance expectations and feedback, strategic management, policy development, fiscal oversight, and board management. Board members
 discuss fiscal, oversight, and governance issues at Board meetings on a regular basis. The Board president frequently communicates with the agency executive director on various issues.
+actual target

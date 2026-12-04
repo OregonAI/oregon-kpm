@@ -4,17 +4,23 @@ Reporting Year 2017
 Published: 10/10/2017 8:02:46 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Access and Fairness - The Access and Fairness survey was developed by the National Center for State Courts. The anonymous survey asks questions on access and fairness, along with background information about the respondent. The
 questions are clear, concise, and most importantly, actionable. The rating method is straightforward so the survey can be completed in 5 minutes or less.
+2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting disposition will grow. This measure is a single number that can
 be compared within the court for any and all case types, from month to month and year to year, or between one court and another.
 This information can help courts pinpoint emerging problems and indicate where improvements can be made.
+3
 Time to Disposition - This measure, in conjunction with Clearance Rates, is a fundamental management tool that assesses the length of time it takes a court to process cases. It compares a court’s performance with national guidelines for timely case
 processing. The measure takes into account periods of inactivity beyond the court’s control and provides a framework for meaningful measurement across all case types
+4
 Time to Judgement Entry - The average number of days between signature of a judgment and the date of entry into the official record
+5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care, the longer they are in doubt as to where their permanent home
 will be and the more likely it is that they will have multiple placements.
 Percent of cases that have first permanency hearing within 14 months
+6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
 This measure focuses solely on violations to evaluate the timeliness and effectiveness of collection actions. Most violations do not have the same barriers to
@@ -23,15 +29,18 @@ amounts owed).
 By evaluating violations only, OJD can determine which collection practices are most successful and what needs to change to see improvement.
 The collection practices that apply well in violations can often be applied to
 misdemeanor and felony cases even if the collection rate will be lower in those case types because of the barriers to collection described above.
+7
 Oregon Recidivism Rates - The arrest, conviction, or incarceration of adults who have previously been convicted of a crime within three years of the date of conviction or release from custody of the previously convicted crime
 HB 3194 (2013)
 provides a new statewide definition of recidivism. The definition includes the arrest, conviction, or incarceration for a new crime within three years. The Department of Corrections (DOC) tracks recidivism for offenders starting felony probation and
 for offenders starting post-prison supervision or parole supervision in six month cohorts. This cohort is the starting population to track recidivism. The Oregon Judicial Department (OJD) submits quarterly circuit court case data to the Criminal Justice
 Commission (CJC) so it can be combined with the DOC data, along with arrest data from Oregon State Police (OSP), to track the three components of recidivism. The three components (incarceration, conviction, arrest) of this new recidivism
 analysis are tracked separately; a single offender can contribute to all three measures, or a subset depending on the criminal justice system’s response to the new criminal activity committed.
+8
 Effective Use of Jurors - The percentage of available jurors who are selected for jury duty who are qualified and available to serve (juror yield) The National Center for State Courts (NCSC) commonly uses a juror yield goal of 40 percent, a value
 demonstrated to be realistic in many well-managed courts. The national average juror yield is approximately 53 percent. Although variations are expected, points falling well above or well below the average can alert the court to the need for
 possible adjustments to the number of persons summoned.
+9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative Service (DAS) annual retention rate.
 Performance Summary
@@ -76,6 +85,8 @@ TBD
 TBD
 How Are We Doing
 OJD will pilot survey in 2017 to establish a baseline index score for the measure.  Once the baseline is determined, OJD can set a performance goal
+Factors Affecting Results
+actual target
 KPM #2
 Clearance Rates - Clearance rates measure whether the courts are keeping up with their incoming caseload. If cases are not disposed in a timely manner, a backlog of cases awaiting
 disposition will grow. This measure is a single number that can be compared within the court for any and all case types, from month to month and year to year, or between one court and
@@ -105,6 +116,8 @@ Target
 100%
 How Are We Doing
 OJD will update stats, at the close of calendar year 2017
+Factors Affecting Results
+actual target
 KPM #3
 Time to Disposition - This measure, in conjunction with Clearance Rates, is a fundamental management tool that assesses the length of time it takes a court to process cases. It compares
 a court’s performance with national guidelines for timely case processing. The measure takes into account periods of inactivity beyond the court’s control and provides a framework for
@@ -133,6 +146,8 @@ TBD
 TBD
 How Are We Doing
 In development, with 2017 to be the first reporting year. - OJD will update report when stats are available in early 2018
+Factors Affecting Results
+actual target
 KPM #4
 Time to Judgement Entry - The average number of days between signature of a judgment and the date of entry into the official record
 Data Collection Period: Jan 01
@@ -152,8 +167,15 @@ Actual
 2.72
 No Data
 Target
+3
+3
+3
+3
+2
 How Are We Doing
 Data for calendar year 2017 still being collected
+Factors Affecting Results
+actual target
 KPM #5
 Time to First Permanency Hearing - Child abuse and neglect cases are driven by one underlying principle: expeditious permanency for children. The longer children are in substitute care,
 the longer they are in doubt as to where their permanent home will be and the more likely it is that they will have multiple placements.
@@ -182,6 +204,8 @@ Target
 95%
 95%
 How Are We Doing
+Factors Affecting Results
+actual target
 KPM #6
 Collection Rate - Percent of cases paid in full within a year of
 judgment (violations only)
@@ -216,6 +240,8 @@ Target
 90%
 How Are We Doing
 Rates will not be available until one year after end of the calendar year - 2016 results will be available 12/31/2017
+Factors Affecting Results
+actual target
 KPM #7
 Oregon Recidivism Rates - The arrest, conviction, or incarceration of adults who have previously been convicted of a crime within three years of the date of conviction or release from
 custody of the previously convicted crime
@@ -256,6 +282,8 @@ compared to the conviction rate of the first cohort of 2013 at 42.0%. It is a 7.
 rate for the second cohort of 2013 was 55.0%. This is a 0.3% drop compared to the arrest rate of the first cohort of 2013 at 55.1%. It is a 9.1% increase over a five year period compared to the
 arrest rate of the second cohort of 2008 at 50.4%.
 More information on the statewide reporting can be found on the CJC website
+actual target
+Factors Affecting Results
 KPM #8
 Effective Use of Jurors - The percentage of available jurors who are selected for jury duty who are qualified and available to serve (juror yield) The National Center for State Courts (NCSC)
 commonly uses a juror yield goal of 40 percent, a value demonstrated to be realistic in many well-managed courts. The national average juror yield is approximately 53 percent. Although
@@ -284,7 +312,9 @@ TBD
 TBD
 How Are We Doing
 Under development
+Factors Affecting Results
 OJD is in the process of implementing the Odyssey Jury Management System, and should have calendar year 2017 reports in 2018
+actual target
 KPM #9
 Employee Retention - Annual employee turnover rate.
 Our target is to have a retention rate with no greater annual turnover than the State of Oregon’s Department of Administrative
@@ -313,4 +343,6 @@ Target
 88%
 How Are We Doing
 Voluntary resignations represent 62% of the separations.    60% of separations are employees with less then 5 years in the Department. Retirements represent almost 20% of separations
+Factors Affecting Results
 A strong job market in Oregon and metro areas and compensation levels for lower level positions have been impacting this measure.
+actual target

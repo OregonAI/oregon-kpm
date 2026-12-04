@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_HECC_2025.pdf
 source_filename: APPR_HECC_2025.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 2f990c17bd5b50ef9211307ce59d37161e70aa1eb1c4b717aba93519ab5f9d36
+source_sha256: 3dfa3020529a997ac6d2f4cec3b649d44c04e112b083937805dfc5e651f71b30
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,25 +63,42 @@ Reporting Year 2025
 Published: 12/11/2025 5:41:54 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon High School Graduates Attending College
 - Percentage of Oregon students enrolled in college within 16 months of their 4-year high school cohort graduation date.
+2
 Racial/Ethnic Differences Among Oregon High School Graduates Attending College - Percentage of Oregon students enrolled in college within 16 months of their 4-year high school cohort graduation date, disaggregated by race/ethnicity
+3
 College Credits Earned by K-12 Students
 - Amount of postsecondary credit per graduate awarded to K-12 students.
+4
 Oregon Educational Attainment - Percent of young Oregon adults with post secondary degree or certificate
+5
 Community College Completion and Transfer Rate - Percentage of community college students who complete an associate degree or certificate or who transfer to the university system within three years.
+6
 Racial/Ethnic Differences for Community College Completion and Transfer Rate - Percentage of community college students who complete an associate degree or certificate or who transfer to university system within three years by race/ethnicity.
+7
 Public University Graduation Rate - Percentage of public university college students who complete a bachelor’s degree within 6 years.
+8
 Racial/Ethnic Differences for Public University Graduation Rate - Percentage of public university students who complete a bachelor’s degree within 6 years, by race/ethnicity.
+9
 Percentage of resident enrolled students who are incurring unaffordable costs - Percentage of resident enrolled students who are incurring unaffordable costs adjusted with institutional aid.
+10
 Racial/Ethnic Differences in Percentage of Resident Students incurring Unaffordable Costs - Percentage of resident enrolled students who are incurring unaffordable costs adjusted with institutional aid, by race/ethnicity.
+11
 Earnings of Community College Completers - Median earnings of community college completers five years after completion.
+12
 Racial/Ethnic Differences in Earnings of Community College Completers
 - Median earnings of community college completers, five years after completion, by race/ethnicity.
+13
 Earnings of bachelor's degree completers - Median earnings of graduates with bachelor's degrees five years after completion
+14
 Racial/Ethnic Differences in Earnings of Bachelor's Degree Completers - Median earnings of graduates with bachelor's degrees, five years after completion, by race/ethnicity.
+15
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+16
 Commission Best Practices - Percent of total best practices met by the Commission.
+17
 Employment Rate - Employment rate of participants completing workforce training programs, overall and by race/ethnicity
 Performance Summary
 Green
@@ -276,6 +293,7 @@ Actual
 8.60
 8.40
 Target
+11
 11.50
 11.50
 11.50
@@ -931,9 +949,11 @@ The information on community college completers was matched with Unemployment In
 wages from July 2023 - June 2024.
 Limitations of this definition/data limitations are:
 A wage match was possible if:
+1
 .
 A valid social security number was available for the community college award recipient. Valid social security numbers were available for 96% of the 2018-19 Oregon community college
 completers; AND
+2
 .
 A wage record for the social security number was found in the Unemployment Insurance database of the Oregon Employment Department for quarter 3 of 2023, quarter 4 of 2023, quarter 1 of
 2024, or quarter 2 of 2024.  Wage data are not available for graduates who are working in other states or countries, who are self-employed, employed by the federal government or unemployed.
@@ -1076,8 +1096,10 @@ July 2023 - June 2024.
 actual target
 Limitations of this definition/data limitations are:
 A wage match was possible if:
+1
 .
 A valid social security number was available for the bachelor’s degree recipient. Valid social security numbers were available for 93% of 2018-19 Oregon public university graduates; AND
+2
 .
 A wage record for the social security number was found in the Unemployment Insurance database of the Oregon Employment Department for quarter 3 of 2023, quarter 4 of 2023, quarter 1 of
 2024, or quarter 2 of 2024.  Wage data are not available for graduates who are working in other states or countries, who are self-employed, employed by the federal government or unemployed.
@@ -1453,9 +1475,11 @@ Factors Affecting Results
 Other Comments:
 Limitations of this definition/data limitations are:
 A wage match was possible if:
+1
 .
 A valid social security number was available for the workforce training recipient;
 AND
+2
 .
 A wage record for the social security number was found in the Unemployment Insurance database of the Oregon Employment Department for quarter 3 of 2023, quarter 4 of 2023, quarter 1 of
 2024, or quarter 2 of 2024.

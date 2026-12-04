@@ -4,11 +4,16 @@ Reporting Year 2016
 Published: 11/15/2016 9:23:10 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Compliance Rate Achieved
 - Percent of property managers/principal brokers reviewed who meet compliance within 45 days of a mail-in compliance review.
+2
 Percent of investigations completed within 150 days of receipt of complaint. -
+3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the Office of Administrative Hearings.
+4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
+5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -56,6 +61,7 @@ Factors Affecting Results
 Prior to 2015, the participants were forewarned that they wouldn't complete the compliance review process until a follow-up survey was submitted. Because the data for this measure relied on the
 respondent's completion of the entire review process, a very low response rate occurred.  From 2015 forward, it was made very clear during the initial contact, that in order to complete this process,
 respondents must submit the follow-up survey to identify if they had come in to compliance. To date, 100% of those respondents meet compliance after 45 days from the review.
+actual target
 KPM #2
 Percent of investigations completed within 150 days of receipt of complaint. -
 Data Collection Period: Jul 01
@@ -87,6 +93,7 @@ is imperative to the Agency's ability to continue to meet this key performance m
 Since FY 2014 the Agency has mostly had a fully staffed Regulations division with minimal turnover. The most junior investigators have gained experience in the field and most investigative staff
 have had advanced training, aiding in the Agency's ability to exceed our targets.
 Some factors  that may affect the outcome of the length of a case will be outside of the Agency's control, such as, unavailable witnesses or information that contribute to lengthier investigations.
+actual target
 KPM #3
 Contested Case Actions resolved through settlement - Percent of contested case actions that are resolved through informal settlement resolution and prior to a formal hearing before the
 Office of Administrative Hearings.
@@ -122,6 +129,7 @@ after each investigation is complete to go through the settlement process. This 
 administrative hearing. A higher number of cases that are taken to the formal hearing process would require training additional staff in the preparation and administrative functions necessary to
 represent the Agency. This would also increase costs to the Agency significantly for each hearing as well as increased workload for the Office of Administrative Hearings. However, it is not
 uncommon for respondents to decline a settlement agreement because they want the opportunity to present their position in a formal administrative hearing.
+actual target
 KPM #4
 Percent of licensees who rate the board-administered exam as "good" or "excellent" as an effective screen for competent and ethical professionals. -
 Data Collection Period: Jul 01
@@ -151,6 +159,7 @@ For 2016, 64% of new licensees rated the examination as "good" or "excellent" as
 Factors Affecting Results
 Licensees who have failed the examination tend to express negative responses to survey questions related to the examination. Licensees new to the real estate business find that the examination
 material is not related to performance or success in the industry and may provide negative responses as a reaction.
+actual target
 KPM #5
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -242,6 +251,7 @@ TBD
 90%
 85%
 How Are We Doing
+actual target
 Since 2013 Licensees have adjusted to the new system and online processes. Licensees and especially new applicants appreciate the flexibility and reduced processing times that online licensing
 offers.
 The Agency launched a new version of eLicense in July 2015, which has drastically improved the "look and feel" of the eLicense system. The goal with sending the customer satisfaction surveys to

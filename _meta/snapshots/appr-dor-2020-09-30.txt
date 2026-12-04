@@ -4,22 +4,33 @@ Reporting Year 2020
 Published: 9/30/2020 11:08:20 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Average Days to Process Personal Income Tax Refund. -
+2
 Percent of Personal Income Tax Returns Filed Electronically -
+3
 Employee Training Per Year (percent receiving 20 hours per year). -
+4
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good"; or "excellent" based on overall experience, timeliness, accuracy, helpfulness, expertise, and availability of information.
+5
 Effective Taxpayer Assistance - Provide effective taxpayer assistance through a combination of direct assistance and electronic self-help services.
+6
 Appraisal Program Equity and Uniformity - We will measure the degree to which county appraisal program equity and uniformity is achieved by determining the percentage of study areas statewide with real market values that are within accepted
 appraisal standards.
+7
 Appraisal Value Uniformity
 - We will demonstrate our ability to deliver high quality business results by measuring appraisal equity and uniformity for DOR industrial accounts.
+8
 Direct Enforcement Dollars Cost of Funds
 - We will demonstrate our efficiency and effectiveness at funding services that preserve and enhance the quality of life for all citizens by measuring the cost of funds (COF) for every direct enforcement dollar
 received by our agency.
+9
 Collection Dollars Cost of Funds
 - We will demonstrate our efficiency and effectiveness at funding services that preserve and enhance the quality of life for all citizens by measuring the cost of funds (COF) for every dollar collected by our agency.
+10
 Cost of Assessments
 - We will demonstrate our efficiency and effectiveness of our suspense, audit and filing enforcement functions by measuring the cost of every audit and filing enforcement dollar assessed.
+11
 Employee Engagement
 - Index of employees considered actively engaged by a standardized survey.
 Performance Summary
@@ -49,7 +60,17 @@ Report Year
 2020
 Average Days to Process Personal Income Tax Refund
 Actual
+16
+17
+18
+16
+17
 Target
+12
+12
+8
+8
+16
 How Are We Doing
 We are not meeting this target. The agency averaged 17 days to refund in 2020, one day longer than the target of 16 days.
 For the 2020 tax season, the department processed over 2 million 2019 personal income tax returns; about 81 percent (1.7 million) were refund claims. This measurement is the average amount of
@@ -64,6 +85,7 @@ Paper returns have a significantly higher error rate that cause them to suspend 
 and corrects common errors on returns that would cause them to suspend prior to submission for processing. E-filed returns can also suspend, but the rate of error is significantly lower than
 paper filed returns. Additionally, e-filed returns that don't suspend complete processing faster than paper, so refunds are issued sooner.
 The following table provides information on average processing timelines overall, and for nonsuspended and suspended returns.
+actual target
 Average Days to Process Returns*
 Type of
 Return
@@ -161,6 +183,7 @@ Promotion.
 Like the IRS, the agency discusses e-file in our publications, in press releases, and on our website to promote its accuracy and typically quicker refunds.
 Ease of filing.
 The agency has a direct e-file system that allows any full-year resident taxpayer to enter their return information into an online form and file the return directly with us for free,
+actual target
 regardless of income level or return type.
 Free File Alliance.
 Revenue also participates in the Free File Alliance where taxpayers meeting certain income, age, veteran, and return-type criteria can e-file for free. The agency posts a list
@@ -209,6 +232,7 @@ performance in this key performance measure.
 Factors Affecting Results
 While the agency did not anticipate meeting the target for 2020, it had anticipated a better performance than 26 percent. The agency had to cancel or postpone numerous employee conferences,
 external training events, internal agency-wide Respectful Workplace Training, and planned manager-specific accountability and feedback training during the last quarter of the year due to the COVID-
+actual target
 19 pandemic. The agency is in the process of securing and implementing a distance learning software platform and rescheduling planned training to be completed virtually as soon as possible. In
 addition, the agency focuses on ensuring all training is captured in iLearn and encourages employees and managers to create professional growth goals that involve training to enhance knowledge,
 skills, and/or abilities.
@@ -302,6 +326,7 @@ Target
 97%
 85%
 How Are We Doing
+actual target
 We are exceeding this target. The agency’s customer service ratings increased in four of the six categories in 2020, marking the first time that all the rating categories are at 90 percent or greater. The
 rating on accuracy increased by 2 percent and joins helpfulness and expertise as the highest scoring categories with a score of 94 percent. Availability of information increased by 1 percent to 90
 percent but still lags behind the other categories. Availability of information is an indicator of self-service and will continue to be a focus for the next year.
@@ -333,7 +358,17 @@ Report Year
 2020
 Effective Taxpayer Assistance
 Actual
+61
+63
+79
+81
+85
 Target
+56
+56
+80
+90
+85
 How Are We Doing
 We are meeting this target. Performance increased from the previous year to match the target of 85 set in the 2019 budget process.
 This measure aligns with the agency’s strategic priority to enhance taxpayer assistance. The goal is to provide self-help access for those who want it and provide effective one-on-one assistance
@@ -352,6 +387,7 @@ when they file before requesting a status update. Early in the filing season, th
 modernization software for the paper return processing system. This highlights the importance of making the information available timely.
 Customer service rating (10 percent).
 The percentage of customers rating our service as "good" or "excellent" is 92 percent, up from 91 percent in 2019.
+actual target
 While these three components are all important indicators of customer service performance, aggregating the results into a composite measure does not allow for flexibility or provide true insight
 related to taxpayer assistance expectations. Additionally, it is heavily skewed toward personal income tax rather than being agency focused.
 KPM #6
@@ -391,6 +427,7 @@ department has instituted a process of reviewing the data and calculations provi
 ensure standards are met. County performance may be impacted by county budget constraints and turnover. When evaluating performance results and setting the target, these factors are considered.
 The agency considers this an effective outcome measure because the primary goal of the Support, Assistance, and Oversight (SAO) Section is to support and monitor the performance of assessment
 and taxation at the local government level. This is accomplished by providing training, teaching best practices, and reviewing processes of county appraisal programs statewide.
+actual target
 KPM #7
 Appraisal Value Uniformity
 - We will demonstrate our ability to deliver high quality business results by measuring appraisal equity and uniformity for DOR industrial accounts.
@@ -430,6 +467,7 @@ The agency is required to appraise Oregon’s highly complex industrial properti
 are many factors that make it difficult to compare the sales price to assessment roll values. Therefore, the limited number of sales transactions has decreased the reliability of this indicator.
 Some properties have valuation issues, including omitted property, taxpayer reporting errors (duplicates, age of assets, failure to report), and reclassification of assets. These issues can create a
 greater separation between the value determined via Revenue’s mass appraisal process and the value determined via the site-specific appraisal process, resulting in higher coefficient of dispersion
+actual target
 (COD) and greater deviation between real market value (RMV) and the roll value.
 In 2017, the agency refined its business strategy and set a goal to appraise industrial sites on an eight-year cycle. Through the implementation of our eight-year appraisal cycle, we should continue to
 see a reduction in the deviation between roll values and RMV. Looking ahead, the agency anticipates proposing a more informative outcome measure for the effectiveness of this program.
@@ -474,6 +512,7 @@ Increases or decreases to the LAB
 . A significant shift in approved budget assigned to this measure from last biennium was a change to how vendor costs related to Revenue’s core system,
 GenTax, were allocated. In the previous biennium, these costs were allocated to enforcement budget to represent program improvements as the system was being implemented. This biennium,
 the costs were not included as the agency shifted from implementation to maintenance of the core system.
+actual target
 COVID-19 affected enforcement dollars collected.
 Extensions in filing, paying, and appeal deadlines, as well as reduced enforcement activity due to COVID-19 concerns, resulted in fewer
 enforcement dollars in months April through June.
@@ -519,6 +558,7 @@ the costs were not included as the department shifted from implementation to mai
 COVID-19 affected enforcement dollars collected.
 Extensions in filing, paying, and appeal deadlines, as well as reduced enforcement activity due to COVID-19 concerns, resulted in fewer
 enforcement dollars in months April through June.
+actual target
 KPM #10
 Cost of Assessments
 - We will demonstrate our efficiency and effectiveness of our suspense, audit and filing enforcement functions by measuring the cost of every audit and filing
@@ -557,6 +597,7 @@ There are many factors that impact the cost of assessments. In this fiscal year,
 significant shift in approved budget assigned to this measure from last biennium was a change to how vendor costs related to Revenue’s core system, GenTax, were allocated. In the previous
 biennium, these costs were allocated to enforcement budget to represent program improvements as the system was being implemented. This biennium, the costs were not included as the department
 shifted from implementation to maintenance of the core system.
+actual target
 KPM #11
 Employee Engagement
 - Index of employees considered actively engaged by a standardized survey.
@@ -571,9 +612,17 @@ Report Year
 2020
 Employee Engagement
 Actual
+59
+56
+55
 No Data
 No Data
 Target
+59
+60
+80
+85
+60
 How Are We Doing
 In 2013, the agency contracted with the Department of Administrative Services to access an employee engagement tool used by several other state agencies. This tool was used to report results from
 2013 to 2018. In 2018, the Department of Administrative Services stopped using this tool and the Department of Revenue followed suit.
@@ -584,3 +633,4 @@ Factors Affecting Results
 The agency has already taken actions with an eye toward improving organizational culture, such as contracting for agency Respectful Workplace Training and manager-specific training on topics of
 emotional intelligence, management fundamentals, one-on-one conversations, and providing feedback. Additionally, the COVID-19 pandemic has impacted the workplace on unprecedented levels.
 The agency is still trying to understand the full extent of the impact on its workforce.
+actual target

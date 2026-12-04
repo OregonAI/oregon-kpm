@@ -4,11 +4,16 @@ Reporting Year 2017
 Published: 9/28/2017 10:48:45 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Percentage of students not chronically absent - 6th grade.
+2
 Percentage of students not chronically absent - 9th grade
+3
 Increase the percentage of educators who are culturally and linguistically diverse -
+4
 CUSTOMER SERVICE
 - Increase the percentage of stakeholders who rate the quality of the research and policy service as “great” or “excellent”
+5
 Customer Service
 - Increase the percentage of customers who rate agency service as “great” or “excellent”
 Performance Summary
@@ -90,6 +95,7 @@ Statewide Chronic Absenteeism Plan
 and Trauma-Informed Pilot resulting from HB 4002 focuses on addressing universal and targeted interventions for school districts to increase attendance
 and decrease chronic absenteeism. This approach builds on promising work already underway in districts, ESDs, and RACs to scale practices and processes to every district.
 Recommendations from the plan include:
+1
 .
 State level support for local action to decrease chronic absenteeism and improve high school graduation:
 a
@@ -105,6 +111,7 @@ Develop and execute an awareness campaign that focuses positively on attendance 
 d
 .
 Support the development of regional consortiums to plan for addressing chronic absenteeism through their local context.
+2
 .
 Schools and districts will effectively use data with key partners to engage in collaborative decision making to decrease chronic absenteeism and improve high school graduation:
 a
@@ -119,6 +126,7 @@ Review and develop implementation plans for state and district/school policies r
 d
 .
 Increase the number of meaningful partnerships between schools/districts, local state agencies, community organizations, especially culturally specific organizations.
+3
 .
 Schools and Districts will provide inclusive, welcoming, and engaging learning environments that support every student:
 a
@@ -131,6 +139,7 @@ Offer relevant content and course offerings aligned to college and career readin
 c
 .
 Review and develop procedures based on best practices to eliminate discipline disparities.
+4
 .
 Statewide Development and support for educators to reduce chronic absenteeism and improve high school graduation:
 a
@@ -139,6 +148,7 @@ Increase educator professional development for culturally responsive practices, 
 b
 .
 Increase diversity in the educator workforce.
+5
 .
 Provide learning environments that address health related barriers and opportunities to decrease chronic absenteeism and improve high school graduation:
 a
@@ -222,6 +232,7 @@ Statewide Chronic Absenteeism Plan
 and Trauma-Informed Pilot resulting from HB 4002 focuses on addressing universal and targeted interventions for school districts to increase attendance
 and decrease chronic absenteeism. This approach builds on promising work already underway in districts, ESDs, and RACs to scale practices and processes to every district.
 Recommendations from the plan include:
+1
 .
 State level support for local action to decrease chronic absenteeism and improve high school graduation:
 a
@@ -237,6 +248,7 @@ Develop and execute an awareness campaign that focuses positively on attendance 
 d
 .
 Support the development of regional consortiums to plan for addressing chronic absenteeism through their local context.
+2
 .
 Schools and districts will effectively use data with key partners to engage in collaborative decision making to decrease chronic absenteeism and improve high school graduation:
 a
@@ -251,6 +263,7 @@ Review and develop implementation plans for state and district/school policies r
 d
 .
 Increase the number of meaningful partnerships between schools/districts, local state agencies, community organizations, especially culturally specific organizations.
+3
 .
 Schools and Districts will provide inclusive, welcoming, and engaging learning environments that support every student:
 a
@@ -263,6 +276,7 @@ Offer relevant content and course offerings aligned to college and career readin
 c
 .
 Review and develop procedures based on best practices to eliminate discipline disparities.
+4
 .
 Statewide Development and support for educators to reduce chronic absenteeism and improve high school graduation:
 a
@@ -271,6 +285,7 @@ Increase educator professional development for culturally responsive practices, 
 b
 .
 Increase diversity in the educator workforce.
+5
 .
 Provide learning environments that address health related barriers and opportunities to decrease chronic absenteeism and improve high school graduation:
 a

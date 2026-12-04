@@ -4,13 +4,18 @@ Reporting Year 2022
 Published: 8/3/2022 3:36:47 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 TIMELY RESOLUTION OF COMPLAINTS
 - Percent of cases investigated and referred to Board within 120 days of receipt of complaint.
+2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
+3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+4
 TIMELY LICENSING - Percent of licensing applications processed within target.
+5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -57,6 +62,7 @@ The challenges of the public health emergency affected staff's ability to close 
 Factors Affecting Results
 The Investigations department completes its investigations and reports to the Board in as timely a manner as possible. This includes gathering all information necessary (including consultant
 reviews and witness interviews) to enable the Board to make informed and appropriate actions for violations of the Nurse Practice Act.
+actual target
 KPM #2
 REDUCTION OF RECIDIVISM
 - Percent of disciplined licensees with a new complaint within three years of Board closing original case with a disciplinary action.
@@ -89,6 +95,7 @@ Factors Affecting Results
 In its investigative and disciplinary process, the Board works to determine what factors lead to the violation of the Nurse Practice Act.  Disciplinary action is based on addressing those factors to the
 greatest extent possible.  Many situations can be resolved through additional education or monitored practice.  In other situations that are not suitable to remediation, the Board action is more punitive
 in nature as a deterrent to any such future violations.
+actual target
 KPM #3
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as good or excellent: overall customer service, timeliness, accuracy, helpfulness,
@@ -180,6 +187,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 The stresses affecting Oregon’s nurses and nursing assistants during the COVID public health emergency had a definite effect on the agency’s customer service scores. The agency fell short of all FY
 2022 customer service targets.  We set our customer service expectations high, however the reality of the public health emergency and the need for more nurses to be able to work in Oregon made it
 more difficult to meet them.  As our customer base is very large, at almost 100,000 people, 100 percent satisfaction may not be attainable.
@@ -219,6 +227,7 @@ Factors Affecting Results
 To comply with the public emergency requirement that staff work at home, our Licensing staff adjusted their processes to become paperless, which may also have had a positive effect on our score.
 In response to the unprecedented number of endorsement applications received in the office since January 2022, Licensing also added two staff members, authorized overtime for staff, and
 changed some workflows.  We expect to maintain our high level of service.
+actual target
 KPM #5
 EFFECTIVE GOVERNANCE - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -251,3 +260,4 @@ Due to scheduling pressures related to the public health emergency, our executiv
 being evaluated includes executive director performance expectations and feedback, strategic management and policy development, and fiscal oversight and board management. The agency
 engages in an ongoing strategic planning process that addresses several of the issues that are evaluated in this measure. Board members discuss fiscal, oversight, and governance issues at Board
 meetings on a regular basis. The Board president frequently communicates with the agency executive director on various issues.
+actual target

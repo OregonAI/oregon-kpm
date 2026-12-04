@@ -23,11 +23,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_ERB_2020FINAL.pdf
 source_filename: APPR_ERB_2020FINAL.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: ed74bb36ec0f62d68ab113de0e8a7a73788f52d736c87f3e3b1b77f90315e476
+source_sha256: f12971f91656c47b5365cfecebd7470b5d98161d812dfdd74e853334a5cd3fcd
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -63,12 +63,19 @@ Reporting Year 2020
 Published: 9/28/2020 2:19:38 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Union representation - Average number of days to resolve a petition for union representation when a contested case hearing is not required.
+2
 Recommended orders - Average number of days for an Administrative Law Judge to issue a recommended order after the record in a contested case hearing is closed.
+3
 Final Board orders - Average number of days from submission of a case to the Board until issuance of a final order.
+4
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-permitted employees.
+5
 Appeals - Percentage of Board Orders which are reversed on appeal.
+6
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-prohibited employees.
+7
 Customer Satisfaction
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and availability of information.
 Performance Summary
@@ -87,6 +94,7 @@ green
 yellow
 KPM #1
 Union representation - Average number of days to resolve a petition for union representation when a contested case hearing is not required.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -97,14 +105,26 @@ Report Year
 2020
 Days to Resolve Petition for Union Rep, No Hearing
 Actual
+30
+50
+35
+35
+33
 Target
+79
+79
+79
+60
+60
 How Are We Doing
 The agency performed better than its target of 60 days to process and uncontested representation petition.
 Factors Affecting Results
 The agency continues to prioritize processing representation matters.  Cases that go to an elections inevitably take longer to process, particularly compared to a card check matter.  Incomplete or
 otherwise improperly filed petitions by the parties can also delay processing a petition.
+actual target
 KPM #2
 Recommended orders - Average number of days for an Administrative Law Judge to issue a recommended order after the record in a contested case hearing is closed.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -115,14 +135,26 @@ Report Year
 2020
 Average Days Close of Record to Recommended Order
 Actual
+69
+89
+94
+89
+97
 Target
+110
+110
+110
+100
+100
 How Are We Doing
 The agency performed better than its target of 100 days to issue a recommended order after a record is closed.
 Factors Affecting Results
 The number of claims appealed may affect how long it takes to issue an order. In some cases, it is necessary to get a transcript before drafting a final order.  Finally, cases where the Board is unable
 to reach a unanimous opinion usually take more time.
+actual target
 KPM #3
 Final Board orders - Average number of days from submission of a case to the Board until issuance of a final order.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -133,14 +165,26 @@ Report Year
 2020
 Average Days Submission to Final Order
 Actual
+26
+24
+27
+21
+29
 Target
+60
+60
+60
+50
+50
 How Are We Doing
 The agency has performed better than the target of 50 days.
 Factors Affecting Results
 The number of claims appealed may affect how long it takes to issue an order. In some cases, it is necessary to get a transcript before drafting a final order.  Finally, cases where the Board is unable
 to reach a unanimous opinion usually take more time.
+actual target
 KPM #4
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-permitted employees.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -169,8 +213,10 @@ The agency provides mediation services for the parties undre its jurisdiction. M
 factors that influence settlement are beyond the control of the mediator and parties. Such factors include, but are not limited to, the economy, health insurance costs, local and statewide political
 trends, and tax revenues.
 This percentage is determined by the number of cases closed during the fiscal year and is based on whether a strike or final-offer implementation occurred.
+actual target
 KPM #5
 Appeals - Percentage of Board Orders which are reversed on appeal.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = negative result
 Report Year
@@ -197,8 +243,10 @@ The agency performed better than its goal of 5%.
 Factors Affecting Results
 The number of cases appealed, the complexity of the cases, and the clarity of the Board's orders all can affect the results.
 The percentage reflects the reversal rate of the highest appellate body by the fiscal year of the Board order.
+actual target
 KPM #6
 Mediation effectiveness - Percentage of contract negotiations disputes that are resolved by mediation for strike-prohibited employees.
+Data Collection Period: Jul 01
 - Jun 30
 * Upward Trend = positive result
 Report Year
@@ -227,10 +275,12 @@ The agency provices mediation services for the parties under its jurisdiction.  
 factors that influence settlement are beyond the control of the mediator and parties.  Such factors include, but are not limited to, the economy, health insurance costs, local and statewide political
 trends, and tax revenues.
 The percentage is determined by the number of cases closed during the fiscal year and is based on whether the agency received an interest arbitration award in that fiscal year.
+actual target
 KPM #7
 Customer Satisfaction
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, expertise, and
 availability of information.
+Data Collection Period: Jul 01
 - Jun 30
 Report Year
 2016
@@ -317,6 +367,7 @@ Target
 TBD
 95%
 How Are We Doing
+actual target
 The agency did not meet its target in any of the categories.  The agency only received 31 responses from 464 emails sent out.  This is only 7% of possible repsonses.
 Factors Affecting Results
 The agency only reports customer satisfaction data on even numbered years.

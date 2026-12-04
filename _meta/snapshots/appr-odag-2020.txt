@@ -4,30 +4,43 @@ Reporting Year 2020
 Published: 9/30/2020 1:40:31 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Food Safety
 - Percentage of retail stores that meet high levels of compliance with each of the ten risk factors identified by the Centers for Disease Control.
+2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
+3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
+4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
+5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
+6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
+7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
+8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
+9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
+10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
+11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
+12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
+13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Performance Summary
@@ -78,6 +91,7 @@ The food industry continually changes due to advances in technology, federal and
 maintain and improve the quality of educational information and regulatory oversight that we provide to industry and consumers.This training helps ensure consistency across the State in applying regulations to new and existing types of food establishments.
 The Food Safety Program must maintain staffing levels and resources necessary to create and maintain professional relationships with industry partners, conducta sufficient number of inspections to motivate compliance, and ensure public safety. Additionally, the Program must track and respond to non-
 compliance areas thatare noted during inspections in a uniform and consistent manner, including ensuring the resolution of enforcement action.
+actual target
 KPM #2
 Weighing and Measuring Devices
 - Percentage of all weighing and measuring devices examined that were found in compliance with Oregon's weights and measures laws.
@@ -115,6 +129,7 @@ With inspection caseloads increasing over the last several years (1999 = 48,632 
 Standards;  2015 - Assisting with Food Safety Audits; 2020 – COVID19) it is becoming increasingly more difficult to maintain annual examination rates across the State. ODA's Weights and Measures Program depends on highly trained staff to carry out the responsibilities of the Program. When positions are vacated,
 recruitment and retention issues may affect the Program's ability to keep up with caseload demands.
 The Program also needs the capacity to maintain and acquire specialized testing equipment (e.g., newly acquired railroad testing unit) and advancements in mobile applications, automated I.T. inspection tools, and case management systems in order to help achieve efficiency outcomes.
+actual target
 KPM #3
 Top 100 Exclusions
 - Percent of plant pests, diseases, or weeds on the Oregon 100 Most Dangerous Invaders list successfully excluded each year.
@@ -154,6 +169,7 @@ and weeds. Three-fourths of the OISC's 100 most dangerous species are invasive t
 State. This includes identifying and analyzing new introduction pathways, implementing early detection of new emerging pest or weed infestations, and rapid response, including eradicating them before they get well established and implementing significant biological control efforts on established pest populations.
 Successful eradication may require sustained efforts over a long period. Unfortunately, specific traps or other efficient survey tools are only available for about a third of the target species. Effective, environmentally acceptable controls are also not always available. Resources are decreasing at a time of increased risk. A
 method to link resources to risk factors (trade and travel) would be highly beneficial.
+actual target
 KPM #4
 Noxious Weed Control
 - Percentage of state "A & T" listed noxious weed populations successfully excluded from the state are decreasing or stable.
@@ -186,6 +202,7 @@ left unchecked with no active control programs, could cause a $1.8 billion impac
 Factors Affecting Results
 Introductions of invasive noxious weed species are the direct result of trade and travel. The Noxious Weed Control Program works to prioritize limited resources for a targeted approach. This includes identifying pathways of potential new weed introductions, implementing the survey, and early detection of new emerging
 noxious weed infestations and eradicating them before they get well established and Implementing significant biological control efforts on established widespread infestations. Successful eradication requires sustained efforts over a long period.
+actual target
 KPM #5
 Threatened & Endangered Plants
 - Percent of listed T&E plants with stable or increasing populations as a result of department management and recovery efforts.
@@ -220,6 +237,7 @@ The reporting period for this KPM is January 01 - December 31. Results for 2020 
 Factors Affecting Results
 In F.Y. 2019, staffing and funding limitations were the most significant factors limiting the ability to support threatened and endangered plants across the State.  Understaffing has resulted in a narrowed scope and scale of conservation efforts for threatened and endangered plants.  Lack of state funding has limited the
 ability to uphold legislatively mandated responsibilities that include administering threatened and endangered plant permitting, conducting consultations with non-federal public agencies to avoid and minimizing impacts, and reviewing and updating the state list threatened and endangered plants.
+actual target
 KPM #6
 Pesticide Investigations
 - Percent of pesticide investigations that result in enforcement actions.
@@ -256,6 +274,7 @@ During the 2020 fiscal year, ODA increased focus and emphasis on addressing olde
 Program has been coordinating with other enforcement agencies and stakeholders to help identify efficiency improvements to address enforcement responses in a more timely manner; while at the same time still achieving regulatory goals and environmental outcomes. This efficiency improvement work is ongoing. During
 the 2020 fiscal year, ODA temporarily decreased some of its routine record inspections due to COVID-19 challenges as these inspections take place indoors. The next fiscal year ODA enforcement program is working to restore routine record inspections utilizing electronic tools to maintain a safe environment for all
 involved.
+actual target
 KPM #7
 Non-traditional 3rd party certification services
 - Percentage of certifications issued within 15 days of audit completion.
@@ -286,6 +305,7 @@ In the calendar year 2019, ODA processed a total of 511 certification audits in 
 Factors Affecting Results
 USDA GAP/GHP/HGAP/HGAP Plus reports were handled on-time 73% of the time; GlobalGAP and PrimusGFS report also met an approximate 85% compliance rate. USDA GAP/GHP/HGAP processing times are within the target parameter established within the cooperative agreement with USDA. Any delays with
 submissions are largely auditor-specific and not a systemic issue. Organic certification fell short of meeting the targeted goal of 15 days; however, standard procedures are to certify producers/handlers within 30 days of a successful inspection; due to staffing constraints - ODA was able to meet this target at 42%.
+actual target
 KPM #8
 Trade Activities
 - Sales as a result of trade activities with Oregon producers and processors.
@@ -325,6 +345,7 @@ Machinery and Equipment program, these efforts directly and positively support O
 Factors Affecting Results
 Uncertainty in the trade environment hindered the export of Oregon agricultural goods, especially to China.  Displacements in international supply chains reduced prices and sales volumes.  The Program continues to work with industry stakeholders to utilize available resources to expand opportunities in other markets,
 such as promotional activities funded through USDA’s Agricultural Trade Promotion (ATP) program.
+actual target
 KPM #9
 Ag Employment
 - Number of jobs saved or created as a result of activities to retain or expand existing Oregon agricultural and food processing capacity. Measured in numbers of jobs based on telephone and email surveys of companies assisted.
@@ -339,8 +360,17 @@ Report Year
 2020
 Ag Employment
 Actual
+99
+94
+77
+65
 No Data
 Target
+160
+160
+160
+160
+160
 How Are We Doing
 The Program has had challenges meeting the target for this measure in recent years. The Program is considering alternative measurements for the performance ofbusiness development and
 recruitment activities, which may not be measured in jobs. The Program will work with our partners in other economic developmentagencies to assess joint reporting and ensure consistent measurements for this goal.
@@ -348,6 +378,7 @@ Factors Affecting Results
 Agricultural or food processing jobs may be lost despite growth or expansion due to efficiencies, such as automation. Successful promotions may improve theeconomic standing of the companies
 assisted without resulting in additional employment. Annual measurements are unlikely to capture employment that resultsfrom large or long-term development and recruitment efforts that produce inconsistent jobs from year to year. The measurement of jobs also conflicts with theobjective of assisting small and medium-
 sized companies where success would result in fewer jobs created or retained.
+actual target
 KPM #10
 CAFOs
 - Percent of permitted Oregon Confined Animal Feeding Operations (CAFOs) found to be in compliance with their permit during annual inspections.
@@ -382,6 +413,7 @@ The reporting period for this KPM is January 01 - December 31.
 Factors Affecting Results
 The Program's routine inspections prevent problems or help resolve problems while they are small.  Routine inspections are conducted every ten months to evaluate each facility under different weather conditions throughout the year.  Program staff use a progressive compliance approach and assist permit holders with
 practical approaches to solve problems whenever possible.
+actual target
 KPM #11
 Smoke Management
 - Total hours of 'significant smoke intrusions' due to field burning, in key cities in the Willamette Valley, above 2002 levels as measured by nephelometer readings.
@@ -396,8 +428,17 @@ Report Year
 2020
 Metric Value
 Actual
+11
+7
+0
+2
 No Data
 Target
+8
+8
+11
+11
+7
 How Are We Doing
 In the Silverton Hills of Marion County and a small section of northwestern Linn County, grass seed and cereal grain residue is burned following harvest (primarilyJuly-September). Field burning is
 conducted following careful meteorological examination to ensure maximum smoke evacuation while reducing the potential ofsmoke “impacts” on the public. Precise prediction of weather patterns conducive to complete evacuation is an inexact science.
@@ -407,6 +448,7 @@ Another consideration is the field location. Some fields require southerly wind 
 affects the number ofimpacts recorded.
 Consequently, the number of impacts can vary depending upon any given year’s prevailing wind direction, field location, and the locations of air quality samplers. Forexample, three samplers are located contiguously from Lyons, then “up-
 canyon” in Mill City and Detroit. These sampler locations may register smoke impactsredundantly.
+actual target
 KPM #12
 Water Quality
 - Percent of monitored stream sites associated with predominantly agriculture use with significantly increasing trends in water quality.
@@ -468,6 +510,7 @@ conditions. Through an effortcalled Coordinated Streamside Management, ODA works
 term monitoring. ODA assesses ag lands and, based on opportunities for improvement, pursues voluntary andregulatory measures to achieve compliance with water quality rules and the attainment of water quality goals.  ODA continues to expand this work to add small watersheds, and believes that the long-term
 improvements in streamside vegetation management, erosion prevention, and manure management that result from these efforts will have a positive long-term effect on water quality.
 Rainfall, snowpack, and changing climate conditions can exacerbate the effects of landscape conditions on water quality.  2019 began as an arid year, with intense precipitation in April and again in September and arid months in between.
+actual target
 KPM #13
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
@@ -563,3 +606,4 @@ mission in a waythat provides customer satisfaction. ODA conducts its customer s
 Factors Affecting Results
 One factor that could affect survey results is the sampling time frame. Many ODA programs are cyclical and maybe under or over-
 represented at different timeframes throughout the year. The ODA rotates the sampling period in an attempt to include all types of agency customers. ODA will continue to provide quality customerservice and continue to conduct customer satisfaction surveys annually.
+actual target

@@ -24,7 +24,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DOGAMI_2026-10-01.pd
 source_filename: APPR_DOGAMI_2026-10-01.pdf
 source_format: pdf
 retrieved: '2026-12-03'
-source_sha256: 0106655545f93725dbe5ad18727421afc83cf2af63905cfbbb79db9f1dc355c7
+source_sha256: c98c8d7b740a52845a8333e41a82eec5713cdeab2e045a02fa3557622491f095
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -64,14 +64,20 @@ Reporting Year 2026
 Published: 9/30/2026 6:24:08 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 HAZARD AND RISK ASSESSMENT COMPLETION - Percent of population residing in Oregon Urban Growth Boundary Areas (UGBs) that have completed geologic hazard and risk assessments that are suitable to initiate Department of Land
 Conservation and Development goal 7 planning for earthquake, landslide, tsunami, coastal erosion, volcanic and flooding hazards.
+2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
+3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
+4
 MINE SITE INSPECTIONS - Percent of active mine sites inspected annually.
+6
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+7
 GOVERNANCE
 - Percent of yes responses by Governing Board members to the set of best practices.
 Performance Summary
@@ -121,6 +127,7 @@ hazards.
 The agency has reached 97.4% of the target for 2026.
 Factors Affecting Results
 The completion of hazard and risk assessments are dependent on funding from local, state, and federal resources.
+actual target
 KPM #2
 DETAILED GEOLOGIC MAP COMPLETION
 - Percent of Oregon where geologic data in the form of high resolution maps have been completed to be used for local problem solving.
@@ -151,6 +158,7 @@ KPM # 2 was legislatively approved during the 2017 Legislative Session and track
 The agency has completed 98% of the target for 2026.
 Factors Affecting Results
 Creating high resolution geologic maps in nominal inhabited areas are dependent on funding from local, state, and federal resources.
+actual target
 KPM #3
 LIDAR DATA COMPLETION - Percent of Oregon (sq. miles) with lidar data at USGS quality level 2 or better.
 Data Collection Period: Jul 01
@@ -180,6 +188,7 @@ KPM # 3 was legislatively approved during the 2017 Legislative Session and track
 The agency has completed 124% of the target for 2026.
 Factors Affecting Results
 Obtaining lidar data is dependent on funding through local, state, and federal resources.
+actual target
 KPM #4
 MINE SITE INSPECTIONS - Percent of active mine sites inspected annually.
 Data Collection Period: Jul 01
@@ -206,6 +215,7 @@ Dedicated field specialist positions approved in the 2025 Legislative Session an
 Factors Affecting Results
 Completing site inspections is dependent on funding and staffing resources. For all of 2026, the program priority was the development of DOGAMI’s ePermitting System (DEPS), resulting in fewer
 inspections by technical staff.  Additionally, the timing of hiring of the field specialist positions was delayed from Fall 2025 to Summer 2026.
+actual target
 KPM #6
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy,
@@ -297,6 +307,7 @@ Target
 95%
 75%
 How Are We Doing
+actual target
 For each category, the agency has obtained the following targets in 2026:
 Helpfulness: 81%
 Overall: 79%
@@ -335,36 +346,52 @@ Target
 100%
 How Are We Doing
 Best Practice Criteria:
+1
 .
 Executive Director’s performance expectations are current
+2
 .
 Executive Director receives annual performance feedback
+3
 .
 The agency’s mission and high-level goals are current and applicable
+4
 .
 The Board reviews the Annual Performance Progress Report
+5
 .
 The Board is appropriately involved in review of the agency’s key communications
+6
 .
 The Board is appropriately involved in policy-making activities
+7
 .
 The agency’s policy option packages are aligned with their mission and goals
+8
 .
 The Board reviews all proposed budgets
+9
 .
 The Board periodically reviews key financial information and audit findings
+10
 .
 The Board is appropriately accounting for resources
+11
 .
 The agency adheres to accounting rules and other relevant financial controls
+12
 .
 The Board members act in accordance with their roles as public representatives
+13
 .
 The Board coordinates with others where responsibilities and interests overlap
+14
 .
 The Board members identify and attend appropriate training sessions
+15
 .
 The Board reviews its management practices to ensure best practices are utilized.
+actual target
 The agency has completed 100% of the 2026 target. Please note that this KPM was previously #6 and is now #7 to accommodate a new KPM.
 Factors Affecting Results
 The Board and Agency have worked diligently to formalize the standard operating policies and procedures in administration, finance, human resources and information technology. In addition, the

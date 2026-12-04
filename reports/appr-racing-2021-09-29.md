@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_RACING_2021-09-29.pd
 source_filename: APPR_RACING_2021-09-29.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 41b08700979274c0a641e847cb86dbc0db9b0c0531c5acbaac863b8e2196cc71
+source_sha256: 0f61f8b2da3d8008247fcb33a1617b9f2a115d7d81cc7b47f938013cef2caedc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,9 +63,13 @@ Reporting Year 2021
 Published: 9/29/2021 10:55:32 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - Number of race-related equine fatalities per every 1,000 starters.
+2
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to conclusion of a criminal background check.
+3
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+4
 Best Practices - Percent of total best practices met by the Board.
 Performance Summary
 Green
@@ -139,7 +143,17 @@ Report Year
 2021
 ORC KPM #2
 Actual
+100
+100
+100
+100
+98
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 The ORC Licensing Office has a target of issuing licenses within 5 days of receipt.  In most cases, licenses are processed the same day they are received.
 Factors Affecting Results

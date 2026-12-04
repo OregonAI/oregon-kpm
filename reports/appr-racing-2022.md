@@ -23,14 +23,16 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_RACING_2022.pdf
 source_filename: APPR_RACING_2022.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 5fe98bfc8d3cff1ea9a20d29061957e5bc7b757b15cb9ea15188a85675ddd0b5
+source_sha256: 78c7c3196591d3be6b56e666fde147f80b764dad5162ad9ebd71e71071454ec5
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'no text layer in the source PDF; text recovered by OCR. Two independent engines (tesseract
+conversion_notes: no text layer in the source PDF; text recovered by OCR. Two independent engines (tesseract
   (ocrmypdf) + paddleocr PP-OCRv6) agree on 98% of the word sequence and 82% of the 250 figures, 99% dictionary-recognizable;
-  NOT human-verified — treat every number as unchecked against the source; missing expected anchors: Data
-  Collection Period'
+  the agreement and dictionary rates above were measured on the text as ingested before oregon-kpm#94
+  restored lines an earlier filter had dropped, when it held 250 figures; the text now holds 265 figures
+  and the 15 restored ones were NOT checked by a second engine; NOT human-verified — treat every number
+  as unchecked against the source
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -80,6 +82,7 @@ Performance Summary Green Yellow Red
 = Target to -5% = Target -5% to -15% = Target > -15%
 Summary Stats: 25% 25% 50%
 KPM #1 Animal Safety - Number of race-related equine fatalities per every 1,000 starters.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 ,
 180 + 171.6
@@ -94,6 +97,7 @@ KPM #1 Animal Safety - Number of race-related equine fatalities per every 1,000 
 20 -
 Year
 O-
+20
 W@ actual ™ target
 Report Year 2018 2019 2020 2021 2022
 ORC KPM #1
@@ -123,6 +127,7 @@ examined by a Commission veterinarian that morning, an industry best practice. M
 alignment with other jurisdictions in an effort to provide safe, therapeutic medication levels consistent with best industry practices. The ORC has
 hired a track consultant to assist the fair meets in maintaining safe, consistent track surfaces.
 KPM #2
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 License Turnaround Time - Average number of work days from receipt of a complete individual application and questionnaire to
 conclusion of a criminal background check.
@@ -136,7 +141,9 @@ conclusion of a criminal background check.
 40 -
 30 -
 20-
+10
 04 , , , , Year
+20
 W actual § target
 Report Year 2018 2019 2020 2021 2022
 ORC KPM #2
@@ -153,6 +160,7 @@ times or when the chief investigator is absent. Vacations, changes in staff work
 require extensive background checks may require more time to process.
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”:
 overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+Data Collection Period: Jul 01 - Jun 30
 KPM #3
 mn g = : : g : 100 100 E 100 : 3 100 5 E 100 3
 [) G Wo}
@@ -160,8 +168,10 @@ mn g = : : g : 100 100 E 100 : 3 100 5 E 100 3
 70- :
 60 - “
 50 -
+40
 30 -
 20 -
+104
 0- a ] — oo 1 —— ] I | o 0
 18 19 20 21 22 18 19 20 21 22 18 19 20 21 22 18 19 20 21 22 18 19 20 21 22 18 19 20 21 22
 WM actual M& target
@@ -195,6 +205,7 @@ Factors Affecting Results
 The ORC did not actively distribute a survey this past year, due to a variety of factors: COVID, cancellation of race days, staff adjusting to working
 from home; as well as horsemen having their own challenges to deal with.
 KPM #4 Best Practices - Percent of total best practices met by the Board.
+Data Collection Period: Jul 01 - Jun 30
 * Upward Trend = positive result
 110 7
 100 —
@@ -203,10 +214,12 @@ KPM #4 Best Practices - Percent of total best practices met by the Board.
 70 -
 60 -
 50 -
+404
 30 5
 20 -
 10 -
 O-
+20
 W@ actual [ target
 Year
 Report Year 2018 2019

@@ -25,11 +25,11 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20COUNSL_2021-10
 source_filename: APPR_LEG COUNSL_2021-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: b88218b32bb063cdde41f533a8894c0bc05c479290af88714ecdf985eb5ccbe5
+source_sha256: d1ec00097f43bcd5db9972d730753a1e6eba94ba63d527fa7c8ed11be1ff7bfc
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
-conversion_notes: 'missing expected anchors: Data Collection Period'
+conversion_notes: ''
 maintainer: '@morficflux'
 last_verified: ''
 verified_by: ''
@@ -65,11 +65,17 @@ Reporting Year 2021
 Published: 10/1/2021 9:48:03 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, and expertise.
+2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
+3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
+4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
+5
 Quality of Legal Advice - Percent of customers rating their satisfaction with the agency's quality of legal advice as "good" or "excellent".
+6
 Gold Star Certificate - Number of years out of the last four that Legislative Counsel has earned the State Controller’s Division Gold Star Certificate.
 Performance Summary
 Green
@@ -87,6 +93,7 @@ green
 yellow
 KPM #1
 Customer Service - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall, timeliness, accuracy, helpfulness, and expertise.
+Data Collection Period: Jan 01
 - Jan 01
 Report Year
 2017
@@ -164,8 +171,11 @@ LC's goal is to provide premium legal and publication services to the Legislativ
 The survey was sent to Legislators, legislative staff and the lobby. There were 55 respondents who rated the Legislative Counsel section of the survey. The percentage of respondents who rated
 Customer Service as "Good" or "Excellent" for Timeliness - 100%; Accuracy - 100%; Helpfulness - 100%; Expertise - 100%; Overall Quality of Services - 100%. Ninety-eight percent of respondents
 answered that the Quality of Services Provided by Legislative Counsel were "Getting Better" or "Staying the Same".
+actual target
+Factors Affecting Results
 KPM #2
 Nonpartisanship - Percent of customers rating their satisfaction with the agency's ability to provide services on a fair objective and nonpartisan basis as "good" or "excellent".
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -190,8 +200,11 @@ Target
 How Are We Doing
 LC’s goal is to provide legal services to each member of the Legislative Assembly in a fair, objective and nonpartisan basis. The customer satisfaction survey showed ninety-six percent of respondents
 rated their satisfaction with the agency’s ability to provide services in a fair, objective and nonpartisan basis as “Good” or “Excellent”.
+Factors Affecting Results
+actual target
 KPM #3
 Confidentiality - Percent of customers rating their satisfaction with the agency's ability to provide confidential services as "good" or "excellent".
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -216,8 +229,11 @@ Target
 How Are We Doing
 LC’s goal is to cultivate strong working relationships with our customers to ensure that all requests for legal services are handled in a confidential manner. One hundred percent of
 respondents responded “Good” or “Excellent” when rating Legislative Counsel’s success in maintaining confidentiality.
+Factors Affecting Results
+actual target
 KPM #4
 Quality of Legislative Publications - Percent of customers rating their satisfaction with the agency's publications as "good" or "excellent".
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -242,8 +258,11 @@ Target
 How Are We Doing
 LC strives to provide accurate information in a timely manner. This means producing Oregon Laws, Oregon Revised Statutes and other legislative publications in an accurate, economical and
 timely manner. One hundred percent of respondents responded “Good” or “Excellent” when rating the quality of the legislative publications produced by Legislative Counsel.
+Factors Affecting Results
+actual target
 KPM #5
 Quality of Legal Advice - Percent of customers rating their satisfaction with the agency's quality of legal advice as "good" or "excellent".
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -264,8 +283,11 @@ Target
 How Are We Doing
 LC strives to provide legal advice that is clear, concise and easily understood by the member requesting the advice regardless of the complexity of the subject matter. The customer satisfaction
 survey showed one hundred percent of respondents rated their satisfaction with the agency’s ability to provide quality legal advice as “Good” or “Excellent”.
+Factors Affecting Results
+actual target
 KPM #6
 Gold Star Certificate - Number of years out of the last four that Legislative Counsel has earned the State Controller’s Division Gold Star Certificate.
+Data Collection Period: Jan 01
 - Jan 01
 * Upward Trend = positive result
 Report Year
@@ -276,7 +298,10 @@ Report Year
 2021
 Gold Star Certificate
 Actual
+4
 Target
 How Are We Doing
 Legislative Counsel added the State Controller's Division gold star certification as a key performance measure in 2021. With reporting dating back to 2017, Legislative Counsel has received gold star
 certification each fiscal year through 2020. Certification results for fiscal year 2021 will not be available until January 2022.
+Factors Affecting Results
+actual target

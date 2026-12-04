@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_DHS_2021.pdf
 source_filename: APPR_DHS_2021.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 13f177580841ed11171d48b2d2e69600a0e8ecff3e6eca4a56888cebe5539b1c
+source_sha256: 687379f0e8b970c6755cfd61d898ddf0afc1fe5b61c5468eb149909511733cf4
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -83,6 +83,7 @@ services who are determined eligible within 90 days from application
 KPM #  Approved Key Performance Measures (KPMs)
 10  ADULTS ENROLLED IN ODDS PROGRAM RECEIVING IN-HOME SERVICES - The percentage of adults enrolled in the
 Intellectual/Developmental Disabilities program who are receiving services in their own home, including family home
+11
 SUPPORTED EMPLOYMENT SERVICES TO OBTAIN COMPETITIVE INTEGRATED EMPLOYMENT - Number of
 individuals in sheltered workshop target population receiving supported and/or related employment services from ODDS
 and VR who obtain competitive integrated employment
@@ -94,6 +95,7 @@ percentage of households leaving Self Sufficiency who are at, or above, a living
 housing needs are fully met
 15  SSP PARTICIPANTS REPORTING FOOD SECURITY - The percentage of Self Sufficiency participants who report they did
 not worry about having enough food, or actually run out of food, in the past 12 months
+16
 SSP PARTICIPANTS REPORTING GREATER SELF-EFFICACY - The percentage of Self Sufficiency participants who
 report they feel more confident in their ability to improve their current circumstances because of SSP and other services
 they were connected to

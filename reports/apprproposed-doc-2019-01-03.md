@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_DOC_2019-01-
 source_filename: APPRProposed_DOC_2019-01-03.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: cc148723c6bfa4d66d9ad5d36a4d45e5f2cb157263802d593d0b633f5c6f29e1
+source_sha256: de4c5531b7e3afbf62ee0ed97f05fb19fe2cc68963071fac7a08f728068c2e84
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,20 +63,33 @@ Reporting Year 2018
 Published: 1/3/2019 12:44:39 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Measure 17 compliance - Percentage of Adults in Custody (AIC) in compliance with 40-hour work/education requirements of the constitution (M17)
+2
 Oregon Corrections Plan (OCP) Compliance - Percentage of moderate/high-risk released Adults in Custody (AIC) with an identified education, cognitive, or treatment need who successfully completed at least one of the identified need programs
 before release.
+3
 Percent of offenders on post-prison supervision convicted of a felony within three years of release from prison. -
+4
 The rate of Class 1 assaults on individual staff per month (rate per 1000 employees). -
+5
 The rate of inmate walk-a-ways from outside work crews per month. -
+6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
+7
 Number of inmates sanctioned for Level 1 misconducts (monthly average/1,000 inmates). -
+8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
+9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
+10
 Percent of inmates who successfully complete transitional leave. -
+11
 Customer Service - Percent of customers rating their satisfaction with the agency customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
+12
 Offsite Medical Healthcare - Percent of total Adult in Custody (AIC) healthcare encounters that occur offsite.
+13
 Number of workers compensation time loss days per 100 employees on a fiscal year basis. -
 Proposal
 Proposed Key Performance Measures (KPMs)
@@ -166,6 +179,7 @@ during 2017-2018 fire season, yet the number of inmate work days for fire-fighti
 Enterprises (OCE) continued to work on expansion of work opportunities offered, yet continued to struggle to fund overtime salaries for correctional officer staffing to support expansion efforts.
 Despite the difficulties, OCE averaged just over 1,400 inmates participating in its programs, a number similar to the previous reporting period. This number is expected to decrease if OCE cannot
 sustain the costs of Security overtime. While the two entities add positions every year, the inmate population growth inhibits the Department’s ability to increase the percentage assigned to
+actual target
 qualifying assignments. Previous data suggests that a higher number of inmates in the past were reported in compliance when in fact they did not meet the full 40 hour requirement. Efforts have
 begun to correct this reporting.
 KPM #2
@@ -204,6 +218,7 @@ As part of case management, counselors may determine that an inmate’s ACRS sco
 appropriately complete a program on their corrections plan, but our automation system does not capture the override and deems the inmate as having a low risk to recidivate, which excludes these
 program completions from the calculation.
 We are working to implement solutions to user-created COG program exit codes that negatively impact the COG completion count.
+actual target
 KPM #3
 Percent of offenders on post-prison supervision convicted of a felony within three years of release from prison. -
 Data Collection Period: Jan 01
@@ -239,6 +254,7 @@ made to better target in-prison interventions and to conduct more careful and co
 the Department to increase the effective and efficient transition of inmates from prison to community supervision as evidenced by the Short Term Transitional Leave program. The efforts are
 supportive of the combined commitment to implement and enhance evidence-based practices throughout Oregon’s criminal justice system. Combined, these efforts should bolster the success of an
 inmate’s positive re-entry into society.
+actual target
 KPM #4
 The rate of Class 1 assaults on individual staff per month (rate per 1000 employees). -
 Data Collection Period: Jul 01
@@ -262,6 +278,7 @@ Target
 1.50
 1.50
 1.50
+0
 How Are We Doing
 ODOC did not meet the KPM target for the 2018 reporting period.  Some of this was anticipated due to a change in how data is entered and calculated that is helping provide more accurate and
 complete data.
@@ -269,6 +286,7 @@ Factors Affecting Results
 Two facilities saw a sharp increase in staff assaults from the last reporting period.  Many of these staff assaults were committed by adults in custody with mental health issues.  The data shows that
 four adults in custody contributed 14 of the Staff Assaults.  The department continues to explore ways to reduce this number from additional out of cell programming to reviewing processes in other
 states to reduce staff assaults.
+actual target
 KPM #5
 The rate of inmate walk-a-ways from outside work crews per month. -
 Data Collection Period: Jul 01
@@ -284,9 +302,15 @@ Rate of Walk-A-Ways from outside Work Crews per Month
 Actual
 0.50
 0.16
+1
 No Data
 No Data
 Target
+1
+1
+1
+1
+0
 How Are We Doing
 ODOC realizes the criticality of this measure in terms of public safety and customer service to the citizens of Oregon.  This measure gives an indication of how will the institutions are functioning with
 respect to management of the minimum custody inmate work crews. The Department utilizes an automated system to assist in the identification of inmates who are appropriate for outside work crew
@@ -294,6 +318,7 @@ assignments.
 Factors Affecting Results
 Screening and classification reviews continue to be done to ensure that only appropriate adults in custody are housed at minimum custody facilities and assigned to outside work crews.  Specific
 annual training is also provided for work crew supervisors.
+actual target
 KPM #6
 Reduce all Energy Usage - Reduce the annual average electricity, propane, geothermal, diesel and natural gas usage.
 Measure on a monthly kBtu/square foot basis.
@@ -324,6 +349,7 @@ ODOC has a 9% energy savings from 2013 baseline year.  Our actual agency target 
 Factors Affecting Results
 There are only a few sites meeting current target goals since baseline year.  Warmer weather (compared to 30-year average weather conditions) is increasing usage.  Also, change if OCE
 operations (longer hours) and change in institution operations amplifies.
+actual target
 KPM #7
 Number of inmates sanctioned for Level 1 misconducts (monthly average/1,000 inmates). -
 Data Collection Period: Jul 01
@@ -347,12 +373,14 @@ Target
 9.30
 9.30
 9.30
+0
 How Are We Doing
 ODOC did not meet the KPM target for the 2018 reporting period however, the number is trending downward from the 2017 report of 10.67.  The downward trend suggest the department
 performing well in its efforts to reduce the number of Level 1 Misconducts.
 Factors Affecting Results
 A contributing factor to being above the target for Level 1 sanctions is the increase in staff assaults occurring in Mental Health Special Housing (Behavioral Health Unit, Mental Health Infirmary, and
 Intermediate Care Housing).  The department continues to work on a number of areas to review inmate incentives and inmate sanctions and their relationship to Level 1 Misconducts.
+actual target
 KPM #8
 Secure Custody Escapes - The number of escapes per year from secure-custody facilities (armed perimeter).
 Data Collection Period: Jul 01
@@ -366,9 +394,17 @@ Report Year
 2020
 Annual escapes from secure-custody facilities
 Actual
+0
+0
+0
 No Data
 No Data
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 ODOC realizes the criticality of this measure in terms of public safety and customer service to the citizens of Oregon.  This performance measure gives an indication of how will the institutions are
 functioning.  It also, is an indicator of the effectiveness of the Oregon Accountability Model (OAM).  This model, in part, requires staff to hold offenders accountable by providing both positive and
@@ -379,6 +415,7 @@ Each escape is reviewed to identify the causal factors and determine if architec
 needed by these reviews.  A review is conducted for any incident.  The results of the review and any security recommendations are made to the Superintendent of the institution.  The Oregon State
 Police, county and local police agencies and the department’s Fugitive Apprehension Unit work together to quickly apprehend escapees.  Annual Security Audits are conducted to test and review
 security practices to guard against breaches in security.
+actual target
 KPM #9
 Unarmed Perimeter Escapes - The number of escapes from DOC unarmed perimeter facilities.
 Data Collection Period: Jul 01
@@ -392,9 +429,17 @@ Report Year
 2020
 The number of escapes from DOC unarmed perimeter facilities
 Actual
+4
+0
+0
 No Data
 No Data
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 ODOC realizes the criticality of this measure in terms of public safety and customer service to the citizens of Oregon.  This performance measure gives an indication of how will the institutions are
 functioning.  There is no such thing as an acceptable escape.  The department has approximately 4689 minimum-custody beds.  The department continues to refine our classification tools to
@@ -404,6 +449,7 @@ Each escape is reviewed to identify the causal factors and determine if architec
 needed by these reviews.  A review is conducted for any incident.  The results of the review and any security recommendations are made to the Superintendent of the institution.  The Oregon State
 Police, county and local police agencies and the department’s Fugitive Apprehension Unit work together to quickly apprehend escapees.  Annual Security Audits are conducted to test and review
 security practices to guard against breaches in security.
+actual target
 KPM #10
 Percent of inmates who successfully complete transitional leave. -
 Data Collection Period: Jan 01
@@ -443,6 +489,7 @@ Factors Affecting Results
 As noted above, some of the differences in the 2017 and 2018 results may be a function of the decision to change the reporting period from calendar year to fiscal year. That said, during 2016 the
 standards for successful completion of STTL while in the community were tightened up in an effort to maintain program integrity and public safety. Although the result was a slight increase in STTL
 failures during 2017, the decision to do so was evidence of the agency’s commitment to continually review and refine its internal processes in an effort to both ensure only those most appropriate
+actual target
 for transitional leave participate in the program, and prioritize public safety.  During this reporting period, the STTL success rate actually increased slightly to 89.92% from the prior period’s rate of
 88.56%.  Since AIP is a program with an intensive community supervision component, the standards can be higher than for those participating in STTL.
 KPM #11
@@ -535,6 +582,7 @@ Target
 80%
 0%
 How Are We Doing
+actual target
 The Agency reports good or excellent ratings from visitors as follows: Timeliness: 53.2%; Accuracy: 65.7%; Helpfulness: 51.2%; Expertise: 64.2%; Availability of Information: 56.3%; Overall Service:
 51.1%. This is in comparison to the following ratings in 2016: Timeliness: 55.3% (-2.1%); Accuracy: 67.8% (-2.1%); Helpfulness: 52.9% (-1.7%); Expertise: 66.8% (-2.6%); Availability of Information:
 64.9% (-8.6%); Overall Service: 55.5% (-4.4%).  Virtually the same number of people participated in the survey in 2018 (317) as in 2016 (316).
@@ -564,6 +612,11 @@ Actual
 No Data
 No Data
 Target
+1
+1
+1
+1
+0
 How Are We Doing
 We again met our goal for this period. We started a workgroup to look at how we collect statistics for encounters to achieve even higher accuracy in our data. Onsite clinics in our institutions help us
 to provide care inside institutions versus sending patients outside the secured institutions. The dialysis center at CCCF continues to be very favorable for the return on investment to the Agency.
@@ -572,6 +625,7 @@ Due to a number of critical staffing needs two of our institutions were not able
 closer to 0.80. We continue to provide comprehensive services inside our institutions and we continue to recruit offsite providers to perform clinics inside institutions. We have also continued our
 offsite hospital trip case management program with RNs following inpatient stays in hospitals. This program allows us to receive our patients back from the hospital as soon as possible to infirmary
 level care when necessary, avoiding lengthy hospital stays.
+actual target
 KPM #13
 Number of workers compensation time loss days per 100 employees on a fiscal year basis. -
 Data Collection Period: Jul 01
@@ -585,6 +639,7 @@ Report Year
 2020
 Number of Workers Comp Time Loss Days per 100 Employees
 Actual
+77
 116.67
 102.49
 No Data
@@ -594,9 +649,11 @@ Target
 66.15
 66.15
 66.15
+0
 How Are We Doing
 We’ve learned that since this measure was chosen years ago, it has not always been calculated consistently or accurately.  For the past 4 years, however, we are certain we have gathered and
 analyzed the data properly; results before then are not reliable.  However, we are doing much better than these numbers indicate. Our OSHA Recordable and OSHA DART Rates have been well
 below national averages for prisons during the same period, and trending better each year.  We will seek legislative approval to change this KPM to the OSHA-Recordable rate, a nationally-
 recognized standard and much better measure of work related injuries and illnesses.
 Factors Affecting Results
+actual target

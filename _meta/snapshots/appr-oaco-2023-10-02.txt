@@ -4,16 +4,23 @@ Reporting Year 2023
 Published: 10/2/2023 1:09:40 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+0
 New Commissioner Onboarding - Survey of new commissioners to gauge the quality of our onboarding training and process.
+1
 Customer Service - Percent of commissioners who rate the Oregon Advocacy Commissions Office service quality as good or excellent- overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information
+2
 Applied Policy Research - Percent of stakeholders who worked with the Commissions on equity-focused policy research projects and rated OAC Applied Policy Research quality as good or excellent- relevance, accuracy, helpfulness, timeliness,
 expertise, availability of information, and overall effectiveness.
+3
 Best Practices
 - Percent of total best practices met by the Commission on Asian/Pacific Islander Affairs
+4
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
+5
 Best Practices
 - Percent of total best practices met by the Commission for Women.
+6
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
 Performance Summary
@@ -52,6 +59,7 @@ Factors Affecting Results
 Some commissioners struggle to understand their role and what is expected of them. They report the satisfaction of their experience as a commissioner meeting their expectations as 4 out of 5.  New
 commissioners expressed frustration with their respective commission leaders in connecting with them.  This does not relflect directly on the agency, however the agency could encourage leadership
 to reach out which would be under the purvue of us.   There is room for the agency to improve.
+actual target
 KPM #1
 Customer Service - Percent of commissioners who rate the Oregon Advocacy Commissions Office service quality as good or excellent- overall customer service, timeliness, accuracy,
 helpfulness, expertise and availability of information
@@ -136,6 +144,7 @@ Target
 100%
 90%
 How Are We Doing
+actual target
 Overall commisisoenrs feel the level of customer service provided by agency personnel is adequate to above average.  We score high marks in providing information requets, and provide accurate
 and expert information to commissioners.
 Factors Affecting Results
@@ -189,6 +198,7 @@ Target
 100%
 75%
 Relevance
+actual target
 Actual
 95%
 Target
@@ -236,6 +246,7 @@ job, per the repsonses from commissioners.
 Factors Affecting Results
 The OACO worked tirelessly to support OCAPIA, however the commission was struggling to create an identity due to data disaggregation.  This makes it difficult for OACO to provide support. The
 agency was still able to administratively support individual commissioners who had initiatives they need assistance with.
+actual target
 KPM #4
 Best Practices
 - Percent of total best practices met by the Commission on Black Affairs
@@ -268,6 +279,7 @@ Factors Affecting Results
 OCBA  is a very active commission, collaborating with other commisisons on inititavies that affect the intersection of their communites.  The OACO has been effective in supporting this commission.
 OCBA feels the staff is knowlegable abut the purpose and mission of their commission.  They provided high remarks on timeliness to requests, complete and accurate responses.  They have
 confidence in the abilites of the agency to support their work.
+actual target
 KPM #5
 Best Practices
 - Percent of total best practices met by the Commission for Women.
@@ -300,6 +312,7 @@ Factors Affecting Results
 OCFW is also a very active commission.  They have several commissioners who have initiatives they are working on to support the OCFW.  We received high scores in providing administrative
 support for their events, our ability to support several projects simultaneously, and timeliness.  This commission has several new members who need assistance in understanding their role.  The
 agency is working to support these individuals, in order for them to find their voice.
+actual target
 KPM #6
 Best Practices
 - Percent of total best practices met by the Commission on Hispanic Affairs
@@ -331,3 +344,4 @@ job, per the repsonses from commissioners.
 Factors Affecting Results
 Of the four commissions, OCHA had fewest members due to several departures for personal/work reasons.  Recruiting has been a priority for this commission as well as the agency.  As of the last
 legislative session,this commission has a full slate of commissioners.  Responses from the surveys reflect high satisfaction with the support the commissioners receive from staff.
+actual target

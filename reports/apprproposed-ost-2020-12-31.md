@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPRProposed_OST_2020-12-
 source_filename: APPRProposed_OST_2020-12-31.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 373940db24cc0b367844b6c80227eda34870368333ac93f101e7941cdff2242d
+source_sha256: 84f2268883db4e0718e12b09483b47eafbf9f9db17b8029f8db608b7aebc1d60
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,18 +63,29 @@ Reporting Year 2020
 Published: 12/31/2020 11:43:51 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Oregon Public Employees Retirement Fund Net Performance of 5-Year Rolling Average Compared to Policy Benchmark -
+2
 Common School Fund Net Performance of 5-Year Rolling Average Compared to Policy Benchmark. -
+3
 Oregon Short-Term Fund Returns Compared to Benchmark -
+4
 Expense to Assets Ratio for the Oregon Short-Term Fund -
+5
 Local Government Participation in the Oregon Short-Term Fund -
+6
 Banking Services
 - Average Cost per Transaction
+7
 Oregon School Bond Guaranty Program Bonds Outstanding -
+8
 Number of Oregon 529 College Savings Network Accounts -
+9
 Percentage of Minors (under age 25) with 529 College Savings Network Accounts -
+10
 Oregon Debt Issuance Activity -
 Levels of Transaction Volume and Total State Government Debt Outstanding by Fiscal Year
+11
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness, expertise and availability of information.
 Proposal
@@ -150,6 +161,7 @@ The dominant factor influencing OPERF investment performance is prevailing econo
 and international levels. Social, political and foreign policy matters also impact investment performance in the form of overall investment sentiment. In addition, the increasingly complex structure of
 institutional-quality investment portfolios, particularly the growing deployment of private market investment strategies, remains a primary theme, both in terms of forward-looking, return-seeking
 opportunities and also in terms of heightened risk management considerations and perennial resource and personnel constraints.
+actual target
 th
 Consistent with its fiduciary duty, the OIC has directed OST investment staff to diversify OPERF among multiple asset classes, geographies and strategies, including a substantial and peer-leading
 commitment to private market and other alternative investments. Deliberate and broad diversification is designed to maximize risk-adjusted, long-term investment returns, and OPERF’s historically
@@ -195,6 +207,7 @@ The dominant factor influencing CSF investment performance is prevailing economi
 international levels. Social, political and foreign policy matters also impact investment performance in the form of overall investment sentiment. In addition, the increasingly complex structure of
 institutional-quality investment portfolios, particularly the growing deployment of private market investment strategies, remains a primary theme, both in terms of forward-looking, return-seeking
 opportunities and also in terms of heightened risk management considerations and perennial resource and personnel constraints. Consistent with its fiduciary duty, the OIC has directed OST
+actual target
 th
 investment staff to diversify CSF among multiple asset classes, geographies and strategies including allocations to select private market investments. Deliberate and broad diversification is
 designed to maximize risk-adjusted, long-term investment returns for CSF, and its historically strong performance record is testament to the success of this approach.
@@ -235,6 +248,7 @@ Fund investments with original maturities greater than three months are marked-t
 2019, the Federal Reserve’s Federal Open Market Committee lowered the target Federal Funds three times which moved its corresponding target rate to 1.50-1.75% from the 2.25-2.50% range at the
 start of the year. Given the continued macroeconomic concerns these actions, occurring between July and October, were anticipated by the fixed income markets as witnessed by the general decline
 in short-term interest rates earlier in the year, thus the aggregate yield of the Oregon Short Term Fund has also declined.
+actual target
 KPM #4
 Expense to Assets Ratio for the Oregon Short-Term Fund -
 Data Collection Period: Jan 01
@@ -264,6 +278,7 @@ cash management services to state agencies and local governments. Summarizing th
 funds ranged from 0.09% to 0.62% with a median of 0.18%.
 Factors Affecting Results
 The Oregon Short Term Fund is operated not-for-profit and as such provides services at a lower cost than external, for-profit commercial enterprises.
+actual target
 KPM #5
 Local Government Participation in the Oregon Short-Term Fund -
 Data Collection Period: Jul 01
@@ -295,6 +310,7 @@ of actual participation has been relatively stable, Treasury continues to recomm
 Factors Affecting Results
 Given the differing approaches to other state and local investment options, a direct comparative measure is not available or applicable. Rather, comparison across time periods is most appropriate to
 evaluate whether any underlying changes in investment approach or service delivery impact overall participation.
+actual target
 KPM #6
 Banking Services
 - Average Cost per Transaction
@@ -326,6 +342,7 @@ Factors Affecting Results
 As part of the Cash Management Improvement & Renewal Program (CMIRP), Treasury is in the midst of transitioning ACH and wire transfer services to a new financial services provider. Our goal in
 this effort is to mitigate risk, and better support contingency planning and readiness, while striving to continue to provide low cost services to customers. As we pursue changes in this area, impacts to
 cost per transaction may occur, including potential for some increase overall. Notwithstanding these potential impacts, Treasury expects to meet or beat the target moving forward.
+actual target
 KPM #7
 Oregon School Bond Guaranty Program Bonds Outstanding -
 Data Collection Period: Jul 01
@@ -356,6 +373,7 @@ Factors Affecting Results
 The amount of debt outstanding for Oregon State Bond Guaranty participants is determined by many factors, including the number and size of new district general obligation borrowings, which in turn
 is determined by the ability of various districts to receive voter authorization for the sale of general obligation bonds for their projects. In addition, districts will only use this program if their general
 obligation credit rating is lower than the State’s general obligation rating, as the guaranty allows them to sell their bonds at lower interest rates than would otherwise be available to them.
+actual target
 KPM #8
 Number of Oregon 529 College Savings Network Accounts -
 Data Collection Period: Jul 01
@@ -384,6 +402,7 @@ between 2018 and 2019 can be attributed to adjustments in what is considered an 
 the account adjustments described above, and the expectation, based on historical performance, is for continued growth.
 Factors Affecting Results
 The economy, unemployment, the financial markets, and COVID-19 will affect overall results.
+actual target
 KPM #9
 Percentage of Minors (under age 25) with 529 College Savings Network Accounts -
 Data Collection Period: Jul 01
@@ -412,6 +431,7 @@ and the expectation, based on historical performance, is for continued growth. T
 participation from low-income Oregonians.
 Factors Affecting Results
 The economy, unemployment, the financial markets, and COVID-19 will affect overall results.
+actual target
 KPM #10
 Oregon Debt Issuance Activity -
 Levels of Transaction Volume and Total State Government Debt Outstanding by Fiscal Year
@@ -455,6 +475,7 @@ The robust economy over the past several years combined with historical low inte
 within prudent overall state debt limits. Growth in local government debt reflect this trend as well, as there has been a steady increase in the amount of voter approved school district general obligation
 bonds issued to meet the facility improvement and infrastructure needs of the state’s growing population.  Recently state debt has been stable and even decreasing slightly in 2020 as the state
 entered into the pandemic period.  Interest rates however continue to remain attractive and enable prudent long-term capital investments for both the state and its local governments.
+actual target
 KPM #11
 Customer Service
 - Percent of customers rating their satisfaction with the agency's customer service as "good" or "excellent": overall customer service, timeliness, accuracy, helpfulness,
@@ -516,6 +537,7 @@ Target
 100%
 100%
 How Are We Doing
+actual target
 The goal of KPM 11 is to maintain a high level of customer satisfaction. Targets have been established at the 100% level in all categories. While this may not be possible, the target offers stretch goals
 for the agency.
 The survey associated with this KPM traditionally has been only conducted in even years, and the next update to the table above was scheduled for this 2020 update.  However, due to the current

@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/2021%20OYA%20APPR%20Final
 source_filename: 2021 OYA APPR Final.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 55e6429db8ffd26c3a22c35e22d5755ebfe194a9e839e762cf4721f7e7ef4cdb
+source_sha256: facdbe88f2f317b1d5ccc6c0ae416977dbca557dee2ca60359187a472b876615
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,30 +63,43 @@ Reporting Year 2021
 Published: 9/28/2021 10:57:59 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 ESCAPES
 - Number of escapes per fiscal year.
+2
 RUNAWAYS
 - Number of runaways from provider supervision (including youth on home visit status) per fiscal year.
+3
 YOUTH TO YOUTH INJURIES
 - Number of injuries to youth by other youth per fiscal year.
+4
 STAFF TO YOUTH INJURIES
 - Number of injuries to youth by staff per fiscal year.
+5
 SUICIDAL BEHAVIOR
 - Number of youth with serious suicidal behavior, including attempts, during the fiscal year.
+6
 INTAKE ASSESSMENTS
 - Percent of youth who received an OYA Risk/Needs Assessment (OYA/RNA) within 30 days of commitment or admission.
+7
 CASE MANAGEMENT - Percent of close-custody and community youth with active case plans that are up-to-date
+8
 EDUCATIONAL SERVICES
 - Percent of youth committed to OYA for more than 60 days whose records indicate that they received the education programming prescribed by their OYA case plan.
+9
 COMMUNITY REENTRY SERVICES
 - Percent of youth released from close custody during the fiscal year who are receiving transition services per criminogenic risk and needs (domains) identified in OYA case plan.
+10
 SCHOOL AND WORK ENGAGEMENT
 - Percent of youth living in OYA Family Foster Care, independently or at home (on OYA parole/probation) who are engaged in school, work, or both within 30 days of placement.
+11
 RESTITUTION PAID
 - Percent of restitution paid on restitution orders closed during the fiscal year.
+12
 PAROLE RECIDIVISM
 - Percent of youth paroled from an OYA close custody facility during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s)
 at 36 months.
+13
 PROBATION RECIDIVISM
 - Percent of youth committed to OYA for probation during a fiscal year who were adjudicated/convicted of a felony with a disposition or sentence of formal supervision by the county or state in the following fiscal year(s) at 36
 months.
@@ -126,7 +139,17 @@ Report Year
 2021
 Completed Escapes
 Actual
+2
+0
+3
+4
+5
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 OYA operates two levels of security and programming. During FY 2021, it supervised an average of 434 youth per day in its close-custody facility system. The highest levels of security are maintained
 in five youth correctional facilities, where the expectation is zero escapes. In the four re-entry facilities, the cumulative yearly target is set at five or fewer.
@@ -158,7 +181,17 @@ Report Year
 2021
 Runaways
 Actual
+336
+382
+324
+238
+170
 Target
+255
+255
+255
+255
+255
 How Are We Doing
 There were 170 runaway episodes during FY 2021, falling significantly below last year’s number of 238 and our target of 255. The OYA Community Resources Unit (CRU) is working with providers to
 reduce the number of runaways. The majority of youth who run away return within a few days of departure, and many of these youth are able to return to the program from which they left.
@@ -198,10 +231,30 @@ Report Year
 2021
 a. Facility
 Actual
+30
+26
+18
+23
+33
 Target
+32
+32
+25
+25
+25
 b. Field
 Actual
+0
+0
+0
+0
+0
 Target
+2
+2
+2
+2
+2
 How Are We Doing
 a. Facilities:
 The agency did not meet its goal in FY 2021 of 25 or fewer incidents of youth-to-youth injuries in facilities. The actual number of injuries was 33. OYA's 16th year of data collection on this
@@ -245,10 +298,30 @@ Report Year
 2021
 a. Facilities
 Actual
+2
+4
+1
+1
+0
 Target
+3
+3
+3
+3
+3
 b. Field
 Actual
+0
+0
+0
+0
+0
 Target
+0
+0
+0
+0
+0
 How Are We Doing
 a. Facilities:
 In FY 2021 there were zero staff-to-youth injuries in facilities. OYA is committed to operating safe close-custody facilities and minimizing physical intervention with youth. Accordingly,
@@ -297,10 +370,30 @@ Report Year
 2021
 a. Facility
 Actual
+15
+8
+5
+2
+14
 Target
+10
+10
+10
+10
+10
 b. Field
 Actual
+4
+10
+2
+1
+5
 Target
+1
+1
+1
+1
+1
 How Are We Doing
 a. Facilities:
 Suicidal behavior in facilities increased in FY 2021 from two incidents to fourteen. The most recent biennial Youth Biopsychosocial Summary data (2020) show that 14 percent of males

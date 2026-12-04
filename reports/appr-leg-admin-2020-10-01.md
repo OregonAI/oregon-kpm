@@ -25,7 +25,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_LEG%20ADMIN_2020-10-
 source_filename: APPR_LEG ADMIN_2020-10-01.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: e524a4d4fdb5af0713a64645afe3dcb0418223860fe2275fb371df6a73c9f267
+source_sha256: a3586f548bf6bcb75437350d3ed159e40f2245294b85da257524b13640ff9533
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -65,15 +65,21 @@ Reporting Year 2020
 Published: 10/1/2020 8:39:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 CUSTOMER SERVICE
 - The percentage of customers rating their satisfaction with the agency’s customer service as "good" or "excellent" overall, timeliness, accuracy, helpfulness, expertise, information available.
+2
 IT CUSTOMERS
 - The percentage of customers rating overall satisfaction with problem solution as above average or excellent.
+3
 WEB-SITE - The percentage approval rating of web-site users.
+4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
+5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
+6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
 Performance Summary
@@ -181,6 +187,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Excellent and good ratings remain at our near targets, though we did experience an overall drop in some categories from 2019.
 Factors Affecting Results
 The complexity and duration of the pay equity analysis & market studies, as well as effects of the pandemic seem to be the primary factors impacting results.
@@ -215,6 +222,7 @@ How Are We Doing
 Satisfaction continues to be high and stable with a slight uptick from 2019. The target was increased for the 2019 reporting year.
 Factors Affecting Results
 Information services focuses heavily on continual improvements and the unique requirements of the Legislative process.
+actual target
 KPM #3
 WEB-SITE - The percentage approval rating of web-site users.
 Data Collection Period: Jan 01
@@ -244,6 +252,7 @@ The approval rating is just above the target and consistent with a short session
 Factors Affecting Results
 Results fluctuate noticably between long session years and short session years. During long session years there are more respondents and many of the respondents include comments related to
 legislative process satisfaction and not to their rating of the web-site users.
+actual target
 KPM #4
 DIVERSITY
 - Racial/ethnic diversity in Legislative Administration as compared to the total State's diversity.
@@ -273,6 +282,7 @@ How Are We Doing
 WIth minimal turnover during the year diversity remains relatively unchanged from the previous year and well above the target.
 Factors Affecting Results
 Employees are not requried to provide a response and may not fully represent the agency's rate.
+actual target
 KPM #5
 TURNOVER
 - Annual voluntary turnover rate of the Legislative Administration continuing workforce.
@@ -301,6 +311,7 @@ Target
 How Are We Doing
 Voluntary turnover remains under target.
 Factors Affecting Results
+actual target
 KPM #6
 GOLD STAR CERTIFICATE
 - Number of years out of last five that Financial Services earns State Controller's Division Gold Star Certificate for the Legislative agencies it serves.
@@ -315,9 +326,19 @@ Report Year
 2020
 Number of years of last five that Financial Services has received Gold Star Certificate
 Actual
+4
+4
+4
+4
 No Data
 Target
+5
+5
+5
+5
+5
 How Are We Doing
 Financial Services has recieved five gold stars for four of the past five years and will be able to report five when the 2020 fiscal year gold stars are issued in January of 2021.
 Factors Affecting Results
 Complexity of accounting activity flucuates significantly each year depending of the quantity of investments and activities of the Legislative branch..
+actual target

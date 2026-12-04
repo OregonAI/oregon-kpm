@@ -23,7 +23,7 @@ source_url: https://www.oregonlegislature.gov/lfo/APPR/APPR_OSL%202020.pdf
 source_filename: APPR_OSL 2020.pdf
 source_format: pdf
 retrieved: '2026-07-31'
-source_sha256: 30cc6e95cb8b12ee1e9840e8a18e8ebc7d2799237d67d2f136ab158016217ac6
+source_sha256: 5e4bc74cbdac0c6d3f771edc3131aea76dd7940caa542910cf92e1f96ad66862
 status: current
 content_mode: verbatim
 snapshot_policy: hash-only
@@ -63,15 +63,22 @@ Reporting Year 2020
 Published: 9/25/2020 3:08:58 PM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 RESEARCH TRANSACTIONS
 - Number of research assistance transactions for state employees.
+2
 USE OF GOVERNMENT SERVICES ELECTRONIC RESOURCES - Average [daily] use of Government Information and Library Services electronic resources.
+3
 TALKING BOOK AND BRAILLE SERVICES USERS
 - Number of individuals registered to receive Talking Book and Braille Services.
+4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
+5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
+6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association Standards for a Public Library.
+7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Proposal
@@ -164,10 +171,13 @@ Time spent on reference transactions
 Average time per transaction
 .46 hours
 .49 hours
+actual target
 Outreach Statistics
 2019
 2020
 Outreach Presentations (classes)
+95
+120
 Outreach Participants
 1207
 1637
@@ -196,6 +206,8 @@ Actual
 No Data
 No Data
 Target
+185
+205
 1,055
 1,115
 1,115
@@ -210,11 +222,18 @@ A Download is when a user accesses the full text of a source; a specific form of
 The average daily use reported above is a total of the average daily searches, actions, and downloads. These different actions are difficult to fold into a single number, however, due to the variety of
 formats of our resources (article, ebook, dataset, map, audiovisual, etc.) and how they are used to gather information. The most accurate measure of average daily use is to look at each type of
 interaction with the resources separately. See table below:
+actual target
 2019
 2020
 Average Daily Searches
+566
+612
 Average Daily Actions
+357
+612
 Average Daily Downloads
+212
+184
 Total
 1,135
 1,408
@@ -249,6 +268,7 @@ Factors Affecting Results
 Outreach activities at the state and national level and the availability of self-serve downloadable books have increased registrations. However, during the statewide stay at home order, our registrations
 dropped significantly as many of our application certification sources (assisted living, health providers, schools, public libraries, etc.) were closed to the public or only providing limited services.
 Additionally, our potential patrons were staying home and not visiting or interacting with various professionals who would normally have certified applications for service.
+actual target
 KPM #4
 COST PER CIRCULATION - Cost per circulation of talking books and Braille books.
 Data Collection Period: Jul 01
@@ -280,6 +300,7 @@ Factors Affecting Results
 Due to COVID-19, circulation was temporarily suspended until safety measures for circulating materials were put in place.  Upon restarting circulation, the library moved from a one-one (one book, one
 cartridge) service model to a duplication-on-demand (up to 8 titles per cartridge) service model that will increase circulation to patrons due to the fact that they will no longer have to wait for high-
 demand titles.
+actual target
 KPM #5
 USE OF THE OREGON SCHOOL LIBRARY INFORMATION SYSTEM
 - Average daily visits to the Library-funded Oregon School Library Information System.
@@ -312,6 +333,7 @@ The current Oregon School Library Information System (OSLIS) platform is providi
 decline in the number of certified school librarians to promote the platform and instruct students and teachers on the resources, and tech savvy librarians linking directly to the statewide databases and
 bypassing the OSLIS platform are impacting the average daily visits. The COVID-19 pandemic also had a profound impact on the usage during the last quarter of the fiscal year. Teachers were
 focused on moving to an online learning platform and not on assigning research topics.
+actual target
 KPM #6
 PUBLIC LIBRARIES MEETING APPLICABLE OLA STANDARDS - Percentage of Oregon public libraries meeting essential and enhanced level of applicable Oregon Library Association
 Standards for a Public Library.
@@ -347,6 +369,7 @@ The State Library received a lower response rate to the survey that libraries us
 closing of libraries.  The response rate was approximately 42% in 2018, 82% in 2019 and 45% in 2020.  We will continue working with library directors to increase the response rate. In addition, the
 standards were updated to reflect current practices, with additions and revisions to the criteria in categories such as technology. These changes resulted in more rigorous standards, raising the bar for
 libraries to meet the essential and enhanced criteria.
+actual target
 KPM #7
 CUSTOMER SATISFACTION
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
@@ -438,6 +461,7 @@ Target
 90%
 90%
 How Are We Doing
+actual target
 Expertise and Helpfulness are showing the greatest decline at 8% and 6% respectfully.  All of the other categories are within three percentage points of last year.
 Factors Affecting Results
 Surveys with an "N/A" or "don't know" option continue to impact our ability to reach targets. The lack of communications staff to assist with promotion and awareness efforts continues to impact

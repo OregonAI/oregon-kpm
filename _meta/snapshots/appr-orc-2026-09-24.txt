@@ -4,15 +4,21 @@ Reporting Year 2026
 Published: 9/24/2026 10:22:21 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Animal Safety - This measure tracks the number of horse fatalities in regulated races.
 The Legislature's target is no more than 1 fatality per 1,000 starters. A lower percentage indicates that actual fatalities exceeded the target.
+2
 Horse welfare - This measure tracks the percentage of equine drug tests that exceed approved thresholds for controlled substances, with a goal of no more than 1 positive result per 250 tests. Performance is reported as a percentage of the target met,
 where 100% means the threshold was not exceeded. A lower percentage indicates that the rate of positive tests was higher than the targeted 1 positive in 250 tests.
+3
 Equine safety - Injuries - This measure tracks the number of horses that sustain injuries during regulated races, expressed per 1,000 starts. The Legislature's target is no more than 3 injuries per 1,000 starts. Performance is reported as a percentage of
 the target met, with 100% indicating the injury rate was at or below the target. A lower percentage means the number of injuries exceeded the target.
+4
 License Turnaround Time - This measure tracks the average number of workdays from receipt of a complete individual application and questionnaire to the completion of the criminal background check. Oregon's target is a 5-day turnaround.
 Performance is reported as a percentage of the target met, with 100% indicating the process was completed within the 5-day goal. A lower percentage means the turnaround time exceeded the 5-day target.
+5
 Best Practices - Percent of total best practices met by the Board.
+6
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
 Performance Summary
 Green
@@ -95,6 +101,7 @@ track
 ‑
 surface monitoring, and improved communication and intervention with trainers and racing participants. These efforts remain essential as we work to reduce catastrophic injuries and move
 closer to meeting the national benchmark.
+actual target
 KPM #2
 Horse welfare - This measure tracks the percentage of equine drug tests that exceed approved thresholds for controlled substances, with a goal of no more than 1 positive result per 250
 tests. Performance is reported as a percentage of the target met, where 100% means the threshold was not exceeded. A lower percentage indicates that the rate of positive tests was higher
@@ -126,6 +133,7 @@ reduced from a level that historically permitted administration the day before r
 reporting period would have returned passing results. This is a common and expected pattern following a threshold change of this magnitude: trainers and veterinarians require a runway to adjust
 dosing schedules and withdrawal times to the new, stricter standard, and the initial testing weekends after implementation typically capture that adjustment lag rather than an underlying compliance
 problem.
+actual target
 KPM #3
 Equine safety - Injuries - This measure tracks the number of horses that sustain injuries during regulated races, expressed per 1,000 starts. The Legislature's target is no more than 3 injuries
 per 1,000 starts. Performance is reported as a percentage of the target met, with 100% indicating the injury rate was at or below the target. A lower percentage means the number of injuries
@@ -156,6 +164,7 @@ allowable NSAID thresholds, have reduced the risk of horses racing while masking
 staffing, allowing for more thorough and consistent oversight at race meets, and has adopted stricter standards for morning veterinary checks, improving the likelihood that at-risk horses are identified
 and scratched before they ever reach the starting gate. Together, these measures represent a more rigorous, multi-layered approach to equine safety, and this year's injury rate suggests that
 approach is having a measurable, positive effect.
+actual target
 KPM #4
 License Turnaround Time - This measure tracks the average number of workdays from receipt of a complete individual application and questionnaire to the completion of the criminal
 background check. Oregon's target is a 5-day turnaround. Performance is reported as a percentage of the target met, with 100% indicating the process was completed within the 5-day goal.
@@ -171,7 +180,17 @@ Report Year
 2026
 ORC KPM #2
 Actual
+99
+100
+95
+100
+98
 Target
+100
+100
+100
+100
+100
 How Are We Doing
 This measure tracks the average number of workdays from receipt of a complete individual application and questionnaire to the completion of the criminal background check. Oregon's target is a 5-
 day turnaround. Performance is reported as a percentage of the target met, with 100% indicating the process was completed within the 5-day goal. A lower percentage means the turnaround time
@@ -182,6 +201,7 @@ submissions — a significant constraint given current staffing and workflow dem
 exceed the 5-day target, once a modern licensing database is acquired and implemented, enabling faster application intake, automated status tracking, and more efficient coordination with
 background check providers. Achieving a 98% score under current manual conditions underscores the effectiveness of existing staff processes, and points to meaningful additional gains once the
 technology infrastructure is modernized.
+actual target
 KPM #5
 Best Practices - Percent of total best practices met by the Board.
 Data Collection Period: Jul 01
@@ -221,6 +241,7 @@ This suggests commissioners outside the budget advisory committee have limited d
 expectations could be made more specific. One commissioner marked No on current expectations, current mission and goals, policy option package alignment, and budget review, which points to an
 opportunity to strengthen how strategic and biennial budget information is shared with the full Commission. Next steps include broader financial reporting to all commissioners and refreshed
 performance expectations for the Executive Director.
+actual target
 KPM #6
 Excellent Customer Service - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
 availability of information.
@@ -311,6 +332,7 @@ Target
 80%
 80%
 How Are We Doing
+actual target
 Results from a stakeholder survey of 25 respondents, collected over 278 days, show strong confidence in the Oregon Racing Commission. The large majority rated their overall experience as
 excellent or very good, and very few rated it below fine. Respondents spoke just as well of the agency's people, with most rating staff helpfulness as excellent or above average and describing the
 ORC as extremely or very responsive to their questions and concerns. Licensing service earned particularly high marks, with nearly every license holder who rated it calling it very good or excellent.

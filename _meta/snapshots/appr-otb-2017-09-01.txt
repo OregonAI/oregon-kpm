@@ -4,15 +4,23 @@ Reporting Year 2017
 Published: 9/1/2017 9:23:48 AM
 KPM #
 Approved Key Performance Measures (KPMs)
+1
 Processing license and registration applications - Percent of license and registration applications processed within 3 days of receipt.
+2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
+3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
+4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
+5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
+6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
+7
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise, availability of information.
+8
 EFFECTIVE GOVERNANCE
 - Percent of total best practices by the agency.
 Performance Summary
@@ -58,6 +66,7 @@ More than 90% of the Board's license applications and business registrations are
 Factors Affecting Results
 The Board streamlined the application and renewal process in 2016, which cut several days off of the time required to issue or renew a license or business registration. The Board also implemented
 a licensing database with online license renewals in September 2016.
+actual target
 KPM #2
 Processing exam applications - Percent of exam applications processed within 3 days of receipt
 Data Collection Period: Jan 01
@@ -87,6 +96,7 @@ The Board strives to process exam applications within one business day of receip
 four days.
 Factors Affecting Results
 The Board only has two and one-half FTEs. Therefore, if a staff member is sick or out of the office during a busy exam period, the processing of exam applications may take longer than usual.
+actual target
 KPM #3
 Continuing Education Compliance - Percent of licensees audited who are in compliance with continuing education requirements
 Data Collection Period: Jan 01
@@ -118,6 +128,7 @@ resulting percentage of licensees audited who were found to be in compliance was
 Factors Affecting Results
 The Board strives for 100% compliance with continuing education requirements. Licensees who do not satisfy the continuing education requirements are subject to disciplinary action, including but
 not limited to a civil penalty and/or license suspension or revocation.
+actual target
 KPM #4
 Complaint response time
 - Percent of complaints responded to within 3 days of receipt
@@ -150,6 +161,7 @@ All were responded to within five days of receipt.
 Factors Affecting Results
 The Board strives to contact a complainant within 24 hours to confirm receipt of the complaint. However, the Board only has two full-time staff, which makes it difficult to follow-up on some complaints
 immediately if the Compliance Specialilst is out of the office.
+actual target
 KPM #5
 Customer satisfaction - Percent of students rating satisfaction with basic tax course instructor and course content as good or excellent
 Data Collection Period: Jan 01
@@ -177,6 +189,7 @@ TBD
 How Are We Doing
 This is a new measure that was approved by the Legislature in 2017. The Board will not have data to report until 2018.
 Factors Affecting Results
+actual target
 KPM #6
 Licensed tax preparer exam pass rate - Percent of students who pass the licensed tax preparer exam
 Data Collection Period: Sep 01
@@ -209,6 +222,7 @@ Factors Affecting Results
 The IRS requires all tax forms and publications to be in English only. Therefore, the Board's licensing exams are only offered in English. Some non-native English speakers have difficulty translating
 and understanding somewhat complex tax issues, which affects their exam results. The Board also conducted a thorough review of all exam questions and question categories in 2016. This resulted
 in significant changes to the composition and length of the exam.
+actual target
 KPM #7
 CUSTOMER SERVICE
 - Percent of customers rating their satisfaction with the agency’s customer service as “good” or “excellent”: overall, timeliness, accuracy, helpfulness, expertise,
@@ -300,6 +314,7 @@ Target
 95%
 95%
 How Are We Doing
+actual target
 Delivering exceptional customer service is a core value of the Board. Board staff attempt to answer every phone call within two rings. Emails are checked several times throughout the day and
 responses are typically sent the same business day. Ninety-seven percent of applications received from licensees and examinees are processed within two business days. Consumer complaints
 received by the Board are responded to within two business days and, since the Board doesn't have a backlog of compliance cases, they are acted upon right away.
@@ -333,3 +348,4 @@ Target
 How Are We Doing
 The Board has been using these best practices consistently for several years.
 Factors Affecting Results
+actual target
