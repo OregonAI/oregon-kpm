@@ -184,3 +184,14 @@ class TestMain:
         prev.write_text("[]")
         code, out = run([f"{A}: HTTP 503"], "--previous-record", str(prev))
         assert code == 0 and "::error" not in out and "::notice" in out
+
+    def test_the_record_flags_without_check_are_refused(self, monkeypatch, tmp_path):
+        monkeypatch.setattr(sys, "argv", ["enumerate_kpm.py", "--record-out", str(tmp_path / "o.json")])
+        with pytest.raises(SystemExit) as e:
+            ek.main()
+        assert e.value.code == 2
+
+
+def test_a_request_failing_twice_in_one_run_keeps_the_first_reason():
+    _, _, rec = ek.evaluate_escalation(None, [f"{A}: HTTP 503", f"{A}: HTTP 500"], D1)
+    assert rec["requests"][A]["reason"] == "HTTP 503"
