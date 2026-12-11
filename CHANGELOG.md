@@ -6,6 +6,20 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Changed
+- 2026-12-11 — oregon-kpm#87: `src/enumerate_kpm.py --check` can now escalate an inconclusive
+  fetch that repeats. New flags `--record-out FILE` (write the requests that failed this run,
+  with reason and date, as JSON) and `--previous-record FILE` (read last run's). A request
+  inconclusive in this run AND in the previous record fails the job with one `::error::` per
+  request naming both dates and both reasons; inconclusive once still only warns (owner decision
+  2026-11-18, #86). A missing, unreadable or wrong-shaped record is "no previous run" with a
+  `::notice::`, never a failure. A request is identified by its failure line up to the reason
+  (`verify <url>`, `range-probe <url>`, `search '<q>' start=<n>`); a request that did not fail
+  this run is dropped from the record. There is no threshold on the number of failed requests:
+  the two-in-a-row rule is the whole test. The weekly workflow does not pass the flags yet (it
+  needs somewhere to carry the record between runs), so nothing changes in CI until it does;
+  refs #87.
+
 ### Fixed
 - 2026-12-04 — oregon-kpm#94: the ingester no longer deletes source text from `## Full text`.
   Cause: two filters in `src/ingest_kpm.py`. `is_page_number` dropped every line that was only

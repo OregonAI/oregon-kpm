@@ -3,6 +3,8 @@
 
   python3 src/enumerate_kpm.py            # rewrite the manifest
   python3 src/enumerate_kpm.py --check    # exit 1 if stale; 0 + ::warning:: if upstream was partly unreachable
+  python3 src/enumerate_kpm.py --check --previous-record prev.json --record-out out.json
+                                          # ... and exit 1 if a request was unreachable in BOTH runs (#87)
 
 WHERE THE DATA COMES FROM, because the obvious path is closed and the working one is not
 the page a human would guess.
@@ -613,14 +615,108 @@ def _annotation(text: str) -> str:
     return text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
 
 
+# ESCALATION (oregon-kpm#87). An inconclusive --check warns and exits 0 (owner decision 2026-11-18),
+# so a request that fails every week would stay green forever. `--record-out FILE` writes a small
+# JSON record of this run's failed requests; the weekly job hands it back next run as
+# `--previous-record FILE`. A request in BOTH records fails the job, naming both dates and
+# reasons. Once only still warns. A missing, unreadable or wrong-shaped record is "no previous
+# run" (a ::notice), never a failure. There is no threshold on how many requests failed: the
+# two-in-a-row rule is the whole test, so a wide outage twice in a row fails, once does not.
+# "Same request" = the failure line up to the reason ("verify <url>", "search '<q>' start=<n>");
+# the reason may differ between the two runs and both are named. A request that did not fail
+# this run (recovered, or no longer made) is dropped from the record.
+RECORD_VERSION = 1
+_REQUEST_RE = re.compile(r"^((?:verify|range-probe) \S+|search .*? start=\d+): (.*)$", re.S)
+
+
+def split_failure(text: str) -> tuple[str, str]:
+    """A FAILED line -> (request, reason). An unrecognised shape is its own request, no reason."""
+    m = _REQUEST_RE.match(text)
+    return (m.group(1), m.group(2)) if m else (text, "")
+
+
+def evaluate_escalation(previous, failed: list[str], today_iso: str):
+    """(previous record or None, this run's FAILED lines, date) -> (failures, notes, new record).
+
+    A bad record (wrong shape, or an entry of the wrong shape) is no previous run for what it
+    cannot describe; it never fails the job. The new record holds only this run's requests."""
+    notes: list[str] = []
+    prev_date, prev_reqs = None, {}
+    if previous is not None:
+        if (isinstance(previous, dict) and isinstance(previous.get("date"), str)
+                and isinstance(previous.get("requests"), dict)):
+            prev_date, prev_reqs = previous["date"], previous["requests"]
+        else:
+            notes.append("previous record is not in the expected shape; treated as no previous run")
+    now: dict[str, str] = {}
+    for line in failed:
+        key, reason = split_failure(line)
+        now.setdefault(key, reason)
+    failures = []
+    for key in sorted(now):
+        before = prev_reqs.get(key)
+        if prev_date is None or not isinstance(before, dict):
+            continue
+        failures.append(f"{key} was inconclusive on {prev_date} ({before.get('reason') or 'no reason'}) "
+                        f"and again on {today_iso} ({now[key] or 'no reason'})")
+    record = {"version": RECORD_VERSION, "date": today_iso,
+              "requests": {k: {"reason": now[k]} for k in sorted(now)}}
+    return failures, notes, record
+
+
+def load_record(path):
+    """-> (parsed record or None, notice). Missing or unreadable is "no previous run", never an error."""
+    if path is None:
+        return None, "no previous record path given; treated as no previous run"
+    try:
+        text = Path(path).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return None, f"no previous record at {path} (first run, or the cache was evicted); treated as no previous run"
+    except OSError as e:
+        return None, f"previous record unreadable ({e}); treated as no previous run"
+    try:
+        return json.loads(text), ""
+    except ValueError as e:
+        return None, f"previous record unreadable ({e}); treated as no previous run"
+
+
+def write_record(path, record) -> None:
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(record, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def escalate(previous_path, record_out, failed: list[str], today_iso: str) -> list[str]:
+    """The escalation step of main(): print the ::notice / ::error lines, write this run's record
+    (when asked) and return the failures."""
+    previous, notice = load_record(previous_path)
+    if notice and previous_path is not None:
+        print(f"::notice title=source-manifest escalation::{_annotation(notice)}")
+    failures, notes, record = evaluate_escalation(previous, failed, today_iso)
+    for m in notes:
+        print(f"::notice title=source-manifest escalation::{_annotation(m)}")
+    for m in failures:
+        print(f"::error title=source-manifest inconclusive twice::{_annotation(m)}")
+    if record_out:
+        write_record(record_out, record)
+    return failures
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true",
                     help="exit 1 if the manifest is stale; a partial upstream fetch is a "
                          "::warning:: and exit 0, not a verdict")
+    ap.add_argument("--previous-record", default=None,
+                    help="JSON record of the last run's inconclusive requests (oregon-kpm#87); "
+                         "the same request inconclusive again fails --check")
+    ap.add_argument("--record-out", default=None,
+                    help="write this run's inconclusive-request record here (oregon-kpm#87)")
     ap.add_argument("--skip-sweep", action="store_true",
                     help="reuse the cached RSS sweep instead of re-crawling (iteration aid)")
     args = ap.parse_args()
+    if (args.previous_record or args.record_out) and not args.check:
+        ap.error("--previous-record and --record-out apply to --check only")
 
     # A missing manifest is a verdict that needs no network: it fails before, and regardless
     # of, whether the fetch was complete.
@@ -630,6 +726,10 @@ def main() -> int:
     started = time.monotonic()
     data = build(skip_sweep=args.skip_sweep)
     print(f"==> enumeration took {(time.monotonic() - started) / 60:.1f} min")
+    escalated: list[str] = []
+    if args.check and (args.previous_record or args.record_out):
+        escalated = escalate(args.previous_record, args.record_out, FAILED,
+                             today().isoformat())
     if FAILED:
         # Inconclusive is not stale. A server's bad day must not fail the job (that taught
         # the owner to ignore it: four red weeks, none of them staleness), so --check
@@ -645,7 +745,7 @@ def main() -> int:
         if len(FAILED) > 20 and args.check:
             print(f"::warning title=source-manifest inconclusive::"
                   f"...and {len(FAILED) - 20} more failed request(s)")
-        return 0 if args.check else 1
+        return 1 if (escalated or not args.check) else 0
     text = yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=100)
 
     if args.check:
