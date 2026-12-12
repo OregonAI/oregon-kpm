@@ -16,8 +16,19 @@ Repo-curation dates only — official effective dates live in frontmatter.
   `::notice::`, never a failure. A request is identified by its failure line up to the reason
   (`verify <url>`, `range-probe <url>`, `search '<q>' start=<n>`); a request that did not fail
   this run is dropped from the record. There is no threshold on the number of failed requests:
-  the two-in-a-row rule is the whole test. The weekly workflow does not pass the flags yet (it
-  needs somewhere to carry the record between runs), so nothing changes in CI until it does;
+  the two-in-a-row rule is the whole test. The `source-manifest` job in `scheduled.yml` now
+  passes both flags: the record is carried as a workflow ARTIFACT (`source-manifest-record`; a
+  cache is evicted after 7 days without access and a weekly job sits at that limit), fetched by
+  `src/fetch_previous_record.sh` with `gh` and the default token (`actions: read`) from only the
+  newest earlier scheduled run on main (no record there is "no previous run", never an older
+  one), and uploaded with `if: always()` so a run that failed on the escalation still records.
+  Only scheduled runs read or write it: a manual dispatch checks without touching the record, so
+  a same-day re-run cannot escalate against itself. A run that crashed before writing a record
+  uploads nothing. The record lives in `RUNNER_TEMP`, outside the checkout.
+  `tests/test_source_manifest_wiring.py` reads the workflow and fails if the job stops passing
+  the flags, stops fetching before the check, or stops uploading with `if: always()` on the
+  schedule only, and runs the fetch script against a fake `gh`. The monthly drift cron also runs
+  this job, so a scheduled run on the 1st can be compared with the same morning's weekly run;
   refs #87.
 - 2026-12-04 — oregon-kpm#94: the ingester no longer deletes source text from `## Full text`.
   Cause: two filters in `src/ingest_kpm.py`. `is_page_number` dropped every line that was only
