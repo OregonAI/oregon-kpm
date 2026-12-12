@@ -72,12 +72,12 @@ def record_wiring_problems(wf, script_text=None):
             bad.append("the upload's artifact name is not the one the fetch script downloads")
         if with_.get("if-no-files-found") != "ignore":
             bad.append("the upload does not ignore a missing record (`if-no-files-found: ignore`)")
-        out = re.search(r"--record-out\s+(\S+)", run)
+        out = re.search(r"--record-out(?:\s+|=)(\S+)", run)
         if out and _norm(out.group(1)) != _norm(with_.get("path", "")):
             bad.append("the upload path is not the check's --record-out")
     if fetch:
         folder = re.search(r"fetch_previous_record\.sh\s+(\S+)", fetch[0]["run"])
-        prev = re.search(r"--previous-record\s+(\S+)", run)
+        prev = re.search(r"--previous-record(?:\s+|=)(\S+)", run)
         if folder and prev and _norm(prev.group(1)) != _norm(folder.group(1)) + "/record.json":
             bad.append("the check's --previous-record is not record.json in the fetch folder")
     perms = jobs[0].get("permissions") or {}
@@ -135,6 +135,8 @@ def test_good_shape_has_no_problems():
     ("upload path differs", lambda j: j["steps"][3]["with"].update(path="${{ runner.temp }}/x/record.json"), "--record-out"),
     ("missing record is an error", lambda j: j["steps"][3]["with"].update({"if-no-files-found": "error"}), "ignore"),
     ("previous record elsewhere", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace("/p/record.json", "/q/record.json")), "--previous-record"),
+    ("record-out spelled with = and pointing elsewhere", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace('--record-out "$RUNNER_TEMP/o/record.json"', '--record-out="$RUNNER_TEMP/x/record.json"')), "--record-out"),
+    ("previous record spelled with = in another folder", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace('--previous-record "$RUNNER_TEMP/p/record.json"', '--previous-record="$RUNNER_TEMP/q/record.json"')), "--previous-record"),
     ("no actions read", lambda j: j.pop("permissions"), "actions: read"),
 ])
 def test_mutant_is_caught(name, mutate, word):
