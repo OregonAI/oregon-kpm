@@ -63,11 +63,38 @@ jobs:
   source-manifest:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    # `actions: read` lets `gh run list` / `gh run download` (default token) read the last run's record.
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pyyaml==6.0.2
+      # ESCALATION (#87): a request that is inconclusive in two scheduled runs in a row fails. The
+      # record of last run's failed requests travels as a workflow ARTIFACT (a cache would be
+      # evicted after 7 days without access, and a weekly job sits at that limit). Only a scheduled
+      # run reads or writes it: a manual dispatch checks without touching the record, so a same-day
+      # re-run cannot escalate against itself. The record lives in RUNNER_TEMP, outside the checkout.
+      - name: Restore the last scheduled run's record
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash src/fetch_previous_record.sh "$RUNNER_TEMP/source-manifest-previous"
       - name: source-manifest.yml must be current
-        run: python3 src/enumerate_kpm.py --check
+        run: >-
+          python3 src/enumerate_kpm.py --check
+          --previous-record "$RUNNER_TEMP/source-manifest-previous/record.json"
+          --record-out "$RUNNER_TEMP/source-manifest-out/record.json"
+      # if: always(): a run that failed because of the escalation must still record, or the next
+      # run could not see two in a row. A run that crashed before writing a record uploads nothing.
+      - name: Save this run's record
+        if: always() && github.event_name == 'schedule'
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-manifest-record
+          path: ${{ runner.temp }}/source-manifest-out/record.json
+          if-no-files-found: ignore
+          overwrite: true
