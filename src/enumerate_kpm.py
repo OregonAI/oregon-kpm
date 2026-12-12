@@ -671,7 +671,7 @@ def load_record(path):
     try:
         text = Path(path).read_text(encoding="utf-8")
     except FileNotFoundError:
-        return None, f"no previous record at {path} (first run, or the cache was evicted); treated as no previous run"
+        return None, f"no previous record at {path} (first run, a manual run, or the earlier run's artifact is gone); treated as no previous run"
     except OSError as e:
         return None, f"previous record unreadable ({e}); treated as no previous run"
     try:

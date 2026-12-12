@@ -27,9 +27,10 @@ Repo-curation dates only — official effective dates live in frontmatter.
   uploads nothing. The record lives in `RUNNER_TEMP`, outside the checkout.
   `tests/test_source_manifest_wiring.py` reads the workflow and fails if the job stops passing
   the flags, stops fetching before the check, or stops uploading with `if: always()` on the
-  schedule only, and runs the fetch script against a fake `gh`. The monthly drift cron also runs
-  this job, so a scheduled run on the 1st can be compared with the same morning's weekly run;
-  refs #87.
+  schedule only, and runs the fetch script against a fake `gh`. The monthly drift cron (1st of the
+  month) also runs this job and is part of the record chain, so "two runs in a row" can mean
+  runs 1 to 6 days apart, not only a week; owner decision open: gate restore and upload on
+  `github.event.schedule == '0 14 * * 1'` if only weekly runs should count. Refs #87.
 - 2026-12-04 — oregon-kpm#94: the ingester no longer deletes source text from `## Full text`.
   Cause: two filters in `src/ingest_kpm.py`. `is_page_number` dropped every line that was only
   1-3 digits, wherever it sat (these reports are browser prints with no page numbers, so the

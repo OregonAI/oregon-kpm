@@ -13,6 +13,7 @@ from __future__ import annotations
 import copy
 import json
 import os
+import re
 import subprocess
 from pathlib import Path
 
@@ -32,7 +33,12 @@ def _conjuncts(step):
     return [p.strip() for p in text.split("&&")]
 
 
-def record_wiring_problems(wf):
+def _norm(path):
+    """A workflow path with the two spellings of the runner temp folder made equal, quotes dropped."""
+    return str(path).replace("${{ runner.temp }}", "$RUNNER_TEMP").replace('"', "").strip()
+
+
+def record_wiring_problems(wf, script_text=None):
     """What is wrong with how the job that runs `enumerate_kpm.py --check` carries the record."""
     jobs = [j for j in wf["jobs"].values()
             if any("src/enumerate_kpm.py" in (s.get("run") or "") for s in j.get("steps", []))]
@@ -56,6 +62,24 @@ def record_wiring_problems(wf):
     for what, found in (("restore", fetch), ("upload", save)):
         if found and SCHEDULE_ONLY not in _conjuncts(found[0]):
             bad.append(f"the {what} step is not limited to the schedule event")
+    # The two halves must meet: what the script downloads is what the upload names, and the
+    # folders agree. A rename on one side would silently stop the escalation from ever firing.
+    script_text = SCRIPT.read_text() if script_text is None else script_text
+    named = re.search(r'^name="([^"]+)"', script_text, re.M)
+    if save:
+        with_ = save[0].get("with") or {}
+        if not named or with_.get("name") != named.group(1):
+            bad.append("the upload's artifact name is not the one the fetch script downloads")
+        if with_.get("if-no-files-found") != "ignore":
+            bad.append("the upload does not ignore a missing record (`if-no-files-found: ignore`)")
+        out = re.search(r"--record-out\s+(\S+)", run)
+        if out and _norm(out.group(1)) != _norm(with_.get("path", "")):
+            bad.append("the upload path is not the check's --record-out")
+    if fetch:
+        folder = re.search(r"fetch_previous_record\.sh\s+(\S+)", fetch[0]["run"])
+        prev = re.search(r"--previous-record\s+(\S+)", run)
+        if folder and prev and _norm(prev.group(1)) != _norm(folder.group(1)) + "/record.json":
+            bad.append("the check's --previous-record is not record.json in the fetch folder")
     perms = jobs[0].get("permissions") or {}
     if perms.get("actions") != "read":
         bad.append("the job lacks `actions: read`")
@@ -80,8 +104,9 @@ def test_the_record_lives_outside_the_checkout():
 GOOD = {"jobs": {"source-manifest": {"permissions": {"contents": "read", "actions": "read"}, "steps": [
     {"uses": "actions/checkout@v4"},
     {"name": "restore", "if": SCHEDULE_ONLY, "run": 'bash src/fetch_previous_record.sh "$RUNNER_TEMP/p"'},
-    {"name": "check", "run": "python3 src/enumerate_kpm.py --check --previous-record a --record-out b"},
-    {"uses": "actions/upload-artifact@v7", "if": f"always() && {SCHEDULE_ONLY}"},
+    {"name": "check", "run": 'python3 src/enumerate_kpm.py --check --previous-record "$RUNNER_TEMP/p/record.json" --record-out "$RUNNER_TEMP/o/record.json"'},
+    {"uses": "actions/upload-artifact@v7", "if": f"always() && {SCHEDULE_ONLY}",
+     "with": {"name": "source-manifest-record", "path": "${{ runner.temp }}/o/record.json", "if-no-files-found": "ignore"}},
 ]}}}
 
 
@@ -96,8 +121,8 @@ def test_good_shape_has_no_problems():
 
 
 @pytest.mark.parametrize("name,mutate,word", [
-    ("no previous flag", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace("--previous-record a", "")), "--previous-record"),
-    ("no record-out flag", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace("--record-out b", "")), "--record-out"),
+    ("no previous flag", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace('--previous-record "$RUNNER_TEMP/p/record.json"', "")), "--previous-record"),
+    ("no record-out flag", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace('--record-out "$RUNNER_TEMP/o/record.json"', "")), "--record-out"),
     ("no restore", lambda j: j["steps"].pop(1), "fetch_previous_record"),
     ("restore after check", lambda j: j["steps"].insert(3, j["steps"].pop(1)), "fetch_previous_record"),
     ("no always", lambda j: j["steps"][3].update({"if": SCHEDULE_ONLY}), "always()"),
@@ -106,11 +131,23 @@ def test_good_shape_has_no_problems():
     ("restore on every event", lambda j: j["steps"][1].pop("if"), "restore step is not limited"),
     ("restore if true", lambda j: j["steps"][1].update({"if": f"{SCHEDULE_ONLY} || true"}), "restore step is not limited"),
     ("upload on every event", lambda j: j["steps"][3].update({"if": "always()"}), "upload step is not limited"),
+    ("upload under another name", lambda j: j["steps"][3]["with"].update(name="other"), "artifact name"),
+    ("upload path differs", lambda j: j["steps"][3]["with"].update(path="${{ runner.temp }}/x/record.json"), "--record-out"),
+    ("missing record is an error", lambda j: j["steps"][3]["with"].update({"if-no-files-found": "error"}), "ignore"),
+    ("previous record elsewhere", lambda j: j["steps"][2].update(run=j["steps"][2]["run"].replace("/p/record.json", "/q/record.json")), "--previous-record"),
     ("no actions read", lambda j: j.pop("permissions"), "actions: read"),
 ])
 def test_mutant_is_caught(name, mutate, word):
     found = _mutant(mutate)
     assert len(found) == 1 and word in found[0], found
+
+
+def test_a_renamed_artifact_in_the_script_is_caught():
+    text = SCRIPT.read_text().replace('name="source-manifest-record"', 'name="renamed"')
+    assert text != SCRIPT.read_text()
+    wf = yaml.safe_load(WORKFLOW.read_text())
+    found = record_wiring_problems(wf, script_text=text)
+    assert len(found) == 1 and "artifact name" in found[0], found
 
 
 # ---- the fetch script, with a fake gh ------------------------------------------------------
@@ -155,11 +192,12 @@ def test_newest_earlier_run_with_a_record_wins_and_current_run_is_skipped(run_sc
     rc, got, _, log = run_script("300 250 200", "250 200")
     assert (rc, got) == (0, 250)
     assert "run download 300" not in log
+    assert "-n source-manifest-record" in log
 
 
 def test_only_scheduled_runs_of_this_workflow_on_main_are_listed(run_script):
     _, _, _, log = run_script("300 250", "250")
-    for w in ("--event schedule", "--branch main", "scheduled.yml"):
+    for w in ("--event schedule", "--branch main", "scheduled.yml", "--status completed"):
         assert w in log
 
 
