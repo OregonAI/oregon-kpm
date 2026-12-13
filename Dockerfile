@@ -26,6 +26,7 @@
 # checkout after an ingest run. `COPY . .` does not consult .gitignore, so a build from a
 # working tree would swallow all of it. .dockerignore excludes them regardless; measured,
 # that is a 1.2 GB context reduced to 47 MB.
+
 # STAGE 1 -- THE SEMANTIC INDEX (corpus-toolkit#256, oregon-kpm#105). The vector index is built
 # HERE, from the content this image holds, so it cannot drift from it and nothing is built by
 # hand, uploaded or mounted. Only /embeddings leaves this stage: the fetched model (~131 MB)
@@ -72,7 +73,7 @@ COPY --from=embeddings /embeddings /embeddings
 ENV CORPUS_EMBEDDINGS_DIR=/embeddings CORPUS_SEMANTIC_DIR=/embeddings
 # Pre-build the FTS index so the first request is instant.
 #
-# 785 documents, so this is seconds rather than the 8-minute rebuild that shaped ERF's
+# 869 documents, so this is seconds rather than the 8-minute rebuild that shaped ERF's
 # deployment. The step earns its place for the OTHER reason: it fails the BUILD if content
 # is missing, rather than shipping an image that starts fine, reports healthy, and answers
 # nothing.

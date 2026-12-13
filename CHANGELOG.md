@@ -16,7 +16,7 @@ Repo-curation dates only — official effective dates live in frontmatter.
   (`model2vec`), `semantic_model` (`minishlab/potion-retrieval-32M`) and `semantic_model_revision` (a commit).
   Stage 1's toolkit install is derived from `requirements.txt` (still the only pin site; v1.41.0, unchanged).
   Queries need `CORPUS_SEMANTIC_ENCODER_URL` at run time, pointing at an encoder that serves that model; without
-  it search is keyword-only. `tests/test_image_embeddings.py` pins all of it. `_meta/embeddings/` stays
+  it search is keyword-only. `tests/test_image_embeddings.py` pins the Dockerfile text and the manifest. `_meta/embeddings/` stays
   gitignored and dockerignored as a local development copy only.
 
 ### Fixed

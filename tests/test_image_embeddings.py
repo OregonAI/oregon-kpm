@@ -141,7 +141,7 @@ def test_the_build_stage_install_line_extracts_the_ref_requirements_txt_holds():
     install = next(l for l in stages()[0]["lines"] if "semantic-build" in l and "pip install" in l)
     probe = install.removeprefix("RUN ").replace("pip install --no-cache-dir", "printf %s")
     assert probe != install.removeprefix("RUN ")
-    out = subprocess.run(["bash", "-c", probe], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(["sh", "-c", probe], cwd=ROOT, capture_output=True, text=True, check=True).stdout
     req = (ROOT / "requirements.txt").read_text(encoding="utf-8")
     ref = re.search(r"^corpus-toolkit\[[^\]]*\] @ (\S+)$", req, re.M).group(1)
     assert out == f"corpus-toolkit[semantic-build] @ {ref}", out
