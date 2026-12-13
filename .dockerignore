@@ -50,7 +50,7 @@ _meta/snapshots/
 # excluding _meta/snapshots/ does not touch. Nothing to inherit here; just do not add PDFs
 # to the repo later and assume this file still covers them.
 
-# Mounted at runtime from the host, not copied. The artifact is built out of band on a GPU
-# machine; a git-clone build cannot see it anyway (gitignored), and COPYing it would put
-# hundreds of MB of vectors into an image that reads them from a bind mount.
+# A local index kept here for development is not copied: the image builds its own, in the
+# Dockerfile's first stage, from the documents it holds, and serves it from /embeddings. A
+# copied-in index would be one the image did not build from its own content.
 _meta/embeddings/
