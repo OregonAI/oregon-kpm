@@ -37,9 +37,9 @@ credentials.json
 # lost is the archival copy -- a real cost here, since 41 manifest URLs already 404.
 _meta/snapshots/*.pdf
 
-# The semantic vector artifact. DERIVED and REBUILDABLE from the documents beside it
-# (`python3 -m corpus_toolkit.semantic.build`), and large — a chunk-level index runs from a
-# few MB to a few hundred. It is built on a GPU host and mounted into the container at
-# runtime, never committed and never baked, the same arrangement the platform already uses
-# for executive-regulatory-frameworks.
+# A local copy of the semantic vector index, for development only. The image builds its own at
+# /embeddings (`corpus-build-semantic-index`, the Dockerfile's first stage) and nothing is
+# committed. It must stay ignored: a populated folder would add `?? _meta/embeddings/` to
+# `git status --porcelain`, which is half of the FTS cache key, so the index stamped at image
+# build would be judged stale and rebuilt on the first request.
 _meta/embeddings/

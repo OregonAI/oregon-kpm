@@ -6,6 +6,19 @@ Repo-curation dates only — official effective dates live in frontmatter.
 
 ## [Unreleased]
 
+### Added
+- 2026-12-13 — oregon-kpm#105 (corpus-toolkit#256): the `Dockerfile` builds the semantic (vector) index in
+  the image build, on the pinned static CPU model, instead of mounting a GPU-built one. Stage 1 fetches the model
+  (`corpus-fetch-semantic-model`, checked against the new `_meta/semantic-model.manifest.json`) and builds the
+  index (`corpus-build-semantic-index`); the serving image copies only `/embeddings`, sets
+  `CORPUS_EMBEDDINGS_DIR` and `CORPUS_SEMANTIC_DIR`, holds no model and no `model2vec`, and its build fails
+  unless the index covers exactly the documents the image holds. `_meta/corpus.yml` now names `semantic_backend`
+  (`model2vec`), `semantic_model` (`minishlab/potion-retrieval-32M`) and `semantic_model_revision` (a commit).
+  Stage 1's toolkit install is derived from `requirements.txt` (still the only pin site; v1.41.0, unchanged).
+  Queries need `CORPUS_SEMANTIC_ENCODER_URL` at run time, pointing at an encoder that serves that model; without
+  it search is keyword-only. `tests/test_image_embeddings.py` pins the Dockerfile text and the manifest. `_meta/embeddings/` stays
+  gitignored and dockerignored as a local development copy only.
+
 ### Fixed
 - 2026-12-11 — oregon-kpm#87: `src/enumerate_kpm.py --check` can now escalate an inconclusive
   fetch that repeats. New flags `--record-out FILE` (write the requests that failed this run,

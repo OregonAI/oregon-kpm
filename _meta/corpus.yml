@@ -43,16 +43,24 @@ content_roots:                       # where document files live (document/hybri
   #     procedures: procedure
 
 plugins:
-  # Vector search over the prebuilt embeddings artifact. The implementation is shared --
-  # corpus_toolkit.semantic.search -- rather than a per-repo copy, because eight copies of a
+  # Vector search over the embeddings index the image build writes. The implementation is shared
+  # -- corpus_toolkit.semantic.search -- rather than a per-repo copy, because eight copies of a
   # loader do not stay identical and the details that drift are the expensive ones (the
   # convert-once matmul, the dim probe that fails a mismatched model closed).
   #
-  # `_meta/embeddings/` is gitignored and mounted at runtime: it is derived from the
-  # documents beside it, it needs a GPU to build, and it is far too large to commit. If the
-  # mount is missing the server does NOT fail -- available() returns False and search_corpus
-  # serves keyword-only, silently. That is the documented sharp edge, so the compose
-  # healthcheck asserts availability rather than trusting a green container.
+  # The Dockerfile's first stage fetches the model pinned below (a static CPU model, checked
+  # against _meta/semantic-model.manifest.json), builds the index from the documents the image
+  # holds and leaves it at /embeddings (CORPUS_EMBEDDINGS_DIR). Queries are encoded by the shared
+  # encoder named by CORPUS_SEMANTIC_ENCODER_URL, so the serving image holds neither the model
+  # nor model2vec. A local `_meta/embeddings/` (gitignored, never copied into the image) is for
+  # development only. If the index is missing the server does NOT fail -- available() returns
+  # False and search_corpus serves keyword-only, silently -- so the deployment's healthcheck
+  # asserts availability rather than trusting a green container.
+  # The three model keys go HERE: the toolkit reads them from `plugins:` only. To change the
+  # model, change all three and regenerate the manifest (corpus-toolkit docs/semantic.md).
+  semantic_backend: "model2vec"
+  semantic_model: "minishlab/potion-retrieval-32M"
+  semantic_model_revision: "6fc8051fab2a1e0ee76689cf08c853792ac285e7"
   semantic_search_module: "corpus_toolkit.semantic.search"
 
   # WHICH FRONTMATTER KEY CARRIES THE REGISTRY SLUG (corpus-toolkit>=1.28.0).
